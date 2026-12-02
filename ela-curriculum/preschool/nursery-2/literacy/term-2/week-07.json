@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-N2-LIT-T2-W07",
+  "class": "Nursery 2",
+  "subject": "Literacy",
+  "term": 2,
+  "week": 7,
+  "title": "Captions and labels",
+  "topic": "Reading and writing",
+  "subtopics": [
+    "Reading labels around the room",
+    "Writing a caption with help",
+    "Matching a caption to my drawing"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will read labels and short captions around the room.",
+    "Children will write a caption for their own drawing with help."
+  ],
+  "vocabulary": [
+    "label",
+    "caption",
+    "read",
+    "write",
+    "draw",
+    "picture"
+  ],
+  "content": "Reading labels around the room, writing a caption with help, and matching a caption to my drawing.",
+  "teachingActivities": "Surround children with real print: labels on boxes, shelves, doors and pictures; read them together and point to the sounds; for writing a caption, children say a short sentence aloud, count the words on their fingers, and write one word at a time with a finger space between words; use only taught sounds and tricky words; accept sound-spelled attempts; celebrate each caption.",
+  "learnerActivities": "Read labels and captions and write a short caption for their own drawing with help.",
+  "resources": [
+    "Labels on room objects",
+    "Caption strips",
+    "Paper",
+    "Pencils",
+    "Crayons",
+    "Finger spacers",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child reads a label or caption and writes a caption for their drawing.",
+  "expectedOutcomes": [
+    "Reads a label or caption with support.",
+    "Writes a caption for a drawing with help."
+  ],
+  "crossCurricular": [
+    "Creative Development: drawing and colouring",
+    "Numeracy: counting words",
+    "Understanding the World: our classroom"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-LIT-T2-W07-D01",
+      "title": "Label hunt",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Reading and writing",
+      "subtopic": "Reading labels around the room",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will find and read labels around the room."
+      ],
+      "successCriteria": [
+        "Finds a label",
+        "Reads it by blending"
+      ],
+      "previousKnowledge": "Children can read CVC words and short captions and write words and labels with support.",
+      "vocabulary": [
+        "label",
+        "caption",
+        "read",
+        "write",
+        "draw",
+        "picture"
+      ],
+      "resources": [
+        "Labels on boxes, shelves and doors",
+        "A clipboard",
+        "A puppet"
+      ],
+      "starter": "Say \"Words are all around our room! Let us go on a label hunt.\"",
+      "teacherActivities": [
+        "Point to a label such as box on a container and read it by blending.",
+        "Send children in pairs to find and read labels around the room.",
+        "Meet back and share the labels they found.",
+        "Talk about why we use labels."
+      ],
+      "learnerActivities": [
+        "Children blend the label with you.",
+        "Pairs find and read labels.",
+        "Child reads a label to the class.",
+        "Child says why labels are helpful."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Point to a label such as box on a container and read it by blending. Children: Children blend the label with you.",
+        "Step 2. Teacher: Send children in pairs to find and read labels around the room. Children: Pairs find and read labels.",
+        "Step 3. Teacher: Meet back and share the labels they found. Children: Child reads a label to the class.",
+        "Step 4. Teacher: Talk about why we use labels. Children: Child says why labels are helpful."
+      ],
+      "practical": {
+        "title": "Find and read",
+        "steps": [
+          "Look for a label.",
+          "Sound it out.",
+          "Read it to a friend."
+        ],
+        "safety": "Walk with a partner and keep to safe areas with an adult nearby. Do not run and do not climb to reach labels."
+      },
+      "differentiation": {
+        "support": "Read one label with a helper.",
+        "extension": "Ask the child to find a label with a tricky word."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What label did you find?",
+            "expected": "The word on the label."
+          },
+          {
+            "question": "Why do we use labels?",
+            "expected": "To tell what things are."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads labels in the room",
+        "Understands why labels matter"
+      ],
+      "conclusion": "Tidy up and say goodbye.",
+      "homeConnection": "Find two labels at home and read them aloud.",
+      "teacherReflection": [
+        "Which children could show \"find and read labels around the room\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "label",
+          "box"
+        ],
+        "pictures": [
+          "A labelled shelf"
+        ]
+      },
+      "activities": [
+        "Find and read"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T2-W07-D02",
+      "title": "Reading captions again",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Reading and writing",
+      "subtopic": "Reading labels around the room",
+      "dayType": "explore",
+      "objectives": [
+        "Children will read short captions that go with pictures and say what they mean."
+      ],
+      "successCriteria": [
+        "Reads a short caption",
+        "Says what it means"
+      ],
+      "previousKnowledge": "Children can read CVC words and short captions and write words and labels with support.",
+      "vocabulary": [
+        "label",
+        "caption",
+        "read",
+        "write",
+        "draw",
+        "picture"
+      ],
+      "resources": [
+        "Caption strips: a wet dog; the box is red; he has his jug",
+        "Matching pictures",
+        "A pointer"
+      ],
+      "starter": "Say \"Captions can tell a story about a picture. Let us read some.\"",
+      "teacherActivities": [
+        "Read the caption a wet dog by sounding out wet and dog.",
+        "Show the picture and ask whether the caption matches.",
+        "Let children read other captions and point to the pictures.",
+        "Talk about what is happening in the picture."
+      ],
+      "learnerActivities": [
+        "Children blend the words with you.",
+        "Children say yes or no.",
+        "Child reads a caption and points to the picture.",
+        "Child says what is in the picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read the caption a wet dog by sounding out wet and dog. Children: Children blend the words with you.",
+        "Step 2. Teacher: Show the picture and ask whether the caption matches. Children: Children say yes or no.",
+        "Step 3. Teacher: Let children read other captions and point to the pictures. Children: Child reads a caption and points to the picture.",
+        "Step 4. Teacher: Talk about what is happening in the picture. Children: Child says what is in the picture."
+      ],
+      "practical": {
+        "title": "Read and talk",
+        "steps": [
+          "Point to the words.",
+          "Read the caption.",
+          "Talk about the picture."
+        ],
+        "safety": "Use large strips on a pocket chart at child height. Keep the strips counted and the floor clear."
+      },
+      "differentiation": {
+        "support": "Read a two-word caption with a helper.",
+        "extension": "Ask the child to read a caption and make up another sentence."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does the caption say?",
+            "expected": "The words on the strip."
+          },
+          {
+            "question": "What is in the picture?",
+            "expected": "What the picture shows."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads captions",
+        "Talks about the meaning"
+      ],
+      "conclusion": "Tidy the strips and say goodbye.",
+      "homeConnection": "Read a short caption from a book or newspaper at home.",
+      "teacherReflection": [
+        "Which children could show \"read short captions that go with pictures and say what they mean\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "a wet dog"
+        ],
+        "pictures": [
+          "A wet dog"
+        ]
+      },
+      "activities": [
+        "Read and talk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T2-W07-D03",
+      "title": "Writing a caption",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Reading and writing",
+      "subtopic": "Writing a caption with help",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say a short sentence, count its words and write a caption with help."
+      ],
+      "successCriteria": [
+        "Says a short caption",
+        "Writes it with finger spaces"
+      ],
+      "previousKnowledge": "Children can read CVC words and short captions and write words and labels with support.",
+      "vocabulary": [
+        "label",
+        "caption",
+        "read",
+        "write",
+        "draw",
+        "picture"
+      ],
+      "resources": [
+        "Paper with a picture space",
+        "Pencils",
+        "Finger spacers",
+        "Word cards for tricky words"
+      ],
+      "starter": "Say \"I will say a caption: my fox is wet. Let us count the words on our fingers.\"",
+      "teacherActivities": [
+        "Say my fox is wet and hold up a finger for each word.",
+        "Write the caption one word at a time, saying each sound and leaving a finger space.",
+        "Let children say their own caption, count the words and write the first word.",
+        "Help children write the rest of the caption word by word."
+      ],
+      "learnerActivities": [
+        "Children count four words on their fingers.",
+        "Children watch and say the sounds.",
+        "Child writes the first word of a caption.",
+        "Child writes the caption with help."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say my fox is wet and hold up a finger for each word. Children: Children count four words on their fingers.",
+        "Step 2. Teacher: Write the caption one word at a time, saying each sound and leaving a finger space. Children: Children watch and say the sounds.",
+        "Step 3. Teacher: Let children say their own caption, count the words and write the first word. Children: Child writes the first word of a caption.",
+        "Step 4. Teacher: Help children write the rest of the caption word by word. Children: Child writes the caption with help."
+      ],
+      "practical": {
+        "title": "Say, count, write",
+        "steps": [
+          "Say your caption.",
+          "Count the words.",
+          "Write each word."
+        ],
+        "safety": "Use blunt pencils in a tray and sit at tables. Keep paper off the floor and let tired hands rest."
+      },
+      "differentiation": {
+        "support": "Write a two-word caption with a helper.",
+        "extension": "Ask the child to write a four-word caption independently."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many words in your caption?",
+            "expected": "The number of words."
+          },
+          {
+            "question": "What is your first word?",
+            "expected": "The first word they wrote."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Writes a caption with help",
+        "Uses finger spaces"
+      ],
+      "conclusion": "Read the captions together and say goodbye.",
+      "homeConnection": "Say a caption at home and write it with an adult.",
+      "teacherReflection": [
+        "Which children could show \"say a short sentence, count its words and write a caption with help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "my fox is wet"
+        ],
+        "pictures": [
+          "A caption with finger spaces"
+        ]
+      },
+      "activities": [
+        "Say, count, write"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T2-W07-D04",
+      "title": "My drawing and caption",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Reading and writing",
+      "subtopic": "Matching a caption to my drawing",
+      "dayType": "apply",
+      "objectives": [
+        "Children will draw a picture and write a caption that matches it."
+      ],
+      "successCriteria": [
+        "Draws a picture",
+        "Writes a matching caption"
+      ],
+      "previousKnowledge": "Children can read CVC words and short captions and write words and labels with support.",
+      "vocabulary": [
+        "label",
+        "caption",
+        "read",
+        "write",
+        "draw",
+        "picture"
+      ],
+      "resources": [
+        "Paper",
+        "Crayons",
+        "Pencils",
+        "Finger spacers",
+        "Tricky word cards"
+      ],
+      "starter": "Say \"Draw something you like and then write a caption about it.\"",
+      "teacherActivities": [
+        "Show a sample drawing with a caption and read it together.",
+        "Let children draw a picture of their choice.",
+        "Help children say, count and write a caption to match their picture.",
+        "Share the drawings and captions with a partner."
+      ],
+      "learnerActivities": [
+        "Children read the sample caption.",
+        "Child draws a picture.",
+        "Child writes a caption for the picture.",
+        "Child reads their caption to a partner."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sample drawing with a caption and read it together. Children: Children read the sample caption.",
+        "Step 2. Teacher: Let children draw a picture of their choice. Children: Child draws a picture.",
+        "Step 3. Teacher: Help children say, count and write a caption to match their picture. Children: Child writes a caption for the picture.",
+        "Step 4. Teacher: Share the drawings and captions with a partner. Children: Child reads their caption to a partner."
+      ],
+      "practical": {
+        "title": "Draw and write",
+        "steps": [
+          "Draw a picture.",
+          "Say your caption.",
+          "Write it under the picture."
+        ],
+        "safety": "Use blunt crayons and pencils in a tray and sit at tables. Keep paper off the floor and tidy tools away."
+      },
+      "differentiation": {
+        "support": "Write a one-word caption with a helper.",
+        "extension": "Ask the child to write two captions for two pictures."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you draw?",
+            "expected": "The picture they made."
+          },
+          {
+            "question": "What does your caption say?",
+            "expected": "The words they wrote."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Writes a caption that matches",
+        "Reads their own caption"
+      ],
+      "conclusion": "Show the pictures and say well done.",
+      "homeConnection": "Draw a picture at home and write a caption with help.",
+      "teacherReflection": [
+        "Which children could show \"draw a picture and write a caption that matches it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "caption"
+        ],
+        "pictures": [
+          "A drawing with a caption"
+        ]
+      },
+      "activities": [
+        "Draw and write"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T2-W07-D05",
+      "title": "Captions check",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Reading and writing",
+      "subtopic": "Writing a caption with help",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child reading labels and captions and writing a caption."
+      ],
+      "successCriteria": [
+        "Reads a label or caption",
+        "Writes a caption with help"
+      ],
+      "previousKnowledge": "Children can read CVC words and short captions and write words and labels with support.",
+      "vocabulary": [
+        "label",
+        "caption",
+        "read",
+        "write",
+        "draw",
+        "picture"
+      ],
+      "resources": [
+        "Labels",
+        "Caption strips",
+        "Paper",
+        "Pencils",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you read and write captions.\"",
+      "teacherActivities": [
+        "Show a label or caption and ask the child to read it.",
+        "Ask the child to say a caption for a picture and count its words.",
+        "Ask the child to write the caption with help if they need it."
+      ],
+      "learnerActivities": [
+        "Child reads the label or caption.",
+        "Child says a caption and counts words.",
+        "Child writes the caption."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a label or caption and ask the child to read it. Children: Child reads the label or caption.",
+        "Step 2. Teacher: Ask the child to say a caption for a picture and count its words. Children: Child says a caption and counts words.",
+        "Step 3. Teacher: Ask the child to write the caption with help if they need it. Children: Child writes the caption."
+      ],
+      "practical": {
+        "title": "Captions check",
+        "steps": [
+          "Read a caption.",
+          "Say a caption.",
+          "Write it down."
+        ],
+        "safety": "Observe one by one at a quiet table with pencils in a tray. Never compare children aloud."
+      },
+      "differentiation": {
+        "support": "Offer a one-word caption and a helper.",
+        "extension": "Ask the child to write two captions and read them."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: reads labels; reads captions; says and counts a caption; writes a caption with finger spaces.",
+        "questions": [
+          {
+            "question": "What does this label say?",
+            "expected": "The word on the label."
+          },
+          {
+            "question": "What is your caption?",
+            "expected": "The words they wrote."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a captions record",
+        "Reads and writes captions with support"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family a caption you wrote.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child reading labels and captions and writing a caption\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Captions and pictures"
+        ]
+      },
+      "activities": [
+        "Captions check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
