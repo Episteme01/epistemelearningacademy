@@ -68,7 +68,7 @@ export const DEFAULT_PROGRAMMES = [
 
 { slug: 'skills', title: 'ELA IGNITE (Skills & Capacity Development)', summary: 'Build practical communication and academic skills through IELTS preparation, English proficiency and Nelson handwriting training.', image: IMAGES.skills, link: '/ela-ignite' },
 
-{ slug: 'mentorship', title: 'Mentorship & Counselling', summary: 'Guidance for learners aged 7–15, focusing on confidence, motivation, study habits, personal responsibility and positive character development.', image: IMAGES.mentorship, link: '/contact' },
+{ slug: 'mentorship', title: 'Mentorship & Counselling', summary: 'Guidance for learners aged 7–15, focusing on confidence, motivation, study habits, personal responsibility and positive character development.', image: IMAGES.mentorship, link: '/mentorship' },
 
 { slug: 'consultation', title: 'Educational Consultation', summary: 'Educational guidance for parents, learners and schools on academic planning, learning needs, programme selection and learner progress.', image: IMAGES.consultation, link: '/contact' },
 
