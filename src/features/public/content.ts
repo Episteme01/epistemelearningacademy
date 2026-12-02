@@ -58,14 +58,14 @@ export const DEFAULT_PAGES: DefaultPage[] = [
 ];
 
 export const DEFAULT_PROGRAMMES = [
-  { slug: 'academic', title: 'Academic Programmes', summary: 'Early childhood, primary and junior secondary education tailored to each level.', image: IMAGES.classroom, link: '/early-years-primary' },
-  { slug: 'islamic', title: 'Islamic Studies', summary: 'Qur’an with Tajweed, Tawheed, Hadith, Fiqh, Arabic, Seerah and Adab.', image: IMAGES.islamicStudy, link: '/islamic-education' },
-  { slug: 'coding', title: 'Coding & Programming', summary: 'HTML, CSS, JavaScript and beginner Python.', image: IMAGES.graphics, link: '/web-development' },
-  { slug: 'ict', title: 'ICT & Graphics Design', summary: 'Computer basics, graphic design and practical digital creativity.', image: IMAGES.digitalHub, link: '/ict-digital-skills' },
-  { slug: 'skills', title: 'Skills & Capacity Development', summary: 'IELTS preparation, English proficiency and Nelson handwriting.', image: IMAGES.ielts, link: '/ela-ignite' },
-  { slug: 'mentorship', title: 'Mentorship & Counselling', summary: 'Holistic mentorship for ages 7–15: character, confidence and motivation.', image: IMAGES.mentorship, link: '/ela-ignite' },
-  { slug: 'consultation', title: 'Educational Consultation', summary: 'Academic planning, learning-challenge assessment and study strategies.', image: IMAGES.consultation, link: '/contact' },
-  { slug: 'curriculum', title: 'Curriculum Development', summary: 'Lesson planning support, curriculum structuring and content development.', image: IMAGES.curriculum, link: '/contact' },
+  { slug: 'academic', title: 'Academic Programmes', summary: 'Early Years, Primary and Secondary learning that builds strong foundations in literacy, numeracy, science and critical thinking.', image: IMAGES.redesign.academic, link: '/early-years-primary' },
+  { slug: 'islamic', title: 'Islamic Studies', summary: 'Qur’an recitation and Tajweed, Arabic, Tawheed, Hadith, Fiqh, Seerah and Adab for families who choose this pathway.', image: IMAGES.redesign.islamic, link: '/islamic-education' },
+  { slug: 'coding', title: 'Coding & Programming', summary: 'Build digital confidence and problem-solving skills through HTML, CSS, JavaScript and beginner Python.', image: IMAGES.redesign.coding, link: '/web-development' },
+  { slug: 'ict', title: 'ICT & Graphics Design', summary: 'Develop computer literacy, visual communication and practical digital creativity.', image: IMAGES.redesign.ict, link: '/ict-digital-skills' },
+  { slug: 'skills', title: 'Skills & Capacity Development', summary: 'IELTS preparation, English proficiency and Nelson handwriting for practical personal growth.', image: IMAGES.redesign.skills, link: '/ela-ignite' },
+  { slug: 'mentorship', title: 'Mentorship & Counselling', summary: 'Guidance that supports confidence, motivation, study habits and character development for ages 7–15.', image: IMAGES.redesign.mentorship, link: '/ela-ignite' },
+  { slug: 'consultation', title: 'Educational Consultation', summary: 'Academic planning, learning assessment and practical strategies for learners, families and schools.', image: IMAGES.redesign.consultation, link: '/contact' },
+  { slug: 'curriculum', title: 'Curriculum Development', summary: 'Curriculum structuring, lesson planning and thoughtful development of educational content.', image: IMAGES.redesign.curriculum, link: '/contact' },
 ];
 
 export const DEFAULT_FAQ = [

@@ -4,7 +4,7 @@ import { addDoc, collection, serverTimestamp, where } from 'firebase/firestore';
 import { useForm } from 'react-hook-form';
 import { z } from 'zod';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { ArrowRight, BookOpen, CheckCircle2, Search as SearchIcon } from 'lucide-react';
+import { ArrowRight, BookOpen, CheckCircle2, Search as SearchIcon, GraduationCap, Monitor, ClipboardCheck, Video, Layers, ShieldCheck, BookMarked, Lightbulb, HeartHandshake, Globe } from 'lucide-react';
 import { BRAND, IMAGES, whatsappLink } from '@/config/brand';
 import { db } from '@/config/firebase';
 import { C } from '@/config/collections';
@@ -31,12 +31,15 @@ interface Post { title: string; slug: string; excerpt: string; body: string; ima
 interface Announcement { title: string; body: string; status: string; audience: string; publishedAt?: unknown }
 interface HomeCfg { heroTitle: string; heroSubtitle: string; heroImage: string; ctaLabel: string; ctaLink: string; secondaryLabel: string; secondaryLink: string; introTitle: string; introText: string }
 const HOME_DEFAULTS: HomeCfg = {
-  heroTitle: 'Building Minds, Shaping Character',
-  heroSubtitle: 'Quality education rooted in knowledge, values, and purpose — academic, Islamic and digital-skills learning in Ilorin, Nigeria.',
-  heroImage: IMAGES.hero, ctaLabel: 'Apply for admission', ctaLink: '/admissions', secondaryLabel: 'Explore programmes', secondaryLink: '/programmes',
-  introTitle: 'Who we are',
-  introText: 'Episteme Learning Academy is a learning community built on the belief that true education goes beyond textbooks. We nurture the mind, refine character, and guide learners toward purposeful living.',
+  heroTitle: 'Education That Builds Knowledge, Shapes Character and Inspires Purpose.',
+  heroSubtitle: 'Discover a learning environment where academic excellence, practical skills and sound moral values work together to prepare learners for meaningful contributions to society.',
+  heroImage: IMAGES.redesign.digital, ctaLabel: 'Begin admission', ctaLink: '/admissions', secondaryLabel: 'Explore our programmes', secondaryLink: '/programmes',
+  introTitle: 'Welcome to Episteme',
+  introText: 'Episteme Learning Academy is an educational community committed to nurturing the mind, developing practical abilities and strengthening character. We bring academic learning, digital skills and values-based development together in a supportive learning environment.',
 };
+
+/** Old default posters; a CMS record still pointing at one of these gets the new visual, any other CMS image is kept. */
+const OLD_PROGRAMME_IMAGES = new Set<string>([IMAGES.classroom, IMAGES.islamicStudy, IMAGES.graphics, IMAGES.digitalHub, IMAGES.ielts, IMAGES.mentorship, IMAGES.consultation, IMAGES.curriculum]);
 
 export function Rich({ html }: { html: string }) {
   const clean = useMemo(() => sanitizeHtml(html), [html]);
@@ -58,85 +61,130 @@ export function HomePage() {
   const news = useCollection<Announcement>(C.announcements, () => [where('status', '==', 'published'), where('audience', '==', 'public')], 'pub-public');
   const posts = useCollection<Post>(C.posts, () => [where('status', '==', 'published')], 'pub');
   const courses = useCollection<Course>(C.courses, () => [where('visibility', '==', 'public'), where('status', '==', 'published')], 'public');
-  const programmes = progs.data.length ? [...progs.data].sort((a, b) => (a.order ?? 99) - (b.order ?? 99)).map((p) => ({ slug: p.id, title: p.title, summary: p.summary, image: p.image ?? '', link: p.link ?? `/programmes#${p.id}` })) : DEFAULT_PROGRAMMES;
+  const programmes = progs.data.length
+    ? [...progs.data].sort((a, b) => (a.order ?? 99) - (b.order ?? 99)).map((p) => {
+        const normalTitle = p.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+        const visualMatch = DEFAULT_PROGRAMMES.find((d) => d.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() === normalTitle);
+        return { slug: p.id, title: p.title, summary: p.summary, image: p.image && !OLD_PROGRAMME_IMAGES.has(p.image) ? p.image : visualMatch?.image || p.image || '', link: p.link ?? `/programmes#${p.id}` };
+      })
+    : DEFAULT_PROGRAMMES;
   const latest = [...posts.data].sort((a, b) => (toDate(b.publishedAt)?.getTime() ?? 0) - (toDate(a.publishedAt)?.getTime() ?? 0)).slice(0, 3);
   const announcements = [...news.data].sort((a, b) => (toDate(b.publishedAt)?.getTime() ?? 0) - (toDate(a.publishedAt)?.getTime() ?? 0)).slice(0, 3);
+  const pillars = [
+    { title: 'Knowledge', text: 'Strong academic foundations, curiosity and sound understanding.', icon: BookMarked },
+    { title: 'Skills', text: 'Practical, digital and communication skills for life and work.', icon: Lightbulb },
+    { title: 'Character', text: 'Integrity, discipline, respect, responsibility and good conduct.', icon: ShieldCheck },
+    { title: 'Contribution', text: 'Using knowledge and skills to benefit families and society.', icon: HeartHandshake },
+  ];
+  const platforms = [
+    { title: 'CMS', full: 'Content Management System', text: 'Manage public content and school information.', icon: Layers },
+    { title: 'EMS', full: 'Education Management System', text: 'Support school administration and operations.', icon: ClipboardCheck },
+    { title: 'LMS', full: 'Learning Management System', text: 'Access lessons, courses, assignments and resources.', icon: BookOpen },
+    { title: 'CBT', full: 'Computer-Based Testing', text: 'Deliver digital assessments and examinations.', icon: Monitor },
+    { title: 'ELA Live Classroom', full: 'Interactive online learning', text: 'Bring teachers and learners together in live lessons.', icon: Video },
+  ];
 
   return (
     <>
-      <section className="relative overflow-hidden bg-forest-700 text-white">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 md:px-6 md:py-20 lg:grid-cols-[1.1fr_0.9fr]">
-          <div>
-            <Eyebrow>{site.tagline}</Eyebrow>
-            <h1 className="text-4xl font-semibold !text-white md:text-5xl lg:text-[3.4rem]">{home.heroTitle}</h1>
-            <p className="mt-5 max-w-xl text-lg text-forest-100">{home.heroSubtitle}</p>
+      {/* HERO */}
+      <section className="relative isolate overflow-hidden bg-forest-800 text-white">
+        <div className="absolute inset-0 -z-10 opacity-25" style={{ backgroundImage: `url(${IMAGES.redesign.islamic})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
+        <div className="absolute inset-0 -z-10 bg-forest-900/85" />
+        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:px-6 md:py-24 lg:grid-cols-[1.05fr_.95fr]">
+          <div className="max-w-2xl">
+            <Eyebrow>{site.tagline || 'Where Learning Meets Morality'}</Eyebrow>
+            <h1 className="max-w-2xl text-4xl font-semibold !leading-[1.12] !text-white md:text-5xl lg:text-[3.55rem]">{home.heroTitle}</h1>
+            <p className="mt-5 max-w-xl text-base leading-7 text-forest-100 md:text-lg">{home.heroSubtitle}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link to={home.ctaLink}><Button variant="gold" size="lg">{home.ctaLabel} <ArrowRight className="h-4 w-4" /></Button></Link>
-              <Link to={home.secondaryLink}><Button size="lg" className="border border-white/30 bg-transparent text-white hover:bg-white/10">{home.secondaryLabel}</Button></Link>
+              <Link to={home.ctaLink || '/admissions'}><Button variant="gold" size="lg">{home.ctaLabel || 'Begin admission'} <ArrowRight className="h-4 w-4" /></Button></Link>
+              <Link to={home.secondaryLink || '/programmes'}><Button size="lg" className="border border-white/40 bg-transparent text-white hover:bg-white/10">{home.secondaryLabel || 'Explore our programmes'}</Button></Link>
             </div>
-            <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-forest-200">{BRAND.philosophy.map((p) => <li key={p} className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-gold-400" />{p}</li>)}</ul>
+            <div className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-forest-100">
+              {BRAND.philosophy.map((p) => <span key={p} className="flex items-center gap-2"><span className="h-1.5 w-1.5 rounded-full bg-gold-400" />{p}</span>)}
+            </div>
           </div>
-          <div className="mx-auto w-full max-w-sm lg:max-w-md">
-            <img src={home.heroImage} alt="Episteme Learning Academy — Building Minds, Shaping Character" className="w-full rounded-lg shadow-pop ring-4 ring-white/10" fetchPriority="high" />
+          <div className="relative mx-auto w-full max-w-xl">
+            <img src={home.heroImage || IMAGES.redesign.digital} alt="Digital learning tools and study resources" className="aspect-[5/4] w-full rounded-2xl border border-white/15 object-cover shadow-pop" fetchPriority="high" />
+            <div className="absolute -bottom-4 left-4 right-4 rounded-xl border border-white/20 bg-white/95 p-4 text-forest-800 shadow-pop sm:left-8 sm:right-8">
+              <p className="font-heading text-sm font-semibold">Rooted in values. Driven by excellence.</p>
+              <p className="mt-1 text-xs text-muted">Learning for knowledge, skills, character and contribution.</p>
+            </div>
           </div>
         </div>
       </section>
 
+      {/* CMS-managed social/Spotlight posts (restored from original homepage) */}
       <SpotlightSection />
 
+      {/* TRUST STRIP */}
+      <section className="border-b border-line bg-white">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-4 px-4 py-6 text-sm md:grid-cols-4 md:px-6">
+          {[
+            { icon: GraduationCap, title: 'Early Years to Adult', sub: 'Learning across age groups' },
+            { icon: Globe, title: 'Flexible Learning', sub: 'Online, physical and hybrid' },
+            { icon: ShieldCheck, title: 'Values-led', sub: 'Respect, integrity and good character' },
+            { icon: Monitor, title: 'Digital Education', sub: 'Purpose-built learning technology' },
+          ].map(({ icon: Icon, title, sub }) => <div key={title} className="flex items-center gap-3"><span className="rounded-lg bg-forest-50 p-2.5 text-forest-700"><Icon className="h-5 w-5" /></span><span><strong className="block text-forest-800">{title}</strong><span className="text-xs text-muted">{sub}</span></span></div>)}
+        </div>
+      </section>
+
+      {/* ABOUT + PILLARS */}
       <Section>
-        <div className="grid items-center gap-10 lg:grid-cols-2">
-          <img src={IMAGES.classroom} alt="Learners in an Episteme classroom" className="rounded-lg shadow-card" loading="lazy" />
-          <div><Eyebrow>{home.introTitle}</Eyebrow><h2 className="text-3xl font-semibold">Balanced education for mind and character</h2>
-            <p className="mt-4 text-muted">{home.introText}</p>
-            <ul className="mt-6 space-y-2 text-sm">{['Small, focused learning groups', 'Physical, online and hybrid options', 'Personalised mentorship', 'Modern digital skills training'].map((t) => <li key={t} className="flex gap-2"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-gold-500" />{t}</li>)}</ul>
-            <Link to="/about" className="mt-6 inline-flex items-center gap-1 font-medium text-forest-500 underline underline-offset-4">About ELA <ArrowRight className="h-4 w-4" /></Link></div>
+        <div className="grid gap-12 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
+          <div>
+            <Eyebrow>{home.introTitle}</Eyebrow>
+            <h2 className="text-3xl font-semibold md:text-4xl">Education that goes beyond the classroom.</h2>
+            <p className="mt-5 leading-7 text-muted">{home.introText}</p>
+            <p className="mt-3 leading-7 text-muted">Our Islamic identity informs our institutional values and conduct, while our educational opportunities welcome learners and families from different backgrounds.</p>
+            <Link to="/about" className="mt-6 inline-flex items-center gap-2 font-semibold text-forest-700 underline decoration-gold-400 underline-offset-4">Discover ELA <ArrowRight className="h-4 w-4" /></Link>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {pillars.map(({ title, text, icon: Icon }) => <div key={title} className="rounded-xl border border-line bg-cream p-5"><span className="inline-flex rounded-lg bg-forest-700 p-2.5 text-gold-300"><Icon className="h-5 w-5" /></span><h3 className="mt-4 text-lg font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-muted">{text}</p></div>)}
+          </div>
         </div>
       </Section>
 
+      {/* PROGRAMMES */}
       <Section tone="cream">
-        <Eyebrow>Academic programmes</Eyebrow><h2 className="text-3xl font-semibold">What we teach</h2>
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {programmes.slice(0, 8).map((p) => (
-            <Link key={p.slug} to={p.link} className="group overflow-hidden rounded-lg border border-line bg-white shadow-card transition-shadow hover:shadow-pop">
-              {p.image && <img src={p.image} alt="" className="aspect-[16/10] w-full object-cover" loading="lazy" />}
-              <div className="p-5"><h3 className="text-[15px] font-semibold">{p.title}</h3><p className="mt-1.5 text-[13.5px] text-muted">{p.summary}</p></div>
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div><Eyebrow>Explore learning at ELA</Eyebrow><h2 className="text-3xl font-semibold md:text-4xl">Programmes for every stage.</h2><p className="mt-3 max-w-2xl text-muted">A thoughtful range of academic, Islamic and skills-based programmes designed to nurture capable, confident and purpose-driven learners.</p></div>
+          <Link to="/programmes" className="inline-flex shrink-0 items-center gap-2 font-semibold text-forest-700">View all programmes <ArrowRight className="h-4 w-4" /></Link>
+        </div>
+        <div className="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {programmes.slice(0, 8).map((p, index) => (
+            <Link key={p.slug} to={p.link} className="group overflow-hidden rounded-xl border border-line bg-white shadow-card transition-all duration-200 hover:-translate-y-1 hover:shadow-pop">
+              <div className="overflow-hidden bg-forest-50"><img src={p.image || DEFAULT_PROGRAMMES[index % DEFAULT_PROGRAMMES.length].image} alt={p.title} className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" /></div>
+              <div className="p-5"><h3 className="font-heading text-base font-semibold">{p.title}</h3><p className="mt-2 text-sm leading-6 text-muted">{p.summary}</p><span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-forest-700">Learn more <ArrowRight className="h-4 w-4" /></span></div>
             </Link>
           ))}
         </div>
       </Section>
 
-      {courses.data.length > 0 && (
-        <Section>
-          <Eyebrow>Featured learning resources</Eyebrow><h2 className="text-3xl font-semibold">Open courses</h2>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {courses.data.slice(0, 3).map((c) => (
-              <Link key={c.id} to="/resources" className="flex gap-4 rounded-lg border border-line p-4 hover:border-gold-300"><BookOpen className="h-5 w-5 shrink-0 text-gold-500" /><div><p className="font-medium">{c.title}</p><p className="text-sm text-muted line-clamp-2">{c.description}</p></div></Link>
-            ))}
-          </div>
-        </Section>
-      )}
-
-      {(announcements.length > 0 || latest.length > 0) && (
-        <Section tone="cream">
-          <div className="grid gap-10 lg:grid-cols-2">
-            {announcements.length > 0 && <div><Eyebrow>Announcements</Eyebrow><h2 className="text-2xl font-semibold">Latest news</h2>
-              <ul className="mt-5 space-y-4">{announcements.map((a) => <li key={a.id} className="rounded-lg border border-line bg-white p-4"><p className="font-medium">{a.title}</p><p className="mt-1 text-sm text-muted">{a.body}</p><p className="mt-2 text-xs text-muted">{fmtDate(a.publishedAt)}</p></li>)}</ul></div>}
-            {latest.length > 0 && <div><Eyebrow>From the blog</Eyebrow><h2 className="text-2xl font-semibold">Insights</h2>
-              <ul className="mt-5 space-y-4">{latest.map((p) => <li key={p.id}><Link to={`/blog/${p.slug || p.id}`} className="block rounded-lg border border-line bg-white p-4 hover:border-gold-300"><p className="font-medium">{p.title}</p><p className="mt-1 text-sm text-muted line-clamp-2">{p.excerpt}</p></Link></li>)}</ul></div>}
-          </div>
-        </Section>
-      )}
-
-      <SelarCta />
-
+      {/* DIGITAL ECOSYSTEM */}
       <Section tone="forest">
-        <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
-          <div><h2 className="text-3xl font-semibold !text-white">Admissions are open</h2><p className="mt-2 max-w-xl text-forest-100">Give your child a balanced education that nurtures knowledge, character and confidence.</p></div>
-          <div className="flex gap-3"><Link to="/admissions"><Button variant="gold" size="lg">Apply now</Button></Link>
-            <a href={whatsappLink('Hello, I would like to enquire about admission.')} target="_blank" rel="noopener noreferrer"><Button size="lg" className="border border-white/30 bg-transparent text-white hover:bg-white/10">WhatsApp us</Button></a></div>
+        <div className="grid gap-10 lg:grid-cols-[.75fr_1.25fr] lg:items-center">
+          <div><Eyebrow>Built for modern education</Eyebrow><h2 className="text-3xl font-semibold !text-white md:text-4xl">A complete digital learning ecosystem.</h2><p className="mt-4 leading-7 text-forest-100">ELA brings essential teaching, learning, assessment and school-management tools together in one connected environment.</p><Link to="/about" className="mt-6 inline-flex items-center gap-2 font-semibold text-gold-300">Discover our approach <ArrowRight className="h-4 w-4" /></Link></div>
+          <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+            {platforms.map(({ title, full, text, icon: Icon }) => <div key={title} className="rounded-xl border border-white/15 bg-white/10 p-5"><Icon className="h-6 w-6 text-gold-300" /><p className="mt-3 font-heading text-lg font-semibold text-white">{title}</p><p className="text-xs font-medium text-gold-200">{full}</p><p className="mt-2 text-sm leading-6 text-forest-100">{text}</p></div>)}
+          </div>
         </div>
       </Section>
+
+      {/* LEARNING MODES + ISLAMIC IDENTITY */}
+      <Section>
+        <div className="grid gap-8 lg:grid-cols-2">
+          <div className="rounded-2xl border border-line bg-cream p-7 md:p-9"><Eyebrow>Learning that fits</Eyebrow><h2 className="text-2xl font-semibold">Flexible learning pathways.</h2><p className="mt-3 text-sm leading-6 text-muted">Choose a learning arrangement that suits the learner, programme and family’s circumstances.</p><div className="mt-6 grid gap-3 sm:grid-cols-3">{[{title:'Physical',text:'On-site learning in a structured environment.'},{title:'Online',text:'Learn remotely with digital support.'},{title:'Hybrid',text:'A blend of physical and online learning.'}].map((m) => <div key={m.title} className="rounded-lg bg-white p-4"><h3 className="font-semibold text-forest-700">{m.title}</h3><p className="mt-2 text-xs leading-5 text-muted">{m.text}</p></div>)}</div></div>
+          <div className="relative overflow-hidden rounded-2xl bg-forest-50 p-7 md:p-9"><div className="absolute -right-10 -top-10 h-48 w-48 rounded-full border-[24px] border-gold-200/30" /><Eyebrow>Our values in practice</Eyebrow><h2 className="relative text-2xl font-semibold">Knowledge with good character.</h2><p className="relative mt-3 max-w-lg text-sm leading-7 text-muted">Our Islamic identity is reflected in the values we uphold: sincerity, honesty, modesty, respect, compassion and responsibility. Families may also explore dedicated Islamic Studies programmes covering Qur’an, Tajweed, Arabic and other areas of Islamic learning.</p><Link to="/islamic-education" className="relative mt-5 inline-flex items-center gap-2 font-semibold text-forest-700">Explore Islamic Studies <ArrowRight className="h-4 w-4" /></Link></div>
+        </div>
+      </Section>
+
+      {/* LIVE CONTENT */}
+      {courses.data.length > 0 && <Section tone="cream"><div className="flex items-end justify-between gap-4"><div><Eyebrow>Continue learning</Eyebrow><h2 className="text-3xl font-semibold">Featured courses and resources.</h2></div><Link to="/resources" className="text-sm font-semibold text-forest-700">Browse resources <ArrowRight className="inline h-4 w-4" /></Link></div><div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{courses.data.slice(0, 3).map((c) => <Link key={c.id} to="/resources" className="rounded-xl border border-line bg-white p-5 hover:border-gold-400"><BookOpen className="h-5 w-5 text-gold-500" /><h3 className="mt-3 font-semibold">{c.title}</h3><p className="mt-2 line-clamp-2 text-sm text-muted">{c.description}</p></Link>)}</div></Section>}
+
+      {(announcements.length > 0 || latest.length > 0) && <Section tone="cream"><div className="grid gap-10 lg:grid-cols-2">{announcements.length > 0 && <div><Eyebrow>Stay informed</Eyebrow><h2 className="text-2xl font-semibold">Latest announcements</h2><ul className="mt-5 space-y-3">{announcements.map((a) => <li key={a.id} className="rounded-xl border border-line bg-white p-5"><p className="font-semibold">{a.title}</p><p className="mt-1 text-sm text-muted">{a.body}</p><p className="mt-2 text-xs text-muted">{fmtDate(a.publishedAt)}</p></li>)}</ul></div>}{latest.length > 0 && <div><Eyebrow>Ideas and updates</Eyebrow><h2 className="text-2xl font-semibold">From the ELA community</h2><ul className="mt-5 space-y-3">{latest.map((p) => <li key={p.id}><Link to={`/blog/${p.slug || p.id}`} className="block rounded-xl border border-line bg-white p-5 hover:border-gold-300"><p className="font-semibold">{p.title}</p><p className="mt-1 text-sm text-muted">{p.excerpt}</p></Link></li>)}</ul></div>}</div></Section>}
+
+      <SelarCta />
+      <Section tone="forest"><div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center"><div><Eyebrow>Your next chapter begins here</Eyebrow><h2 className="text-3xl font-semibold !text-white md:text-4xl">Begin your learning journey with ELA.</h2><p className="mt-3 max-w-xl text-forest-100">Explore programmes, ask questions and take the next step towards meaningful learning.</p></div><div className="flex flex-wrap gap-3"><Link to="/admissions"><Button variant="gold" size="lg">Apply for admission <ArrowRight className="h-4 w-4" /></Button></Link><a href={whatsappLink('Hello Episteme Learning Academy. I would like to enquire about your programmes.')} target="_blank" rel="noopener noreferrer"><Button size="lg" className="border border-white/40 bg-transparent text-white hover:bg-white/10">Chat on WhatsApp</Button></a></div></div></Section>
     </>
   );
 }
