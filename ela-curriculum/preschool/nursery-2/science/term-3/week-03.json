@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N2-SCI-T3-W03",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 3,
+  "week": 3,
+  "title": "Light and shadows",
+  "topic": "Light",
+  "subtopics": [
+    "Light and dark",
+    "Shadows change size and place",
+    "See-through and not see-through"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say what light is and where it comes from.",
+    "Children will test which materials let light through and how shadows change."
+  ],
+  "vocabulary": [
+    "light",
+    "dark",
+    "shadow",
+    "transparent",
+    "opaque",
+    "torch"
+  ],
+  "content": "Light and dark, shadows change size and place, and see-through and not see-through.",
+  "teachingActivities": "Teach that we see because light enters our eyes and that light comes from a source such as the Sun, a torch or a lamp; shadows form when something blocks light; a shadow changes size and place as the object or the light source moves; materials are transparent, translucent or opaque, taught as see-through, a little see-through and not see-through; NEVER look at the Sun; use a torch with batteries sealed by the teacher; keep dark areas safe with an adult in the room; remind children never to shine a torch into eyes.",
+  "learnerActivities": "Describe how shadows form and change and sort materials by whether we can see through them.",
+  "resources": [
+    "Torches with sealed batteries",
+    "A dark box or blanket tent",
+    "A white wall or sheet",
+    "Shadow puppets",
+    "Cellophane, paper, foil, glass picture, wood",
+    "Chalk",
+    "A tape measure strip"
+  ],
+  "assessment": "Observe whether each child explains how a shadow is made and sorts materials by whether light passes through.",
+  "expectedOutcomes": [
+    "Names a light source and a shadow rule.",
+    "Sorts materials by how much light passes through."
+  ],
+  "crossCurricular": [
+    "Numeracy: measuring shadows",
+    "Literacy: light words",
+    "Creative Development: shadow puppets"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T3-W03-D01",
+      "title": "Light and dark",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Light",
+      "subtopic": "Light and dark",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that we need light to see and name sources of light."
+      ],
+      "successCriteria": [
+        "Names a light source",
+        "Says we need light to see"
+      ],
+      "previousKnowledge": "Children know day and night and have explored simple forces and machines.",
+      "vocabulary": [
+        "light",
+        "dark",
+        "shadow",
+        "transparent",
+        "opaque",
+        "torch"
+      ],
+      "resources": [
+        "A torch",
+        "A dark box with an object inside",
+        "Pictures of the Sun, a lamp, a candle picture and a firefly",
+        "A blanket tent"
+      ],
+      "starter": "Put an object in a dark box and say \"Can you see it? What do we need to see it?\"",
+      "teacherActivities": [
+        "Show the closed dark box and ask what is inside and whether we can see it.",
+        "Open the lid or shine a torch in and say that light lets us see.",
+        "Show light source pictures and name them.",
+        "Sort sources of light and things that only reflect light."
+      ],
+      "learnerActivities": [
+        "Children say they cannot see it.",
+        "Children say we need light to see.",
+        "Children name each light source.",
+        "Child sorts a picture into a group."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the closed dark box and ask what is inside and whether we can see it. Children: Children say they cannot see it.",
+        "Step 2. Teacher: Open the lid or shine a torch in and say that light lets us see. Children: Children say we need light to see.",
+        "Step 3. Teacher: Show light source pictures and name them. Children: Children name each light source.",
+        "Step 4. Teacher: Sort sources of light and things that only reflect light. Children: Child sorts a picture into a group."
+      ],
+      "practical": {
+        "title": "Dark box",
+        "steps": [
+          "Look in the closed box.",
+          "Add the torch light.",
+          "Say what you see."
+        ],
+        "safety": "Never shine the torch at anyone's eyes and never look at the Sun. Keep the blanket tent open with an adult inside and the batteries sealed."
+      },
+      "differentiation": {
+        "support": "Look in the box with a helper.",
+        "extension": "Ask the child to find a light source in the room."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we need to see?",
+            "expected": "Light."
+          },
+          {
+            "question": "Name a light source.",
+            "expected": "The Sun or a torch."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names light sources",
+        "Explains why we need light"
+      ],
+      "conclusion": "Switch off the torch and say goodbye.",
+      "homeConnection": "Find three light sources at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"say that we need light to see and name sources of light\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LIGHT",
+          "DARK"
+        ],
+        "pictures": [
+          "A torch and the Sun"
+        ]
+      },
+      "activities": [
+        "Dark box"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W03-D02",
+      "title": "Shadows change",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Light",
+      "subtopic": "Shadows change size and place",
+      "dayType": "explore",
+      "objectives": [
+        "Children will make shadows and see how they change when the object or torch moves."
+      ],
+      "successCriteria": [
+        "Makes a shadow",
+        "Says how a shadow changes"
+      ],
+      "previousKnowledge": "Children know day and night and have explored simple forces and machines.",
+      "vocabulary": [
+        "light",
+        "dark",
+        "shadow",
+        "transparent",
+        "opaque",
+        "torch"
+      ],
+      "resources": [
+        "A torch",
+        "A white sheet or wall",
+        "A toy figure",
+        "A tape measure strip"
+      ],
+      "starter": "Say \"A shadow is where the light cannot get through. Let us make one and change it.\"",
+      "teacherActivities": [
+        "Shine the torch on the toy and show the shadow on the sheet.",
+        "Move the toy closer to the torch and watch the shadow get bigger.",
+        "Move the toy closer to the sheet and the shadow gets sharper and smaller.",
+        "Move the torch from side to side to see the shadow move."
+      ],
+      "learnerActivities": [
+        "Children say the shadow is dark.",
+        "Children say the shadow gets bigger.",
+        "Children say it gets smaller.",
+        "Child says the shadow moves the other way."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Shine the torch on the toy and show the shadow on the sheet. Children: Children say the shadow is dark.",
+        "Step 2. Teacher: Move the toy closer to the torch and watch the shadow get bigger. Children: Children say the shadow gets bigger.",
+        "Step 3. Teacher: Move the toy closer to the sheet and the shadow gets sharper and smaller. Children: Children say it gets smaller.",
+        "Step 4. Teacher: Move the torch from side to side to see the shadow move. Children: Child says the shadow moves the other way."
+      ],
+      "practical": {
+        "title": "Shadow play",
+        "steps": [
+          "Hold the toy.",
+          "Move it closer or further.",
+          "Watch the shadow change."
+        ],
+        "safety": "Never shine the torch at anyone's eyes and keep a clear space around the sheet. Keep cables out of the room and batteries sealed."
+      },
+      "differentiation": {
+        "support": "Move the toy with a helper.",
+        "extension": "Ask the child to make a very big shadow and a very small one."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do you make a shadow bigger?",
+            "expected": "Move the object closer to the light."
+          },
+          {
+            "question": "What makes a shadow?",
+            "expected": "Something blocking the light."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes and changes shadows",
+        "Explains how shadows form"
+      ],
+      "conclusion": "Put the torches away and say goodbye.",
+      "homeConnection": "Look at your shadow outside and tell us how it changes.",
+      "teacherReflection": [
+        "Which children could show \"make shadows and see how they change when the object or torch moves\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHADOW"
+        ],
+        "pictures": [
+          "A shadow on a sheet"
+        ]
+      },
+      "activities": [
+        "Shadow play"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W03-D03",
+      "title": "Sun shadows outdoors",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Light",
+      "subtopic": "Shadows change size and place",
+      "dayType": "practise",
+      "objectives": [
+        "Children will measure their shadows outdoors at two times and say what changed."
+      ],
+      "successCriteria": [
+        "Measures a shadow",
+        "Compares morning and later"
+      ],
+      "previousKnowledge": "Children know day and night and have explored simple forces and machines.",
+      "vocabulary": [
+        "light",
+        "dark",
+        "shadow",
+        "transparent",
+        "opaque",
+        "torch"
+      ],
+      "resources": [
+        "Chalk",
+        "A tape or string",
+        "A clipboard",
+        "A sunny playground area"
+      ],
+      "starter": "Say \"Our shadows are made by the Sun. Do you think they stay the same all day?\"",
+      "teacherActivities": [
+        "Stand with your back to the Sun and draw round the shadow of your feet with chalk.",
+        "Measure the shadow with a string and compare lengths.",
+        "Return later in the day and repeat the mark.",
+        "Say that the Sun appears to move so shadows change."
+      ],
+      "learnerActivities": [
+        "Child makes a chalk mark at the shadow tip.",
+        "Child compares shadow length with a friend.",
+        "Child says the shadow is longer or shorter.",
+        "Child says the Sun moved."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Stand with your back to the Sun and draw round the shadow of your feet with chalk. Children: Child makes a chalk mark at the shadow tip.",
+        "Step 2. Teacher: Measure the shadow with a string and compare lengths. Children: Child compares shadow length with a friend.",
+        "Step 3. Teacher: Return later in the day and repeat the mark. Children: Child says the shadow is longer or shorter.",
+        "Step 4. Teacher: Say that the Sun appears to move so shadows change. Children: Child says the Sun moved."
+      ],
+      "practical": {
+        "title": "Chalk shadows",
+        "steps": [
+          "Stand still.",
+          "Mark the shadow tip.",
+          "Measure with string."
+        ],
+        "safety": "NEVER look at the Sun and children wear hats and have water. Stay on a flat, safe area and keep chalk off faces."
+      },
+      "differentiation": {
+        "support": "Mark a shadow with a helper.",
+        "extension": "Ask the child to predict the length of the shadow later."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where did your shadow go?",
+            "expected": "It moved or changed."
+          },
+          {
+            "question": "Why does it change?",
+            "expected": "The Sun seems to move."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Measures a shadow",
+        "Compares shadows at two times"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Look at a shadow in the morning and in the afternoon.",
+      "teacherReflection": [
+        "Which children could show \"measure their shadows outdoors at two times and say what changed\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SUN",
+          "SHADOW"
+        ],
+        "pictures": [
+          "Chalk shadows outdoors"
+        ]
+      },
+      "activities": [
+        "Chalk shadows"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W03-D04",
+      "title": "See-through or not",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Light",
+      "subtopic": "See-through and not see-through",
+      "dayType": "apply",
+      "objectives": [
+        "Children will test materials to find which let light pass through."
+      ],
+      "successCriteria": [
+        "Tests a material",
+        "Sorts see-through and not see-through"
+      ],
+      "previousKnowledge": "Children know day and night and have explored simple forces and machines.",
+      "vocabulary": [
+        "light",
+        "dark",
+        "shadow",
+        "transparent",
+        "opaque",
+        "torch"
+      ],
+      "resources": [
+        "Samples: clear plastic, cellophane, tissue paper, card, foil, wood",
+        "A torch",
+        "A sorting tray",
+        "A picture of a window"
+      ],
+      "starter": "Say \"A window is see-through and a wall is not. Which materials let light pass?\"",
+      "teacherActivities": [
+        "Hold the torch behind each material and see if light passes through.",
+        "Say see-through, a little see-through or not see-through for each.",
+        "Sort the samples into three groups.",
+        "Talk about why windows are made of see-through material."
+      ],
+      "learnerActivities": [
+        "Children say light passes or does not.",
+        "Children repeat the words.",
+        "Child sorts a sample into a group.",
+        "Child says why windows are clear."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Hold the torch behind each material and see if light passes through. Children: Children say light passes or does not.",
+        "Step 2. Teacher: Say see-through, a little see-through or not see-through for each. Children: Children repeat the words.",
+        "Step 3. Teacher: Sort the samples into three groups. Children: Child sorts a sample into a group.",
+        "Step 4. Teacher: Talk about why windows are made of see-through material. Children: Child says why windows are clear."
+      ],
+      "practical": {
+        "title": "Light tests",
+        "steps": [
+          "Hold up the material.",
+          "Shine the torch behind it.",
+          "Sort it into a group."
+        ],
+        "safety": "Never shine the torch into anyone's eyes and use only smooth, safe samples. Keep batteries sealed and tidy all pieces."
+      },
+      "differentiation": {
+        "support": "Test two materials with a helper.",
+        "extension": "Ask the child to find a material that is a little see-through."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is wood see-through?",
+            "expected": "No, it is not see-through."
+          },
+          {
+            "question": "Why do windows use clear material?",
+            "expected": "To let light in."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tests materials for light",
+        "Sorts into three groups"
+      ],
+      "conclusion": "Tidy the samples and say goodbye.",
+      "homeConnection": "Find a see-through and a not see-through thing at home.",
+      "teacherReflection": [
+        "Which children could show \"test materials to find which let light pass through\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CLEAR"
+        ],
+        "pictures": [
+          "See-through materials"
+        ]
+      },
+      "activities": [
+        "Light tests"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W03-D05",
+      "title": "Light and shadows check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Light",
+      "subtopic": "Light and dark",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child explaining light, shadows and see-through materials."
+      ],
+      "successCriteria": [
+        "Explains how a shadow forms",
+        "Sorts see-through materials"
+      ],
+      "previousKnowledge": "Children know day and night and have explored simple forces and machines.",
+      "vocabulary": [
+        "light",
+        "dark",
+        "shadow",
+        "transparent",
+        "opaque",
+        "torch"
+      ],
+      "resources": [
+        "A torch",
+        "A toy",
+        "A sheet",
+        "Material samples",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about light and shadows.\"",
+      "teacherActivities": [
+        "Ask the child to make a shadow and say how it forms.",
+        "Ask the child to make the shadow bigger.",
+        "Give the child three materials and ask which are see-through."
+      ],
+      "learnerActivities": [
+        "Child makes a shadow and explains it.",
+        "Child moves the toy closer to the light.",
+        "Child sorts the materials."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to make a shadow and say how it forms. Children: Child makes a shadow and explains it.",
+        "Step 2. Teacher: Ask the child to make the shadow bigger. Children: Child moves the toy closer to the light.",
+        "Step 3. Teacher: Give the child three materials and ask which are see-through. Children: Child sorts the materials."
+      ],
+      "practical": {
+        "title": "Light check",
+        "steps": [
+          "Make a shadow.",
+          "Change its size.",
+          "Sort the materials."
+        ],
+        "safety": "Observe one by one in a clear space. Never shine light at eyes and never compare children aloud."
+      },
+      "differentiation": {
+        "support": "Offer one task and a helper.",
+        "extension": "Ask the child to explain why we see shadows more on sunny days."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: knows we need light to see; makes shadows; explains how a shadow changes; sorts see-through materials.",
+        "questions": [
+          {
+            "question": "What makes a shadow?",
+            "expected": "Something blocking light."
+          },
+          {
+            "question": "Is cellophane see-through?",
+            "expected": "Yes, mostly."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a light and shadows record",
+        "Explains shadows simply"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how to make a shadow.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child explaining light, shadows and see-through materials\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A shadow"
+        ]
+      },
+      "activities": [
+        "Light check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N2-SCI-T3-W01",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 3,
+  "week": 1,
+  "title": "Pushes, pulls and friction",
+  "topic": "Forces",
+  "subtopics": [
+    "Pushing and pulling harder",
+    "Rough and smooth surfaces",
+    "Slowing things down"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say that a bigger push or pull makes a bigger change.",
+    "Children will test how rough and smooth surfaces change how things move."
+  ],
+  "vocabulary": [
+    "push",
+    "pull",
+    "force",
+    "friction",
+    "rough",
+    "smooth"
+  ],
+  "content": "Pushing and pulling harder, rough and smooth surfaces, and slowing things down.",
+  "teachingActivities": "Teach that a bigger push or pull makes a bigger change, and that rough surfaces slow things more than smooth ones; use the word friction in a simple way: the rubbing that slows things down; use toy cars, a flat board, cloth, sandpaper wrapped in tape or rough mats, and smooth card; keep ramps low with a cushion at the end; children stay behind a line during tests; keep hands clear of moving objects; wash hands after rubbing surfaces.",
+  "learnerActivities": "Say how pushes and pulls change movement and how rough and smooth surfaces slow things down.",
+  "resources": [
+    "Toy cars and balls",
+    "A low board for a ramp",
+    "Rough and smooth surface sheets",
+    "A cushion",
+    "Paper strips and cubes for measuring",
+    "A tray of mixed materials"
+  ],
+  "assessment": "Observe whether each child describes a bigger push and tests rough against smooth surfaces fairly.",
+  "expectedOutcomes": [
+    "Says that a bigger push moves things further.",
+    "Compares movement on rough and smooth surfaces."
+  ],
+  "crossCurricular": [
+    "Numeracy: measuring distance",
+    "Literacy: describing movement",
+    "Physical Development: pushing and pulling safely"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T3-W01-D01",
+      "title": "Pushing and pulling harder",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Pushing and pulling harder",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will show that a bigger push or pull makes a bigger change in how a toy moves."
+      ],
+      "successCriteria": [
+        "Makes a small and a big push",
+        "Says what changed"
+      ],
+      "previousKnowledge": "Children know pushes and pulls make things move from Nursery 1 and have run fair tests.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "force",
+        "friction",
+        "rough",
+        "smooth"
+      ],
+      "resources": [
+        "Toy cars",
+        "A wagon with a rope",
+        "A soft ball",
+        "A clear floor strip with tape marks"
+      ],
+      "starter": "Roll a ball gently and then hard and say \"What is different? How did I change the push?\"",
+      "teacherActivities": [
+        "Roll a car with a gentle push and mark where it stops, then repeat with a harder push.",
+        "Say that a bigger push makes things go further and faster.",
+        "Let children pull a wagon with a small pull and then a bigger pull.",
+        "Talk about pushes and pulls we use every day, such as opening doors."
+      ],
+      "learnerActivities": [
+        "Children watch and compare the two marks.",
+        "Children say bigger push goes further.",
+        "Child pulls the wagon gently then harder.",
+        "Child names a push or a pull."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Roll a car with a gentle push and mark where it stops, then repeat with a harder push. Children: Children watch and compare the two marks.",
+        "Step 2. Teacher: Say that a bigger push makes things go further and faster. Children: Children say bigger push goes further.",
+        "Step 3. Teacher: Let children pull a wagon with a small pull and then a bigger pull. Children: Child pulls the wagon gently then harder.",
+        "Step 4. Teacher: Talk about pushes and pulls we use every day, such as opening doors. Children: Child names a push or a pull."
+      ],
+      "practical": {
+        "title": "Push harder",
+        "steps": [
+          "Make a gentle push.",
+          "Make a bigger push.",
+          "Mark where the car stops."
+        ],
+        "safety": "Keep the floor strip clear and children behind a line while a car rolls. Pick up cars at once so nobody trips."
+      },
+      "differentiation": {
+        "support": "Push the car with a helper and say far or near.",
+        "extension": "Ask the child to push so the car stops at a chosen mark."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What happens with a bigger push?",
+            "expected": "The car goes further."
+          },
+          {
+            "question": "Is opening a door a push or a pull?",
+            "expected": "It can be either."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows small and big pushes",
+        "Describes the change in movement"
+      ],
+      "conclusion": "Tidy the cars and say goodbye.",
+      "homeConnection": "Find three pushes and three pulls at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"show that a bigger push or pull makes a bigger change in how a toy moves\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PUSH",
+          "PULL"
+        ],
+        "pictures": [
+          "A car and a wagon"
+        ]
+      },
+      "activities": [
+        "Push harder"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W01-D02",
+      "title": "Rough and smooth surfaces",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Rough and smooth surfaces",
+      "dayType": "explore",
+      "objectives": [
+        "Children will compare how a toy moves on rough and smooth surfaces."
+      ],
+      "successCriteria": [
+        "Feels rough and smooth surfaces",
+        "Says which one slows the car"
+      ],
+      "previousKnowledge": "Children know pushes and pulls make things move from Nursery 1 and have run fair tests.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "force",
+        "friction",
+        "rough",
+        "smooth"
+      ],
+      "resources": [
+        "A low ramp",
+        "Sheets: smooth card, cloth, rough mat, sandpaper taped at the edges",
+        "A toy car",
+        "A cushion"
+      ],
+      "starter": "Pass round rough and smooth surfaces and say \"Which one would be harder to slide on?\"",
+      "teacherActivities": [
+        "Let children feel each surface and say rough or smooth.",
+        "Predict which surface will let the car go furthest.",
+        "Roll the car down the ramp onto each surface and mark where it stops.",
+        "Say that the rougher surface slows the car because of friction."
+      ],
+      "learnerActivities": [
+        "Children touch and describe each surface.",
+        "Child makes a prediction.",
+        "Child watches and marks the stopping place.",
+        "Child says rough slows the car."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Let children feel each surface and say rough or smooth. Children: Children touch and describe each surface.",
+        "Step 2. Teacher: Predict which surface will let the car go furthest. Children: Child makes a prediction.",
+        "Step 3. Teacher: Roll the car down the ramp onto each surface and mark where it stops. Children: Child watches and marks the stopping place.",
+        "Step 4. Teacher: Say that the rougher surface slows the car because of friction. Children: Child says rough slows the car."
+      ],
+      "practical": {
+        "title": "Rough or smooth test",
+        "steps": [
+          "Feel each surface.",
+          "Roll the car.",
+          "Mark where it stops."
+        ],
+        "safety": "Tape all rough edges flat and keep children behind a line. Keep the ramp low with a cushion at the end and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Feel two surfaces and test with a helper.",
+        "extension": "Ask the child to rank four surfaces from slowest to fastest."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which surface slowed the car most?",
+            "expected": "The roughest one."
+          },
+          {
+            "question": "What do we call the rubbing?",
+            "expected": "Friction."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares rough and smooth surfaces",
+        "Uses the word friction"
+      ],
+      "conclusion": "Pack the surfaces away and say goodbye.",
+      "homeConnection": "Slide a toy on two surfaces at home and see which is slower.",
+      "teacherReflection": [
+        "Which children could show \"compare how a toy moves on rough and smooth surfaces\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ROUGH",
+          "SMOOTH"
+        ],
+        "pictures": [
+          "Rough and smooth surfaces"
+        ]
+      },
+      "activities": [
+        "Rough or smooth test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W01-D03",
+      "title": "Slowing things down",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Slowing things down",
+      "dayType": "practise",
+      "objectives": [
+        "Children will find ways to slow things down using friction and name where we use it."
+      ],
+      "successCriteria": [
+        "Finds a way to slow something",
+        "Names where friction helps us"
+      ],
+      "previousKnowledge": "Children know pushes and pulls make things move from Nursery 1 and have run fair tests.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "force",
+        "friction",
+        "rough",
+        "smooth"
+      ],
+      "resources": [
+        "A toy car",
+        "A ramp",
+        "Rubber, cloth and plastic strips",
+        "Pictures of shoes, brakes and tyres"
+      ],
+      "starter": "Say \"Cars have brakes and shoes have grips. Why do we need things to slow down?\"",
+      "teacherActivities": [
+        "Show pictures of shoe soles, bicycle brakes and tyres and say they use friction.",
+        "Place a rubber strip, a cloth strip and a plastic strip at the foot of the ramp.",
+        "Roll the car over each strip and mark where it stops.",
+        "Say which material is best for slowing and where we use it."
+      ],
+      "learnerActivities": [
+        "Children say friction helps us.",
+        "Children say which will slow the car.",
+        "Child marks where the car stops.",
+        "Child names the best slowing material."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of shoe soles, bicycle brakes and tyres and say they use friction. Children: Children say friction helps us.",
+        "Step 2. Teacher: Place a rubber strip, a cloth strip and a plastic strip at the foot of the ramp. Children: Children say which will slow the car.",
+        "Step 3. Teacher: Roll the car over each strip and mark where it stops. Children: Child marks where the car stops.",
+        "Step 4. Teacher: Say which material is best for slowing and where we use it. Children: Child names the best slowing material."
+      ],
+      "practical": {
+        "title": "Brake test",
+        "steps": [
+          "Place a strip at the ramp foot.",
+          "Roll the car.",
+          "Mark the stopping place."
+        ],
+        "safety": "Keep the ramp low with a cushion and children behind a line. Pick up cars and strips so nobody slips."
+      },
+      "differentiation": {
+        "support": "Test one strip with a helper.",
+        "extension": "Ask the child to design a better brake for the car."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do shoes have grips?",
+            "expected": "To stop us slipping."
+          },
+          {
+            "question": "Which strip slowed the car most?",
+            "expected": "The roughest or rubber one."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tests ways to slow a car",
+        "Links friction to everyday objects"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Look at the bottom of your shoes and tell us about the grips.",
+      "teacherReflection": [
+        "Which children could show \"find ways to slow things down using friction and name where we use it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BRAKE",
+          "GRIP"
+        ],
+        "pictures": [
+          "Shoes and a car on a ramp"
+        ]
+      },
+      "activities": [
+        "Brake test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W01-D04",
+      "title": "Friction fair test",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Rough and smooth surfaces",
+      "dayType": "apply",
+      "objectives": [
+        "Children will carry out a fair test of three surfaces and record the results."
+      ],
+      "successCriteria": [
+        "Keeps the test fair",
+        "Records the results"
+      ],
+      "previousKnowledge": "Children know pushes and pulls make things move from Nursery 1 and have run fair tests.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "force",
+        "friction",
+        "rough",
+        "smooth"
+      ],
+      "resources": [
+        "A ramp",
+        "Three surfaces",
+        "A toy car",
+        "A planning board",
+        "A results chart with cubes"
+      ],
+      "starter": "Say \"Which surface makes the car stop soonest? Let us plan a fair test.\"",
+      "teacherActivities": [
+        "Use the planning board to say what changes, what stays the same and what we measure.",
+        "Run the test three times for each surface with the same ramp and same start.",
+        "Measure each distance with cubes and record the number.",
+        "Say which surface slowed the car most and whether the test was fair."
+      ],
+      "learnerActivities": [
+        "Children say the surface changes.",
+        "Child releases the car and marks the stop.",
+        "Child measures and records.",
+        "Child says the result and if it was fair."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Use the planning board to say what changes, what stays the same and what we measure. Children: Children say the surface changes.",
+        "Step 2. Teacher: Run the test three times for each surface with the same ramp and same start. Children: Child releases the car and marks the stop.",
+        "Step 3. Teacher: Measure each distance with cubes and record the number. Children: Child measures and records.",
+        "Step 4. Teacher: Say which surface slowed the car most and whether the test was fair. Children: Child says the result and if it was fair."
+      ],
+      "practical": {
+        "title": "Fair friction test",
+        "steps": [
+          "Fill in the plan.",
+          "Run the test.",
+          "Record the results."
+        ],
+        "safety": "Keep the ramp low and children behind a line. Pick up cars and tidy surfaces at once to prevent slips and trips."
+      },
+      "differentiation": {
+        "support": "Run the test with a helper recording.",
+        "extension": "Ask the child to predict the result of a new surface before testing."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did we change?",
+            "expected": "The surface."
+          },
+          {
+            "question": "What did we keep the same?",
+            "expected": "The ramp and the car."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Runs a fair friction test",
+        "Records and explains results"
+      ],
+      "conclusion": "Display the results and say goodbye.",
+      "homeConnection": "Tell your family which surface made the car stop soonest.",
+      "teacherReflection": [
+        "Which children could show \"carry out a fair test of three surfaces and record the results\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAIR TEST"
+        ],
+        "pictures": [
+          "A friction test chart"
+        ]
+      },
+      "activities": [
+        "Fair friction test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W01-D05",
+      "title": "Pushes and pulls check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Slowing things down",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child describing pushes and pulls and the effect of rough and smooth surfaces."
+      ],
+      "successCriteria": [
+        "Describes bigger and smaller pushes",
+        "Explains rough and smooth"
+      ],
+      "previousKnowledge": "Children know pushes and pulls make things move from Nursery 1 and have run fair tests.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "force",
+        "friction",
+        "rough",
+        "smooth"
+      ],
+      "resources": [
+        "A toy car",
+        "A ramp",
+        "Two surfaces",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about pushes, pulls and friction.\"",
+      "teacherActivities": [
+        "Ask the child to show a small push and a big push and say what changes.",
+        "Ask the child to say which surface slows a car more and why.",
+        "Ask the child to name a place where friction helps us."
+      ],
+      "learnerActivities": [
+        "Child shows and says what changes.",
+        "Child says the rough surface slows it.",
+        "Child names where friction helps."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to show a small push and a big push and say what changes. Children: Child shows and says what changes.",
+        "Step 2. Teacher: Ask the child to say which surface slows a car more and why. Children: Child says the rough surface slows it.",
+        "Step 3. Teacher: Ask the child to name a place where friction helps us. Children: Child names where friction helps."
+      ],
+      "practical": {
+        "title": "Friction check",
+        "steps": [
+          "Show the pushes.",
+          "Compare the surfaces.",
+          "Name a use of friction."
+        ],
+        "safety": "Observe one by one at a table or ramp with a cushion. Never compare children aloud and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Offer one task and a helper.",
+        "extension": "Ask the child to explain why ice is so slippery."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: shows bigger and smaller pushes; compares rough and smooth surfaces; uses the word friction; runs or explains a fair test.",
+        "questions": [
+          {
+            "question": "What does a bigger push do?",
+            "expected": "It makes things go further."
+          },
+          {
+            "question": "What slows a car on a rough surface?",
+            "expected": "Friction."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a forces record",
+        "Explains friction simply"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family one place where we need friction.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child describing pushes and pulls and the effect of rough and smooth surfaces\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A ramp and a car"
+        ]
+      },
+      "activities": [
+        "Friction check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

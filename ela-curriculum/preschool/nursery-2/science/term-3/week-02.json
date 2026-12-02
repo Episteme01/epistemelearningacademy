@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-N2-SCI-T3-W02",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 3,
+  "week": 2,
+  "title": "Ramps and simple machines",
+  "topic": "Forces",
+  "subtopics": [
+    "Ramps and slopes",
+    "Levers and see-saws",
+    "Wheels and axles"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will test how the steepness of a ramp changes how fast things move.",
+    "Children will use a lever and a wheel to make a job easier."
+  ],
+  "vocabulary": [
+    "ramp",
+    "slope",
+    "lever",
+    "wheel",
+    "axle",
+    "machine"
+  ],
+  "content": "Ramps and slopes, levers and see-saws, and wheels and axles.",
+  "teachingActivities": "Show that simple machines make jobs easier; use a ramp to move a heavy toy, a ruler lever over a block, a see-saw and wheels on an axle; keep loads small and light; ramps low and stable; levers made from a flat board over a low block with soft toys only; children never stand on a lever or see-saw model; wheel models are made from card and straws or from large construction sets without small parts.",
+  "learnerActivities": "Use ramps, levers and wheels to make jobs easier and say how they help.",
+  "resources": [
+    "Boards for ramps",
+    "A heavy toy bag",
+    "A ruler lever and a low block",
+    "Toy see-saw",
+    "Card wheels, straws and sticks",
+    "Toy cars",
+    "Soft toys"
+  ],
+  "assessment": "Observe whether each child names a simple machine and says how it helps.",
+  "expectedOutcomes": [
+    "Tests a steep and a gentle ramp.",
+    "Names one simple machine and its use."
+  ],
+  "crossCurricular": [
+    "Numeracy: heavy and light",
+    "Literacy: how-to words",
+    "Creative Development: making models"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T3-W02-D01",
+      "title": "Ramps and slopes",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Ramps and slopes",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will use a ramp to lift a load and say that a slope makes pushing easier."
+      ],
+      "successCriteria": [
+        "Uses a ramp",
+        "Says a ramp makes it easier"
+      ],
+      "previousKnowledge": "Children know about pushes, pulls and friction.",
+      "vocabulary": [
+        "ramp",
+        "slope",
+        "lever",
+        "wheel",
+        "axle",
+        "machine"
+      ],
+      "resources": [
+        "A board and a low box",
+        "A toy bag with weights",
+        "A cushion",
+        "A toy truck"
+      ],
+      "starter": "Say \"It is hard to lift this bag onto the box. Is there an easier way?\"",
+      "teacherActivities": [
+        "Try to lift the heavy toy bag straight up onto the box.",
+        "Place a board as a ramp and push the bag up the slope.",
+        "Let children push a toy truck up gentle and steeper ramps.",
+        "Say that a longer slope is gentler and easier to climb."
+      ],
+      "learnerActivities": [
+        "Children say it is hard to lift.",
+        "Children say it is easier to push up a slope.",
+        "Child pushes the truck up a ramp.",
+        "Child says longer is easier."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Try to lift the heavy toy bag straight up onto the box. Children: Children say it is hard to lift.",
+        "Step 2. Teacher: Place a board as a ramp and push the bag up the slope. Children: Children say it is easier to push up a slope.",
+        "Step 3. Teacher: Let children push a toy truck up gentle and steeper ramps. Children: Child pushes the truck up a ramp.",
+        "Step 4. Teacher: Say that a longer slope is gentler and easier to climb. Children: Child says longer is easier."
+      ],
+      "practical": {
+        "title": "Up the ramp",
+        "steps": [
+          "Set up the board.",
+          "Push the load up.",
+          "Compare with lifting."
+        ],
+        "safety": "Use light loads only and keep ramps low and stable. Keep fingers clear and children behind a line."
+      },
+      "differentiation": {
+        "support": "Push the truck up with a helper.",
+        "extension": "Ask the child to find which ramp is easiest to push up."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is it easier to lift or to use a ramp?",
+            "expected": "A ramp is easier."
+          },
+          {
+            "question": "Which ramp is easiest?",
+            "expected": "The longer, gentler one."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses a ramp to lift a load",
+        "Says a ramp helps"
+      ],
+      "conclusion": "Pack away the ramps and say goodbye.",
+      "homeConnection": "Look for a ramp or slope near your home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"use a ramp to lift a load and say that a slope makes pushing easier\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RAMP",
+          "SLOPE"
+        ],
+        "pictures": [
+          "A board used as a ramp"
+        ]
+      },
+      "activities": [
+        "Up the ramp"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W02-D02",
+      "title": "Levers and see-saws",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Levers and see-saws",
+      "dayType": "explore",
+      "objectives": [
+        "Children will explore a see-saw lever and say how it moves a load."
+      ],
+      "successCriteria": [
+        "Uses a lever",
+        "Says what happens when one end goes down"
+      ],
+      "previousKnowledge": "Children know about pushes, pulls and friction.",
+      "vocabulary": [
+        "ramp",
+        "slope",
+        "lever",
+        "wheel",
+        "axle",
+        "machine"
+      ],
+      "resources": [
+        "A ruler or flat board on a low block",
+        "Soft toys",
+        "A toy see-saw",
+        "Pictures of real see-saws"
+      ],
+      "starter": "Say \"A see-saw is a lever. What happens when one end goes down?\"",
+      "teacherActivities": [
+        "Show a flat board balanced over a low block and place a soft toy on one end.",
+        "Push down the other end and watch the toy rise.",
+        "Move the block closer to the toy and try again.",
+        "Talk about real levers such as see-saws, spades and scissors."
+      ],
+      "learnerActivities": [
+        "Children watch what happens.",
+        "Children say the toy goes up.",
+        "Child says it was easier to lift.",
+        "Child names a real lever."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a flat board balanced over a low block and place a soft toy on one end. Children: Children watch what happens.",
+        "Step 2. Teacher: Push down the other end and watch the toy rise. Children: Children say the toy goes up.",
+        "Step 3. Teacher: Move the block closer to the toy and try again. Children: Child says it was easier to lift.",
+        "Step 4. Teacher: Talk about real levers such as see-saws, spades and scissors. Children: Child names a real lever."
+      ],
+      "practical": {
+        "title": "Lever play",
+        "steps": [
+          "Place the toy on the board.",
+          "Push the other end down.",
+          "Move the block and try again."
+        ],
+        "safety": "Use only soft toys and a low block and keep fingers clear of the pinch point. Children never sit or stand on the board."
+      },
+      "differentiation": {
+        "support": "Lift the toy with a helper holding the block.",
+        "extension": "Ask the child to find where the block makes lifting easiest."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What happens when one end goes down?",
+            "expected": "The other end goes up."
+          },
+          {
+            "question": "Name a lever.",
+            "expected": "A see-saw or spade."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Explores a lever",
+        "Describes how a lever moves a load"
+      ],
+      "conclusion": "Tidy the levers and say goodbye.",
+      "homeConnection": "Look at a pair of scissors or a spade and tell us how it is a lever.",
+      "teacherReflection": [
+        "Which children could show \"explore a see-saw lever and say how it moves a load\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LEVER",
+          "SEE-SAW"
+        ],
+        "pictures": [
+          "A see-saw lever"
+        ]
+      },
+      "activities": [
+        "Lever play"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W02-D03",
+      "title": "Wheels and axles",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Wheels and axles",
+      "dayType": "practise",
+      "objectives": [
+        "Children will build a simple wheel and axle and say why wheels make things easier to move."
+      ],
+      "successCriteria": [
+        "Builds a wheel and axle",
+        "Says wheels help things roll"
+      ],
+      "previousKnowledge": "Children know about pushes, pulls and friction.",
+      "vocabulary": [
+        "ramp",
+        "slope",
+        "lever",
+        "wheel",
+        "axle",
+        "machine"
+      ],
+      "resources": [
+        "Card circles",
+        "Straws and thin sticks",
+        "Card for a body",
+        "Pictures of wheels on carts, bicycles and cars"
+      ],
+      "starter": "Say \"Which is easier, dragging a box or pushing it on wheels?\"",
+      "teacherActivities": [
+        "Show a box dragged on the floor and then one on rolling logs or wheels.",
+        "Show how a stick axle passes through the wheel centres.",
+        "Help children build a small wheel and axle on a card body.",
+        "Race the models down a gentle slope and talk about what works."
+      ],
+      "learnerActivities": [
+        "Children say wheels make it easier.",
+        "Children look at the axle and wheels.",
+        "Child builds and tests a wheel and axle.",
+        "Child says whether the model rolls well."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a box dragged on the floor and then one on rolling logs or wheels. Children: Children say wheels make it easier.",
+        "Step 2. Teacher: Show how a stick axle passes through the wheel centres. Children: Children look at the axle and wheels.",
+        "Step 3. Teacher: Help children build a small wheel and axle on a card body. Children: Child builds and tests a wheel and axle.",
+        "Step 4. Teacher: Race the models down a gentle slope and talk about what works. Children: Child says whether the model rolls well."
+      ],
+      "practical": {
+        "title": "Wheel models",
+        "steps": [
+          "Cut out the wheel.",
+          "Fit the axle.",
+          "Test the model."
+        ],
+        "safety": "The teacher pre-cuts wheels and holes and children use blunt tools only. Keep sticks short and pointed away from faces and tidy scraps."
+      },
+      "differentiation": {
+        "support": "Build the model with a helper holding the axle.",
+        "extension": "Ask the child to try bigger wheels and see what happens."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do we use wheels?",
+            "expected": "They make things roll easily."
+          },
+          {
+            "question": "What goes through the wheels?",
+            "expected": "An axle."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Builds a wheel and axle",
+        "Explains why wheels help"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Count the wheels you see on the way home.",
+      "teacherReflection": [
+        "Which children could show \"build a simple wheel and axle and say why wheels make things easier to move\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WHEEL",
+          "AXLE"
+        ],
+        "pictures": [
+          "A wheel and axle model"
+        ]
+      },
+      "activities": [
+        "Wheel models"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W02-D04",
+      "title": "Machines make it easier",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Ramps and slopes",
+      "dayType": "apply",
+      "objectives": [
+        "Children will choose the best simple machine for a job and say why."
+      ],
+      "successCriteria": [
+        "Chooses a ramp, lever or wheel",
+        "Gives a reason"
+      ],
+      "previousKnowledge": "Children know about pushes, pulls and friction.",
+      "vocabulary": [
+        "ramp",
+        "slope",
+        "lever",
+        "wheel",
+        "axle",
+        "machine"
+      ],
+      "resources": [
+        "Job cards: lift a bag, tip a toy, move a box",
+        "A ramp board",
+        "A lever board",
+        "Toy wheels",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet has three jobs and does not know which machine to use. Can you help?\"",
+      "teacherActivities": [
+        "Show the job cards one at a time and ask which machine could help.",
+        "Let pairs try their idea with the real equipment.",
+        "Ask which machine worked best and why.",
+        "Talk about other machines at home or school."
+      ],
+      "learnerActivities": [
+        "Children suggest a machine.",
+        "Pairs try a machine for a job.",
+        "Child says which worked best.",
+        "Child names another machine."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the job cards one at a time and ask which machine could help. Children: Children suggest a machine.",
+        "Step 2. Teacher: Let pairs try their idea with the real equipment. Children: Pairs try a machine for a job.",
+        "Step 3. Teacher: Ask which machine worked best and why. Children: Child says which worked best.",
+        "Step 4. Teacher: Talk about other machines at home or school. Children: Child names another machine."
+      ],
+      "practical": {
+        "title": "Choose a machine",
+        "steps": [
+          "Read the job card.",
+          "Pick a machine.",
+          "Test the idea."
+        ],
+        "safety": "Use light loads and low ramps only and keep fingers clear of levers. Pick up all items after each try."
+      },
+      "differentiation": {
+        "support": "Try one job with a helper.",
+        "extension": "Ask the child to think of a new job for a machine."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which machine helps lift a bag up a step?",
+            "expected": "A ramp."
+          },
+          {
+            "question": "Which machine helps move a box?",
+            "expected": "Wheels."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses a simple machine",
+        "Gives a reason for the choice"
+      ],
+      "conclusion": "Thank the puppet and say goodbye.",
+      "homeConnection": "Find a machine at home that makes a job easier.",
+      "teacherReflection": [
+        "Which children could show \"choose the best simple machine for a job and say why\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MACHINE"
+        ],
+        "pictures": [
+          "Job cards and a ramp"
+        ]
+      },
+      "activities": [
+        "Choose a machine"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T3-W02-D05",
+      "title": "Simple machines check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Wheels and axles",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child naming ramps, levers and wheels and saying how they help."
+      ],
+      "successCriteria": [
+        "Names simple machines",
+        "Says how they help"
+      ],
+      "previousKnowledge": "Children know about pushes, pulls and friction.",
+      "vocabulary": [
+        "ramp",
+        "slope",
+        "lever",
+        "wheel",
+        "axle",
+        "machine"
+      ],
+      "resources": [
+        "A ramp",
+        "A lever",
+        "A wheel model",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about machines.\"",
+      "teacherActivities": [
+        "Show the ramp, lever and wheel and ask the child to name each.",
+        "Ask the child to show how one machine makes a job easier.",
+        "Ask the child to name a real place where we see a machine."
+      ],
+      "learnerActivities": [
+        "Child names each machine.",
+        "Child shows how a machine helps.",
+        "Child names a real machine."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the ramp, lever and wheel and ask the child to name each. Children: Child names each machine.",
+        "Step 2. Teacher: Ask the child to show how one machine makes a job easier. Children: Child shows how a machine helps.",
+        "Step 3. Teacher: Ask the child to name a real place where we see a machine. Children: Child names a real machine."
+      ],
+      "practical": {
+        "title": "Machines check",
+        "steps": [
+          "Name the machines.",
+          "Show how one helps.",
+          "Name a real one."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep light loads and low ramps only."
+      },
+      "differentiation": {
+        "support": "Offer two machines and a helper.",
+        "extension": "Ask the child to explain why a see-saw needs a middle block."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names ramps, levers and wheels; says how each helps; builds a simple model; chooses a machine for a job.",
+        "questions": [
+          {
+            "question": "What is a ramp?",
+            "expected": "A slope."
+          },
+          {
+            "question": "What do wheels do?",
+            "expected": "They help things roll."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a simple machines record",
+        "Names machines and uses"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about a lever you used.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child naming ramps, levers and wheels and saying how they help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Simple machines"
+        ]
+      },
+      "activities": [
+        "Machines check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
