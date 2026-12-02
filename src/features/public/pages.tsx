@@ -33,7 +33,7 @@ interface HomeCfg { heroTitle: string; heroSubtitle: string; heroImage: string; 
 const HOME_DEFAULTS: HomeCfg = {
   heroTitle: 'Education That Builds Knowledge, Shapes Character and Inspires Purpose.',
   heroSubtitle: 'Discover a learning environment where academic excellence, practical skills and sound moral values work together to prepare learners for meaningful contributions to society.',
-  heroImage: IMAGES.redesign.digital, ctaLabel: 'Begin admission', ctaLink: '/admissions', secondaryLabel: 'Explore our programmes', secondaryLink: '/programmes',
+  heroImage: IMAGES.hero, ctaLabel: 'Begin admission', ctaLink: '/admissions', secondaryLabel: 'Explore our programmes', secondaryLink: '/programmes',
   introTitle: 'Welcome to Episteme',
   introText: 'Episteme Learning Academy is an educational community committed to nurturing the mind, developing practical abilities and strengthening character. We bring academic learning, digital skills and values-based development together in a supportive learning environment.',
 };
@@ -87,7 +87,7 @@ export function HomePage() {
   return (
     <>
       {/* HERO */}
-      <section className="relative isolate overflow-hidden bg-forest-800 text-white">
+      <section className="ela-hero relative isolate overflow-hidden bg-forest-800 text-white">
         <div className="absolute inset-0 -z-10 opacity-25" style={{ backgroundImage: `url(${IMAGES.redesign.islamic})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
         <div className="absolute inset-0 -z-10 bg-forest-900/85" />
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:px-6 md:py-24 lg:grid-cols-[1.05fr_.95fr]">
@@ -104,8 +104,8 @@ export function HomePage() {
             </div>
           </div>
           <div className="relative mx-auto w-full max-w-xl">
-            <img src={home.heroImage || IMAGES.redesign.digital} alt="Digital learning tools and study resources" className="aspect-[5/4] w-full rounded-2xl border border-white/15 object-cover shadow-pop" fetchPriority="high" />
-            <div className="absolute -bottom-4 left-4 right-4 rounded-xl border border-white/20 bg-white/95 p-4 text-forest-800 shadow-pop sm:left-8 sm:right-8">
+            <img src={home.heroImage || IMAGES.hero} alt="A welcoming, modern learning environment at Episteme Learning Academy" className="aspect-[5/4] w-full rounded-2xl border border-white/15 object-cover shadow-pop" fetchPriority="high" />
+            <div className="ela-glass-panel absolute -bottom-4 left-4 right-4 rounded-xl border border-white/20 p-4 text-forest-800 shadow-pop sm:left-8 sm:right-8">
               <p className="font-heading text-sm font-semibold">Rooted in values. Driven by excellence.</p>
               <p className="mt-1 text-xs text-muted">Learning for knowledge, skills, character and contribution.</p>
             </div>
@@ -139,7 +139,26 @@ export function HomePage() {
             <Link to="/about" className="mt-6 inline-flex items-center gap-2 font-semibold text-forest-700 underline decoration-gold-400 underline-offset-4">Discover ELA <ArrowRight className="h-4 w-4" /></Link>
           </div>
           <div className="grid gap-3 sm:grid-cols-2">
-            {pillars.map(({ title, text, icon: Icon }) => <div key={title} className="rounded-xl border border-line bg-cream p-5"><span className="inline-flex rounded-lg bg-forest-700 p-2.5 text-gold-300"><Icon className="h-5 w-5" /></span><h3 className="mt-4 text-lg font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-muted">{text}</p></div>)}
+            {pillars.map(({ title, text, icon: Icon }) => <div key={title} className="ela-glass-card rounded-xl border border-line bg-cream p-5"><span className="inline-flex rounded-lg bg-forest-700 p-2.5 text-gold-300"><Icon className="h-5 w-5" /></span><h3 className="mt-4 text-lg font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-muted">{text}</p></div>)}
+          </div>
+        </div>
+      </Section>
+
+      {/* MEET THE FOUNDER */}
+      <Section>
+        <div className="ela-founder-panel grid items-center gap-8 overflow-hidden rounded-[2rem] border border-white/70 p-5 shadow-pop md:grid-cols-[.85fr_1.15fr] md:gap-12 md:p-10">
+          <div className="relative">
+            <div className="absolute -inset-3 rounded-[1.7rem] border border-gold-300/60" />
+            <img src={IMAGES.founder} alt="Salman Abdullateef O., founder of Episteme Learning Academy" className="relative aspect-[4/5] w-full rounded-[1.35rem] object-cover object-center shadow-xl" loading="lazy" />
+          </div>
+          <div className="relative py-3 md:py-6">
+            <Eyebrow>Leadership & vision</Eyebrow>
+            <h2 className="text-3xl font-semibold md:text-4xl">Meet the founder.</h2>
+            <p className="mt-2 font-heading text-lg font-medium text-gold-600">Salman Abdullateef O.</p>
+            <p className="mt-5 leading-8 text-muted">Episteme Learning Academy was founded by Salman Abdullateef O., a graduate of the University of Ilorin and Markazi Nabiyyi Arabic and Islamic Learning Center, with an academic background in Plant Biology and a deep passion for educational development.</p>
+            <p className="mt-4 leading-8 text-muted">His conviction is that education should do more than prepare learners for examinations: it should nurture intellect, strengthen character and equip people to contribute meaningfully to their families and society. This conviction informs ELA’s commitment to bringing knowledge, practical skills, moral development and purposeful learning together.</p>
+            <p className="mt-4 leading-8 text-muted">At ELA, that vision is expressed through accessible learning pathways, supportive guidance and a growing digital learning environment designed to make education more engaging and connected.</p>
+            <Link to="/about" className="mt-6 inline-flex items-center gap-2 font-semibold text-forest-700 underline decoration-gold-400 underline-offset-4">Read about our story <ArrowRight className="h-4 w-4" /></Link>
           </div>
         </div>
       </Section>
@@ -147,14 +166,14 @@ export function HomePage() {
       {/* PROGRAMMES */}
       <Section tone="cream">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-          <div><Eyebrow>Explore learning at ELA</Eyebrow><h2 className="text-3xl font-semibold md:text-4xl">Programmes for every stage.</h2><p className="mt-3 max-w-2xl text-muted">A thoughtful range of academic, Islamic and skills-based programmes designed to nurture capable, confident and purpose-driven learners.</p></div>
+          <div><Eyebrow>Explore learning at ELA</Eyebrow><h2 className="text-3xl font-semibold md:text-4xl">Programmes for every stage.</h2><p className="mt-3 max-w-2xl text-muted">Explore what we teach, who each programme serves and the knowledge, skills and outcomes learners can work towards. Each pathway is designed to support purposeful growth at the learner’s stage.</p></div>
           <Link to="/programmes" className="inline-flex shrink-0 items-center gap-2 font-semibold text-forest-700">View all programmes <ArrowRight className="h-4 w-4" /></Link>
         </div>
         <div className="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {programmes.slice(0, 8).map((p, index) => (
-            <Link key={p.slug} to={p.link} className="group overflow-hidden rounded-xl border border-line bg-white shadow-card transition-all duration-200 hover:-translate-y-1 hover:shadow-pop">
+            <Link key={p.slug} to={p.link} className="ela-glass-card group overflow-hidden rounded-xl border border-line bg-white shadow-card transition-all duration-200 hover:-translate-y-1 hover:shadow-pop">
               <div className="overflow-hidden bg-forest-50"><img src={p.image || DEFAULT_PROGRAMMES[index % DEFAULT_PROGRAMMES.length].image} alt={p.title} className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" /></div>
-              <div className="p-5"><h3 className="font-heading text-base font-semibold">{p.title}</h3><p className="mt-2 text-sm leading-6 text-muted">{p.summary}</p><span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-forest-700">Learn more <ArrowRight className="h-4 w-4" /></span></div>
+              <div className="p-5"><h3 className="font-heading text-base font-semibold">{p.title}</h3><p className="mt-2 text-sm leading-7 text-muted">{p.summary}</p><span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-forest-700">Learn more <ArrowRight className="h-4 w-4" /></span></div>
             </Link>
           ))}
         </div>
