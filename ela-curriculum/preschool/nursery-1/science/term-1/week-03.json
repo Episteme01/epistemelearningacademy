@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N1-SCI-T1-W03",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 1,
+  "week": 3,
+  "title": "Keeping my body healthy",
+  "topic": "Health",
+  "subtopics": [
+    "Healthy food and drink",
+    "Sleep, rest and exercise",
+    "Washing and keeping clean"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say which foods and drinks help the body grow.",
+    "Children will wash hands correctly and say when to wash them."
+  ],
+  "vocabulary": [
+    "healthy",
+    "food",
+    "water",
+    "sleep",
+    "wash",
+    "clean"
+  ],
+  "content": "Healthy food and drink, sleep, rest and exercise, and washing and keeping clean.",
+  "teachingActivities": "Use food the children know (beans, plantain, yam, fruit, vegetables, fish, eggs, water) without calling any food bad; talk about foods that help us grow and foods to eat only sometimes; be sensitive to different family incomes and never ask what a child eats at home; teach the six steps of hand washing with real soap and water; do not teach about germs in a frightening way.",
+  "learnerActivities": "Name healthy foods and drinks, say why sleep and exercise matter and wash hands correctly.",
+  "resources": [
+    "Pictures or plastic models of food",
+    "A water jug and cups",
+    "Soap, a basin and a towel",
+    "A sleep picture sequence",
+    "A hand-washing poster",
+    "A drum"
+  ],
+  "assessment": "Observe whether each child names healthy foods and washes their hands with the correct steps.",
+  "expectedOutcomes": [
+    "Names two healthy foods and drinks.",
+    "Washes hands with the correct steps."
+  ],
+  "crossCurricular": [
+    "Social Habits: personal hygiene",
+    "Numeracy: sorting foods",
+    "Literacy: health words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T1-W03-D01",
+      "title": "Food that helps us grow",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Healthy food and drink",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name foods and drinks that help the body grow and give energy."
+      ],
+      "successCriteria": [
+        "Names two healthy foods",
+        "Says that water is a healthy drink"
+      ],
+      "previousKnowledge": "Children can name body parts and know that exercise makes the heart beat faster.",
+      "vocabulary": [
+        "healthy",
+        "food",
+        "water",
+        "sleep",
+        "wash",
+        "clean"
+      ],
+      "resources": [
+        "Pictures of beans, fruit, vegetables, fish, rice, yam and water",
+        "A plate picture",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet is hungry. What food helps it grow strong?\"",
+      "teacherActivities": [
+        "Show food pictures and name each one.",
+        "Say \"These foods help our bodies grow\" and point to beans, vegetables and fruit.",
+        "Show a cup of water and say \"Water is the best drink.\"",
+        "Let children build a plate with food pictures."
+      ],
+      "learnerActivities": [
+        "Children name the foods they know.",
+        "Children repeat and point.",
+        "Children say water.",
+        "Child chooses foods for the plate."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show food pictures and name each one. Children: Children name the foods they know.",
+        "Step 2. Teacher: Say \"These foods help our bodies grow\" and point to beans, vegetables and fruit. Children: Children repeat and point.",
+        "Step 3. Teacher: Show a cup of water and say \"Water is the best drink.\" Children: Children say water.",
+        "Step 4. Teacher: Let children build a plate with food pictures. Children: Child chooses foods for the plate."
+      ],
+      "practical": {
+        "title": "My plate",
+        "steps": [
+          "Choose food pictures.",
+          "Put them on the plate.",
+          "Say why they help."
+        ],
+        "safety": "Use only pictures or clean play food. Never ask a child what they eat at home and do not label any food as bad."
+      },
+      "differentiation": {
+        "support": "Choose two foods for the plate with an adult.",
+        "extension": "Ask the child to say which food gives energy and which helps growth."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which food do you like?",
+            "expected": "A food named."
+          },
+          {
+            "question": "What is the best drink?",
+            "expected": "Water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names healthy foods",
+        "Says water is a healthy drink"
+      ],
+      "conclusion": "Put the foods away and say thank you.",
+      "homeConnection": "Help your child to name foods on the table.",
+      "teacherReflection": [
+        "Which children could show \"name foods and drinks that help the body grow and give energy\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FOOD",
+          "WATER"
+        ],
+        "pictures": [
+          "Beans",
+          "Fruit",
+          "A cup of water"
+        ]
+      },
+      "activities": [
+        "My plate"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W03-D02",
+      "title": "Sleep, rest and exercise",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Sleep, rest and exercise",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say why the body needs sleep, rest and exercise."
+      ],
+      "successCriteria": [
+        "Says sleep helps us",
+        "Does an exercise"
+      ],
+      "previousKnowledge": "Children can name body parts and know that exercise makes the heart beat faster.",
+      "vocabulary": [
+        "healthy",
+        "food",
+        "water",
+        "sleep",
+        "wash",
+        "clean"
+      ],
+      "resources": [
+        "A picture sequence of day and night",
+        "A drum",
+        "A mat"
+      ],
+      "starter": "Yawn and say \"I feel tired. What does my body need?\"",
+      "teacherActivities": [
+        "Show the sleep picture and say \"Sleep helps our body grow and rest.\"",
+        "Lead children in five minutes of exercise: stretch, jump, march.",
+        "Lie down quietly for one minute.",
+        "Ask how their bodies feel now."
+      ],
+      "learnerActivities": [
+        "Children say sleep.",
+        "Children exercise.",
+        "Children lie still and breathe slowly.",
+        "Child says how they feel."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the sleep picture and say \"Sleep helps our body grow and rest.\" Children: Children say sleep.",
+        "Step 2. Teacher: Lead children in five minutes of exercise: stretch, jump, march. Children: Children exercise.",
+        "Step 3. Teacher: Lie down quietly for one minute. Children: Children lie still and breathe slowly.",
+        "Step 4. Teacher: Ask how their bodies feel now. Children: Child says how they feel."
+      ],
+      "practical": {
+        "title": "Move and rest",
+        "steps": [
+          "Stretch tall.",
+          "March and jump.",
+          "Lie down and rest."
+        ],
+        "safety": "Give each child space and keep the floor clear. Keep exercise gentle and let any child rest."
+      },
+      "differentiation": {
+        "support": "Do the exercise at their own pace.",
+        "extension": "Ask the child to say how much sleep they need."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does sleep do for us?",
+            "expected": "Helps us rest and grow."
+          },
+          {
+            "question": "Name an exercise.",
+            "expected": "Jump, run or stretch."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says that sleep and exercise help us",
+        "Does an exercise"
+      ],
+      "conclusion": "Stretch tall and say goodnight.",
+      "homeConnection": "Keep a regular bedtime and play outside daily.",
+      "teacherReflection": [
+        "Which children could show \"say why the body needs sleep, rest and exercise\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SLEEP",
+          "EXERCISE"
+        ],
+        "pictures": [
+          "A child sleeping",
+          "A child exercising"
+        ]
+      },
+      "activities": [
+        "Move and rest"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W03-D03",
+      "title": "Washing hands",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Washing and keeping clean",
+      "dayType": "practise",
+      "objectives": [
+        "Children will wash their hands using the correct steps."
+      ],
+      "successCriteria": [
+        "Washes hands with soap",
+        "Says when to wash hands"
+      ],
+      "previousKnowledge": "Children can name body parts and know that exercise makes the heart beat faster.",
+      "vocabulary": [
+        "healthy",
+        "food",
+        "water",
+        "sleep",
+        "wash",
+        "clean"
+      ],
+      "resources": [
+        "A basin with clean water",
+        "Soap",
+        "A towel",
+        "A hand-washing poster"
+      ],
+      "starter": "Show a pretend dirty hand and say \"When should we wash our hands?\"",
+      "teacherActivities": [
+        "Show the steps: wet, soap, rub palms, backs, between fingers, rinse, dry.",
+        "Let children wash their hands one at a time.",
+        "Sing a short song for twenty seconds of washing.",
+        "Say when to wash: before eating, after the toilet and after play."
+      ],
+      "learnerActivities": [
+        "Children watch and copy in the air.",
+        "Child washes their hands.",
+        "Children sing and rub.",
+        "Children say a time to wash."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the steps: wet, soap, rub palms, backs, between fingers, rinse, dry. Children: Children watch and copy in the air.",
+        "Step 2. Teacher: Let children wash their hands one at a time. Children: Child washes their hands.",
+        "Step 3. Teacher: Sing a short song for twenty seconds of washing. Children: Children sing and rub.",
+        "Step 4. Teacher: Say when to wash: before eating, after the toilet and after play. Children: Children say a time to wash."
+      ],
+      "practical": {
+        "title": "Hand washing",
+        "steps": [
+          "Wet your hands.",
+          "Rub with soap for the song.",
+          "Rinse and dry."
+        ],
+        "safety": "Use clean water and mild soap and mop spills at once so that no child slips. Supervise each child and never leave children alone with water."
+      },
+      "differentiation": {
+        "support": "Wash hands with an adult guiding.",
+        "extension": "Ask the child to teach a friend the steps."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "When do we wash hands?",
+            "expected": "Before eating or after the toilet."
+          },
+          {
+            "question": "What do we use?",
+            "expected": "Soap and water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Washes hands correctly",
+        "Says when to wash"
+      ],
+      "conclusion": "Dry hands and say well done.",
+      "homeConnection": "Wash hands together before every meal.",
+      "teacherReflection": [
+        "Which children could show \"wash their hands using the correct steps\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WASH",
+          "SOAP"
+        ],
+        "pictures": [
+          "A hand-washing poster"
+        ]
+      },
+      "activities": [
+        "Hand washing"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W03-D04",
+      "title": "Clean and tidy me",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Washing and keeping clean",
+      "dayType": "apply",
+      "objectives": [
+        "Children will say how to keep their body and clothes clean and use a toothbrush model."
+      ],
+      "successCriteria": [
+        "Says two ways to stay clean",
+        "Shows how to brush teeth on a model"
+      ],
+      "previousKnowledge": "Children can name body parts and know that exercise makes the heart beat faster.",
+      "vocabulary": [
+        "healthy",
+        "food",
+        "water",
+        "sleep",
+        "wash",
+        "clean"
+      ],
+      "resources": [
+        "A toothbrush and a model mouth",
+        "A towel, soap and comb",
+        "Pictures of washing"
+      ],
+      "starter": "Say \"How do you keep clean? Let us find out.\"",
+      "teacherActivities": [
+        "Show a toothbrush, soap, a comb and a towel and say what each is for.",
+        "Show how to brush teeth on the model mouth.",
+        "Sequence pictures of a morning wash.",
+        "Talk about keeping nails clean and short."
+      ],
+      "learnerActivities": [
+        "Children say what each does.",
+        "Children copy in the air.",
+        "Child puts pictures in order.",
+        "Children look at their nails."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a toothbrush, soap, a comb and a towel and say what each is for. Children: Children say what each does.",
+        "Step 2. Teacher: Show how to brush teeth on the model mouth. Children: Children copy in the air.",
+        "Step 3. Teacher: Sequence pictures of a morning wash. Children: Child puts pictures in order.",
+        "Step 4. Teacher: Talk about keeping nails clean and short. Children: Children look at their nails."
+      ],
+      "practical": {
+        "title": "Staying clean",
+        "steps": [
+          "Look at the cleaning objects.",
+          "Brush the model teeth.",
+          "Order the pictures."
+        ],
+        "safety": "Use a new toothbrush on a model only and never share toothbrushes. Keep soap away from eyes."
+      },
+      "differentiation": {
+        "support": "Match each object to its picture with help.",
+        "extension": "Ask the child to say a clean habit for every day."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we use to clean teeth?",
+            "expected": "A toothbrush."
+          },
+          {
+            "question": "Why do we wash?",
+            "expected": "To stay clean and healthy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names ways to stay clean",
+        "Shows tooth brushing on a model"
+      ],
+      "conclusion": "Put everything away and say well done.",
+      "homeConnection": "Brush your teeth morning and night with your child.",
+      "teacherReflection": [
+        "Which children could show \"say how to keep their body and clothes clean and use a toothbrush model\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CLEAN",
+          "TEETH"
+        ],
+        "pictures": [
+          "A toothbrush",
+          "A soap"
+        ]
+      },
+      "activities": [
+        "Staying clean"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W03-D05",
+      "title": "Week 3 healthy me check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Washing and keeping clean",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child talks about healthy habits and washes hands."
+      ],
+      "successCriteria": [
+        "Names healthy foods",
+        "Washes hands correctly"
+      ],
+      "previousKnowledge": "Children can name body parts and know that exercise makes the heart beat faster.",
+      "vocabulary": [
+        "healthy",
+        "food",
+        "water",
+        "sleep",
+        "wash",
+        "clean"
+      ],
+      "resources": [
+        "Food pictures",
+        "Hand washing area",
+        "Class record sheet"
+      ],
+      "starter": "Sing the washing song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: build a plate, sleep and exercise sort and hand washing.",
+        "At each station watch and record what each child does.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers and acts.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: build a plate, sleep and exercise sort and hand washing. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station watch and record what each child does. Children: Child answers and acts.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Health stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and mop spills at once. Use clean water and mild soap and never leave children alone with water."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use one station.",
+        "extension": "Ask a confident child to explain a healthy habit to a friend."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names healthy foods; says sleep and exercise help us; washes hands correctly; says when to wash.",
+        "questions": [
+          {
+            "question": "Why do we wash hands?",
+            "expected": "To stay clean."
+          },
+          {
+            "question": "What is a healthy drink?",
+            "expected": "Water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 3",
+        "Shows healthy habits with support"
+      ],
+      "conclusion": "Sing the washing song and wave goodbye.",
+      "homeConnection": "Keep healthy habits at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child talks about healthy habits and washes hands\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Healthy"
+        ],
+        "pictures": [
+          "Photos of health stations"
+        ]
+      },
+      "activities": [
+        "Health stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

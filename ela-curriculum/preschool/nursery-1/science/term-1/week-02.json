@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-N1-SCI-T1-W02",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 1,
+  "week": 2,
+  "title": "My body and how it moves",
+  "topic": "Body",
+  "subtopics": [
+    "Parts of my body",
+    "Bones and muscles that move us",
+    "My heartbeat and breathing"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name the main parts of the body.",
+    "Children will feel their heartbeat and breathing change when they move."
+  ],
+  "vocabulary": [
+    "head",
+    "arm",
+    "leg",
+    "bone",
+    "heart",
+    "breathe"
+  ],
+  "content": "Parts of my body, the bones and muscles that move us, and my heartbeat and breathing.",
+  "teachingActivities": "Use the children’s own bodies and a large body outline; name parts correctly (head, neck, shoulder, elbow, wrist, hip, knee, ankle); show that bones are hard and muscles make us move; use gentle exercise to feel the heartbeat; be sensitive to any child with a disability or medical condition and never single a child out; keep all body talk factual and respectful.",
+  "learnerActivities": "Name body parts, say that bones and muscles help us move, and feel the heartbeat change after exercise.",
+  "resources": [
+    "A large body outline on paper",
+    "Labels for body parts",
+    "A toy skeleton or a picture",
+    "A drum",
+    "A clock or timer",
+    "Pictures of children moving"
+  ],
+  "assessment": "Observe whether each child names body parts and feels and describes their heartbeat after exercise.",
+  "expectedOutcomes": [
+    "Names at least eight body parts.",
+    "Feels and describes their heartbeat after exercise."
+  ],
+  "crossCurricular": [
+    "Physical Development: movement",
+    "Numeracy: counting heartbeats",
+    "Literacy: body words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T1-W02-D01",
+      "title": "Naming my body",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Body",
+      "subtopic": "Parts of my body",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name at least eight parts of the body."
+      ],
+      "successCriteria": [
+        "Names and touches body parts",
+        "Says what each part does"
+      ],
+      "previousKnowledge": "Children can name the five senses and some body parts.",
+      "vocabulary": [
+        "head",
+        "arm",
+        "leg",
+        "bone",
+        "heart",
+        "breathe"
+      ],
+      "resources": [
+        "A body outline",
+        "Labels",
+        "A drum"
+      ],
+      "starter": "Sing a body song with touching: head, shoulders, knees, toes.",
+      "teacherActivities": [
+        "Point to each body part on the outline and say its name.",
+        "Ask \"What does your elbow do?\" and show bending.",
+        "Stick labels onto the outline.",
+        "Play \"Simon says touch your head or knees\" with the parts."
+      ],
+      "learnerActivities": [
+        "Children touch the same part on their own body.",
+        "Children bend their elbows and say bend.",
+        "Child places a label on the right part.",
+        "Children touch the named part."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Point to each body part on the outline and say its name. Children: Children touch the same part on their own body.",
+        "Step 2. Teacher: Ask \"What does your elbow do?\" and show bending. Children: Children bend their elbows and say bend.",
+        "Step 3. Teacher: Stick labels onto the outline. Children: Child places a label on the right part.",
+        "Step 4. Teacher: Play \"Simon says touch your head or knees\" with the parts. Children: Children touch the named part."
+      ],
+      "practical": {
+        "title": "Label the body",
+        "steps": [
+          "Pick a label.",
+          "Say the body part.",
+          "Stick it on the outline."
+        ],
+        "safety": "Use sticky labels that are safe and keep them away from mouths. Keep the game gentle and supervised."
+      },
+      "differentiation": {
+        "support": "Touch the part with the teacher and say its name.",
+        "extension": "Ask the child to find a body part that bends and one that does not."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is this?",
+            "expected": "A named body part."
+          },
+          {
+            "question": "What does it do?",
+            "expected": "Its job, such as bend or walk."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names at least eight body parts",
+        "Says what a body part does"
+      ],
+      "conclusion": "Sing the body song again and wave goodbye.",
+      "homeConnection": "Name body parts with your child while bathing or dressing.",
+      "teacherReflection": [
+        "Which children could show \"name at least eight parts of the body\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HEAD",
+          "ARM",
+          "LEG",
+          "KNEE"
+        ],
+        "pictures": [
+          "A body outline"
+        ]
+      },
+      "activities": [
+        "Label the body"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W02-D02",
+      "title": "Bones and muscles",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Body",
+      "subtopic": "Bones and muscles that move us",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find that bones are hard and muscles help us move."
+      ],
+      "successCriteria": [
+        "Feels a bone",
+        "Makes a muscle move"
+      ],
+      "previousKnowledge": "Children can name the five senses and some body parts.",
+      "vocabulary": [
+        "head",
+        "arm",
+        "leg",
+        "bone",
+        "heart",
+        "breathe"
+      ],
+      "resources": [
+        "A picture of a skeleton",
+        "A drum",
+        "A sponge or soft toy"
+      ],
+      "starter": "Show the skeleton picture and say \"Inside you are bones. Feel your head. It is hard.\"",
+      "teacherActivities": [
+        "Ask children to gently feel their knuckles, elbow and head.",
+        "Show how a muscle bunches when you bend your arm.",
+        "Squeeze a sponge and say \"Muscles squeeze to move bones.\"",
+        "Move like a robot with stiff bones and then like a jelly."
+      ],
+      "learnerActivities": [
+        "Children feel and say hard.",
+        "Children bend their arm and feel the muscle.",
+        "Children squeeze a sponge.",
+        "Children move stiffly and then loosely."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to gently feel their knuckles, elbow and head. Children: Children feel and say hard.",
+        "Step 2. Teacher: Show how a muscle bunches when you bend your arm. Children: Children bend their arm and feel the muscle.",
+        "Step 3. Teacher: Squeeze a sponge and say \"Muscles squeeze to move bones.\" Children: Children squeeze a sponge.",
+        "Step 4. Teacher: Move like a robot with stiff bones and then like a jelly. Children: Children move stiffly and then loosely."
+      ],
+      "practical": {
+        "title": "Feel and move",
+        "steps": [
+          "Feel a bone.",
+          "Feel a muscle in your arm.",
+          "Move like a robot."
+        ],
+        "safety": "Give children space and keep movements gentle and slow. Make no comparisons between children’s bodies."
+      },
+      "differentiation": {
+        "support": "Feel a bone and a muscle with an adult.",
+        "extension": "Ask the child to show a muscle in their arm and in their leg."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is a bone hard or soft?",
+            "expected": "Hard."
+          },
+          {
+            "question": "What helps us move?",
+            "expected": "Muscles."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Feels bones and muscles",
+        "Says that muscles help us move"
+      ],
+      "conclusion": "Stretch and wave goodbye.",
+      "homeConnection": "Feel your elbow and knee with your child and bend them.",
+      "teacherReflection": [
+        "Which children could show \"find that bones are hard and muscles help us move\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BONE",
+          "MUSCLE"
+        ],
+        "pictures": [
+          "A skeleton picture"
+        ]
+      },
+      "activities": [
+        "Feel and move"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W02-D03",
+      "title": "Heartbeat and breathing",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Body",
+      "subtopic": "My heartbeat and breathing",
+      "dayType": "practise",
+      "objectives": [
+        "Children will feel their heartbeat and breathing at rest and after exercise."
+      ],
+      "successCriteria": [
+        "Finds their heartbeat",
+        "Says it is faster after exercise"
+      ],
+      "previousKnowledge": "Children can name the five senses and some body parts.",
+      "vocabulary": [
+        "head",
+        "arm",
+        "leg",
+        "bone",
+        "heart",
+        "breathe"
+      ],
+      "resources": [
+        "A drum",
+        "A timer",
+        "Pictures of a heart and lungs"
+      ],
+      "starter": "Place a hand on your chest and say \"Shh, listen to your heart.\"",
+      "teacherActivities": [
+        "Ask children to place a hand on their chest and feel the beat while sitting still.",
+        "Tap a slow drum beat for the heart at rest.",
+        "Let children jump on the spot for fifteen seconds then feel again.",
+        "Breathe slowly together to calm down."
+      ],
+      "learnerActivities": [
+        "Children feel the beat.",
+        "Children listen and say slow.",
+        "Children jump and feel the faster beat.",
+        "Children breathe in and out slowly."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to place a hand on their chest and feel the beat while sitting still. Children: Children feel the beat.",
+        "Step 2. Teacher: Tap a slow drum beat for the heart at rest. Children: Children listen and say slow.",
+        "Step 3. Teacher: Let children jump on the spot for fifteen seconds then feel again. Children: Children jump and feel the faster beat.",
+        "Step 4. Teacher: Breathe slowly together to calm down. Children: Children breathe in and out slowly."
+      ],
+      "practical": {
+        "title": "Heart check",
+        "steps": [
+          "Feel your heart sitting still.",
+          "Jump on the spot.",
+          "Feel it again."
+        ],
+        "safety": "Keep jumping short and gentle and give plenty of space. Stop any child who feels unwell and offer water."
+      },
+      "differentiation": {
+        "support": "Feel the heartbeat on a hand with help.",
+        "extension": "Ask the child to count the beats for a few seconds."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is your heart faster or slower after jumping?",
+            "expected": "Faster."
+          },
+          {
+            "question": "What do we breathe with?",
+            "expected": "Our lungs and nose."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Feels the heartbeat",
+        "Says that it is faster after exercise"
+      ],
+      "conclusion": "Breathe slowly and wave goodbye.",
+      "homeConnection": "Feel your heartbeat before and after dancing.",
+      "teacherReflection": [
+        "Which children could show \"feel their heartbeat and breathing at rest and after exercise\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HEART",
+          "FAST",
+          "SLOW"
+        ],
+        "pictures": [
+          "A heart",
+          "Lungs"
+        ]
+      },
+      "activities": [
+        "Heart check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W02-D04",
+      "title": "Moving like animals",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Body",
+      "subtopic": "Bones and muscles that move us",
+      "dayType": "apply",
+      "objectives": [
+        "Children will move their bodies in different ways and say which body parts they use."
+      ],
+      "successCriteria": [
+        "Moves in different ways",
+        "Names the body parts used"
+      ],
+      "previousKnowledge": "Children can name the five senses and some body parts.",
+      "vocabulary": [
+        "head",
+        "arm",
+        "leg",
+        "bone",
+        "heart",
+        "breathe"
+      ],
+      "resources": [
+        "Animal picture cards",
+        "A drum",
+        "A space"
+      ],
+      "starter": "Say \"Today we move like animals. Which parts of your body do you use?\"",
+      "teacherActivities": [
+        "Show a frog picture and ask children to jump like a frog.",
+        "Ask \"Which parts of your body did you use?\"",
+        "Repeat with a snake, a bird and an elephant.",
+        "Move slowly like a tired animal."
+      ],
+      "learnerActivities": [
+        "Children jump like a frog.",
+        "Children name body parts.",
+        "Children move and name parts.",
+        "Children move slowly and rest."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a frog picture and ask children to jump like a frog. Children: Children jump like a frog.",
+        "Step 2. Teacher: Ask \"Which parts of your body did you use?\" Children: Children name body parts.",
+        "Step 3. Teacher: Repeat with a snake, a bird and an elephant. Children: Children move and name parts.",
+        "Step 4. Teacher: Move slowly like a tired animal. Children: Children move slowly and rest."
+      ],
+      "practical": {
+        "title": "Animal moves",
+        "steps": [
+          "Pick an animal card.",
+          "Move like the animal.",
+          "Say which parts you used."
+        ],
+        "safety": "Give children plenty of space and keep the floor clear. Supervise movement and make sure no one is pushed."
+      },
+      "differentiation": {
+        "support": "Move with a friend and name one part.",
+        "extension": "Ask the child to invent a new animal movement."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How did you move?",
+            "expected": "Jumped, slithered or flapped."
+          },
+          {
+            "question": "Which parts did you use?",
+            "expected": "Legs, arms or body."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Moves in different ways",
+        "Names body parts used"
+      ],
+      "conclusion": "Rest like a sleeping animal and say well done.",
+      "homeConnection": "Play animal moves at home with your child.",
+      "teacherReflection": [
+        "Which children could show \"move their bodies in different ways and say which body parts they use\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MOVE",
+          "BODY"
+        ],
+        "pictures": [
+          "A frog",
+          "A snake",
+          "A bird"
+        ]
+      },
+      "activities": [
+        "Animal moves"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W02-D05",
+      "title": "Week 2 body check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Body",
+      "subtopic": "My heartbeat and breathing",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child names body parts and describes movement."
+      ],
+      "successCriteria": [
+        "Names body parts",
+        "Feels and describes their heartbeat"
+      ],
+      "previousKnowledge": "Children can name the five senses and some body parts.",
+      "vocabulary": [
+        "head",
+        "arm",
+        "leg",
+        "bone",
+        "heart",
+        "breathe"
+      ],
+      "resources": [
+        "Body outline",
+        "Labels",
+        "Class record sheet"
+      ],
+      "starter": "Sing the body song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: label the body, bones and muscles and heartbeat.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: label the body, bones and muscles and heartbeat. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Body stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and keep movement gentle. Stop any child who feels unwell and offer water."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two body parts.",
+        "extension": "Ask a confident child to name ten body parts."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names body parts; says bones are hard; says muscles help us move; feels and describes the heartbeat.",
+        "questions": [
+          {
+            "question": "What helps us move?",
+            "expected": "Bones and muscles."
+          },
+          {
+            "question": "What happens to your heart when you jump?",
+            "expected": "It beats faster."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 2",
+        "Names body parts and describes movement with support"
+      ],
+      "conclusion": "Sing the body song and wave goodbye.",
+      "homeConnection": "Keep talking about your body at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child names body parts and describes movement\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Body"
+        ],
+        "pictures": [
+          "Photos of body stations"
+        ]
+      },
+      "activities": [
+        "Body stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

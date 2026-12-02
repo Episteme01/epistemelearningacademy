@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-N1-SCI-T1-W10",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 1,
+  "week": 10,
+  "title": "Show what we know",
+  "topic": "Revision and assessment",
+  "subtopics": [
+    "Revising senses and body",
+    "Revising materials and water",
+    "Revising weather and the end-of-term record"
+  ],
+  "weekType": "revision-assessment",
+  "objectives": [
+    "Children will show Term 1 learning through investigation stations.",
+    "Teachers will gather evidence for every child’s Term 1 record."
+  ],
+  "vocabulary": [
+    "senses",
+    "body",
+    "material",
+    "float",
+    "weather",
+    "test"
+  ],
+  "content": "Revising senses and the body, revising materials and water, and revising weather and gathering Term 1 records.",
+  "teachingActivities": "Keep every activity familiar so that children feel successful; do not teach anything new; observe quietly and record on the sheet; note the science words each child uses and how they predict and test; share a short, honest summary with parents.",
+  "learnerActivities": "Show Term 1 learning through familiar investigations.",
+  "resources": [
+    "Senses objects",
+    "A body outline",
+    "Material samples",
+    "A water tray",
+    "Weather cards",
+    "Class record sheets"
+  ],
+  "assessment": "Record each child’s Term 1 science learning from observation.",
+  "expectedOutcomes": [
+    "Completes familiar investigations with confidence.",
+    "Each child has an observation record for Term 1."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting and sorting",
+    "Social Habits: sharing equipment",
+    "Literacy: science words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T1-W10-D01",
+      "title": "Revising senses and body",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 10,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising senses and body",
+      "dayType": "revision",
+      "objectives": [
+        "Children will revisit the five senses, body parts and healthy habits through games."
+      ],
+      "successCriteria": [
+        "Names the senses",
+        "Names body parts and healthy habits"
+      ],
+      "previousKnowledge": "Children have learnt about senses, the body, health, materials, water, mixing and weather this term.",
+      "vocabulary": [
+        "senses",
+        "body",
+        "material",
+        "float",
+        "weather",
+        "test"
+      ],
+      "resources": [
+        "A feely bag",
+        "A body outline",
+        "Food pictures",
+        "A water basin for hand washing"
+      ],
+      "starter": "Say \"Today we play our favourite science games.\"",
+      "teacherActivities": [
+        "Play the feely bag and guess the object.",
+        "Label the body outline together.",
+        "Wash hands with the six steps.",
+        "Let each child choose a favourite game."
+      ],
+      "learnerActivities": [
+        "Child feels and guesses.",
+        "Child places a label.",
+        "Child washes their hands.",
+        "Child chooses and plays."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Play the feely bag and guess the object. Children: Child feels and guesses.",
+        "Step 2. Teacher: Label the body outline together. Children: Child places a label.",
+        "Step 3. Teacher: Wash hands with the six steps. Children: Child washes their hands.",
+        "Step 4. Teacher: Let each child choose a favourite game. Children: Child chooses and plays."
+      ],
+      "practical": {
+        "title": "Science games",
+        "steps": [
+          "Set up three game areas.",
+          "Children play each for five minutes.",
+          "The teacher notes responses."
+        ],
+        "safety": "Supervise each area and keep water shallow with a mop ready. Keep objects large and clean."
+      },
+      "differentiation": {
+        "support": "Play beside the child with two choices.",
+        "extension": "Ask the child to lead a game."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What are the five senses?",
+            "expected": "See, hear, touch, smell, taste."
+          },
+          {
+            "question": "When do we wash hands?",
+            "expected": "Before eating and after the toilet."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows knowledge of senses and body",
+        "Washes hands correctly"
+      ],
+      "conclusion": "Wave goodbye and say well done.",
+      "homeConnection": "Keep exploring your senses at home.",
+      "teacherReflection": [
+        "Which children could show \"revisit the five senses, body parts and healthy habits through games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SENSES",
+          "BODY"
+        ],
+        "pictures": [
+          "A feely bag",
+          "A body outline"
+        ]
+      },
+      "activities": [
+        "Science games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W10-D02",
+      "title": "Revising materials and water",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 10,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising materials and water",
+      "dayType": "revision",
+      "objectives": [
+        "Children will revisit materials, float and sink, mixing and weather through games."
+      ],
+      "successCriteria": [
+        "Names materials",
+        "Predicts and tests float and sink"
+      ],
+      "previousKnowledge": "Children have learnt about senses, the body, health, materials, water, mixing and weather this term.",
+      "vocabulary": [
+        "senses",
+        "body",
+        "material",
+        "float",
+        "weather",
+        "test"
+      ],
+      "resources": [
+        "Material samples",
+        "A water tray with objects",
+        "Sugar, sand and clear cups"
+      ],
+      "starter": "Say \"Today we are scientists again. Let us test and find out.\"",
+      "teacherActivities": [
+        "Sort objects by material into hoops.",
+        "Predict and test three objects in water.",
+        "Stir sugar and sand into water and compare.",
+        "Let each child choose a favourite test to repeat."
+      ],
+      "learnerActivities": [
+        "Child sorts objects.",
+        "Child predicts and tests.",
+        "Child stirs and says what happens.",
+        "Child chooses and repeats a test."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Sort objects by material into hoops. Children: Child sorts objects.",
+        "Step 2. Teacher: Predict and test three objects in water. Children: Child predicts and tests.",
+        "Step 3. Teacher: Stir sugar and sand into water and compare. Children: Child stirs and says what happens.",
+        "Step 4. Teacher: Let each child choose a favourite test to repeat. Children: Child chooses and repeats a test."
+      ],
+      "practical": {
+        "title": "Science tests",
+        "steps": [
+          "Set up three test areas.",
+          "Children try each for five minutes.",
+          "The teacher notes responses."
+        ],
+        "safety": "Supervise each area and keep water shallow with a mop ready. Never leave children alone with water and do not taste any mixture."
+      },
+      "differentiation": {
+        "support": "Test beside an adult with two objects.",
+        "extension": "Ask the child to predict a new object before testing."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Will it float or sink?",
+            "expected": "A prediction."
+          },
+          {
+            "question": "What is this made of?",
+            "expected": "A material named."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names materials",
+        "Predicts and tests"
+      ],
+      "conclusion": "Wave goodbye and say well done.",
+      "homeConnection": "Test a new object in water at home with a grown-up.",
+      "teacherReflection": [
+        "Which children could show \"revisit materials, float and sink, mixing and weather through games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEST",
+          "FLOAT"
+        ],
+        "pictures": [
+          "A water tray with objects"
+        ]
+      },
+      "activities": [
+        "Science tests"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W10-D03",
+      "title": "Science investigation stations",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 10,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising weather and the end-of-term record",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will gather evidence of each child’s Term 1 science at investigation stations."
+      ],
+      "successCriteria": [
+        "Completes familiar investigations with confidence",
+        "Uses science words"
+      ],
+      "previousKnowledge": "Children have learnt about senses, the body, health, materials, water, mixing and weather this term.",
+      "vocabulary": [
+        "senses",
+        "body",
+        "material",
+        "float",
+        "weather",
+        "test"
+      ],
+      "resources": [
+        "Six stations",
+        "Class record sheets",
+        "A camera or notebook"
+      ],
+      "starter": "Say \"Today we visit six science stations and show what we know.\"",
+      "teacherActivities": [
+        "Set up six stations: senses, body, materials, water, float and sink, and weather.",
+        "Observe each child at two stations and record what they do.",
+        "Take photographs and make notes."
+      ],
+      "learnerActivities": [
+        "Children rotate every four minutes.",
+        "Children investigate at stations.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up six stations: senses, body, materials, water, float and sink, and weather. Children: Children rotate every four minutes.",
+        "Step 2. Teacher: Observe each child at two stations and record what they do. Children: Children investigate at stations.",
+        "Step 3. Teacher: Take photographs and make notes. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Science stations",
+        "steps": [
+          "Set up six stations with familiar materials.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station with an adult or helper. Keep water shallow with a mop ready and use only large, safe materials."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and stay at familiar stations.",
+        "extension": "Ask a confident child to show friends how a station works."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: the five senses; body and health habits; naming and sorting materials; predicting and testing; mixing and change; weather and seasons.",
+        "questions": [
+          {
+            "question": "What is your favourite station?",
+            "expected": "Child names or points."
+          },
+          {
+            "question": "What did you find out?",
+            "expected": "A finding from a test."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a Term 1 observation record",
+        "Shows familiar science skills at stations"
+      ],
+      "conclusion": "Say well done to everyone and wave goodbye.",
+      "homeConnection": "Do a favourite experiment at home with a grown-up.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will gather evidence of each child’s Term 1 science at investigation stations\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Photos of stations"
+        ]
+      },
+      "activities": [
+        "Science stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W10-D04",
+      "title": "Science show and tell",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 10,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising weather and the end-of-term record",
+      "dayType": "apply",
+      "objectives": [
+        "Children will show a friend or visitor something they made or found out this term."
+      ],
+      "successCriteria": [
+        "Shows their work to someone",
+        "Says what they found out"
+      ],
+      "previousKnowledge": "Children have learnt about senses, the body, health, materials, water, mixing and weather this term.",
+      "vocabulary": [
+        "senses",
+        "body",
+        "material",
+        "float",
+        "weather",
+        "test"
+      ],
+      "resources": [
+        "Boats made earlier",
+        "Weather chart",
+        "Rubbings and drawings",
+        "Stickers"
+      ],
+      "starter": "Say \"Today you are the scientist. Show your friend what you found out.\"",
+      "teacherActivities": [
+        "Display the boats, charts and rubbings on tables.",
+        "Pair children and invite them to show their work.",
+        "Ask each child to say one thing they found out.",
+        "Give each child a sticker for trying their best."
+      ],
+      "learnerActivities": [
+        "Children look at the display.",
+        "Child shows work to a partner.",
+        "Child says one thing they found out.",
+        "Child says thank you."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Display the boats, charts and rubbings on tables. Children: Children look at the display.",
+        "Step 2. Teacher: Pair children and invite them to show their work. Children: Child shows work to a partner.",
+        "Step 3. Teacher: Ask each child to say one thing they found out. Children: Child says one thing they found out.",
+        "Step 4. Teacher: Give each child a sticker for trying their best. Children: Child says thank you."
+      ],
+      "practical": {
+        "title": "Show and tell",
+        "steps": [
+          "Show your work.",
+          "Say what you found out.",
+          "Listen to your friend."
+        ],
+        "safety": "Use non-toxic stickers and check for allergies before any snack. Supervise visitors and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Share work with the teacher.",
+        "extension": "Ask the child to explain how they did a test."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you find out?",
+            "expected": "A finding."
+          },
+          {
+            "question": "What are you proud of?",
+            "expected": "Their work."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows work to a friend",
+        "Says what they found out"
+      ],
+      "conclusion": "Clap for everyone and wave goodbye.",
+      "homeConnection": "Show your family something you found out this term.",
+      "teacherReflection": [
+        "Which children could show \"show a friend or visitor something they made or found out this term\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHOW",
+          "TELL"
+        ],
+        "pictures": [
+          "Children sharing work"
+        ]
+      },
+      "activities": [
+        "Show and tell"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W10-D05",
+      "title": "Term 1 science record",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 10,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising weather and the end-of-term record",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will complete each child’s Term 1 science record and next steps."
+      ],
+      "successCriteria": [
+        "Records what each child can do",
+        "Records a next step"
+      ],
+      "previousKnowledge": "Children have learnt about senses, the body, health, materials, water, mixing and weather this term.",
+      "vocabulary": [
+        "senses",
+        "body",
+        "material",
+        "float",
+        "weather",
+        "test"
+      ],
+      "resources": [
+        "Class record sheets",
+        "Photos and notes",
+        "Children’s work folders"
+      ],
+      "starter": "Children enjoy free play with familiar science toys while the teacher completes the records.",
+      "teacherActivities": [
+        "Set out free play with water, sand, blocks and magnifiers.",
+        "Review each child’s observation records from Weeks 1 to 10.",
+        "Complete the Term 1 record: senses, body, materials, water, weather and next steps."
+      ],
+      "learnerActivities": [
+        "Children play freely and happily.",
+        "Children play while the teacher reviews.",
+        "Children play and talk with the helper."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set out free play with water, sand, blocks and magnifiers. Children: Children play freely and happily.",
+        "Step 2. Teacher: Review each child’s observation records from Weeks 1 to 10. Children: Children play while the teacher reviews.",
+        "Step 3. Teacher: Complete the Term 1 record: senses, body, materials, water, weather and next steps. Children: Children play and talk with the helper."
+      ],
+      "practical": {
+        "title": "Free play and records",
+        "steps": [
+          "Set out four play areas with a helper.",
+          "The teacher reviews records at a quiet table.",
+          "The teacher completes each record."
+        ],
+        "safety": "A second adult must supervise play while the teacher completes records. Keep water shallow and all areas safe and tidy."
+      },
+      "differentiation": {
+        "support": "Offer familiar toys and a helper nearby.",
+        "extension": "Ask a confident child to help a friend tidy up."
+      },
+      "assessment": {
+        "method": "For each child record: how they use their senses; body and health knowledge; naming and sorting materials; predicting and testing; weather knowledge; interests; any support needed; and a next step for Term 2. Use the four-level scale and facts you have seen.",
+        "questions": [
+          {
+            "question": "What do you like to explore?",
+            "expected": "A favourite activity."
+          },
+          {
+            "question": "What did you enjoy this term?",
+            "expected": "A test or an object."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a completed Term 1 record",
+        "Plays happily in familiar activities"
+      ],
+      "conclusion": "Tidy up together and say goodbye to the term.",
+      "homeConnection": "Share the Term 1 report and keep exploring over the holiday.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will complete each child’s Term 1 science record and next steps\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "THANK YOU"
+        ],
+        "pictures": [
+          "Children playing happily"
+        ]
+      },
+      "activities": [
+        "Free play and records"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

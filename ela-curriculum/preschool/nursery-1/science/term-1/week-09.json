@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N1-SCI-T1-W09",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 1,
+  "week": 9,
+  "title": "Weather and seasons",
+  "topic": "Weather",
+  "subtopics": [
+    "Rainy season and dry season",
+    "Harmattan, wind and sun",
+    "Our weather chart"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name types of weather and the seasons in Nigeria.",
+    "Children will keep a simple weather chart."
+  ],
+  "vocabulary": [
+    "rain",
+    "sun",
+    "wind",
+    "cloud",
+    "harmattan",
+    "weather"
+  ],
+  "content": "The rainy season and dry season, harmattan, wind and sun, and keeping a weather chart.",
+  "teachingActivities": "Use the real weather outside each day; name the kinds of weather children know (sunny, cloudy, rainy, windy, harmattan haze); explain that Nigeria has a rainy season and a dry season with harmattan; warn children never to look at the sun; keep indoors if the harmattan is dusty; link clothes to weather; record the weather daily on a chart with symbols.",
+  "learnerActivities": "Name kinds of weather and the two main seasons and record the weather on a chart.",
+  "resources": [
+    "Weather picture cards",
+    "A weather chart with symbols",
+    "A rain gauge made from a clear bottle",
+    "A paper windmill or ribbon",
+    "Pictures of clothes for different weather",
+    "A thermometer (large, safe) if available"
+  ],
+  "assessment": "Observe whether each child names three kinds of weather and records the weather on a chart.",
+  "expectedOutcomes": [
+    "Names three kinds of weather.",
+    "Records the weather on a chart with support."
+  ],
+  "crossCurricular": [
+    "Numeracy: tallying days",
+    "Literacy: weather words",
+    "Creative Development: painting weather"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T1-W09-D01",
+      "title": "Rainy season, dry season",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Weather",
+      "subtopic": "Rainy season and dry season",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that Nigeria has a rainy season and a dry season and say what each is like."
+      ],
+      "successCriteria": [
+        "Names the rainy and dry seasons",
+        "Says what each is like"
+      ],
+      "previousKnowledge": "Children have talked about weather in Toddler class and have noticed rain and sunshine.",
+      "vocabulary": [
+        "rain",
+        "sun",
+        "wind",
+        "cloud",
+        "harmattan",
+        "weather"
+      ],
+      "resources": [
+        "Pictures of rainy and dry season scenes",
+        "Weather cards",
+        "Clothes pictures"
+      ],
+      "starter": "Show a picture of rain and say \"When does it rain a lot? What is that time called?\"",
+      "teacherActivities": [
+        "Show a rainy season picture and say \"The rainy season is wet and green.\"",
+        "Show a dry season picture and say \"The dry season is dry and hot.\"",
+        "Ask children what they wear in each season.",
+        "Sort the pictures into rainy and dry."
+      ],
+      "learnerActivities": [
+        "Children say wet and green.",
+        "Children say dry and hot.",
+        "Child says an item of clothing.",
+        "Child sorts the pictures."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a rainy season picture and say \"The rainy season is wet and green.\" Children: Children say wet and green.",
+        "Step 2. Teacher: Show a dry season picture and say \"The dry season is dry and hot.\" Children: Children say dry and hot.",
+        "Step 3. Teacher: Ask children what they wear in each season. Children: Child says an item of clothing.",
+        "Step 4. Teacher: Sort the pictures into rainy and dry. Children: Child sorts the pictures."
+      ],
+      "practical": {
+        "title": "Season sort",
+        "steps": [
+          "Look at the pictures.",
+          "Say rainy or dry.",
+          "Put them in the right group."
+        ],
+        "safety": "Use large picture cards with rounded corners and sit in a circle. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Sort two pictures with an adult.",
+        "extension": "Ask the child to say what we plant in each season."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What are the two seasons?",
+            "expected": "Rainy and dry."
+          },
+          {
+            "question": "What is the rainy season like?",
+            "expected": "Wet and green."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names the two seasons",
+        "Describes each season"
+      ],
+      "conclusion": "Say rainy and dry and wave goodbye.",
+      "homeConnection": "Talk about the season you are in at home.",
+      "teacherReflection": [
+        "Which children could show \"say that Nigeria has a rainy season and a dry season and say what each is like\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RAINY",
+          "DRY"
+        ],
+        "pictures": [
+          "A rainy day",
+          "A dry harmattan day"
+        ]
+      },
+      "activities": [
+        "Season sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W09-D02",
+      "title": "Harmattan, wind and sun",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Weather",
+      "subtopic": "Harmattan, wind and sun",
+      "dayType": "explore",
+      "objectives": [
+        "Children will explore the wind and the sun and describe the harmattan."
+      ],
+      "successCriteria": [
+        "Feels the wind",
+        "Describes the harmattan"
+      ],
+      "previousKnowledge": "Children have talked about weather in Toddler class and have noticed rain and sunshine.",
+      "vocabulary": [
+        "rain",
+        "sun",
+        "wind",
+        "cloud",
+        "harmattan",
+        "weather"
+      ],
+      "resources": [
+        "A ribbon on a stick",
+        "A paper windmill",
+        "Pictures of harmattan haze",
+        "A fan (for indoor demonstration)"
+      ],
+      "starter": "Hold a ribbon outside and ask \"How do we know the wind is blowing?\"",
+      "teacherActivities": [
+        "Take children outside and hold the ribbon to see which way the wind blows.",
+        "Show the windmill spinning in the wind or with a gentle blow.",
+        "Show harmattan pictures and say \"The harmattan wind is dry and dusty.\"",
+        "Talk about the sun and why we must never look at it."
+      ],
+      "learnerActivities": [
+        "Children watch the ribbon move.",
+        "Children watch and say fast or slow.",
+        "Children say dry and dusty.",
+        "Children cover their eyes and say never look."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Take children outside and hold the ribbon to see which way the wind blows. Children: Children watch the ribbon move.",
+        "Step 2. Teacher: Show the windmill spinning in the wind or with a gentle blow. Children: Children watch and say fast or slow.",
+        "Step 3. Teacher: Show harmattan pictures and say \"The harmattan wind is dry and dusty.\" Children: Children say dry and dusty.",
+        "Step 4. Teacher: Talk about the sun and why we must never look at it. Children: Children cover their eyes and say never look."
+      ],
+      "practical": {
+        "title": "Wind and sun",
+        "steps": [
+          "Hold up a ribbon.",
+          "Watch the windmill.",
+          "Say what the weather feels like."
+        ],
+        "safety": "Never let children look at the sun and keep them in shade in the midday heat. Stay indoors if the harmattan is dusty and check for any chest or eye problems."
+      },
+      "differentiation": {
+        "support": "Hold the ribbon with an adult.",
+        "extension": "Ask the child to say which way the wind blows."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we know the wind is blowing?",
+            "expected": "Things move."
+          },
+          {
+            "question": "What is the harmattan like?",
+            "expected": "Dry and dusty."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes wind and harmattan",
+        "Says never to look at the sun"
+      ],
+      "conclusion": "Come in and wash hands.",
+      "homeConnection": "Watch what the wind moves at home.",
+      "teacherReflection": [
+        "Which children could show \"explore the wind and the sun and describe the harmattan\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WIND",
+          "SUN",
+          "DUST"
+        ],
+        "pictures": [
+          "A ribbon in the wind"
+        ]
+      },
+      "activities": [
+        "Wind and sun"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W09-D03",
+      "title": "Our weather chart",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Weather",
+      "subtopic": "Our weather chart",
+      "dayType": "practise",
+      "objectives": [
+        "Children will look at the weather and record it on a chart."
+      ],
+      "successCriteria": [
+        "Says today’s weather",
+        "Places a symbol on the chart"
+      ],
+      "previousKnowledge": "Children have talked about weather in Toddler class and have noticed rain and sunshine.",
+      "vocabulary": [
+        "rain",
+        "sun",
+        "wind",
+        "cloud",
+        "harmattan",
+        "weather"
+      ],
+      "resources": [
+        "A weather chart",
+        "Weather symbols: sun, cloud, rain, wind",
+        "A pointer"
+      ],
+      "starter": "Look out of the window and ask \"What is the weather today?\"",
+      "teacherActivities": [
+        "Look at the sky and describe the weather together.",
+        "Choose the symbol that matches the weather.",
+        "Place the symbol on today’s box on the chart.",
+        "Look at the week so far and say which weather was most common."
+      ],
+      "learnerActivities": [
+        "Children say what they see.",
+        "Child chooses a symbol.",
+        "Child places the symbol.",
+        "Children say which was most."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Look at the sky and describe the weather together. Children: Children say what they see.",
+        "Step 2. Teacher: Choose the symbol that matches the weather. Children: Child chooses a symbol.",
+        "Step 3. Teacher: Place the symbol on today’s box on the chart. Children: Child places the symbol.",
+        "Step 4. Teacher: Look at the week so far and say which weather was most common. Children: Children say which was most."
+      ],
+      "practical": {
+        "title": "Weather chart",
+        "steps": [
+          "Look at the sky.",
+          "Choose a symbol.",
+          "Put it on the chart."
+        ],
+        "safety": "Look at the sky only through a window or in shade and never at the sun. Keep the chart at child height."
+      },
+      "differentiation": {
+        "support": "Choose between two symbols.",
+        "extension": "Ask the child to count the sunny days on the chart."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the weather today?",
+            "expected": "Sunny, cloudy or rainy."
+          },
+          {
+            "question": "Which symbol shows rain?",
+            "expected": "The raindrop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says the weather",
+        "Records it on a chart"
+      ],
+      "conclusion": "Say the weather chant and wave goodbye.",
+      "homeConnection": "Look out of the window each morning and say the weather.",
+      "teacherReflection": [
+        "Which children could show \"look at the weather and record it on a chart\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WEATHER",
+          "CHART"
+        ],
+        "pictures": [
+          "A weather chart"
+        ]
+      },
+      "activities": [
+        "Weather chart"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W09-D04",
+      "title": "Dressing for the weather",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Weather",
+      "subtopic": "Our weather chart",
+      "dayType": "apply",
+      "objectives": [
+        "Children will choose clothes that suit the weather."
+      ],
+      "successCriteria": [
+        "Chooses clothes for the weather",
+        "Gives a reason"
+      ],
+      "previousKnowledge": "Children have talked about weather in Toddler class and have noticed rain and sunshine.",
+      "vocabulary": [
+        "rain",
+        "sun",
+        "wind",
+        "cloud",
+        "harmattan",
+        "weather"
+      ],
+      "resources": [
+        "Clothes pictures: raincoat, hat, sweater, sandals, umbrella",
+        "Weather cards",
+        "A teddy"
+      ],
+      "starter": "Say \"Teddy is going out. What is the weather? What should he wear?\"",
+      "teacherActivities": [
+        "Show a weather card and ask what Teddy should wear.",
+        "Ask why and record the reason.",
+        "Dress Teddy for three kinds of weather.",
+        "Sort the clothes into hot and cold weather groups."
+      ],
+      "learnerActivities": [
+        "Child chooses clothes.",
+        "Child gives a reason.",
+        "Child dresses Teddy.",
+        "Child sorts clothes."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a weather card and ask what Teddy should wear. Children: Child chooses clothes.",
+        "Step 2. Teacher: Ask why and record the reason. Children: Child gives a reason.",
+        "Step 3. Teacher: Dress Teddy for three kinds of weather. Children: Child dresses Teddy.",
+        "Step 4. Teacher: Sort the clothes into hot and cold weather groups. Children: Child sorts clothes."
+      ],
+      "practical": {
+        "title": "Dress Teddy",
+        "steps": [
+          "Look at the weather card.",
+          "Choose clothes.",
+          "Say why you chose them."
+        ],
+        "safety": "Use only soft toys and clean clothes and keep clothes away from mouths. Supervise sharing."
+      },
+      "differentiation": {
+        "support": "Choose one item with an adult.",
+        "extension": "Ask the child to plan an outfit for the harmattan."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you wear when it rains?",
+            "expected": "A raincoat or use an umbrella."
+          },
+          {
+            "question": "Why do you wear it?",
+            "expected": "To stay dry."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses clothes for the weather",
+        "Gives a reason"
+      ],
+      "conclusion": "Put Teddy to bed and say goodnight.",
+      "homeConnection": "Choose clothes for tomorrow’s weather with your child.",
+      "teacherReflection": [
+        "Which children could show \"choose clothes that suit the weather\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CLOTHES",
+          "RAIN COAT"
+        ],
+        "pictures": [
+          "A raincoat",
+          "A hat"
+        ]
+      },
+      "activities": [
+        "Dress Teddy"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W09-D05",
+      "title": "Week 9 weather check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Weather",
+      "subtopic": "Our weather chart",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child names weather and records it."
+      ],
+      "successCriteria": [
+        "Names three kinds of weather",
+        "Records the weather on a chart"
+      ],
+      "previousKnowledge": "Children have talked about weather in Toddler class and have noticed rain and sunshine.",
+      "vocabulary": [
+        "rain",
+        "sun",
+        "wind",
+        "cloud",
+        "harmattan",
+        "weather"
+      ],
+      "resources": [
+        "Weather cards",
+        "Weather chart",
+        "Class record sheet"
+      ],
+      "starter": "Sing the weather song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: match weather to clothes, chart the weather and season sort.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: match weather to clothes, chart the weather and season sort. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Weather stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use large cards. Keep floors clear and cards out of mouths."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two weather cards.",
+        "extension": "Ask a confident child to explain a season to a friend."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names kinds of weather; names the two seasons; chooses clothes for the weather; records the weather on a chart.",
+        "questions": [
+          {
+            "question": "What is the weather today?",
+            "expected": "The weather named."
+          },
+          {
+            "question": "What do you wear in the rain?",
+            "expected": "A raincoat."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 9",
+        "Names and records weather with support"
+      ],
+      "conclusion": "Sing the weather song and wave goodbye.",
+      "homeConnection": "Keep talking about the weather at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child names weather and records it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Weather"
+        ],
+        "pictures": [
+          "Photos of weather stations"
+        ]
+      },
+      "activities": [
+        "Weather stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

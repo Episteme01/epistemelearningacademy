@@ -1,0 +1,607 @@
+{
+  "id": "ELA-PS-N1-SCI-T1-W04",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 1,
+  "week": 4,
+  "title": "Exploring materials",
+  "topic": "Materials",
+  "subtopics": [
+    "Wood, plastic and metal",
+    "Cloth, paper and rubber",
+    "Rough, smooth, hard and soft"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name common materials and say what objects are made of.",
+    "Children will describe materials by how they feel and look."
+  ],
+  "vocabulary": [
+    "wood",
+    "plastic",
+    "metal",
+    "cloth",
+    "rough",
+    "smooth"
+  ],
+  "content": "Wood, plastic and metal, cloth, paper and rubber, and rough, smooth, hard and soft.",
+  "teachingActivities": "Use real objects the children know from the classroom and home; say \"This chair is made of wood\" so that children link object and material; describe properties with touch and sight only; keep objects safe, large and free of sharp edges; avoid sharp metal and glass; build the words rough, smooth, hard, soft, bendy and shiny through play.",
+  "learnerActivities": "Name common materials and describe how they feel and look.",
+  "resources": [
+    "Objects made of wood, plastic, metal, cloth, paper and rubber (spoons, blocks, cups, tins, rags, balls)",
+    "A feely bag",
+    "Sorting hoops",
+    "A magnifier",
+    "Pictures of materials"
+  ],
+  "assessment": "Observe whether each child names three materials and describes how they feel.",
+  "expectedOutcomes": [
+    "Names three materials.",
+    "Describes how a material feels."
+  ],
+  "crossCurricular": [
+    "Numeracy: sorting and counting",
+    "Art: texture rubbings",
+    "Literacy: describing words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T1-W04-D01",
+      "title": "Wood, plastic and metal",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Wood, plastic and metal",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name wood, plastic and metal and say objects that are made of them."
+      ],
+      "successCriteria": [
+        "Names wood, plastic and metal",
+        "Says an object made of each"
+      ],
+      "previousKnowledge": "Children have used their senses and know soft and hard from Toddler Science.",
+      "vocabulary": [
+        "wood",
+        "plastic",
+        "metal",
+        "cloth",
+        "rough",
+        "smooth"
+      ],
+      "resources": [
+        "A wooden block, a plastic cup, a metal spoon",
+        "A feely bag",
+        "Pictures of chairs, buckets and pots"
+      ],
+      "starter": "Hold up a wooden block and say \"This is wood. Feel it.\"",
+      "teacherActivities": [
+        "Show the wooden block, plastic cup and metal spoon and say each material.",
+        "Say \"The cup is made of plastic\" and ask what the spoon is made of.",
+        "Show pictures and ask what each object is made of.",
+        "Play a game: feel in the bag and guess the material."
+      ],
+      "learnerActivities": [
+        "Children touch each and say the material.",
+        "Child says metal.",
+        "Child names the material.",
+        "Child feels and guesses."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the wooden block, plastic cup and metal spoon and say each material. Children: Children touch each and say the material.",
+        "Step 2. Teacher: Say \"The cup is made of plastic\" and ask what the spoon is made of. Children: Child says metal.",
+        "Step 3. Teacher: Show pictures and ask what each object is made of. Children: Child names the material.",
+        "Step 4. Teacher: Play a game: feel in the bag and guess the material. Children: Child feels and guesses."
+      ],
+      "practical": {
+        "title": "Material feely bag",
+        "steps": [
+          "Feel an object in the bag.",
+          "Say what it feels like.",
+          "Guess the material."
+        ],
+        "safety": "Use large, smooth, safe objects with no sharp edges or rust. Remove any glass or small parts."
+      },
+      "differentiation": {
+        "support": "Match two objects to two materials with an adult.",
+        "extension": "Ask the child to find three objects made of wood in the room."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is this made of?",
+            "expected": "Wood, plastic or metal."
+          },
+          {
+            "question": "Name something made of wood.",
+            "expected": "A chair or a table."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names wood, plastic and metal",
+        "Says objects made of them"
+      ],
+      "conclusion": "Put the objects away and say well done.",
+      "homeConnection": "Find objects made of wood, plastic and metal at home.",
+      "teacherReflection": [
+        "Which children could show \"name wood, plastic and metal and say objects that are made of them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WOOD",
+          "PLASTIC",
+          "METAL"
+        ],
+        "pictures": [
+          "A wooden block",
+          "A plastic cup",
+          "A metal spoon"
+        ]
+      },
+      "activities": [
+        "Material feely bag"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W04-D02",
+      "title": "Cloth, paper and rubber",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Cloth, paper and rubber",
+      "dayType": "explore",
+      "objectives": [
+        "Children will name cloth, paper and rubber and explore how they feel and bend."
+      ],
+      "successCriteria": [
+        "Names cloth, paper and rubber",
+        "Says if they bend or stretch"
+      ],
+      "previousKnowledge": "Children have used their senses and know soft and hard from Toddler Science.",
+      "vocabulary": [
+        "wood",
+        "plastic",
+        "metal",
+        "cloth",
+        "rough",
+        "smooth"
+      ],
+      "resources": [
+        "A piece of cloth, paper, rubber bands and a rubber ball",
+        "A feely bag",
+        "Pictures"
+      ],
+      "starter": "Hold up a piece of cloth and say \"What is this? Is it soft?\"",
+      "teacherActivities": [
+        "Show cloth, paper and rubber and say each material.",
+        "Bend, stretch and tear a piece of scrap paper.",
+        "Stretch a large rubber band gently and say \"Rubber is stretchy.\"",
+        "Sort objects into cloth, paper and rubber hoops."
+      ],
+      "learnerActivities": [
+        "Children touch each and say the material.",
+        "Children say which bends or stretches.",
+        "Children stretch a band under supervision.",
+        "Child sorts objects."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show cloth, paper and rubber and say each material. Children: Children touch each and say the material.",
+        "Step 2. Teacher: Bend, stretch and tear a piece of scrap paper. Children: Children say which bends or stretches.",
+        "Step 3. Teacher: Stretch a large rubber band gently and say \"Rubber is stretchy.\" Children: Children stretch a band under supervision.",
+        "Step 4. Teacher: Sort objects into cloth, paper and rubber hoops. Children: Child sorts objects."
+      ],
+      "practical": {
+        "title": "Bend, stretch, tear",
+        "steps": [
+          "Feel the cloth and paper.",
+          "Stretch the rubber.",
+          "Sort the objects."
+        ],
+        "safety": "Use large rubber bands and do not let children stretch them at faces. Supervise closely and use only scrap paper."
+      },
+      "differentiation": {
+        "support": "Sort two objects into two hoops.",
+        "extension": "Ask the child to say which material is best for a ball and why."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which material stretches?",
+            "expected": "Rubber."
+          },
+          {
+            "question": "Which tears?",
+            "expected": "Paper."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names cloth, paper and rubber",
+        "Says how they behave"
+      ],
+      "conclusion": "Put the materials away and say well done.",
+      "homeConnection": "Find cloth, paper and rubber at home and compare.",
+      "teacherReflection": [
+        "Which children could show \"name cloth, paper and rubber and explore how they feel and bend\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CLOTH",
+          "PAPER",
+          "RUBBER"
+        ],
+        "pictures": [
+          "A cloth",
+          "Paper",
+          "A rubber ball"
+        ]
+      },
+      "activities": [
+        "Bend, stretch, tear"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W04-D03",
+      "title": "Rough, smooth, hard and soft",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Rough, smooth, hard and soft",
+      "dayType": "practise",
+      "objectives": [
+        "Children will describe materials as rough or smooth, hard or soft."
+      ],
+      "successCriteria": [
+        "Uses rough, smooth, hard and soft",
+        "Sorts objects by feel"
+      ],
+      "previousKnowledge": "Children have used their senses and know soft and hard from Toddler Science.",
+      "vocabulary": [
+        "wood",
+        "plastic",
+        "metal",
+        "cloth",
+        "rough",
+        "smooth"
+      ],
+      "resources": [
+        "Sandpaper, glass-free smooth stones, cotton wool, wooden blocks",
+        "A feely bag",
+        "Two hoops"
+      ],
+      "starter": "Say \"Feel the sandpaper. Now feel the smooth stone. How are they different?\"",
+      "teacherActivities": [
+        "Pass objects and ask whether each is rough or smooth.",
+        "Pass objects and ask whether each is hard or soft.",
+        "Let children sort objects into rough and smooth hoops.",
+        "Play a feely bag game with the words."
+      ],
+      "learnerActivities": [
+        "Children feel and say rough or smooth.",
+        "Children feel and say hard or soft.",
+        "Child sorts objects.",
+        "Child feels and says the word."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Pass objects and ask whether each is rough or smooth. Children: Children feel and say rough or smooth.",
+        "Step 2. Teacher: Pass objects and ask whether each is hard or soft. Children: Children feel and say hard or soft.",
+        "Step 3. Teacher: Let children sort objects into rough and smooth hoops. Children: Child sorts objects.",
+        "Step 4. Teacher: Play a feely bag game with the words. Children: Child feels and says the word."
+      ],
+      "practical": {
+        "title": "Feel and say",
+        "steps": [
+          "Feel an object.",
+          "Say rough or smooth.",
+          "Say hard or soft."
+        ],
+        "safety": "Use only fine sandpaper and smooth stones too large to swallow. Keep objects away from mouths and wash hands after."
+      },
+      "differentiation": {
+        "support": "Describe with one word only.",
+        "extension": "Ask the child to find an object that is both smooth and hard."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is sandpaper rough or smooth?",
+            "expected": "Rough."
+          },
+          {
+            "question": "Is cotton wool hard or soft?",
+            "expected": "Soft."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses rough, smooth, hard and soft",
+        "Sorts by feel"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Find rough and smooth things at home.",
+      "teacherReflection": [
+        "Which children could show \"describe materials as rough or smooth, hard or soft\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ROUGH",
+          "SMOOTH",
+          "HARD",
+          "SOFT"
+        ],
+        "pictures": [
+          "Sandpaper",
+          "A smooth stone",
+          "Cotton wool"
+        ]
+      },
+      "activities": [
+        "Feel and say"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W04-D04",
+      "title": "Material rubbings",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Rough, smooth, hard and soft",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make rubbings of surfaces and describe the patterns."
+      ],
+      "successCriteria": [
+        "Makes a rubbing",
+        "Describes the surface"
+      ],
+      "previousKnowledge": "Children have used their senses and know soft and hard from Toddler Science.",
+      "vocabulary": [
+        "wood",
+        "plastic",
+        "metal",
+        "cloth",
+        "rough",
+        "smooth"
+      ],
+      "resources": [
+        "Paper and crayons",
+        "Surfaces: leaf, coin-sized disc, mat, wall, tree bark",
+        "A clipboard"
+      ],
+      "starter": "Show a rubbing of a leaf and say \"How was this made?\"",
+      "teacherActivities": [
+        "Show how to place paper over a surface and rub with a crayon.",
+        "Let children make rubbings on surfaces around the room.",
+        "Ask each child to describe the surface: rough, smooth or bumpy.",
+        "Display the rubbings on the wall."
+      ],
+      "learnerActivities": [
+        "Children watch the pattern appear.",
+        "Child makes a rubbing.",
+        "Child describes the surface.",
+        "Children look and say which is rough."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to place paper over a surface and rub with a crayon. Children: Children watch the pattern appear.",
+        "Step 2. Teacher: Let children make rubbings on surfaces around the room. Children: Child makes a rubbing.",
+        "Step 3. Teacher: Ask each child to describe the surface: rough, smooth or bumpy. Children: Child describes the surface.",
+        "Step 4. Teacher: Display the rubbings on the wall. Children: Children look and say which is rough."
+      ],
+      "practical": {
+        "title": "Making rubbings",
+        "steps": [
+          "Place paper on a surface.",
+          "Rub with a crayon.",
+          "Look at the pattern."
+        ],
+        "safety": "Use non-toxic crayons and check surfaces for splinters and rust first. Keep crayons away from mouths."
+      },
+      "differentiation": {
+        "support": "Rub with hand over hand help.",
+        "extension": "Ask the child to find three different surfaces and compare rubbings."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What pattern do you see?",
+            "expected": "Lines, dots or bumps."
+          },
+          {
+            "question": "Is the surface rough or smooth?",
+            "expected": "Rough or smooth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes rubbings",
+        "Describes surfaces"
+      ],
+      "conclusion": "Look at the display and say well done.",
+      "homeConnection": "Make rubbings of leaves or mats at home.",
+      "teacherReflection": [
+        "Which children could show \"make rubbings of surfaces and describe the patterns\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RUBBING",
+          "PATTERN"
+        ],
+        "pictures": [
+          "A leaf rubbing"
+        ]
+      },
+      "activities": [
+        "Making rubbings"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W04-D05",
+      "title": "Week 4 materials check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Rough, smooth, hard and soft",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child names and describes materials."
+      ],
+      "successCriteria": [
+        "Names three materials",
+        "Describes how a material feels"
+      ],
+      "previousKnowledge": "Children have used their senses and know soft and hard from Toddler Science.",
+      "vocabulary": [
+        "wood",
+        "plastic",
+        "metal",
+        "cloth",
+        "rough",
+        "smooth"
+      ],
+      "resources": [
+        "Material objects",
+        "Feely bag",
+        "Class record sheet"
+      ],
+      "starter": "Sing a materials song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: name the material, feel and describe, and sort.",
+        "At each station watch and record what each child says.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers and sorts.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: name the material, feel and describe, and sort. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station watch and record what each child says. Children: Child answers and sorts.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Material stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and keep objects large and smooth. Remove any sharp or small items."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two materials.",
+        "extension": "Ask a confident child to find the odd one out."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names wood, plastic and metal; names cloth, paper and rubber; uses rough, smooth, hard and soft; sorts by material.",
+        "questions": [
+          {
+            "question": "What is a spoon made of?",
+            "expected": "Metal or wood."
+          },
+          {
+            "question": "Is paper hard or soft?",
+            "expected": "Soft or bendy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 4",
+        "Names and describes materials with support"
+      ],
+      "conclusion": "Sing the materials song and wave goodbye.",
+      "homeConnection": "Keep naming materials at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child names and describes materials\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Materials"
+        ],
+        "pictures": [
+          "Photos of material stations"
+        ]
+      },
+      "activities": [
+        "Material stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

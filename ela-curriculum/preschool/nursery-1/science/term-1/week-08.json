@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-N1-SCI-T1-W08",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 1,
+  "week": 8,
+  "title": "Mixing and changing",
+  "topic": "Materials",
+  "subtopics": [
+    "Mixing sand, soil and water",
+    "Sugar and salt in water",
+    "Squashing, stretching and bending"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will mix materials and say what happens.",
+    "Children will see that some things disappear in water and others do not."
+  ],
+  "vocabulary": [
+    "mix",
+    "stir",
+    "melt",
+    "squash",
+    "stretch",
+    "change"
+  ],
+  "content": "Mixing sand, soil and water, sugar and salt in water, and squashing, stretching and bending.",
+  "teachingActivities": "Children observe change: some changes can be undone and some cannot; keep every mixture safe, with no tasting; use sugar and salt to show dissolving and let children stir and watch \"disappear\" and ask where it went (it is still there; they may taste it later only if the teacher says so, but this programme does not include tasting); use large spoons; wash hands after; mop spills.",
+  "learnerActivities": "Mix materials and say what happens, and say which materials mix with water.",
+  "resources": [
+    "Sand, soil, water and clear cups",
+    "Sugar, salt and a spoon",
+    "Playdough and clay",
+    "Rubber bands and sponges",
+    "Trays and towels",
+    "A chart"
+  ],
+  "assessment": "Observe whether each child says what happened when materials were mixed and which materials mix with water.",
+  "expectedOutcomes": [
+    "Says what happened when two materials were mixed.",
+    "Says which materials mix with water."
+  ],
+  "crossCurricular": [
+    "Numeracy: measuring spoons and cups",
+    "Literacy: change words",
+    "Social Habits: sharing equipment"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T1-W08-D01",
+      "title": "Mixing sand, soil and water",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Mixing sand, soil and water",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will mix sand and soil with water and say what happens."
+      ],
+      "successCriteria": [
+        "Mixes materials",
+        "Says what happened"
+      ],
+      "previousKnowledge": "Children have tested water, float and sink and can describe materials.",
+      "vocabulary": [
+        "mix",
+        "stir",
+        "melt",
+        "squash",
+        "stretch",
+        "change"
+      ],
+      "resources": [
+        "Sand, soil, water, clear cups and spoons",
+        "A tray",
+        "A towel"
+      ],
+      "starter": "Say \"What will happen if we put sand in water?\"",
+      "teacherActivities": [
+        "Ask children to predict what will happen to sand in water.",
+        "Add a spoon of sand to a clear cup of water and stir.",
+        "Let it settle and ask what they see.",
+        "Try soil and compare."
+      ],
+      "learnerActivities": [
+        "Children say their prediction.",
+        "Children stir and watch.",
+        "Children say it sinks.",
+        "Children say what is different."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to predict what will happen to sand in water. Children: Children say their prediction.",
+        "Step 2. Teacher: Add a spoon of sand to a clear cup of water and stir. Children: Children stir and watch.",
+        "Step 3. Teacher: Let it settle and ask what they see. Children: Children say it sinks.",
+        "Step 4. Teacher: Try soil and compare. Children: Children say what is different."
+      ],
+      "practical": {
+        "title": "Sand and soil in water",
+        "steps": [
+          "Add sand to water.",
+          "Stir and watch.",
+          "Let it settle and look."
+        ],
+        "safety": "Use clean sand and soil and wash hands after. Use trays to catch spills and mop at once. Keep water and mixtures away from mouths."
+      },
+      "differentiation": {
+        "support": "Stir with an adult and say one word.",
+        "extension": "Ask the child to say which settles faster, sand or soil."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What happened to the sand?",
+            "expected": "It sank to the bottom."
+          },
+          {
+            "question": "What did the soil do?",
+            "expected": "Made the water cloudy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Mixes sand and soil with water",
+        "Says what happened"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Mix a little soil into water in a clear jar with a grown-up.",
+      "teacherReflection": [
+        "Which children could show \"mix sand and soil with water and say what happens\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MIX",
+          "SAND"
+        ],
+        "pictures": [
+          "A cup of cloudy water"
+        ]
+      },
+      "activities": [
+        "Sand and soil in water"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W08-D02",
+      "title": "Sugar and salt in water",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Sugar and salt in water",
+      "dayType": "explore",
+      "objectives": [
+        "Children will stir sugar and salt into water and see that they seem to disappear."
+      ],
+      "successCriteria": [
+        "Stirs sugar or salt into water",
+        "Says it seems to disappear"
+      ],
+      "previousKnowledge": "Children have tested water, float and sink and can describe materials.",
+      "vocabulary": [
+        "mix",
+        "stir",
+        "melt",
+        "squash",
+        "stretch",
+        "change"
+      ],
+      "resources": [
+        "Sugar, salt, spoons, two clear cups of water",
+        "Sand for comparison",
+        "A tray"
+      ],
+      "starter": "Say \"Let us see what happens to sugar in water. Where will it go?\"",
+      "teacherActivities": [
+        "Show a spoon of sugar and ask what children think will happen in water.",
+        "Add the sugar to the cup and stir.",
+        "Do the same with salt and then with sand.",
+        "Say \"Sugar and salt mix with water. Sand does not.\""
+      ],
+      "learnerActivities": [
+        "Children say their prediction.",
+        "Children stir and watch.",
+        "Children compare what happens.",
+        "Children repeat the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a spoon of sugar and ask what children think will happen in water. Children: Children say their prediction.",
+        "Step 2. Teacher: Add the sugar to the cup and stir. Children: Children stir and watch.",
+        "Step 3. Teacher: Do the same with salt and then with sand. Children: Children compare what happens.",
+        "Step 4. Teacher: Say \"Sugar and salt mix with water. Sand does not.\" Children: Children repeat the sentence."
+      ],
+      "practical": {
+        "title": "Stir and watch",
+        "steps": [
+          "Add sugar to water.",
+          "Stir and watch.",
+          "Compare with sand."
+        ],
+        "safety": "Do not taste any mixture, and keep all materials away from mouths. Check for allergies and wash hands after. Mop spills at once."
+      },
+      "differentiation": {
+        "support": "Stir with an adult and say gone or not gone.",
+        "extension": "Ask the child what they think will happen if they add more sugar."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What happened to the sugar?",
+            "expected": "It seemed to disappear."
+          },
+          {
+            "question": "What about the sand?",
+            "expected": "It stayed at the bottom."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Stirs sugar and salt into water",
+        "Says which mix with water"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Stir sugar into water at home with a grown-up and do not taste it.",
+      "teacherReflection": [
+        "Which children could show \"stir sugar and salt into water and see that they seem to disappear\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SUGAR",
+          "SALT",
+          "STIR"
+        ],
+        "pictures": [
+          "Clear cups of water"
+        ]
+      },
+      "activities": [
+        "Stir and watch"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W08-D03",
+      "title": "Squash, stretch and bend",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Squashing, stretching and bending",
+      "dayType": "practise",
+      "objectives": [
+        "Children will change the shape of materials by squashing, stretching and bending."
+      ],
+      "successCriteria": [
+        "Squashes, stretches and bends materials",
+        "Says which can be changed back"
+      ],
+      "previousKnowledge": "Children have tested water, float and sink and can describe materials.",
+      "vocabulary": [
+        "mix",
+        "stir",
+        "melt",
+        "squash",
+        "stretch",
+        "change"
+      ],
+      "resources": [
+        "Playdough, clay, rubber bands, sponges, paper and metal spoons",
+        "A tray"
+      ],
+      "starter": "Squash a ball of playdough and ask \"How did I change it?\"",
+      "teacherActivities": [
+        "Show squashing playdough and sponge and ask what happens.",
+        "Show stretching a rubber band and playdough.",
+        "Show bending paper and a spoon.",
+        "Ask which can be changed back."
+      ],
+      "learnerActivities": [
+        "Children squash and say what happens.",
+        "Children stretch and say what happens.",
+        "Children try to bend and say what happens.",
+        "Children say which goes back."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show squashing playdough and sponge and ask what happens. Children: Children squash and say what happens.",
+        "Step 2. Teacher: Show stretching a rubber band and playdough. Children: Children stretch and say what happens.",
+        "Step 3. Teacher: Show bending paper and a spoon. Children: Children try to bend and say what happens.",
+        "Step 4. Teacher: Ask which can be changed back. Children: Children say which goes back."
+      ],
+      "practical": {
+        "title": "Change the shape",
+        "steps": [
+          "Squash the sponge.",
+          "Stretch a rubber band.",
+          "Bend the paper."
+        ],
+        "safety": "Use large rubber bands and do not let children stretch them near faces. Use soft safe materials and wash hands after playing with clay or dough."
+      },
+      "differentiation": {
+        "support": "Squash and stretch with an adult.",
+        "extension": "Ask the child to find something that does not change shape."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What happens when you squash a sponge?",
+            "expected": "It goes flat and springs back."
+          },
+          {
+            "question": "Can you stretch a spoon?",
+            "expected": "No."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Changes shapes of materials",
+        "Says which go back"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Squash and stretch playdough or clay at home.",
+      "teacherReflection": [
+        "Which children could show \"change the shape of materials by squashing, stretching and bending\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SQUASH",
+          "STRETCH",
+          "BEND"
+        ],
+        "pictures": [
+          "Playdough",
+          "A sponge"
+        ]
+      },
+      "activities": [
+        "Change the shape"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W08-D04",
+      "title": "Make playdough",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Mixing sand, soil and water",
+      "dayType": "apply",
+      "objectives": [
+        "Children will mix flour, salt and water to make playdough and notice how it changes."
+      ],
+      "successCriteria": [
+        "Mixes ingredients",
+        "Says how the mixture changed"
+      ],
+      "previousKnowledge": "Children have tested water, float and sink and can describe materials.",
+      "vocabulary": [
+        "mix",
+        "stir",
+        "melt",
+        "squash",
+        "stretch",
+        "change"
+      ],
+      "resources": [
+        "Flour, salt, water, oil",
+        "Bowls and spoons",
+        "A tray",
+        "Aprons"
+      ],
+      "starter": "Say \"Today we make something new by mixing.\"",
+      "teacherActivities": [
+        "Show the ingredients and say what each looks like.",
+        "Let children take turns to add and mix.",
+        "Knead the dough together.",
+        "Ask how it changed from powder to dough."
+      ],
+      "learnerActivities": [
+        "Children look and describe each.",
+        "Child adds an ingredient and stirs.",
+        "Children knead the dough.",
+        "Child says how it changed."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the ingredients and say what each looks like. Children: Children look and describe each.",
+        "Step 2. Teacher: Let children take turns to add and mix. Children: Child adds an ingredient and stirs.",
+        "Step 3. Teacher: Knead the dough together. Children: Children knead the dough.",
+        "Step 4. Teacher: Ask how it changed from powder to dough. Children: Child says how it changed."
+      ],
+      "practical": {
+        "title": "Playdough mix",
+        "steps": [
+          "Add flour and salt.",
+          "Add water and stir.",
+          "Knead the dough."
+        ],
+        "safety": "Check for gluten and other food allergies first and do not let children taste the dough. Wash hands before and after and keep the mixture away from mouths."
+      },
+      "differentiation": {
+        "support": "Stir with an adult and squeeze the dough.",
+        "extension": "Ask the child to measure the ingredients with spoons."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did we mix?",
+            "expected": "Flour, salt and water."
+          },
+          {
+            "question": "How did it change?",
+            "expected": "From powder to dough."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Mixes ingredients to make dough",
+        "Says how it changed"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Make dough with your child using flour and water.",
+      "teacherReflection": [
+        "Which children could show \"mix flour, salt and water to make playdough and notice how it changes\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DOUGH",
+          "MIX"
+        ],
+        "pictures": [
+          "Making dough"
+        ]
+      },
+      "activities": [
+        "Playdough mix"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W08-D05",
+      "title": "Week 8 changing check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Squashing, stretching and bending",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child mixes materials and describes changes."
+      ],
+      "successCriteria": [
+        "Mixes materials",
+        "Says what changed"
+      ],
+      "previousKnowledge": "Children have tested water, float and sink and can describe materials.",
+      "vocabulary": [
+        "mix",
+        "stir",
+        "melt",
+        "squash",
+        "stretch",
+        "change"
+      ],
+      "resources": [
+        "Mixing materials",
+        "Dough",
+        "Class record sheet"
+      ],
+      "starter": "Sing a mixing song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: sand and soil in water, sugar and salt in water, and squash and stretch.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: sand and soil in water, sugar and salt in water, and squash and stretch. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Change stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and keep water shallow with a mop ready. Do not taste any mixture and wash hands after."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use one station.",
+        "extension": "Ask a confident child to predict a result before testing."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: mixes materials; says what happened; says which materials mix with water; says which changes can go back.",
+        "questions": [
+          {
+            "question": "What happened to the sugar in water?",
+            "expected": "It seemed to disappear."
+          },
+          {
+            "question": "What happens to a sponge when squashed?",
+            "expected": "It goes flat."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 8",
+        "Mixes materials and describes change with support"
+      ],
+      "conclusion": "Sing the mixing song and wave goodbye.",
+      "homeConnection": "Keep exploring mixing at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child mixes materials and describes changes\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Changes"
+        ],
+        "pictures": [
+          "Photos of mixing stations"
+        ]
+      },
+      "activities": [
+        "Change stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

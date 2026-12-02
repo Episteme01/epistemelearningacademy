@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-N1-SCI-T1-W05",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 1,
+  "week": 5,
+  "title": "Sorting materials",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Sorting by material",
+    "Sorting by feel",
+    "Which is the best material?"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will sort objects by the material they are made of and by how they feel.",
+    "Children will choose a material that is right for a job."
+  ],
+  "vocabulary": [
+    "sort",
+    "group",
+    "best",
+    "strong",
+    "bendy",
+    "material"
+  ],
+  "content": "Sorting by material, sorting by feel, and choosing the best material for a job.",
+  "teachingActivities": "Give children plenty of time to sort and to explain their own rules; ask \"How did you sort them?\" and accept any sensible rule; introduce the question \"Which material is best for...?\" with a simple test; keep tests safe and simple; record children’s ideas on a chart.",
+  "learnerActivities": "Sort objects by material and by feel and choose a suitable material for a job.",
+  "resources": [
+    "A big box of mixed objects",
+    "Sorting hoops and trays",
+    "A bucket of water",
+    "Pieces of cloth, paper, plastic and foil",
+    "A toy teddy and an umbrella",
+    "Chart paper"
+  ],
+  "assessment": "Observe whether each child sorts objects by one property and chooses a suitable material.",
+  "expectedOutcomes": [
+    "Sorts objects by one property.",
+    "Chooses a suitable material for a job with support."
+  ],
+  "crossCurricular": [
+    "Numeracy: sorting and counting",
+    "Literacy: because and because words",
+    "Social Habits: teamwork"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T1-W05-D01",
+      "title": "Sorting by material",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sorting by material",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will sort a mixed set of objects into groups by the material they are made of."
+      ],
+      "successCriteria": [
+        "Sorts objects into material groups",
+        "Names each group"
+      ],
+      "previousKnowledge": "Children can name common materials and describe how they feel.",
+      "vocabulary": [
+        "sort",
+        "group",
+        "best",
+        "strong",
+        "bendy",
+        "material"
+      ],
+      "resources": [
+        "A box of mixed objects",
+        "Four hoops labelled wood, plastic, metal and cloth",
+        "A puppet"
+      ],
+      "starter": "Tip out the box and say \"All these things are mixed up. Can you sort them?\"",
+      "teacherActivities": [
+        "Show how to pick an object, say its material and place it in the right hoop.",
+        "Let children take turns to sort objects.",
+        "Check each hoop together and say the material.",
+        "Let the puppet place one wrongly for children to fix."
+      ],
+      "learnerActivities": [
+        "Children watch and listen.",
+        "Child sorts an object.",
+        "Children say the material for each hoop.",
+        "Child corrects the puppet."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to pick an object, say its material and place it in the right hoop. Children: Children watch and listen.",
+        "Step 2. Teacher: Let children take turns to sort objects. Children: Child sorts an object.",
+        "Step 3. Teacher: Check each hoop together and say the material. Children: Children say the material for each hoop.",
+        "Step 4. Teacher: Let the puppet place one wrongly for children to fix. Children: Child corrects the puppet."
+      ],
+      "practical": {
+        "title": "Material sort",
+        "steps": [
+          "Pick an object.",
+          "Say its material.",
+          "Put it in the right hoop."
+        ],
+        "safety": "Use large, smooth objects with no sharp edges or small parts. Supervise closely."
+      },
+      "differentiation": {
+        "support": "Sort only two kinds of material.",
+        "extension": "Ask the child to find an object that could go in two hoops."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What material is this?",
+            "expected": "The material it is made of."
+          },
+          {
+            "question": "Which hoop does it go in?",
+            "expected": "The matching hoop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts objects by material",
+        "Says the material names"
+      ],
+      "conclusion": "Tidy the hoops and say well done.",
+      "homeConnection": "Sort objects in the kitchen by material.",
+      "teacherReflection": [
+        "Which children could show \"sort a mixed set of objects into groups by the material they are made of\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SORT",
+          "MATERIAL"
+        ],
+        "pictures": [
+          "Sorting hoops"
+        ]
+      },
+      "activities": [
+        "Material sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W05-D02",
+      "title": "Sorting by feel",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sorting by feel",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will sort objects by how they feel and explain their rule."
+      ],
+      "successCriteria": [
+        "Sorts by feel",
+        "Tells their sorting rule"
+      ],
+      "previousKnowledge": "Children can name common materials and describe how they feel.",
+      "vocabulary": [
+        "sort",
+        "group",
+        "best",
+        "strong",
+        "bendy",
+        "material"
+      ],
+      "resources": [
+        "A box of mixed objects",
+        "Two trays: rough and smooth",
+        "A feely bag"
+      ],
+      "starter": "Say \"This time we sort by how things feel.\"",
+      "teacherActivities": [
+        "Show how to feel an object and say rough or smooth.",
+        "Let children sort objects into rough and smooth trays.",
+        "Ask \"What is your rule?\"",
+        "Try another rule: hard and soft."
+      ],
+      "learnerActivities": [
+        "Children feel and say rough or smooth.",
+        "Child sorts objects.",
+        "Child says their rule.",
+        "Child sorts again by a new rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to feel an object and say rough or smooth. Children: Children feel and say rough or smooth.",
+        "Step 2. Teacher: Let children sort objects into rough and smooth trays. Children: Child sorts objects.",
+        "Step 3. Teacher: Ask \"What is your rule?\" Children: Child says their rule.",
+        "Step 4. Teacher: Try another rule: hard and soft. Children: Child sorts again by a new rule."
+      ],
+      "practical": {
+        "title": "Feel sort",
+        "steps": [
+          "Feel an object.",
+          "Say rough or smooth.",
+          "Put it in the right tray."
+        ],
+        "safety": "Use large, smooth objects with no sharp edges or small parts. Wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Sort with only two objects.",
+        "extension": "Ask the child to think of a third way to sort the objects."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How did you sort them?",
+            "expected": "By rough and smooth."
+          },
+          {
+            "question": "Is this rough or smooth?",
+            "expected": "Rough or smooth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts by feel",
+        "Explains a sorting rule"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Sort socks or spoons at home in a new way.",
+      "teacherReflection": [
+        "Which children could show \"sort objects by how they feel and explain their rule\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FEEL",
+          "RULE"
+        ],
+        "pictures": [
+          "Two sorting trays"
+        ]
+      },
+      "activities": [
+        "Feel sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W05-D03",
+      "title": "Which is the best umbrella?",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Which is the best material?",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will test materials to find the best one for an umbrella."
+      ],
+      "successCriteria": [
+        "Predicts which material keeps teddy dry",
+        "Tests and says what happened"
+      ],
+      "previousKnowledge": "Children can name common materials and describe how they feel.",
+      "vocabulary": [
+        "sort",
+        "group",
+        "best",
+        "strong",
+        "bendy",
+        "material"
+      ],
+      "resources": [
+        "Pieces of cloth, paper, plastic and foil",
+        "A toy teddy",
+        "A jug of water",
+        "A tray"
+      ],
+      "starter": "Say \"Teddy is in the rain. Which material will keep him dry?\"",
+      "teacherActivities": [
+        "Show four materials and ask children to predict which will keep teddy dry.",
+        "Cover teddy with one material and pour a little water over it.",
+        "Test each material and say whether teddy stays dry.",
+        "Say which material is best and why."
+      ],
+      "learnerActivities": [
+        "Children point to their prediction.",
+        "Children watch what happens.",
+        "Children say dry or wet.",
+        "Child says which is best."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show four materials and ask children to predict which will keep teddy dry. Children: Children point to their prediction.",
+        "Step 2. Teacher: Cover teddy with one material and pour a little water over it. Children: Children watch what happens.",
+        "Step 3. Teacher: Test each material and say whether teddy stays dry. Children: Children say dry or wet.",
+        "Step 4. Teacher: Say which material is best and why. Children: Child says which is best."
+      ],
+      "practical": {
+        "title": "Umbrella test",
+        "steps": [
+          "Choose a material.",
+          "Pour a little water over it.",
+          "Check if teddy is still dry."
+        ],
+        "safety": "Use a small jug and a tray to catch water and wipe spills at once so no one slips. Use a toy that can be dried."
+      },
+      "differentiation": {
+        "support": "Test two materials only.",
+        "extension": "Ask the child to explain why plastic keeps teddy dry."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which material kept teddy dry?",
+            "expected": "Plastic or foil."
+          },
+          {
+            "question": "Which got wet?",
+            "expected": "Paper or cloth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Predicts and tests materials",
+        "Chooses the best material"
+      ],
+      "conclusion": "Dry the tray and say well done.",
+      "homeConnection": "Test which cloth dries fastest at home.",
+      "teacherReflection": [
+        "Which children could show \"test materials to find the best one for an umbrella\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BEST",
+          "TEST"
+        ],
+        "pictures": [
+          "A teddy under an umbrella"
+        ]
+      },
+      "activities": [
+        "Umbrella test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W05-D04",
+      "title": "Best material for a job",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Which is the best material?",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will choose materials for different jobs and give a reason."
+      ],
+      "successCriteria": [
+        "Chooses a suitable material",
+        "Gives a reason"
+      ],
+      "previousKnowledge": "Children can name common materials and describe how they feel.",
+      "vocabulary": [
+        "sort",
+        "group",
+        "best",
+        "strong",
+        "bendy",
+        "material"
+      ],
+      "resources": [
+        "Pictures of jobs: a window, a bag, a spoon, a shoe",
+        "Sample materials",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet wants a shoe made of paper. Is that a good idea?\"",
+      "teacherActivities": [
+        "Show a picture and ask which material would be best.",
+        "Ask \"Why?\" and record the answer.",
+        "Repeat for other pictures such as a window and a bag.",
+        "Let the puppet suggest wrong materials for children to correct."
+      ],
+      "learnerActivities": [
+        "Child chooses a material.",
+        "Child gives a reason.",
+        "Child chooses and gives a reason.",
+        "Child corrects the puppet."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture and ask which material would be best. Children: Child chooses a material.",
+        "Step 2. Teacher: Ask \"Why?\" and record the answer. Children: Child gives a reason.",
+        "Step 3. Teacher: Repeat for other pictures such as a window and a bag. Children: Child chooses and gives a reason.",
+        "Step 4. Teacher: Let the puppet suggest wrong materials for children to correct. Children: Child corrects the puppet."
+      ],
+      "practical": {
+        "title": "Right for the job",
+        "steps": [
+          "Look at the picture.",
+          "Choose a material.",
+          "Say why you chose it."
+        ],
+        "safety": "Use only safe sample materials with no sharp edges. Supervise sharing."
+      },
+      "differentiation": {
+        "support": "Choose between two materials.",
+        "extension": "Ask the child to design a bag from a material and say why."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a window made of?",
+            "expected": "Glass."
+          },
+          {
+            "question": "Why not paper for a shoe?",
+            "expected": "It tears or gets wet."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses a suitable material for a job",
+        "Gives a reason"
+      ],
+      "conclusion": "Put the samples away and say well done.",
+      "homeConnection": "Talk about why objects at home are made of their materials.",
+      "teacherReflection": [
+        "Which children could show \"choose materials for different jobs and give a reason\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "JOB",
+          "BEST"
+        ],
+        "pictures": [
+          "A shoe",
+          "A bag"
+        ]
+      },
+      "activities": [
+        "Right for the job"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T1-W05-D05",
+      "title": "Week 5 sorting check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Which is the best material?",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child sorts and chooses materials."
+      ],
+      "successCriteria": [
+        "Sorts by one property",
+        "Chooses a suitable material"
+      ],
+      "previousKnowledge": "Children can name common materials and describe how they feel.",
+      "vocabulary": [
+        "sort",
+        "group",
+        "best",
+        "strong",
+        "bendy",
+        "material"
+      ],
+      "resources": [
+        "Sorting materials",
+        "Test materials",
+        "Class record sheet"
+      ],
+      "starter": "Sing a materials song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: sort by material, sort by feel and best for a job.",
+        "At each station watch and record what each child says.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child sorts and explains.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: sort by material, sort by feel and best for a job. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station watch and record what each child says. Children: Child sorts and explains.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Sorting stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and keep water to a small tray with a cloth ready. Use only large, safe objects."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two groups.",
+        "extension": "Ask a confident child to sort by a rule of their own."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: sorts by material; sorts by feel; predicts and tests; chooses a material for a job with a reason.",
+        "questions": [
+          {
+            "question": "How did you sort them?",
+            "expected": "By material or by feel."
+          },
+          {
+            "question": "What is best for an umbrella?",
+            "expected": "Plastic."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 5",
+        "Sorts and chooses materials with support"
+      ],
+      "conclusion": "Sing the materials song and wave goodbye.",
+      "homeConnection": "Keep sorting things at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child sorts and chooses materials\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Sorting"
+        ],
+        "pictures": [
+          "Photos of sorting stations"
+        ]
+      },
+      "activities": [
+        "Sorting stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
