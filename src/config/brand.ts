@@ -23,7 +23,7 @@ export const BRAND = {
   email: 'epistemelearninghub@gmail.com',
   phones: ['09131331867', '09128732396'],
   whatsapp: '2349131331867', // international format for wa.me
-  website: 'https://episteme01.github.io/Episteme-Learning-Academy',
+  website: 'https://www.epistemelearningacademy.com.ng',
   /** One central place for brand images. Replace the files, keep the names. */
   logo: asset('brand/logo.png'),
   signature: asset('brand/signature.png'),
