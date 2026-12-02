@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-N1-LIT-T2-W10",
+  "class": "Nursery 1",
+  "subject": "Literacy",
+  "term": 2,
+  "week": 10,
+  "title": "Show what we know again",
+  "topic": "Revision and assessment",
+  "subtopics": [
+    "Revising Sets 1 and 2 sounds",
+    "Revising blending and tricky words",
+    "Revising writing and stories"
+  ],
+  "weekType": "revision-assessment",
+  "objectives": [
+    "Children will show Term 2 learning through play stations.",
+    "Teachers will gather evidence for every child’s Term 2 record."
+  ],
+  "vocabulary": [
+    "sound",
+    "blend",
+    "letter",
+    "write",
+    "story",
+    "word"
+  ],
+  "content": "Revising Sets 1 and 2 sounds, blending and tricky words, writing and stories, and gathering Term 2 records.",
+  "teachingActivities": "Keep every activity familiar so children feel successful; do not teach anything new; observe quietly and record; note which sounds each child knows securely and which need more practice; share a short, honest summary with parents.",
+  "learnerActivities": "Show Term 2 learning through familiar games and activities.",
+  "resources": [
+    "Letter cards of twelve letters",
+    "Picture cards",
+    "Word cards",
+    "Sand trays and slates",
+    "Story props",
+    "Class record sheets"
+  ],
+  "assessment": "Record each child’s Term 2 literacy learning from observation.",
+  "expectedOutcomes": [
+    "Completes familiar tasks with confidence at play stations.",
+    "Each child has an observation record for Term 2."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting",
+    "Social Habits: taking turns",
+    "Creative Development: songs and acting"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-LIT-T2-W10-D01",
+      "title": "Revising Sets 1 and 2 sounds",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 10,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising Sets 1 and 2 sounds",
+      "dayType": "revision",
+      "objectives": [
+        "Children will revisit the twelve sounds through games."
+      ],
+      "successCriteria": [
+        "Says the twelve sounds",
+        "Matches sounds to letters"
+      ],
+      "previousKnowledge": "Children have learnt twelve sounds, blending, rhymes, more letter writing, six tricky words and story retelling this term.",
+      "vocabulary": [
+        "sound",
+        "blend",
+        "letter",
+        "write",
+        "story",
+        "word"
+      ],
+      "resources": [
+        "Letter cards",
+        "Bingo boards",
+        "Snap cards",
+        "A mystery bag"
+      ],
+      "starter": "Say \"Today we play our favourite sound games.\"",
+      "teacherActivities": [
+        "Play sound bingo with the new letters.",
+        "Play sound snap with letters and pictures.",
+        "Play the mystery bag with first sounds.",
+        "Let each child choose a game."
+      ],
+      "learnerActivities": [
+        "Child covers the right letter.",
+        "Child matches a pair.",
+        "Child says the first sound.",
+        "Child chooses and plays."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Play sound bingo with the new letters. Children: Child covers the right letter.",
+        "Step 2. Teacher: Play sound snap with letters and pictures. Children: Child matches a pair.",
+        "Step 3. Teacher: Play the mystery bag with first sounds. Children: Child says the first sound.",
+        "Step 4. Teacher: Let each child choose a game. Children: Child chooses and plays."
+      ],
+      "practical": {
+        "title": "Sound games",
+        "steps": [
+          "Set up three game areas.",
+          "Children play each for five minutes.",
+          "The teacher notes responses."
+        ],
+        "safety": "Supervise each area and use large counters only. Keep floors clear and cards out of mouths."
+      },
+      "differentiation": {
+        "support": "Play beside the child with six letters.",
+        "extension": "Ask the child to lead a game."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What sound is this letter?",
+            "expected": "The sound of the letter."
+          },
+          {
+            "question": "What starts with m?",
+            "expected": "A word such as mat."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows sound knowledge",
+        "Matches sounds and letters"
+      ],
+      "conclusion": "Say the sounds and wave goodbye.",
+      "homeConnection": "Keep playing sound games at home.",
+      "teacherReflection": [
+        "Which children could show \"revisit the twelve sounds through games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SOUNDS"
+        ],
+        "pictures": [
+          "Letter cards"
+        ]
+      },
+      "activities": [
+        "Sound games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W10-D02",
+      "title": "Revising blending and tricky words",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 10,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising blending and tricky words",
+      "dayType": "revision",
+      "objectives": [
+        "Children will revisit blending and tricky words through games."
+      ],
+      "successCriteria": [
+        "Blends a spoken word",
+        "Reads a tricky word"
+      ],
+      "previousKnowledge": "Children have learnt twelve sounds, blending, rhymes, more letter writing, six tricky words and story retelling this term.",
+      "vocabulary": [
+        "sound",
+        "blend",
+        "letter",
+        "write",
+        "story",
+        "word"
+      ],
+      "resources": [
+        "A robot puppet",
+        "Picture cards",
+        "Word cards",
+        "Letter cards"
+      ],
+      "starter": "Say \"Today we play robot talk and word games.\"",
+      "teacherActivities": [
+        "Play robot talk with three words.",
+        "Make a word with letter cards and blend it.",
+        "Play hide and find with tricky words.",
+        "Let each child choose a game."
+      ],
+      "learnerActivities": [
+        "Child blends the words.",
+        "Child blends a word from letters.",
+        "Child names the hidden word.",
+        "Child chooses and plays."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Play robot talk with three words. Children: Child blends the words.",
+        "Step 2. Teacher: Make a word with letter cards and blend it. Children: Child blends a word from letters.",
+        "Step 3. Teacher: Play hide and find with tricky words. Children: Child names the hidden word.",
+        "Step 4. Teacher: Let each child choose a game. Children: Child chooses and plays."
+      ],
+      "practical": {
+        "title": "Word games",
+        "steps": [
+          "Set up three game areas.",
+          "Children play each for five minutes.",
+          "The teacher notes responses."
+        ],
+        "safety": "Supervise each area and keep floors clear. Keep cards at child height and out of mouths."
+      },
+      "differentiation": {
+        "support": "Play beside the child with two words.",
+        "extension": "Ask the child to lead a game with the puppet."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is d-o-g?",
+            "expected": "Dog."
+          },
+          {
+            "question": "What does this word say?",
+            "expected": "A tricky word shown."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Blends words",
+        "Reads tricky words"
+      ],
+      "conclusion": "Say the words and wave goodbye.",
+      "homeConnection": "Keep playing word games at home.",
+      "teacherReflection": [
+        "Which children could show \"revisit blending and tricky words through games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BLEND",
+          "WORDS"
+        ],
+        "pictures": [
+          "A robot",
+          "Word cards"
+        ]
+      },
+      "activities": [
+        "Word games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W10-D03",
+      "title": "Literacy play stations",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 10,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising writing and stories",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will gather evidence of each child’s Term 2 literacy at play stations."
+      ],
+      "successCriteria": [
+        "Completes familiar tasks with confidence",
+        "Shows sounds, blending, writing and story skills"
+      ],
+      "previousKnowledge": "Children have learnt twelve sounds, blending, rhymes, more letter writing, six tricky words and story retelling this term.",
+      "vocabulary": [
+        "sound",
+        "blend",
+        "letter",
+        "write",
+        "story",
+        "word"
+      ],
+      "resources": [
+        "Six stations",
+        "Class record sheets",
+        "A camera or notebook"
+      ],
+      "starter": "Say \"Today we visit six stations and show what we know.\"",
+      "teacherActivities": [
+        "Set up six stations: sounds, blending, tricky words, writing, rhymes and stories.",
+        "Observe each child at two stations and record.",
+        "Take photographs and notes."
+      ],
+      "learnerActivities": [
+        "Children rotate every four minutes.",
+        "Children play at stations.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up six stations: sounds, blending, tricky words, writing, rhymes and stories. Children: Children rotate every four minutes.",
+        "Step 2. Teacher: Observe each child at two stations and record. Children: Children play at stations.",
+        "Step 3. Teacher: Take photographs and notes. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Literacy stations",
+        "steps": [
+          "Set up six stations with familiar materials.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station with an adult or helper. Keep floors clear and use blunt pencils and large counters."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and stay at familiar stations.",
+        "extension": "Ask a confident child to show friends how a station works."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: the twelve sounds; oral blending; reading tricky words; letter formation and name writing; rhyme; story retelling.",
+        "questions": [
+          {
+            "question": "What is your favourite station?",
+            "expected": "Child names or points."
+          },
+          {
+            "question": "Show me a sound you know.",
+            "expected": "The child says a sound."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a Term 2 observation record",
+        "Shows familiar skills at stations"
+      ],
+      "conclusion": "Say well done to everyone and wave goodbye.",
+      "homeConnection": "Play a favourite sound game at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will gather evidence of each child’s Term 2 literacy at play stations\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Photos of stations"
+        ]
+      },
+      "activities": [
+        "Literacy stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W10-D04",
+      "title": "Sharing our learning",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 10,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising writing and stories",
+      "dayType": "apply",
+      "objectives": [
+        "Children will share their favourite activity and work with a friend or visitor."
+      ],
+      "successCriteria": [
+        "Shows their work to someone",
+        "Says what they enjoyed"
+      ],
+      "previousKnowledge": "Children have learnt twelve sounds, blending, rhymes, more letter writing, six tricky words and story retelling this term.",
+      "vocabulary": [
+        "sound",
+        "blend",
+        "letter",
+        "write",
+        "story",
+        "word"
+      ],
+      "resources": [
+        "Name cards",
+        "Story drawings",
+        "Letter work",
+        "Stickers"
+      ],
+      "starter": "Say \"Today we show our work. What are you proud of this term?\"",
+      "teacherActivities": [
+        "Display work on tables.",
+        "Pair children and invite them to show their work.",
+        "Ask each child to say one thing they enjoyed this term.",
+        "Give each child a sticker for trying their best."
+      ],
+      "learnerActivities": [
+        "Children look at the display.",
+        "Child shows work to a partner.",
+        "Child says what they enjoyed.",
+        "Child says thank you."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Display work on tables. Children: Children look at the display.",
+        "Step 2. Teacher: Pair children and invite them to show their work. Children: Child shows work to a partner.",
+        "Step 3. Teacher: Ask each child to say one thing they enjoyed this term. Children: Child says what they enjoyed.",
+        "Step 4. Teacher: Give each child a sticker for trying their best. Children: Child says thank you."
+      ],
+      "practical": {
+        "title": "Sharing time",
+        "steps": [
+          "Show your work.",
+          "Say what you enjoyed.",
+          "Listen to your friend."
+        ],
+        "safety": "Use non-toxic stickers and check for allergies before any snack. Supervise visitors and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Share work with the teacher.",
+        "extension": "Ask the child to explain how they made it."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you enjoy?",
+            "expected": "An activity named."
+          },
+          {
+            "question": "What are you proud of?",
+            "expected": "Their work."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows work to a friend",
+        "Says what they enjoyed"
+      ],
+      "conclusion": "Clap for everyone and wave goodbye.",
+      "homeConnection": "Show your work to your family and tell them your favourite activity.",
+      "teacherReflection": [
+        "Which children could show \"share their favourite activity and work with a friend or visitor\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHARE",
+          "PROUD"
+        ],
+        "pictures": [
+          "Children sharing work"
+        ]
+      },
+      "activities": [
+        "Sharing time"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W10-D05",
+      "title": "Term 2 literacy record",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 10,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising writing and stories",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will complete each child’s Term 2 literacy record and next steps."
+      ],
+      "successCriteria": [
+        "Records what each child can do",
+        "Records a next step"
+      ],
+      "previousKnowledge": "Children have learnt twelve sounds, blending, rhymes, more letter writing, six tricky words and story retelling this term.",
+      "vocabulary": [
+        "sound",
+        "blend",
+        "letter",
+        "write",
+        "story",
+        "word"
+      ],
+      "resources": [
+        "Class record sheets",
+        "Photos and notes",
+        "Children’s work folders"
+      ],
+      "starter": "Children enjoy free play with familiar toys and books while the teacher completes the records.",
+      "teacherActivities": [
+        "Set out free play with books, sound cards, playdough and puppets.",
+        "Review each child’s observation records from Weeks 1 to 10.",
+        "Complete the Term 2 record: sounds, blending, tricky words, writing, stories and next steps."
+      ],
+      "learnerActivities": [
+        "Children play freely and happily.",
+        "Children play while the teacher reviews.",
+        "Children play and talk with the helper."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set out free play with books, sound cards, playdough and puppets. Children: Children play freely and happily.",
+        "Step 2. Teacher: Review each child’s observation records from Weeks 1 to 10. Children: Children play while the teacher reviews.",
+        "Step 3. Teacher: Complete the Term 2 record: sounds, blending, tricky words, writing, stories and next steps. Children: Children play and talk with the helper."
+      ],
+      "practical": {
+        "title": "Free play and records",
+        "steps": [
+          "Set out four play areas with a helper.",
+          "The teacher reviews records at a quiet table.",
+          "The teacher completes each record."
+        ],
+        "safety": "A second adult must supervise play while the teacher completes records. Keep all areas safe and tidy."
+      },
+      "differentiation": {
+        "support": "Offer familiar toys and a helper nearby.",
+        "extension": "Ask a confident child to help a friend tidy up."
+      },
+      "assessment": {
+        "method": "For each child record: which of the twelve sounds are secure and which need practice; blending; the tricky words read; letter formation and name writing; rhyme and story skills; interests; any support needed; and a next step for Term 3. Use the four-level scale and facts you have seen.",
+        "questions": [
+          {
+            "question": "What do you like to play?",
+            "expected": "A favourite game or toy."
+          },
+          {
+            "question": "What did you enjoy this term?",
+            "expected": "A game, sound or story."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a completed Term 2 record",
+        "Plays happily in familiar activities"
+      ],
+      "conclusion": "Tidy up together and say goodbye to the term.",
+      "homeConnection": "Share the Term 2 report and keep playing sound games over the holiday.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will complete each child’s Term 2 literacy record and next steps\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "THANK YOU"
+        ],
+        "pictures": [
+          "Children playing happily"
+        ]
+      },
+      "activities": [
+        "Free play and records"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

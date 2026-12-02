@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N1-LIT-T2-W05",
+  "class": "Nursery 1",
+  "subject": "Literacy",
+  "term": 2,
+  "week": 5,
+  "title": "Blending words with Sets 1 and 2",
+  "topic": "Oral blending",
+  "subtopics": [
+    "Robot talk with new words",
+    "Blending with letter cards",
+    "Which word do I say?"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will blend spoken sounds such as m-a-t and d-o-g into words.",
+    "Children will blend sounds with letter cards to make a word."
+  ],
+  "vocabulary": [
+    "blend",
+    "mat",
+    "dog",
+    "cat",
+    "kit",
+    "mop"
+  ],
+  "content": "Robot talk with new words, blending with letter cards, and choosing the picture for a blended word.",
+  "teachingActivities": "Use only words made of taught sounds: mat, map, mop, dog, dig, cat, cap, cup, kit, kid, pig, pin, tin, tap, sad, sit, mad; say sounds pure with equal gaps then blend smoothly; always show a picture or object; move to letter cards slowly, touching each letter under the sound; do not ask children to read words they have not been taught the sounds for.",
+  "learnerActivities": "Blend three spoken sounds into a word and make a word from letter cards with support.",
+  "resources": [
+    "Picture cards: mat, map, mop, dog, dig, cat, cap, cup, kit, pig, pin, tin, tap, sit",
+    "A robot puppet",
+    "Letter cards",
+    "A pocket chart",
+    "Counters"
+  ],
+  "assessment": "Observe whether each child blends three spoken sounds and makes a simple word from letters with support.",
+  "expectedOutcomes": [
+    "Blends three spoken sounds into a word with support.",
+    "Makes a word from letter cards with support."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting sounds",
+    "Music: rhythm",
+    "Social Habits: taking turns"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-LIT-T2-W05-D01",
+      "title": "Robot talk with new words",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Oral blending",
+      "subtopic": "Robot talk with new words",
+      "dayType": "explore",
+      "objectives": [
+        "Children will blend spoken sounds into words such as mat, dog, cup and cap."
+      ],
+      "successCriteria": [
+        "Blends a spoken word",
+        "Chooses the matching picture"
+      ],
+      "previousKnowledge": "Children know the sounds of Sets 1 and 2 and can blend simple spoken words from Set 1.",
+      "vocabulary": [
+        "blend",
+        "mat",
+        "dog",
+        "cat",
+        "kit",
+        "mop"
+      ],
+      "resources": [
+        "A robot puppet",
+        "Picture cards: mat, dog, cup, cap",
+        "A bag"
+      ],
+      "starter": "Make the robot say \"d . o . g\" and ask \"What is the word?\"",
+      "teacherActivities": [
+        "Say the sounds of dog, with a clear gap between them, and show the picture of a dog.",
+        "Push the sounds together into the word and say dog.",
+        "Do the same with mat, cup and cap.",
+        "Let a child be the robot and say sounds for friends."
+      ],
+      "learnerActivities": [
+        "Children listen to the separate sounds.",
+        "Children say the word dog.",
+        "Children blend each word.",
+        "Child says sounds and friends blend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say the sounds of dog, with a clear gap between them, and show the picture of a dog. Children: Children listen to the separate sounds.",
+        "Step 2. Teacher: Push the sounds together into the word and say dog. Children: Children say the word dog.",
+        "Step 3. Teacher: Do the same with mat, cup and cap. Children: Children blend each word.",
+        "Step 4. Teacher: Let a child be the robot and say sounds for friends. Children: Child says sounds and friends blend."
+      ],
+      "practical": {
+        "title": "Robot talk",
+        "steps": [
+          "Listen to the robot sounds.",
+          "Push the sounds together.",
+          "Say the word and find the picture."
+        ],
+        "safety": "Use a soft puppet and keep sound volume gentle. Seat children in a circle and supervise turn taking."
+      },
+      "differentiation": {
+        "support": "Say two sounds only and give a picture clue.",
+        "extension": "Ask the child to be the robot with a new word."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What word is d-o-g?",
+            "expected": "Dog."
+          },
+          {
+            "question": "What word is c-u-p?",
+            "expected": "Cup."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Blends spoken sounds into words",
+        "Matches the word to a picture"
+      ],
+      "conclusion": "Switch off the robot and say goodbye in robot talk.",
+      "homeConnection": "Say the sounds of a toy name for your child to blend.",
+      "teacherReflection": [
+        "Which children could show \"blend spoken sounds into words such as mat, dog, cup and cap\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ROBOT",
+          "d . o . g"
+        ],
+        "pictures": [
+          "A robot",
+          "A dog",
+          "A cup"
+        ]
+      },
+      "activities": [
+        "Robot talk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W05-D02",
+      "title": "Blending with letter cards",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Oral blending",
+      "subtopic": "Blending with letter cards",
+      "dayType": "practise",
+      "objectives": [
+        "Children will touch letter cards under sounds and blend the word aloud."
+      ],
+      "successCriteria": [
+        "Says the sound for each letter in order",
+        "Blends them into a word"
+      ],
+      "previousKnowledge": "Children know the sounds of Sets 1 and 2 and can blend simple spoken words from Set 1.",
+      "vocabulary": [
+        "blend",
+        "mat",
+        "dog",
+        "cat",
+        "kit",
+        "mop"
+      ],
+      "resources": [
+        "Letter cards",
+        "A pocket chart",
+        "Picture cards"
+      ],
+      "starter": "Place m a t in a row and say \"Let us say each sound and blend.\"",
+      "teacherActivities": [
+        "Touch each letter and say its sound, then blend: mat.",
+        "Change m to s and say sat; show how one sound changes the word.",
+        "Make dig, pig and pin and let children blend each.",
+        "Let a child choose letters to make a word."
+      ],
+      "learnerActivities": [
+        "Children say the sounds and blend.",
+        "Children say the new word.",
+        "Children blend each new word.",
+        "Child chooses letters and friends blend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Touch each letter and say its sound, then blend: mat. Children: Children say the sounds and blend.",
+        "Step 2. Teacher: Change m to s and say sat; show how one sound changes the word. Children: Children say the new word.",
+        "Step 3. Teacher: Make dig, pig and pin and let children blend each. Children: Children blend each new word.",
+        "Step 4. Teacher: Let a child choose letters to make a word. Children: Child chooses letters and friends blend."
+      ],
+      "practical": {
+        "title": "Make a word",
+        "steps": [
+          "Pick three letters.",
+          "Put them in a row.",
+          "Say the sounds and blend."
+        ],
+        "safety": "Use large letter cards with rounded corners and sit in a circle. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Use two letters such as a t and say the sounds together.",
+        "extension": "Ask the child to make three different words with the letters."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What word do m-a-t make?",
+            "expected": "Mat."
+          },
+          {
+            "question": "What word do d-i-g make?",
+            "expected": "Dig."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Blends words from letters",
+        "Changes one sound to make a new word"
+      ],
+      "conclusion": "Say the words made and wave goodbye.",
+      "homeConnection": "Make words with letter cards from paper at home.",
+      "teacherReflection": [
+        "Which children could show \"touch letter cards under sounds and blend the word aloud\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "mat",
+          "sat",
+          "dig"
+        ],
+        "pictures": [
+          "Letter cards in a row"
+        ]
+      },
+      "activities": [
+        "Make a word"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W05-D03",
+      "title": "Which word do I say?",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Oral blending",
+      "subtopic": "Which word do I say?",
+      "dayType": "practise",
+      "objectives": [
+        "Children will blend a word and choose the right picture from three."
+      ],
+      "successCriteria": [
+        "Blends a spoken word",
+        "Chooses the right picture"
+      ],
+      "previousKnowledge": "Children know the sounds of Sets 1 and 2 and can blend simple spoken words from Set 1.",
+      "vocabulary": [
+        "blend",
+        "mat",
+        "dog",
+        "cat",
+        "kit",
+        "mop"
+      ],
+      "resources": [
+        "Picture cards",
+        "A puppet",
+        "Counters"
+      ],
+      "starter": "Say \"The puppet says k . i . t. Which picture is it?\"",
+      "teacherActivities": [
+        "Lay three pictures and say the sounds of one word.",
+        "Say another word in sounds and ask for it to be blended.",
+        "Give a counter for each correct word.",
+        "Let the puppet say a wrong word for children to correct."
+      ],
+      "learnerActivities": [
+        "Children blend and point to a picture.",
+        "Children say the whole word.",
+        "Child collects counters.",
+        "Child corrects the puppet."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Lay three pictures and say the sounds of one word. Children: Children blend and point to a picture.",
+        "Step 2. Teacher: Say another word in sounds and ask for it to be blended. Children: Children say the whole word.",
+        "Step 3. Teacher: Give a counter for each correct word. Children: Child collects counters.",
+        "Step 4. Teacher: Let the puppet say a wrong word for children to correct. Children: Child corrects the puppet."
+      ],
+      "practical": {
+        "title": "Picture choice",
+        "steps": [
+          "Listen to the sounds.",
+          "Blend the word.",
+          "Choose the picture."
+        ],
+        "safety": "Use large counters that cannot be swallowed and supervise closely. Keep cards at child height."
+      },
+      "differentiation": {
+        "support": "Choose between two pictures and use two sounds.",
+        "extension": "Ask the child to find a word with three sounds and blend it alone."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is k-i-t?",
+            "expected": "Kit."
+          },
+          {
+            "question": "What is m-o-p?",
+            "expected": "Mop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Blends spoken words",
+        "Chooses a matching picture"
+      ],
+      "conclusion": "Count the counters and say well done.",
+      "homeConnection": "Play which word do I say with toys at home.",
+      "teacherReflection": [
+        "Which children could show \"blend a word and choose the right picture from three\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "kit",
+          "mop"
+        ],
+        "pictures": [
+          "A toolkit",
+          "A mop"
+        ]
+      },
+      "activities": [
+        "Picture choice"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W05-D04",
+      "title": "Blend and do",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Oral blending",
+      "subtopic": "Blending with letter cards",
+      "dayType": "apply",
+      "objectives": [
+        "Children will blend an action word in sounds and then do the action."
+      ],
+      "successCriteria": [
+        "Blends a spoken action word",
+        "Does the action"
+      ],
+      "previousKnowledge": "Children know the sounds of Sets 1 and 2 and can blend simple spoken words from Set 1.",
+      "vocabulary": [
+        "blend",
+        "mat",
+        "dog",
+        "cat",
+        "kit",
+        "mop"
+      ],
+      "resources": [
+        "Action word picture cards: sit, tap, dig, pat",
+        "A mat"
+      ],
+      "starter": "Say \"I say the sounds, you say the word and do the action.\"",
+      "teacherActivities": [
+        "Say the sounds s . i . t and ask for the word.",
+        "Ask children to do the action.",
+        "Do the same with tap, dig and pat.",
+        "Let a child choose a word and say the sounds."
+      ],
+      "learnerActivities": [
+        "Children blend and say sit.",
+        "Children sit down.",
+        "Children blend each word and do the action.",
+        "Child says sounds and friends do the action."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say the sounds s . i . t and ask for the word. Children: Children blend and say sit.",
+        "Step 2. Teacher: Ask children to do the action. Children: Children sit down.",
+        "Step 3. Teacher: Do the same with tap, dig and pat. Children: Children blend each word and do the action.",
+        "Step 4. Teacher: Let a child choose a word and say the sounds. Children: Child says sounds and friends do the action."
+      ],
+      "practical": {
+        "title": "Blend and do",
+        "steps": [
+          "Listen to the sounds.",
+          "Blend the word.",
+          "Do the action."
+        ],
+        "safety": "Give children space and keep the floor clear. Keep actions gentle and supervise movement."
+      },
+      "differentiation": {
+        "support": "Do the action with a friend.",
+        "extension": "Ask the child to think of a new action word with three sounds."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is s-i-t?",
+            "expected": "Sit."
+          },
+          {
+            "question": "What do we do for tap?",
+            "expected": "Tap with a finger."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Blends action words",
+        "Does the matching action"
+      ],
+      "conclusion": "Sit down together and say well done.",
+      "homeConnection": "Play blend and do with simple action words.",
+      "teacherReflection": [
+        "Which children could show \"blend an action word in sounds and then do the action\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "sit",
+          "tap",
+          "dig"
+        ],
+        "pictures": [
+          "A child sitting",
+          "A child tapping"
+        ]
+      },
+      "activities": [
+        "Blend and do"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W05-D05",
+      "title": "Week 5 blending check",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Oral blending",
+      "subtopic": "Which word do I say?",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child blends spoken sounds into words."
+      ],
+      "successCriteria": [
+        "Blends three sounds into a word",
+        "Makes a word from letter cards"
+      ],
+      "previousKnowledge": "Children know the sounds of Sets 1 and 2 and can blend simple spoken words from Set 1.",
+      "vocabulary": [
+        "blend",
+        "mat",
+        "dog",
+        "cat",
+        "kit",
+        "mop"
+      ],
+      "resources": [
+        "Picture cards",
+        "Letter cards",
+        "Class record sheet"
+      ],
+      "starter": "Sing the sound song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: robot talk, picture choice and make a word.",
+        "At each station say sounds and watch whether the child can blend.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child blends and answers.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: robot talk, picture choice and make a word. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station say sounds and watch whether the child can blend. Children: Child blends and answers.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Blending stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use large cards. Keep floors clear and cards out of mouths."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two-sound words.",
+        "extension": "Ask a confident child to blend a word alone and make another."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: blends two sounds; blends three sounds; chooses the correct picture; makes a word from letters.",
+        "questions": [
+          {
+            "question": "What is p-i-g?",
+            "expected": "Pig."
+          },
+          {
+            "question": "What is m-a-p?",
+            "expected": "Map."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 5",
+        "Blends words with support"
+      ],
+      "conclusion": "Sing the sound song and wave goodbye.",
+      "homeConnection": "Keep blending sounds at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child blends spoken sounds into words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Blend"
+        ],
+        "pictures": [
+          "Photos of blending stations"
+        ]
+      },
+      "activities": [
+        "Blending stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

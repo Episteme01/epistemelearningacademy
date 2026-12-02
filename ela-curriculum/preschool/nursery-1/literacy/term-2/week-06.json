@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N1-LIT-T2-W06",
+  "class": "Nursery 1",
+  "subject": "Literacy",
+  "term": 2,
+  "week": 6,
+  "title": "Rhymes and word families",
+  "topic": "Listening",
+  "subtopics": [
+    "Rhyming words",
+    "Finding rhymes in a story",
+    "Making up a rhyme"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will hear and say words that rhyme.",
+    "Children will make up a rhyming pair."
+  ],
+  "vocabulary": [
+    "rhyme",
+    "cat",
+    "mat",
+    "pin",
+    "tin",
+    "word"
+  ],
+  "content": "Rhyming words, finding rhymes in a story, and making up a rhyme.",
+  "teachingActivities": "Rhyme is the ear’s first step to spelling patterns; use words made from taught sounds (cat, mat, sat, pat; pin, tin; dig, pig; sad, dad; tap, map, cap; mop, top); say the rhyming ending slowly and stress it; let children chant first and explain later; accept nonsense words when making up rhymes and enjoy them.",
+  "learnerActivities": "Hear whether two words rhyme, find rhymes in a text and make up a rhyming pair.",
+  "resources": [
+    "Picture cards of rhyming pairs",
+    "A rhyme poster",
+    "A puppet",
+    "Nonsense word cards",
+    "Drum",
+    "Rhyme sheet"
+  ],
+  "assessment": "Observe whether each child says whether two words rhyme and offers a rhyming word with support.",
+  "expectedOutcomes": [
+    "Says whether two words rhyme.",
+    "Offers a rhyming word with support."
+  ],
+  "crossCurricular": [
+    "Music: rhythm and chants",
+    "Numeracy: pairs",
+    "Social Habits: listening to friends"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-LIT-T2-W06-D01",
+      "title": "Do they rhyme?",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Listening",
+      "subtopic": "Rhyming words",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will hear whether two words end with the same sound."
+      ],
+      "successCriteria": [
+        "Says yes or no for rhyme",
+        "Repeats a rhyming pair"
+      ],
+      "previousKnowledge": "Children know twelve letters and can blend simple spoken words with three sounds.",
+      "vocabulary": [
+        "rhyme",
+        "cat",
+        "mat",
+        "pin",
+        "tin",
+        "word"
+      ],
+      "resources": [
+        "Picture cards: cat, mat, pin, tin, dog, cup",
+        "A puppet",
+        "A drum"
+      ],
+      "starter": "Say \"The puppet says cat and mat. They sound the same at the end. They rhyme.\"",
+      "teacherActivities": [
+        "Say cat and mat slowly, stressing the ending -at, and show the pictures.",
+        "Say pin and tin and ask whether they rhyme.",
+        "Say dog and cup and ask whether they rhyme.",
+        "Say more pairs for children to judge."
+      ],
+      "learnerActivities": [
+        "Children repeat both words and listen to the ending.",
+        "Children say yes or give a thumbs up.",
+        "Children say no or give a thumbs down.",
+        "Children say yes or no for each pair."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say cat and mat slowly, stressing the ending -at, and show the pictures. Children: Children repeat both words and listen to the ending.",
+        "Step 2. Teacher: Say pin and tin and ask whether they rhyme. Children: Children say yes or give a thumbs up.",
+        "Step 3. Teacher: Say dog and cup and ask whether they rhyme. Children: Children say no or give a thumbs down.",
+        "Step 4. Teacher: Say more pairs for children to judge. Children: Children say yes or no for each pair."
+      ],
+      "practical": {
+        "title": "Rhyme or not",
+        "steps": [
+          "Listen to two words.",
+          "Decide if they rhyme.",
+          "Show a thumbs up or down."
+        ],
+        "safety": "Sit children in a circle with space between them and keep the drum gentle. Supervise turn taking."
+      },
+      "differentiation": {
+        "support": "Match two pictures that rhyme with an adult.",
+        "extension": "Ask the child to say a word that does not rhyme with cat."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Do cat and mat rhyme?",
+            "expected": "Yes."
+          },
+          {
+            "question": "Do dog and cup rhyme?",
+            "expected": "No."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Hears rhymes",
+        "Says yes or no for a rhyming pair"
+      ],
+      "conclusion": "Say the rhyming pairs again and wave goodbye.",
+      "homeConnection": "Play do they rhyme with words from your home.",
+      "teacherReflection": [
+        "Which children could show \"hear whether two words end with the same sound\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RHYME",
+          "cat mat"
+        ],
+        "pictures": [
+          "A cat on a mat",
+          "A pin and a tin"
+        ]
+      },
+      "activities": [
+        "Rhyme or not"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W06-D02",
+      "title": "Word families",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Listening",
+      "subtopic": "Rhyming words",
+      "dayType": "explore",
+      "objectives": [
+        "Children will gather words that share the same ending, such as -at and -in."
+      ],
+      "successCriteria": [
+        "Names words that rhyme with cat",
+        "Sorts words into two families"
+      ],
+      "previousKnowledge": "Children know twelve letters and can blend simple spoken words with three sounds.",
+      "vocabulary": [
+        "rhyme",
+        "cat",
+        "mat",
+        "pin",
+        "tin",
+        "word"
+      ],
+      "resources": [
+        "Picture cards: cat, mat, sat, pat, pin, tin, sit, pit",
+        "Two baskets"
+      ],
+      "starter": "Say \"Cat, mat, sat, pat. These words are friends. They rhyme.\"",
+      "teacherActivities": [
+        "Show the cat family of words and say each with its ending stressed.",
+        "Show the pin and tin family and say each word.",
+        "Mix the pictures and ask children to sort them into the two baskets.",
+        "Check each basket by saying all the words together."
+      ],
+      "learnerActivities": [
+        "Children repeat each word.",
+        "Children repeat each word.",
+        "Child sorts a picture into a family.",
+        "Children say the words in each basket."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the cat family of words and say each with its ending stressed. Children: Children repeat each word.",
+        "Step 2. Teacher: Show the pin and tin family and say each word. Children: Children repeat each word.",
+        "Step 3. Teacher: Mix the pictures and ask children to sort them into the two baskets. Children: Child sorts a picture into a family.",
+        "Step 4. Teacher: Check each basket by saying all the words together. Children: Children say the words in each basket."
+      ],
+      "practical": {
+        "title": "Word family sort",
+        "steps": [
+          "Take a picture.",
+          "Say its word.",
+          "Put it in the right family basket."
+        ],
+        "safety": "Use large cards with rounded corners and sit in a circle. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Sort pictures with only two families and an adult partner.",
+        "extension": "Ask the child to add a new word to a family."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which word rhymes with cat?",
+            "expected": "Mat, sat or pat."
+          },
+          {
+            "question": "Which basket has pin?",
+            "expected": "The pin and tin family."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts words by ending",
+        "Names rhyming words"
+      ],
+      "conclusion": "Put the baskets away and say well done.",
+      "homeConnection": "Think of words that rhyme with cat at home.",
+      "teacherReflection": [
+        "Which children could show \"gather words that share the same ending, such as -at and -in\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Letter at",
+          "Letter in"
+        ],
+        "pictures": [
+          "A cat family basket",
+          "A pin family basket"
+        ]
+      },
+      "activities": [
+        "Word family sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W06-D03",
+      "title": "Rhymes in a story",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Listening",
+      "subtopic": "Finding rhymes in a story",
+      "dayType": "practise",
+      "objectives": [
+        "Children will listen to a short rhyming story and spot the rhyming words."
+      ],
+      "successCriteria": [
+        "Spots a rhyming word",
+        "Fills in the missing rhyme"
+      ],
+      "previousKnowledge": "Children know twelve letters and can blend simple spoken words with three sounds.",
+      "vocabulary": [
+        "rhyme",
+        "cat",
+        "mat",
+        "pin",
+        "tin",
+        "word"
+      ],
+      "resources": [
+        "A short rhyming story written by the teacher",
+        "Pictures from the story",
+        "A puppet"
+      ],
+      "starter": "Say \"Listen to the story. When you hear a rhyme, clap.\"",
+      "teacherActivities": [
+        "Read the short rhyming story aloud with expression and pause at each rhyme.",
+        "Read it again and stop before the rhyming word.",
+        "Show the pictures of the rhyming words.",
+        "Say the rhyming pairs together."
+      ],
+      "learnerActivities": [
+        "Children listen and clap at a rhyme.",
+        "Children say the missing rhyming word.",
+        "Child points to a rhyming pair.",
+        "Children say the pairs."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read the short rhyming story aloud with expression and pause at each rhyme. Children: Children listen and clap at a rhyme.",
+        "Step 2. Teacher: Read it again and stop before the rhyming word. Children: Children say the missing rhyming word.",
+        "Step 3. Teacher: Show the pictures of the rhyming words. Children: Child points to a rhyming pair.",
+        "Step 4. Teacher: Say the rhyming pairs together. Children: Children say the pairs."
+      ],
+      "practical": {
+        "title": "Rhyme detective",
+        "steps": [
+          "Listen for a rhyme.",
+          "Clap when you hear it.",
+          "Say the pair."
+        ],
+        "safety": "Sit children on a clean rug with space around each. Keep the story pictures at child height."
+      },
+      "differentiation": {
+        "support": "Point to the picture of the rhyming word.",
+        "extension": "Ask the child to say a new line that rhymes."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What word rhymes with mat?",
+            "expected": "Cat or sat."
+          },
+          {
+            "question": "What rhymed in the story?",
+            "expected": "A rhyming pair."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Spots rhymes in a story",
+        "Fills in a missing rhyme"
+      ],
+      "conclusion": "Clap a goodbye rhyme.",
+      "homeConnection": "Listen for rhymes in songs at home.",
+      "teacherReflection": [
+        "Which children could show \"listen to a short rhyming story and spot the rhyming words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STORY",
+          "RHYME"
+        ],
+        "pictures": [
+          "A rhyming story"
+        ]
+      },
+      "activities": [
+        "Rhyme detective"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W06-D04",
+      "title": "Make up a rhyme",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Listening",
+      "subtopic": "Making up a rhyme",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make up a short rhyme with a friend or the teacher."
+      ],
+      "successCriteria": [
+        "Offers a rhyming word",
+        "Joins in making a rhyme"
+      ],
+      "previousKnowledge": "Children know twelve letters and can blend simple spoken words with three sounds.",
+      "vocabulary": [
+        "rhyme",
+        "cat",
+        "mat",
+        "pin",
+        "tin",
+        "word"
+      ],
+      "resources": [
+        "Picture cards",
+        "Paper and crayons",
+        "A puppet"
+      ],
+      "starter": "Say \"Today we are rhyme makers. The cat sat on the what? Finish the rhyme.\"",
+      "teacherActivities": [
+        "Start a rhyme such as \"The dog sat on a log\" and ask for the end word.",
+        "Let children choose two pictures that rhyme.",
+        "Make a line together using the pictures.",
+        "Draw a picture of the rhyme."
+      ],
+      "learnerActivities": [
+        "Children offer a rhyming word.",
+        "Child chooses two rhyming pictures.",
+        "Children say the new line.",
+        "Child draws their rhyme."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Start a rhyme such as \"The dog sat on a log\" and ask for the end word. Children: Children offer a rhyming word.",
+        "Step 2. Teacher: Let children choose two pictures that rhyme. Children: Child chooses two rhyming pictures.",
+        "Step 3. Teacher: Make a line together using the pictures. Children: Children say the new line.",
+        "Step 4. Teacher: Draw a picture of the rhyme. Children: Child draws their rhyme."
+      ],
+      "practical": {
+        "title": "Rhyme makers",
+        "steps": [
+          "Choose two pictures.",
+          "Make a short line.",
+          "Draw your rhyme."
+        ],
+        "safety": "Use non-toxic crayons and keep them away from mouths. Supervise sharing and keep pencils blunt."
+      },
+      "differentiation": {
+        "support": "Say the rhyme together with an adult.",
+        "extension": "Ask the child to make a two-line rhyme alone."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your rhyme?",
+            "expected": "A rhyming line."
+          },
+          {
+            "question": "What word rhymes?",
+            "expected": "The rhyming word."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes up a rhyme with support",
+        "Shares their rhyme"
+      ],
+      "conclusion": "Clap for every rhyme and say well done.",
+      "homeConnection": "Make up a rhyme with your child at bedtime.",
+      "teacherReflection": [
+        "Which children could show \"make up a short rhyme with a friend or the teacher\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MY RHYME"
+        ],
+        "pictures": [
+          "A child drawing a rhyme"
+        ]
+      },
+      "activities": [
+        "Rhyme makers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T2-W06-D05",
+      "title": "Week 6 rhyme check",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Listening",
+      "subtopic": "Making up a rhyme",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child hears and makes rhymes."
+      ],
+      "successCriteria": [
+        "Says whether two words rhyme",
+        "Offers a rhyming word"
+      ],
+      "previousKnowledge": "Children know twelve letters and can blend simple spoken words with three sounds.",
+      "vocabulary": [
+        "rhyme",
+        "cat",
+        "mat",
+        "pin",
+        "tin",
+        "word"
+      ],
+      "resources": [
+        "Picture cards",
+        "A puppet",
+        "Class record sheet"
+      ],
+      "starter": "Sing a rhyme and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: do they rhyme, word family sort and finish the rhyme.",
+        "At each station watch and record how the child responds.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers and plays.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: do they rhyme, word family sort and finish the rhyme. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station watch and record how the child responds. Children: Child answers and plays.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Rhyme stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use large cards. Keep floors clear and cards out of mouths."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two pictures.",
+        "extension": "Ask a confident child to make a rhyme for friends."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: hears rhymes; sorts word families; spots rhymes in a story; makes up a rhyming word or line.",
+        "questions": [
+          {
+            "question": "Do sad and dad rhyme?",
+            "expected": "Yes."
+          },
+          {
+            "question": "What rhymes with pin?",
+            "expected": "Tin."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 6",
+        "Hears and makes rhymes with support"
+      ],
+      "conclusion": "Sing a rhyme and wave goodbye.",
+      "homeConnection": "Keep playing with rhymes at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child hears and makes rhymes\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Rhyme"
+        ],
+        "pictures": [
+          "Photos of rhyme stations"
+        ]
+      },
+      "activities": [
+        "Rhyme stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
