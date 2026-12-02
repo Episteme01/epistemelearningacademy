@@ -6,10 +6,10 @@ Updated at the end of every batch. Counts come from `tools/validate.mjs`; see `v
 
 | Item | Done | Target |
 | --- | --- | --- |
-| Programmes complete | 11 (all four Toddler subjects; all four Nursery 1 subjects; Nursery 2 Numeracy, Literacy and Science; all draft) | 16 |
-| Programme frameworks written | 11 (all Toddler and Nursery 1 subjects and Nursery 2 Numeracy, Literacy and Science; each with 30-week scope and sequence) | 16 |
-| Weekly plans | 330 | 480 |
-| Daily lessons | 1,650 | 2,400 |
+| Programmes complete | 12 (all four Toddler subjects; all four Nursery 1 subjects; Nursery 2 Numeracy, Literacy, Science and Social Habits; all draft) | 16 |
+| Programme frameworks written | 12 (all Toddler and Nursery 1 subjects and all four Nursery 2 subjects; each with 30-week scope and sequence) | 16 |
+| Weekly plans | 360 | 480 |
+| Daily lessons | 1,800 | 2,400 |
 
 ## Batch log
 
@@ -30,16 +30,17 @@ Updated at the end of every batch. Counts come from `tools/validate.mjs`; see `v
 | 11 | Nursery 2 Numeracy complete: framework, 30-week scope, Terms 1 to 3 (150 lessons) and term schemes of work (batches 11 and 12) | Passes validator (0 errors); 471 warnings across nine programmes, mostly short Day 5 presentations | Status draft. Play money only in Term 3 Week 3; shop and market activities need classroom set-up; water and sand play in Term 2 Week 9 need trays and mopping supervision |
 | 12 | Nursery 2 Literacy complete: framework, 30-week scope following shared/phonics-sequence.md (Set 4 in Term 1, Set 5 in Term 2, digraphs sh ch th ng in Term 3), Terms 1 to 3 (150 lessons) and term schemes of work | Passes validator (0 errors); 501 warnings across ten programmes, mostly short Day 5 presentations | Status draft. Needs a phonics-trained teacher to check pure-sound guidance, especially /h/, /ks/, /kw/, /th/ and /ng/. Original rhyme (Wet Dog on a Log) and story (Ade and the Lost Hen) were written for ELA and should be read aloud once before use. The tricky words he, me, be, is, his, has, we, you, they, are, was and all are ELA's choice, not from a named scheme |
 | 13 | Nursery 2 Science complete: framework, 30-week scope (five strands), Terms 1 to 3 (150 lessons) and term schemes of work (batches 13 and 14) | Passes validator (0 errors); 529 warnings across eleven programmes, mostly short Day 5 presentations | Status draft. Untested with children. Practicals involving water, ice, balloons (teacher only), clay, torches and sealed batteries, filters, garden work and litter picking need a school safety read-through; the electricity-safety week uses pictures and a sealed torch only, with no mains equipment. |
+| 14 | Nursery 2 Social Habits complete: framework, 30-week scope (six strands), Terms 1 to 3 (150 lessons) and term schemes of work. The Nursery 2 class is now complete (600 lessons) | Passes validator (0 errors); 559 warnings across twelve programmes, mostly short Day 5 presentations | Status draft. Untested with children. T3 Week 6 (staying safe and body safety) needs a safeguarding lead check and a parent notice before teaching. Week 7 (Nigeria) uses only the flag colours and the school's own routines, with no anthem or pledge wording. Week 8 (culture, festivals and beliefs) needs parent input and allergy and dietary checks. Bullying, anger and worry lessons use puppets and stories only; staff must follow the school pastoral and safeguarding policy for any real disclosure. |
 
 ## Remaining for Toddler Numeracy and Literacy
 
 - Enrich Term 1 Weeks 3 to 5 and the Day 5 lessons flagged by the validator
-- Enrich short Day 5 and review lessons in Toddler Literacy, Science and Social Habits all Nursery 1 subjects and Nursery 2 Numeracy, Literacy and Science (same validator warning)
+- Enrich short Day 5 and review lessons in Toddler Literacy, Science and Social Habits all Nursery 1 subjects and all Nursery 2 subjects (same validator warning)
 - Check the phonics sequence and the pure-sound pronunciation guidance with a phonics-trained teacher
 
 ## Remaining programmes (not started)
 
-Nursery 2 Social Habits; Reception (all four subjects). Each needs a framework, scope and 150 lessons.
+Reception (all four subjects: Numeracy, Literacy, Science, Social Habits). Each needs a framework, scope and 150 lessons.
 
 ## Status of everything written
 
