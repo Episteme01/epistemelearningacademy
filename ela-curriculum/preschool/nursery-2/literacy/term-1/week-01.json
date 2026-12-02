@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N2-LIT-T1-W01",
+  "class": "Nursery 2",
+  "subject": "Literacy",
+  "term": 1,
+  "week": 1,
+  "title": "Revising Sets 1 to 3",
+  "topic": "Revision",
+  "subtopics": [
+    "Revising Sets 1 to 3 sounds",
+    "Blending and reading CVC words",
+    "Listening and talking about our holiday"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will revise the sounds of Sets 1 to 3 and blend them into words.",
+    "Children will talk about what they did over the holiday."
+  ],
+  "vocabulary": [
+    "sound",
+    "letter",
+    "blend",
+    "word",
+    "holiday",
+    "remember"
+  ],
+  "content": "Revising Sets 1 to 3 sounds, blending and reading CVC words, and listening and talking about our holiday.",
+  "teachingActivities": "Treat this week as a gentle baseline: observe, do not test; say every sound pure with no added vowel (sss not \"suh\", mmm not \"muh\"); use the same games children know from Nursery 1 so they feel confident; blend spoken sounds before showing any written word; record in the baseline sheet which sounds each child knows without help so that Term 1 can be planned; never show children as slow.",
+  "learnerActivities": "Say the sounds of Sets 1 to 3, blend them into words and talk about our holiday in sentences.",
+  "resources": [
+    "Large letter cards for Sets 1 to 3",
+    "Picture cards",
+    "Sound bags",
+    "Counters",
+    "CVC word cards: cat, sit, pin, dog, mug",
+    "A puppet",
+    "Baseline record sheet"
+  ],
+  "assessment": "Observe and record which Set 1 to 3 sounds each child says and points to, and whether they blend spoken sounds into a word.",
+  "expectedOutcomes": [
+    "Says the sounds of Sets 1 to 3 with support.",
+    "Tells one thing about their holiday in a sentence."
+  ],
+  "crossCurricular": [
+    "Social Habits: greeting friends after the holiday",
+    "Numeracy: counting sounds",
+    "Creative Development: drawing holiday pictures"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-LIT-T1-W01-D01",
+      "title": "Remembering our first sounds",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Revision",
+      "subtopic": "Revising Sets 1 to 3 sounds",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will say and point to the Set 1 sounds s a t p i n and the Set 2 sounds m d g o c k."
+      ],
+      "successCriteria": [
+        "Says Set 1 sounds",
+        "Points to a letter when the sound is said"
+      ],
+      "previousKnowledge": "Children met Sets 1 to 3 (s a t p i n m d g o c k e u r ck) in Nursery 1 and have had a holiday; some will have forgotten sounds.",
+      "vocabulary": [
+        "sound",
+        "letter",
+        "blend",
+        "word",
+        "holiday",
+        "remember"
+      ],
+      "resources": [
+        "Large letter cards s a t p i n m d g o c k",
+        "Picture clue cards",
+        "A sound bag",
+        "A puppet"
+      ],
+      "starter": "Hold up the puppet and say \"He forgot his sounds over the holiday. Can you help him remember?\"",
+      "teacherActivities": [
+        "Show each Set 1 card one at a time and say its pure sound with a picture clue.",
+        "Say a sound and ask children to point to the matching letter card on the floor.",
+        "Pull a Set 2 card from the sound bag and ask which sound it makes.",
+        "Note quietly which sounds children hesitate on for the baseline sheet."
+      ],
+      "learnerActivities": [
+        "Children say each sound and make the action.",
+        "Children point to the correct letter card.",
+        "Child pulls a card and says its sound.",
+        "Children play the games and have fun with sounds."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each Set 1 card one at a time and say its pure sound with a picture clue. Children: Children say each sound and make the action.",
+        "Step 2. Teacher: Say a sound and ask children to point to the matching letter card on the floor. Children: Children point to the correct letter card.",
+        "Step 3. Teacher: Pull a Set 2 card from the sound bag and ask which sound it makes. Children: Child pulls a card and says its sound.",
+        "Step 4. Teacher: Note quietly which sounds children hesitate on for the baseline sheet. Children: Children play the games and have fun with sounds."
+      ],
+      "practical": {
+        "title": "Sound floor game",
+        "steps": [
+          "Stand by a letter card on the floor.",
+          "Listen for your sound.",
+          "Jump to the card and say the sound."
+        ],
+        "safety": "Spread the cards on a clear floor with plenty of space between them. Walk or hop slowly and keep away from other children."
+      },
+      "differentiation": {
+        "support": "Match two or three sounds at a time with the picture clue showing.",
+        "extension": "Ask the child to say a word that starts with each sound they know."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What sound does this letter make?",
+            "expected": "The sound of the letter shown."
+          },
+          {
+            "question": "Which letter says sss?",
+            "expected": "The letter s."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says Set 1 and some Set 2 sounds",
+        "Points to the right letter card"
+      ],
+      "conclusion": "Say goodbye with the sound of the day and wave to the puppet.",
+      "homeConnection": "Say a sound you remember from school to someone at home each day.",
+      "teacherReflection": [
+        "Which children could show \"say and point to the Set 1 sounds s a t p i n and the Set 2 sounds m d g o c k\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "s a t p i n",
+          "m d g o c k"
+        ],
+        "pictures": [
+          "Picture clue cards for each sound"
+        ]
+      },
+      "activities": [
+        "Sound floor game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T1-W01-D02",
+      "title": "The rest of the sounds",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Revision",
+      "subtopic": "Revising Sets 1 to 3 sounds",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will say and point to the Set 3 sounds e u r and ck and revise the earlier sets."
+      ],
+      "successCriteria": [
+        "Says e, u, r and ck sounds",
+        "Matches sounds to letters in a game"
+      ],
+      "previousKnowledge": "Children met Sets 1 to 3 (s a t p i n m d g o c k e u r ck) in Nursery 1 and have had a holiday; some will have forgotten sounds.",
+      "vocabulary": [
+        "sound",
+        "letter",
+        "blend",
+        "word",
+        "holiday",
+        "remember"
+      ],
+      "resources": [
+        "Large cards for e u r ck and earlier sets",
+        "A sound bag",
+        "A bean bag",
+        "A hoop"
+      ],
+      "starter": "Say \"We know lots of sounds. Which ones are your favourites? Show me with your face.\"",
+      "teacherActivities": [
+        "Show e, u, r and ck cards with a picture clue and say each pure sound.",
+        "Lay all the cards in a circle and toss a bean bag onto one for a child to say.",
+        "Say a sound and ask children to find and hold up the letter.",
+        "Play a quick listening game: say a word and ask for its first sound."
+      ],
+      "learnerActivities": [
+        "Children say each sound and make the action.",
+        "Child tosses the bag and says the sound.",
+        "Children hold up the right letter card.",
+        "Children say the first sound of the word."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show e, u, r and ck cards with a picture clue and say each pure sound. Children: Children say each sound and make the action.",
+        "Step 2. Teacher: Lay all the cards in a circle and toss a bean bag onto one for a child to say. Children: Child tosses the bag and says the sound.",
+        "Step 3. Teacher: Say a sound and ask children to find and hold up the letter. Children: Children hold up the right letter card.",
+        "Step 4. Teacher: Play a quick listening game: say a word and ask for its first sound. Children: Children say the first sound of the word."
+      ],
+      "practical": {
+        "title": "Toss and say",
+        "steps": [
+          "Toss the bean bag gently.",
+          "Look at the card it lands on.",
+          "Say the sound it makes."
+        ],
+        "safety": "Use soft bean bags and toss only at the floor cards, never at people. Sit in a circle and keep the area clear."
+      },
+      "differentiation": {
+        "support": "Find the e and u cards only and say their sounds with a helper.",
+        "extension": "Ask the child to put the cards in the order they learned them."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which letter says rrr?",
+            "expected": "The letter r."
+          },
+          {
+            "question": "What sound does ck make?",
+            "expected": "A short k sound."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says Set 3 sounds",
+        "Finds letters from sounds"
+      ],
+      "conclusion": "Pick a favourite sound and whisper it goodbye.",
+      "homeConnection": "Look for the letters e, u and r on food packets at home.",
+      "teacherReflection": [
+        "Which children could show \"say and point to the Set 3 sounds e u r and ck and revise the earlier sets\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "e u r ck"
+        ],
+        "pictures": [
+          "A sound bag and bean bag"
+        ]
+      },
+      "activities": [
+        "Toss and say"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T1-W01-D03",
+      "title": "Blending our words",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Revision",
+      "subtopic": "Blending and reading CVC words",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will blend three spoken sounds into a word and read some CVC words from letter cards."
+      ],
+      "successCriteria": [
+        "Blends spoken sounds into a word",
+        "Reads a CVC word with support"
+      ],
+      "previousKnowledge": "Children met Sets 1 to 3 (s a t p i n m d g o c k e u r ck) in Nursery 1 and have had a holiday; some will have forgotten sounds.",
+      "vocabulary": [
+        "sound",
+        "letter",
+        "blend",
+        "word",
+        "holiday",
+        "remember"
+      ],
+      "resources": [
+        "Letter cards",
+        "Picture cards: cat, pin, dog, sun",
+        "CVC word cards",
+        "A puppet who speaks in robot talk"
+      ],
+      "starter": "Make the puppet talk like a robot: \"c-a-t\". Say \"What word is the robot saying?\"",
+      "teacherActivities": [
+        "Say a word in robot talk such as d-o-g and ask children to blend it into a word.",
+        "Show three letter cards for c-a-t and touch each as you say its sound, then slide your finger under all three.",
+        "Match each word you read to a picture card.",
+        "Let pairs build one word from letter cards and read it."
+      ],
+      "learnerActivities": [
+        "Children say the whole word after the robot talk.",
+        "Children say the sounds then blend to cat.",
+        "Child matches a word card to its picture.",
+        "Pairs build a word and read it aloud."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say a word in robot talk such as d-o-g and ask children to blend it into a word. Children: Children say the whole word after the robot talk.",
+        "Step 2. Teacher: Show three letter cards for c-a-t and touch each as you say its sound, then slide your finger under all three. Children: Children say the sounds then blend to cat.",
+        "Step 3. Teacher: Match each word you read to a picture card. Children: Child matches a word card to its picture.",
+        "Step 4. Teacher: Let pairs build one word from letter cards and read it. Children: Pairs build a word and read it aloud."
+      ],
+      "practical": {
+        "title": "Robot talk and read",
+        "steps": [
+          "Listen to the robot sounds.",
+          "Say the word.",
+          "Find its picture."
+        ],
+        "safety": "Use large card letters kept on a tray and count them in and out. Keep small cards away from mouths and the floor clear."
+      },
+      "differentiation": {
+        "support": "Blend two-sound words such as at and in with a helper.",
+        "extension": "Ask the child to make a new word by changing the first letter."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What word is c-a-t?",
+            "expected": "Cat."
+          },
+          {
+            "question": "Which sounds are in pin?",
+            "expected": "p, i, n."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Blends spoken sounds into words",
+        "Reads CVC words with support"
+      ],
+      "conclusion": "Switch off the robot and say goodbye.",
+      "homeConnection": "Say a word in robot talk and ask someone to guess it.",
+      "teacherReflection": [
+        "Which children could show \"blend three spoken sounds into a word and read some CVC words from letter cards\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "cat",
+          "pin",
+          "dog"
+        ],
+        "pictures": [
+          "A cat, a pin and a dog"
+        ]
+      },
+      "activities": [
+        "Robot talk and read"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T1-W01-D04",
+      "title": "Our holiday news",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Revision",
+      "subtopic": "Listening and talking about our holiday",
+      "dayType": "apply",
+      "objectives": [
+        "Children will tell a friend one thing they did in the holiday using a full sentence."
+      ],
+      "successCriteria": [
+        "Tells one holiday event",
+        "Listens to a friend's news"
+      ],
+      "previousKnowledge": "Children met Sets 1 to 3 (s a t p i n m d g o c k e u r ck) in Nursery 1 and have had a holiday; some will have forgotten sounds.",
+      "vocabulary": [
+        "sound",
+        "letter",
+        "blend",
+        "word",
+        "holiday",
+        "remember"
+      ],
+      "resources": [
+        "Paper",
+        "Crayons",
+        "A talking object such as a soft toy",
+        "A holiday picture book"
+      ],
+      "starter": "Say \"In the holiday I visited my aunt. What did you do in the holiday?\"",
+      "teacherActivities": [
+        "Model a sentence about your holiday and ask children to say one about theirs.",
+        "Pass the soft toy around the circle so only the holder speaks.",
+        "Ask each child to draw one thing from their holiday.",
+        "Ask partners to tell each other about their picture."
+      ],
+      "learnerActivities": [
+        "Children say one thing they did in the holiday.",
+        "Child holds the toy and tells their news.",
+        "Child draws a picture of a holiday event.",
+        "Partners listen and tell each other their news."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model a sentence about your holiday and ask children to say one about theirs. Children: Children say one thing they did in the holiday.",
+        "Step 2. Teacher: Pass the soft toy around the circle so only the holder speaks. Children: Child holds the toy and tells their news.",
+        "Step 3. Teacher: Ask each child to draw one thing from their holiday. Children: Child draws a picture of a holiday event.",
+        "Step 4. Teacher: Ask partners to tell each other about their picture. Children: Partners listen and tell each other their news."
+      ],
+      "practical": {
+        "title": "Draw and tell",
+        "steps": [
+          "Draw your holiday picture.",
+          "Tell your partner about it.",
+          "Listen to your partner."
+        ],
+        "safety": "Sit at a table with crayons in a tray and keep them off the floor. Be kind to each other and listen quietly."
+      },
+      "differentiation": {
+        "support": "Point to the picture and say one word with a helper.",
+        "extension": "Ask the child to tell the news in three connected sentences."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you do in the holiday?",
+            "expected": "Any real holiday event."
+          },
+          {
+            "question": "Who was with you?",
+            "expected": "A family member or friend."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells holiday news in a sentence",
+        "Listens to a friend"
+      ],
+      "conclusion": "Say goodbye and thank everyone for their news.",
+      "homeConnection": "Tell your family one more thing from the holiday and listen to theirs.",
+      "teacherReflection": [
+        "Which children could show \"tell a friend one thing they did in the holiday using a full sentence\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "holiday"
+        ],
+        "pictures": [
+          "A child telling news"
+        ]
+      },
+      "activities": [
+        "Draw and tell"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T1-W01-D05",
+      "title": "Baseline check",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Revision",
+      "subtopic": "Blending and reading CVC words",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will record which Set 1 to 3 sounds each child knows and whether they blend spoken sounds."
+      ],
+      "successCriteria": [
+        "Says the sounds of Sets 1 to 3",
+        "Blends a spoken word"
+      ],
+      "previousKnowledge": "Children met Sets 1 to 3 (s a t p i n m d g o c k e u r ck) in Nursery 1 and have had a holiday; some will have forgotten sounds.",
+      "vocabulary": [
+        "sound",
+        "letter",
+        "blend",
+        "word",
+        "holiday",
+        "remember"
+      ],
+      "resources": [
+        "Letter cards for Sets 1 to 3",
+        "Picture cards",
+        "A baseline sheet",
+        "A puppet"
+      ],
+      "starter": "Say \"Show me the sounds you remember. I will write down what you know.\"",
+      "teacherActivities": [
+        "Show each letter card and ask the child to say its sound.",
+        "Say three sounds in robot talk and ask for the word.",
+        "Show one CVC word card and ask the child to read it."
+      ],
+      "learnerActivities": [
+        "Child says the sound of each card shown.",
+        "Child blends the sounds into a word.",
+        "Child reads the word if they can."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each letter card and ask the child to say its sound. Children: Child says the sound of each card shown.",
+        "Step 2. Teacher: Say three sounds in robot talk and ask for the word. Children: Child blends the sounds into a word.",
+        "Step 3. Teacher: Show one CVC word card and ask the child to read it. Children: Child reads the word if they can."
+      ],
+      "practical": {
+        "title": "Baseline sounds",
+        "steps": [
+          "Say the sounds shown.",
+          "Blend a spoken word.",
+          "Try one word card."
+        ],
+        "safety": "Work one by one at a quiet table with cards in a tray and keep children relaxed. Never compare children aloud."
+      },
+      "differentiation": {
+        "support": "Offer only the sounds the child knows and let them point.",
+        "extension": "Ask the child to read two or three CVC word cards."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says Set 1 sounds; says Set 2 and Set 3 sounds; blends three spoken sounds; reads a CVC word. Note which sounds each child needs revised.",
+        "questions": [
+          {
+            "question": "What word is m-a-p?",
+            "expected": "Map."
+          },
+          {
+            "question": "What sound is this letter?",
+            "expected": "The sound the letter makes."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a baseline record for Term 1",
+        "Shows what sounds they know"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family a sound you know.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will record which Set 1 to 3 sounds each child knows and whether they blend spoken sounds\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Letter cards for Sets 1 to 3"
+        ]
+      },
+      "activities": [
+        "Baseline sounds"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
