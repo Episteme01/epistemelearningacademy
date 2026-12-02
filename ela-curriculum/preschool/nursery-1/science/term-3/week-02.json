@@ -1,0 +1,606 @@
+{
+  "id": "ELA-PS-N1-SCI-T3-W02",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 3,
+  "week": 2,
+  "title": "Rolling, ramps and speed",
+  "topic": "Forces",
+  "subtopics": [
+    "Things that roll and things that slide",
+    "Making a ramp",
+    "Fast and slow"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will sort objects that roll and those that do not.",
+    "Children will see how a steeper ramp changes speed."
+  ],
+  "vocabulary": [
+    "roll",
+    "slide",
+    "ramp",
+    "fast",
+    "slow",
+    "steep"
+  ],
+  "content": "Things that roll and things that slide, making a ramp, and fast and slow.",
+  "teachingActivities": "Use real objects: balls, cylinders, blocks and a flat tray; make a ramp from a firm board on a stack of books; ask children to predict before they let go; keep rolling area clear and place a soft stop at the bottom; use words roll, slide, fast, slow, steep and flat.",
+  "learnerActivities": "Say which things roll and which slide and say that a steeper ramp makes things go faster.",
+  "resources": [
+    "Balls, cylinders and blocks",
+    "A firm board or tray ramp",
+    "Books to raise the ramp",
+    "A cloth or cushion stop",
+    "Cars",
+    "Chalk lines"
+  ],
+  "assessment": "Observe whether each child sorts rollers and sliders and says which ramp was faster.",
+  "expectedOutcomes": [
+    "Sorts objects into roll and do not roll.",
+    "Says which ramp makes the car go faster."
+  ],
+  "crossCurricular": [
+    "Numeracy: more and fewer, first and last",
+    "PE: rolling and sliding",
+    "Literacy: roll, slide, fast, slow"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T3-W02-D01",
+      "title": "Roll or slide",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Things that roll and things that slide",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will find out which things roll and which things slide."
+      ],
+      "successCriteria": [
+        "Tests an object",
+        "Says roll or slide"
+      ],
+      "previousKnowledge": "Children know that pushes and pulls make things move and that a bigger push goes further.",
+      "vocabulary": [
+        "roll",
+        "slide",
+        "ramp",
+        "fast",
+        "slow",
+        "steep"
+      ],
+      "resources": [
+        "A ball",
+        "A tin or cylinder",
+        "A wooden block",
+        "A flat tray",
+        "Two hoops"
+      ],
+      "starter": "Roll a ball across the floor and say \"It rolls. What else rolls?\"",
+      "teacherActivities": [
+        "Roll a ball and a cylinder and say roll.",
+        "Push a block along the tray and say slide.",
+        "Pass each object and let children try rolling it.",
+        "Place each object in the roll hoop or the slide hoop."
+      ],
+      "learnerActivities": [
+        "Children say roll.",
+        "Children say slide.",
+        "Child tries and says roll or slide.",
+        "Child places an object."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Roll a ball and a cylinder and say roll. Children: Children say roll.",
+        "Step 2. Teacher: Push a block along the tray and say slide. Children: Children say slide.",
+        "Step 3. Teacher: Pass each object and let children try rolling it. Children: Child tries and says roll or slide.",
+        "Step 4. Teacher: Place each object in the roll hoop or the slide hoop. Children: Child places an object."
+      ],
+      "practical": {
+        "title": "Test and sort",
+        "steps": [
+          "Pick an object.",
+          "Try to roll it.",
+          "Place it in the right hoop."
+        ],
+        "safety": "Use soft balls and light objects. Clear the floor and keep toes away from moving objects."
+      },
+      "differentiation": {
+        "support": "Test the ball and the block.",
+        "extension": "Ask the child to say why a ball rolls but a block slides."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What rolls?",
+            "expected": "A ball or a cylinder."
+          },
+          {
+            "question": "What slides?",
+            "expected": "A block."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts by rolling and sliding",
+        "Uses the words roll and slide"
+      ],
+      "conclusion": "Show a roll with your arms and a slide with your hands.",
+      "homeConnection": "Find something at home that rolls and something that slides.",
+      "teacherReflection": [
+        "Which children could show \"find out which things roll and which things slide\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ROLL",
+          "SLIDE"
+        ],
+        "pictures": [
+          "A ball and a block"
+        ]
+      },
+      "activities": [
+        "Test and sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W02-D02",
+      "title": "Making a ramp",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Making a ramp",
+      "dayType": "explore",
+      "objectives": [
+        "Children will make a ramp and watch how a ball or car moves down it."
+      ],
+      "successCriteria": [
+        "Helps build a ramp",
+        "Watches and says what happens"
+      ],
+      "previousKnowledge": "Children know that pushes and pulls make things move and that a bigger push goes further.",
+      "vocabulary": [
+        "roll",
+        "slide",
+        "ramp",
+        "fast",
+        "slow",
+        "steep"
+      ],
+      "resources": [
+        "A firm board",
+        "Three or four books",
+        "A ball",
+        "A toy car",
+        "A cushion stop"
+      ],
+      "starter": "Hold up a board and say \"How can we make something roll by itself?\"",
+      "teacherActivities": [
+        "Rest one end of the board on a book and place a ball at the top.",
+        "Let a child place a car at the top and let go.",
+        "Ask where the car stopped and why it moved without a push.",
+        "Let children take turns to let go of the ball."
+      ],
+      "learnerActivities": [
+        "Children watch the ball roll.",
+        "Child lets go and watches.",
+        "Child says it went down the slope.",
+        "Children say down."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Rest one end of the board on a book and place a ball at the top. Children: Children watch the ball roll.",
+        "Step 2. Teacher: Let a child place a car at the top and let go. Children: Child lets go and watches.",
+        "Step 3. Teacher: Ask where the car stopped and why it moved without a push. Children: Child says it went down the slope.",
+        "Step 4. Teacher: Let children take turns to let go of the ball. Children: Children say down."
+      ],
+      "practical": {
+        "title": "Ramp builders",
+        "steps": [
+          "Help place the board on the books.",
+          "Put the ball at the top.",
+          "Let go and watch."
+        ],
+        "safety": "Use a firm board and keep fingers away from the book stack. Place a cushion at the bottom and keep other children behind the line."
+      },
+      "differentiation": {
+        "support": "Let go of the ball with the teacher’s hand.",
+        "extension": "Ask the child to try the car and the ball and say which rolls further."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did the ball do on the ramp?",
+            "expected": "It rolled down."
+          },
+          {
+            "question": "Did we push it?",
+            "expected": "No, it went by itself down the slope."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Helps make a ramp",
+        "Says things roll down a slope"
+      ],
+      "conclusion": "Take down the ramp together and say well done.",
+      "homeConnection": "Find a slope at home and roll a toy down it with an adult.",
+      "teacherReflection": [
+        "Which children could show \"make a ramp and watch how a ball or car moves down it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RAMP",
+          "DOWN"
+        ],
+        "pictures": [
+          "A ramp with a ball"
+        ]
+      },
+      "activities": [
+        "Ramp builders"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W02-D03",
+      "title": "Fast and slow",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Fast and slow",
+      "dayType": "practise",
+      "objectives": [
+        "Children will compare a gentle ramp and a steep ramp and say which makes a car go faster."
+      ],
+      "successCriteria": [
+        "Tests two ramps",
+        "Says which was faster"
+      ],
+      "previousKnowledge": "Children know that pushes and pulls make things move and that a bigger push goes further.",
+      "vocabulary": [
+        "roll",
+        "slide",
+        "ramp",
+        "fast",
+        "slow",
+        "steep"
+      ],
+      "resources": [
+        "Two boards",
+        "Books: one for low and three for high",
+        "Two matching cars",
+        "A cushion stop"
+      ],
+      "starter": "Say \"Which ramp do you think will make the car go faster?\"",
+      "teacherActivities": [
+        "Make a low ramp with one book and a high ramp with three books.",
+        "Ask children to guess which car will be first at the bottom.",
+        "Let two cars go together and watch.",
+        "Say that a steeper ramp makes a car go faster."
+      ],
+      "learnerActivities": [
+        "Children look at both ramps.",
+        "Children point to a ramp.",
+        "Children watch and say which was first.",
+        "Children repeat steeper means faster."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Make a low ramp with one book and a high ramp with three books. Children: Children look at both ramps.",
+        "Step 2. Teacher: Ask children to guess which car will be first at the bottom. Children: Children point to a ramp.",
+        "Step 3. Teacher: Let two cars go together and watch. Children: Children watch and say which was first.",
+        "Step 4. Teacher: Say that a steeper ramp makes a car go faster. Children: Children repeat steeper means faster."
+      ],
+      "practical": {
+        "title": "Ramp race",
+        "steps": [
+          "Choose a car.",
+          "Let go at the same time.",
+          "Say which was faster."
+        ],
+        "safety": "Place both ramps on the floor with a cushion at each end. Keep children behind the line and away from falling books."
+      },
+      "differentiation": {
+        "support": "Watch one car and say fast or slow.",
+        "extension": "Ask the child to make a ramp go slower."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which car was faster?",
+            "expected": "The one on the steeper ramp."
+          },
+          {
+            "question": "Which ramp was slow?",
+            "expected": "The low ramp."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Predicts and tests",
+        "Says a steeper ramp is faster"
+      ],
+      "conclusion": "Clap fast and slow together and say goodbye.",
+      "homeConnection": "Roll a toy down a book ramp, high and low, and say which was faster.",
+      "teacherReflection": [
+        "Which children could show \"compare a gentle ramp and a steep ramp and say which makes a car go faster\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAST",
+          "SLOW"
+        ],
+        "pictures": [
+          "Two ramps with cars"
+        ]
+      },
+      "activities": [
+        "Ramp race"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W02-D04",
+      "title": "Ramp challenge",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Making a ramp",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use a ramp to get a car to stop at a chosen place."
+      ],
+      "successCriteria": [
+        "Chooses a ramp height",
+        "Tries again to improve"
+      ],
+      "previousKnowledge": "Children know that pushes and pulls make things move and that a bigger push goes further.",
+      "vocabulary": [
+        "roll",
+        "slide",
+        "ramp",
+        "fast",
+        "slow",
+        "steep"
+      ],
+      "resources": [
+        "A board",
+        "Books",
+        "A toy car",
+        "A target mat",
+        "Chalk"
+      ],
+      "starter": "Say \"Can you make the car stop on the mat? Let us try.\"",
+      "teacherActivities": [
+        "Show the target mat at the bottom and ask children what they can change.",
+        "Let children change the number of books and try.",
+        "Ask whether the car stopped before, on or after the mat.",
+        "Try again with a better idea."
+      ],
+      "learnerActivities": [
+        "Children suggest a higher or lower ramp.",
+        "Child changes the ramp and tries.",
+        "Child says before, on or after.",
+        "Child tries again."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the target mat at the bottom and ask children what they can change. Children: Children suggest a higher or lower ramp.",
+        "Step 2. Teacher: Let children change the number of books and try. Children: Child changes the ramp and tries.",
+        "Step 3. Teacher: Ask whether the car stopped before, on or after the mat. Children: Child says before, on or after.",
+        "Step 4. Teacher: Try again with a better idea. Children: Child tries again."
+      ],
+      "practical": {
+        "title": "Car on the mat",
+        "steps": [
+          "Choose a ramp height.",
+          "Let the car go.",
+          "Change the ramp and try again."
+        ],
+        "safety": "Use a firm board, a cushion at the end and keep fingers away from moving books."
+      },
+      "differentiation": {
+        "support": "Try one height with the teacher.",
+        "extension": "Ask the child to explain which change worked."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you change?",
+            "expected": "The ramp height."
+          },
+          {
+            "question": "Did the car stop on the mat?",
+            "expected": "Yes or no, and why."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tries and improves",
+        "Explains a change"
+      ],
+      "conclusion": "Say well done to everyone who tried again.",
+      "homeConnection": "Try to make a toy stop at a mark with a ramp.",
+      "teacherReflection": [
+        "Which children could show \"use a ramp to get a car to stop at a chosen place\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TRY",
+          "AGAIN"
+        ],
+        "pictures": [
+          "A car and a target mat"
+        ]
+      },
+      "activities": [
+        "Car on the mat"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W02-D05",
+      "title": "Rolling and ramps review",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Fast and slow",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child sorting rollers and sliders and describing a ramp."
+      ],
+      "successCriteria": [
+        "Sorts rollers and sliders",
+        "Says which ramp is faster"
+      ],
+      "previousKnowledge": "Children know that pushes and pulls make things move and that a bigger push goes further.",
+      "vocabulary": [
+        "roll",
+        "slide",
+        "ramp",
+        "fast",
+        "slow",
+        "steep"
+      ],
+      "resources": [
+        "A ball",
+        "A block",
+        "A ramp",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me rolling, sliding and our ramp.\"",
+      "teacherActivities": [
+        "Ask the child to choose which object rolls and which slides.",
+        "Ask the child to put a car on a low ramp then a high ramp and say which is faster.",
+        "Ask what they learned about ramps."
+      ],
+      "learnerActivities": [
+        "Child chooses objects.",
+        "Child tests and answers.",
+        "Child says a steeper ramp is faster."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to choose which object rolls and which slides. Children: Child chooses objects.",
+        "Step 2. Teacher: Ask the child to put a car on a low ramp then a high ramp and say which is faster. Children: Child tests and answers.",
+        "Step 3. Teacher: Ask what they learned about ramps. Children: Child says a steeper ramp is faster."
+      ],
+      "practical": {
+        "title": "Show what you know",
+        "steps": [
+          "Pick the roller.",
+          "Pick the slider.",
+          "Test the ramps."
+        ],
+        "safety": "Supervise each child, clear the floor and place a cushion at the end of the ramp."
+      },
+      "differentiation": {
+        "support": "Offer two objects and one ramp.",
+        "extension": "Ask the child to explain why the steeper ramp is faster."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: sorts rollers and sliders; helps make a ramp; compares fast and slow; says a steeper ramp is faster.",
+        "questions": [
+          {
+            "question": "Which object rolls?",
+            "expected": "A ball."
+          },
+          {
+            "question": "Which ramp is faster?",
+            "expected": "The steeper one."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a record for rolling and ramps",
+        "Uses fast and slow"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show family how a ball rolls down a slope.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child sorting rollers and sliders and describing a ramp\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children testing a ramp"
+        ]
+      },
+      "activities": [
+        "Show what you know"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

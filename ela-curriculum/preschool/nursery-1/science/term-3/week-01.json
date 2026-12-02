@@ -1,0 +1,606 @@
+{
+  "id": "ELA-PS-N1-SCI-T3-W01",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 3,
+  "week": 1,
+  "title": "Push and pull",
+  "topic": "Forces",
+  "subtopics": [
+    "Pushing and pulling things",
+    "Big push, small push",
+    "Things that move and things that do not"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say whether an action is a push or a pull.",
+    "Children will compare the effect of a big and a small push."
+  ],
+  "vocabulary": [
+    "push",
+    "pull",
+    "move",
+    "force",
+    "big",
+    "small"
+  ],
+  "content": "Pushing and pulling things, big and small pushes, and things that move and things that do not.",
+  "teachingActivities": "Let children push and pull real objects (a toy cart, a door that is safe, a box, a rope tied to a light box); use the words push and pull with every action; compare a big push and a small push by watching how far something goes; make sure floors are clear and nobody pulls hard against another child.",
+  "learnerActivities": "Say whether an action is a push or a pull and say that a bigger push makes things move further.",
+  "resources": [
+    "A toy cart or truck",
+    "A light cardboard box with a rope",
+    "Soft balls",
+    "Pictures of pushing and pulling",
+    "A cleared floor space",
+    "Chalk or tape for a start line"
+  ],
+  "assessment": "Observe whether each child uses the words push and pull correctly and says which push made the toy go further.",
+  "expectedOutcomes": [
+    "Says push or pull for an action.",
+    "Says what a bigger push does."
+  ],
+  "crossCurricular": [
+    "Numeracy: near and far",
+    "PE: pushing and pulling games",
+    "Literacy: action words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T3-W01-D01",
+      "title": "Push and pull",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Pushing and pulling things",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will use the words push and pull for actions that move things."
+      ],
+      "successCriteria": [
+        "Says push for pushing",
+        "Says pull for pulling"
+      ],
+      "previousKnowledge": "Children have explored animals, plants and caring for living things and are ready to explore how things move.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "move",
+        "force",
+        "big",
+        "small"
+      ],
+      "resources": [
+        "A toy cart",
+        "A light box with a rope",
+        "Two cards: push and pull"
+      ],
+      "starter": "Push the toy cart across the floor and say \"I made it move. What did I do?\"",
+      "teacherActivities": [
+        "Push the cart and say \"I push.\" Pull it with a string and say \"I pull.\"",
+        "Invite a child to push the cart to a friend.",
+        "Tie the rope to the light box and pull it slowly across the floor.",
+        "Show the two word cards and call out actions for children to show."
+      ],
+      "learnerActivities": [
+        "Children say push and pull with the teacher.",
+        "Child pushes the cart and says push.",
+        "Children say pull as it moves.",
+        "Children do a pushing or pulling action in the air."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Push the cart and say \"I push.\" Pull it with a string and say \"I pull.\" Children: Children say push and pull with the teacher.",
+        "Step 2. Teacher: Invite a child to push the cart to a friend. Children: Child pushes the cart and says push.",
+        "Step 3. Teacher: Tie the rope to the light box and pull it slowly across the floor. Children: Children say pull as it moves.",
+        "Step 4. Teacher: Show the two word cards and call out actions for children to show. Children: Children do a pushing or pulling action in the air."
+      ],
+      "practical": {
+        "title": "Push and pull the box",
+        "steps": [
+          "Stand in a line.",
+          "Push or pull the light box to the next friend.",
+          "Say the word for what you did."
+        ],
+        "safety": "Use a very light box and clear the floor. Children pull gently and never against another child or by the rope around anyone."
+      },
+      "differentiation": {
+        "support": "Push and pull with the teacher holding the toy too.",
+        "extension": "Ask the child to find something in the room to push and something to pull."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you do to a cart to make it come to you?",
+            "expected": "You pull it."
+          },
+          {
+            "question": "What do you do to make a ball go away?",
+            "expected": "You push it."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses push and pull correctly",
+        "Shows a push and a pull"
+      ],
+      "conclusion": "Show a push and a pull in the air and say goodbye.",
+      "homeConnection": "Find three things at home to push and three to pull.",
+      "teacherReflection": [
+        "Which children could show \"use the words push and pull for actions that move things\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PUSH",
+          "PULL"
+        ],
+        "pictures": [
+          "A child pushing a cart",
+          "A child pulling a box"
+        ]
+      },
+      "activities": [
+        "Push and pull the box"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W01-D02",
+      "title": "Big push, small push",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Big push, small push",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find out that a big push makes a toy go further than a small push."
+      ],
+      "successCriteria": [
+        "Tries a big and a small push",
+        "Says which went further"
+      ],
+      "previousKnowledge": "Children have explored animals, plants and caring for living things and are ready to explore how things move.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "move",
+        "force",
+        "big",
+        "small"
+      ],
+      "resources": [
+        "Soft balls",
+        "A toy car",
+        "A chalk start line",
+        "Two coloured beanbags to mark distances"
+      ],
+      "starter": "Roll a ball gently and then with a stronger push and ask \"Which went further?\"",
+      "teacherActivities": [
+        "Show a small push and a big push of a toy car and mark where each stops.",
+        "Let each child give a small push and place a beanbag where the car stops.",
+        "Let each child give a big push and place a second beanbag.",
+        "Compare the two beanbags and ask which push went further."
+      ],
+      "learnerActivities": [
+        "Children watch where the car stops.",
+        "Child pushes gently and watches.",
+        "Child pushes harder and watches.",
+        "Child points to the further beanbag."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a small push and a big push of a toy car and mark where each stops. Children: Children watch where the car stops.",
+        "Step 2. Teacher: Let each child give a small push and place a beanbag where the car stops. Children: Child pushes gently and watches.",
+        "Step 3. Teacher: Let each child give a big push and place a second beanbag. Children: Child pushes harder and watches.",
+        "Step 4. Teacher: Compare the two beanbags and ask which push went further. Children: Child points to the further beanbag."
+      ],
+      "practical": {
+        "title": "Car races",
+        "steps": [
+          "Stand behind the line.",
+          "Give the car a small push.",
+          "Give the car a big push and compare."
+        ],
+        "safety": "Clear the floor and let only one child push at a time. Keep other children behind the line and away from the moving car."
+      },
+      "differentiation": {
+        "support": "Push the car with the teacher and point to the further place.",
+        "extension": "Ask the child to guess how far a medium push will go before trying it."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which push made the car go further?",
+            "expected": "The big push."
+          },
+          {
+            "question": "What did you do with a small push?",
+            "expected": "Pushed gently and it went a short way."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares two pushes",
+        "Says a bigger push goes further"
+      ],
+      "conclusion": "Say that a big push goes far and a small push goes a short way.",
+      "homeConnection": "Roll a ball gently and then harder and tell a family member what you saw.",
+      "teacherReflection": [
+        "Which children could show \"find out that a big push makes a toy go further than a small push\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BIG",
+          "SMALL"
+        ],
+        "pictures": [
+          "A car with two stopping places"
+        ]
+      },
+      "activities": [
+        "Car races"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W01-D03",
+      "title": "Things that move",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Things that move and things that do not",
+      "dayType": "practise",
+      "objectives": [
+        "Children will sort things into those that move when pushed or pulled and those that do not."
+      ],
+      "successCriteria": [
+        "Tests an object by pushing",
+        "Sorts into moves and does not move"
+      ],
+      "previousKnowledge": "Children have explored animals, plants and caring for living things and are ready to explore how things move.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "move",
+        "force",
+        "big",
+        "small"
+      ],
+      "resources": [
+        "A ball",
+        "A toy car",
+        "A big heavy box",
+        "A chair",
+        "A pencil",
+        "Two hoops"
+      ],
+      "starter": "Say \"Will it move? Let us push and see.\"",
+      "teacherActivities": [
+        "Show each object and ask children to predict if it will move.",
+        "Let a child push each object gently and see.",
+        "Place each object in the hoop called moves or does not move.",
+        "Talk about why the heavy box did not move easily."
+      ],
+      "learnerActivities": [
+        "Children say yes or no.",
+        "Child pushes and says if it moved.",
+        "Child places an object.",
+        "Children say it is heavy or big."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each object and ask children to predict if it will move. Children: Children say yes or no.",
+        "Step 2. Teacher: Let a child push each object gently and see. Children: Child pushes and says if it moved.",
+        "Step 3. Teacher: Place each object in the hoop called moves or does not move. Children: Child places an object.",
+        "Step 4. Teacher: Talk about why the heavy box did not move easily. Children: Children say it is heavy or big."
+      ],
+      "practical": {
+        "title": "Will it move?",
+        "steps": [
+          "Choose an object.",
+          "Push it gently.",
+          "Place it in the right hoop."
+        ],
+        "safety": "Do not push heavy furniture. Use a helper for the heavy box and keep fingers away from edges."
+      },
+      "differentiation": {
+        "support": "Sort two objects that clearly move.",
+        "extension": "Ask the child to say what would make the heavy box move."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Did the ball move?",
+            "expected": "Yes, it rolled."
+          },
+          {
+            "question": "What did not move easily?",
+            "expected": "The heavy box."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Predicts and tests",
+        "Sorts objects by movement"
+      ],
+      "conclusion": "Tidy the objects and say well done.",
+      "homeConnection": "Find something at home that moves when pushed and something that does not.",
+      "teacherReflection": [
+        "Which children could show \"sort things into those that move when pushed or pulled and those that do not\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MOVES",
+          "STILL"
+        ],
+        "pictures": [
+          "A ball and a box"
+        ]
+      },
+      "activities": [
+        "Will it move?"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W01-D04",
+      "title": "Push and pull games",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Pushing and pulling things",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use pushing and pulling in a game and name each action they use."
+      ],
+      "successCriteria": [
+        "Plays pushing and pulling games safely",
+        "Names each action"
+      ],
+      "previousKnowledge": "Children have explored animals, plants and caring for living things and are ready to explore how things move.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "move",
+        "force",
+        "big",
+        "small"
+      ],
+      "resources": [
+        "Soft balls",
+        "Toy trucks",
+        "Light boxes with ropes",
+        "A chalk target"
+      ],
+      "starter": "Say \"Today we play push and pull games. Be ready to say what you do.\"",
+      "teacherActivities": [
+        "Set up three games: push a truck to a target, pull a box to a line and push a ball into a goal.",
+        "Show each game and say the action word.",
+        "Send groups to each game for four minutes.",
+        "Gather and ask what actions they used."
+      ],
+      "learnerActivities": [
+        "Children watch the set-up.",
+        "Children repeat push or pull.",
+        "Children play and say the action.",
+        "Children name push and pull actions."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three games: push a truck to a target, pull a box to a line and push a ball into a goal. Children: Children watch the set-up.",
+        "Step 2. Teacher: Show each game and say the action word. Children: Children repeat push or pull.",
+        "Step 3. Teacher: Send groups to each game for four minutes. Children: Children play and say the action.",
+        "Step 4. Teacher: Gather and ask what actions they used. Children: Children name push and pull actions."
+      ],
+      "practical": {
+        "title": "Three games",
+        "steps": [
+          "Go to a game.",
+          "Play and say push or pull.",
+          "Swap when the signal sounds."
+        ],
+        "safety": "Place games well apart with an adult at each. Children take turns and pull ropes gently."
+      },
+      "differentiation": {
+        "support": "Play one game with a helper.",
+        "extension": "Ask the child to invent a new push and pull game."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which game used a pull?",
+            "expected": "The box on the rope."
+          },
+          {
+            "question": "Which game used a push?",
+            "expected": "The truck or ball."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays safely",
+        "Names push and pull in games"
+      ],
+      "conclusion": "Show a favourite game action and say goodbye.",
+      "homeConnection": "Play a push and pull game with someone at home.",
+      "teacherReflection": [
+        "Which children could show \"use pushing and pulling in a game and name each action they use\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLAY",
+          "PUSH",
+          "PULL"
+        ],
+        "pictures": [
+          "Children playing with trucks"
+        ]
+      },
+      "activities": [
+        "Three games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W01-D05",
+      "title": "Push and pull review",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Big push, small push",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child using push, pull, big and small correctly."
+      ],
+      "successCriteria": [
+        "Uses push and pull correctly",
+        "Says which went further"
+      ],
+      "previousKnowledge": "Children have explored animals, plants and caring for living things and are ready to explore how things move.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "move",
+        "force",
+        "big",
+        "small"
+      ],
+      "resources": [
+        "A toy car",
+        "A ball",
+        "A light box and rope",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about pushing and pulling.\"",
+      "teacherActivities": [
+        "Call a child and ask them to show a push and a pull with an object.",
+        "Ask the child to push the car twice, small and big, and say which went further.",
+        "Ask the child to say what pushing and pulling do."
+      ],
+      "learnerActivities": [
+        "Child shows both actions.",
+        "Child pushes twice and answers.",
+        "Child says they make things move."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Call a child and ask them to show a push and a pull with an object. Children: Child shows both actions.",
+        "Step 2. Teacher: Ask the child to push the car twice, small and big, and say which went further. Children: Child pushes twice and answers.",
+        "Step 3. Teacher: Ask the child to say what pushing and pulling do. Children: Child says they make things move."
+      ],
+      "practical": {
+        "title": "Show me",
+        "steps": [
+          "Show a push.",
+          "Show a pull.",
+          "Compare a big and a small push."
+        ],
+        "safety": "Supervise each child and keep the floor clear. Offer a calm turn to shy children."
+      },
+      "differentiation": {
+        "support": "Let the child show with an adult partner.",
+        "extension": "Ask the child to explain why one push went further."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: uses push and pull correctly; compares a big and a small push; sorts things that move and do not; uses science words.",
+        "questions": [
+          {
+            "question": "What is this action?",
+            "expected": "A push or a pull."
+          },
+          {
+            "question": "Which push goes further?",
+            "expected": "The big push."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a record for push and pull",
+        "Uses the words correctly"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show family a push and a pull at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child using push, pull, big and small correctly\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children pushing a car"
+        ]
+      },
+      "activities": [
+        "Show me"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

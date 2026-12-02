@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N1-SCI-T3-W07",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 3,
+  "week": 7,
+  "title": "Day, night and the sky",
+  "topic": "Earth",
+  "subtopics": [
+    "Sun by day, moon by night",
+    "Stars and clouds",
+    "What we do in the day and at night"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say what we see in the sky by day and by night.",
+    "Children will say what people do by day and by night."
+  ],
+  "vocabulary": [
+    "sun",
+    "moon",
+    "star",
+    "cloud",
+    "day",
+    "night"
+  ],
+  "content": "The sun by day and the moon by night, stars and clouds, and what we do in the day and at night.",
+  "teachingActivities": "Use pictures, a torch and a ball for a simple day and night model, never telling children to look at the sun; teach that the sun gives light and warmth by day, the moon and stars are seen at night; use the words day, night, sun, moon, star and cloud; link to the children’s daily routines; wear hats outdoors and never stare at the sky near the sun.",
+  "learnerActivities": "Say that we see the sun by day and the moon and stars at night and say what we do in each.",
+  "resources": [
+    "Pictures of day and night skies",
+    "A torch held by the teacher and a ball",
+    "Cut-out suns, moons, stars and clouds",
+    "Blue and black paper",
+    "Routine picture cards"
+  ],
+  "assessment": "Observe whether each child sorts pictures into day and night and says what we do in each.",
+  "expectedOutcomes": [
+    "Names things in the day and night sky.",
+    "Says what we do by day and night."
+  ],
+  "crossCurricular": [
+    "Numeracy: sequencing the day",
+    "Art: sky pictures",
+    "Literacy: day and night words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T3-W07-D01",
+      "title": "Sun by day, moon by night",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Earth",
+      "subtopic": "Sun by day, moon by night",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that we see the sun in the day and the moon at night."
+      ],
+      "successCriteria": [
+        "Names the sun and moon",
+        "Says when each is seen"
+      ],
+      "previousKnowledge": "Children know that light comes from the sun and other sources and that shadows form when light is blocked.",
+      "vocabulary": [
+        "sun",
+        "moon",
+        "star",
+        "cloud",
+        "day",
+        "night"
+      ],
+      "resources": [
+        "A picture of a day sky",
+        "A picture of a night sky",
+        "A torch",
+        "A ball"
+      ],
+      "starter": "Show two pictures and say \"One is day and one is night. Which is which?\"",
+      "teacherActivities": [
+        "Show the day picture and say the sun gives light in the day.",
+        "Show the night picture and say we see the moon and stars at night.",
+        "Shine the torch on one side of the ball and say it is day where the light is.",
+        "Say we never look straight at the sun."
+      ],
+      "learnerActivities": [
+        "Children point to the sun.",
+        "Children point to the moon.",
+        "Children say day.",
+        "Children cover their eyes and say never."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the day picture and say the sun gives light in the day. Children: Children point to the sun.",
+        "Step 2. Teacher: Show the night picture and say we see the moon and stars at night. Children: Children point to the moon.",
+        "Step 3. Teacher: Shine the torch on one side of the ball and say it is day where the light is. Children: Children say day.",
+        "Step 4. Teacher: Say we never look straight at the sun. Children: Children cover their eyes and say never."
+      ],
+      "practical": {
+        "title": "Day or night",
+        "steps": [
+          "Look at the card.",
+          "Say day or night.",
+          "Place it in the right place."
+        ],
+        "safety": "Never look straight at the sun. The teacher holds the torch and does not shine it at faces."
+      },
+      "differentiation": {
+        "support": "Sort two pictures.",
+        "extension": "Ask the child to say why it is dark at night."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we see in the sky in the day?",
+            "expected": "The sun."
+          },
+          {
+            "question": "What do we see at night?",
+            "expected": "The moon and stars."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names day and night sky objects",
+        "Says the sun safety rule"
+      ],
+      "conclusion": "Say good morning and good night and wave.",
+      "homeConnection": "Look at the sky at night with an adult and tell what you see.",
+      "teacherReflection": [
+        "Which children could show \"say that we see the sun in the day and the moon at night\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DAY",
+          "NIGHT"
+        ],
+        "pictures": [
+          "A day sky",
+          "A night sky"
+        ]
+      },
+      "activities": [
+        "Day or night"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W07-D02",
+      "title": "Stars and clouds",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Earth",
+      "subtopic": "Stars and clouds",
+      "dayType": "explore",
+      "objectives": [
+        "Children will describe clouds in the day and stars at night."
+      ],
+      "successCriteria": [
+        "Describes a cloud",
+        "Says stars are seen at night"
+      ],
+      "previousKnowledge": "Children know that light comes from the sun and other sources and that shadows form when light is blocked.",
+      "vocabulary": [
+        "sun",
+        "moon",
+        "star",
+        "cloud",
+        "day",
+        "night"
+      ],
+      "resources": [
+        "Cotton wool",
+        "Blue paper",
+        "Black paper",
+        "Silver stars",
+        "Glue"
+      ],
+      "starter": "Say \"Look at the clouds from the window. What shapes can you see?\"",
+      "teacherActivities": [
+        "Look through the window and describe the clouds.",
+        "Show a picture of a night sky full of stars.",
+        "Make a cloud picture with cotton wool on blue paper.",
+        "Make a night picture with stars on black paper."
+      ],
+      "learnerActivities": [
+        "Children describe the clouds.",
+        "Children say what they see.",
+        "Child sticks cotton wool on paper.",
+        "Child sticks stars on paper."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Look through the window and describe the clouds. Children: Children describe the clouds.",
+        "Step 2. Teacher: Show a picture of a night sky full of stars. Children: Children say what they see.",
+        "Step 3. Teacher: Make a cloud picture with cotton wool on blue paper. Children: Child sticks cotton wool on paper.",
+        "Step 4. Teacher: Make a night picture with stars on black paper. Children: Child sticks stars on paper."
+      ],
+      "practical": {
+        "title": "Sky pictures",
+        "steps": [
+          "Stick clouds on blue paper.",
+          "Stick stars on black paper.",
+          "Say day or night."
+        ],
+        "safety": "Use non-toxic glue and keep cotton wool away from mouths. Look at the sky through a window and never at the sun."
+      },
+      "differentiation": {
+        "support": "Stick one cloud with help.",
+        "extension": "Ask the child to count their stars."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do clouds look like?",
+            "expected": "White, grey, soft or fluffy."
+          },
+          {
+            "question": "When do we see stars?",
+            "expected": "At night."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes clouds",
+        "Says stars are seen at night"
+      ],
+      "conclusion": "Hang up the pictures and say well done.",
+      "homeConnection": "Look at clouds with an adult and say what shapes you can see.",
+      "teacherReflection": [
+        "Which children could show \"describe clouds in the day and stars at night\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STAR",
+          "CLOUD"
+        ],
+        "pictures": [
+          "A cloud picture"
+        ]
+      },
+      "activities": [
+        "Sky pictures"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W07-D03",
+      "title": "What we do in the day and at night",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Earth",
+      "subtopic": "What we do in the day and at night",
+      "dayType": "practise",
+      "objectives": [
+        "Children will sort the things they do in the day and at night."
+      ],
+      "successCriteria": [
+        "Names daytime activities",
+        "Names night-time activities"
+      ],
+      "previousKnowledge": "Children know that light comes from the sun and other sources and that shadows form when light is blocked.",
+      "vocabulary": [
+        "sun",
+        "moon",
+        "star",
+        "cloud",
+        "day",
+        "night"
+      ],
+      "resources": [
+        "Routine picture cards: eat breakfast, play, learn, sleep, brush teeth",
+        "Two large pictures: day and night",
+        "A puppet"
+      ],
+      "starter": "Say \"What do you do when you wake up? What do you do before bed?\"",
+      "teacherActivities": [
+        "Show routine cards and name each one.",
+        "Ask children to decide whether each one is day or night.",
+        "Place the cards under the day picture or the night picture.",
+        "Ask why we sleep at night."
+      ],
+      "learnerActivities": [
+        "Children name each activity.",
+        "Children choose day or night.",
+        "Child places a card.",
+        "Child says to rest."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show routine cards and name each one. Children: Children name each activity.",
+        "Step 2. Teacher: Ask children to decide whether each one is day or night. Children: Children choose day or night.",
+        "Step 3. Teacher: Place the cards under the day picture or the night picture. Children: Child places a card.",
+        "Step 4. Teacher: Ask why we sleep at night. Children: Child says to rest."
+      ],
+      "practical": {
+        "title": "Day and night cards",
+        "steps": [
+          "Pick a card.",
+          "Say day or night.",
+          "Place it under the picture."
+        ],
+        "safety": "Keep the cards clean and the floor clear. Be sensitive about children’s home routines and accept every answer kindly."
+      },
+      "differentiation": {
+        "support": "Sort two cards.",
+        "extension": "Ask the child to put the cards in order through the day."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you do at night?",
+            "expected": "Sleep."
+          },
+          {
+            "question": "What do you do in the day?",
+            "expected": "Play, eat and learn."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts activities into day and night",
+        "Says why we sleep"
+      ],
+      "conclusion": "Pretend to sleep and wake up and say goodbye.",
+      "homeConnection": "Tell family what you do in the day and at night.",
+      "teacherReflection": [
+        "Which children could show \"sort the things they do in the day and at night\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SLEEP",
+          "PLAY"
+        ],
+        "pictures": [
+          "Day and night routines"
+        ]
+      },
+      "activities": [
+        "Day and night cards"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W07-D04",
+      "title": "Day and night in a box",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Earth",
+      "subtopic": "Sun by day, moon by night",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a day and a night scene in a box."
+      ],
+      "successCriteria": [
+        "Makes a day scene",
+        "Makes a night scene"
+      ],
+      "previousKnowledge": "Children know that light comes from the sun and other sources and that shadows form when light is blocked.",
+      "vocabulary": [
+        "sun",
+        "moon",
+        "star",
+        "cloud",
+        "day",
+        "night"
+      ],
+      "resources": [
+        "Small boxes",
+        "Yellow and white paper",
+        "Blue and black paper",
+        "Glue",
+        "Crayons"
+      ],
+      "starter": "Say \"Today you will make day in one box and night in another.\"",
+      "teacherActivities": [
+        "Show a finished day and night box.",
+        "Help children colour the inside of one box blue and add a sun.",
+        "Help children colour the other box black and add a moon and stars.",
+        "Ask each child to show and say which is day and which is night."
+      ],
+      "learnerActivities": [
+        "Children look and describe.",
+        "Child makes a day box.",
+        "Child makes a night box.",
+        "Child shows and says."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a finished day and night box. Children: Children look and describe.",
+        "Step 2. Teacher: Help children colour the inside of one box blue and add a sun. Children: Child makes a day box.",
+        "Step 3. Teacher: Help children colour the other box black and add a moon and stars. Children: Child makes a night box.",
+        "Step 4. Teacher: Ask each child to show and say which is day and which is night. Children: Child shows and says."
+      ],
+      "practical": {
+        "title": "Day and night boxes",
+        "steps": [
+          "Make a day box.",
+          "Make a night box.",
+          "Show a friend."
+        ],
+        "safety": "Use non-toxic glue and blunt tools. Keep paper scraps off the floor and watch children with small cut-outs."
+      },
+      "differentiation": {
+        "support": "Make one box with an adult.",
+        "extension": "Ask the child to add something we do in the day or at night."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is in your day box?",
+            "expected": "A sun."
+          },
+          {
+            "question": "What is in your night box?",
+            "expected": "A moon and stars."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes day and night scenes",
+        "Explains the difference"
+      ],
+      "conclusion": "Show boxes to a friend and say goodbye.",
+      "homeConnection": "Show family your boxes and say what is in each.",
+      "teacherReflection": [
+        "Which children could show \"make a day and a night scene in a box\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SUN",
+          "MOON"
+        ],
+        "pictures": [
+          "A day box and a night box"
+        ]
+      },
+      "activities": [
+        "Day and night boxes"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W07-D05",
+      "title": "Sky review",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Earth",
+      "subtopic": "Stars and clouds",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child describing the day and night sky."
+      ],
+      "successCriteria": [
+        "Names things in the sky",
+        "Says what we do in the day and at night"
+      ],
+      "previousKnowledge": "Children know that light comes from the sun and other sources and that shadows form when light is blocked.",
+      "vocabulary": [
+        "sun",
+        "moon",
+        "star",
+        "cloud",
+        "day",
+        "night"
+      ],
+      "resources": [
+        "Sky picture cards",
+        "Routine cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Tell me about the sky and about day and night.\"",
+      "teacherActivities": [
+        "Show the child sky cards and ask them to name each.",
+        "Ask the child to sort the cards into day and night.",
+        "Ask what they do in the day and at night."
+      ],
+      "learnerActivities": [
+        "Child names the sun, moon, stars or clouds.",
+        "Child sorts the cards.",
+        "Child answers in words."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the child sky cards and ask them to name each. Children: Child names the sun, moon, stars or clouds.",
+        "Step 2. Teacher: Ask the child to sort the cards into day and night. Children: Child sorts the cards.",
+        "Step 3. Teacher: Ask what they do in the day and at night. Children: Child answers in words."
+      ],
+      "practical": {
+        "title": "Tell me about the sky",
+        "steps": [
+          "Name the picture.",
+          "Sort day and night.",
+          "Say what you do."
+        ],
+        "safety": "Supervise one child at a time in a calm space and be kind about home routines."
+      },
+      "differentiation": {
+        "support": "Offer two cards and a helper.",
+        "extension": "Ask the child to say why we can see stars only at night."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names sun, moon, stars and clouds; sorts day and night; says what we do in each; says the sun safety rule.",
+        "questions": [
+          {
+            "question": "What do we see at night?",
+            "expected": "The moon and stars."
+          },
+          {
+            "question": "What must we never do?",
+            "expected": "Look at the sun."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a record for day and night",
+        "Uses the sky words"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Look at the night sky with an adult and say what you see.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child describing the day and night sky\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "The sky at night"
+        ]
+      },
+      "activities": [
+        "Tell me about the sky"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

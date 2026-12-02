@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N1-SCI-T3-W05",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 3,
+  "week": 5,
+  "title": "Science investigations",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Choosing a question to test",
+    "Testing and watching",
+    "Telling what we found"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will choose a question and test it with simple materials.",
+    "Children will say what they found out."
+  ],
+  "vocabulary": [
+    "question",
+    "test",
+    "predict",
+    "found out",
+    "fair",
+    "results"
+  ],
+  "content": "Choosing a question to test, testing and watching, and telling what we found.",
+  "teachingActivities": "Help children ask a testable question (Will it roll? Which is louder? Does a bigger push go further?); make the test fair in simple words (same car, same ramp); let them predict, test and tell; record with a picture or a tick; celebrate trying and finding out, not only right answers.",
+  "learnerActivities": "Choose a question, test it, watch what happens and tell a friend what we found.",
+  "resources": [
+    "Cars and balls",
+    "Ramps and books",
+    "A drum and shakers",
+    "A torch held by the teacher",
+    "Picture recording sheets",
+    "Stickers"
+  ],
+  "assessment": "Observe whether each child chooses a question, predicts, tests and says what they found.",
+  "expectedOutcomes": [
+    "Chooses a question to test.",
+    "Says what they found out."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting and comparing results",
+    "Literacy: question and answer words",
+    "Art: drawing results"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T3-W05-D01",
+      "title": "What do you want to find out?",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Choosing a question to test",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will choose a question about movement, light or sound that they can test."
+      ],
+      "successCriteria": [
+        "Asks a question",
+        "Chooses one to test"
+      ],
+      "previousKnowledge": "Children have explored forces, ramps, light and sound and are ready to ask and test a question of their own.",
+      "vocabulary": [
+        "question",
+        "test",
+        "predict",
+        "found out",
+        "fair",
+        "results"
+      ],
+      "resources": [
+        "A ball",
+        "A car",
+        "A drum",
+        "A torch held by the teacher",
+        "Question picture cards"
+      ],
+      "starter": "Hold up a ball and say \"I wonder if it will roll down the ramp. How can we find out?\"",
+      "teacherActivities": [
+        "Show three question cards: Will it roll? Which is louder? Is the shadow bigger?",
+        "Read each question and ask which one they want to test.",
+        "Group children by the question they chose.",
+        "Ask each group what they need to test it."
+      ],
+      "learnerActivities": [
+        "Children look at the cards.",
+        "Children choose a card by pointing.",
+        "Children move to their group.",
+        "Children name the things they need."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show three question cards: Will it roll? Which is louder? Is the shadow bigger? Children: Children look at the cards.",
+        "Step 2. Teacher: Read each question and ask which one they want to test. Children: Children choose a card by pointing.",
+        "Step 3. Teacher: Group children by the question they chose. Children: Children move to their group.",
+        "Step 4. Teacher: Ask each group what they need to test it. Children: Children name the things they need."
+      ],
+      "practical": {
+        "title": "Pick a question",
+        "steps": [
+          "Look at the cards.",
+          "Choose a question.",
+          "Say what you need."
+        ],
+        "safety": "Keep the torch with the teacher and keep the ramp low and cushioned. Supervise each group."
+      },
+      "differentiation": {
+        "support": "Choose between two questions.",
+        "extension": "Ask the child to think of their own question."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What question did you choose?",
+            "expected": "The question on the card."
+          },
+          {
+            "question": "What do you need to test it?",
+            "expected": "A ball, a car, a drum or a torch."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses a testable question",
+        "Says what is needed"
+      ],
+      "conclusion": "Say the question aloud together and say goodbye.",
+      "homeConnection": "Ask someone at home a question you want to find out.",
+      "teacherReflection": [
+        "Which children could show \"choose a question about movement, light or sound that they can test\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WHY?",
+          "TEST"
+        ],
+        "pictures": [
+          "Question cards"
+        ]
+      },
+      "activities": [
+        "Pick a question"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W05-D02",
+      "title": "Guess and test",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Testing and watching",
+      "dayType": "explore",
+      "objectives": [
+        "Children will predict, test and watch what happens in a fair test."
+      ],
+      "successCriteria": [
+        "Makes a guess",
+        "Watches carefully"
+      ],
+      "previousKnowledge": "Children have explored forces, ramps, light and sound and are ready to ask and test a question of their own.",
+      "vocabulary": [
+        "question",
+        "test",
+        "predict",
+        "found out",
+        "fair",
+        "results"
+      ],
+      "resources": [
+        "Cars and balls",
+        "A ramp",
+        "Chalk marks",
+        "Recording pictures"
+      ],
+      "starter": "Say \"Before we test, we guess. What do you think will happen?\"",
+      "teacherActivities": [
+        "Ask each group to say what they think will happen.",
+        "Show how to make a fair test using the same ramp and the same start line.",
+        "Let groups carry out their test and watch.",
+        "Record the result with a picture or a tick."
+      ],
+      "learnerActivities": [
+        "Children say a guess.",
+        "Children point to the same start line.",
+        "Children test and watch.",
+        "Child draws or ticks the result."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask each group to say what they think will happen. Children: Children say a guess.",
+        "Step 2. Teacher: Show how to make a fair test using the same ramp and the same start line. Children: Children point to the same start line.",
+        "Step 3. Teacher: Let groups carry out their test and watch. Children: Children test and watch.",
+        "Step 4. Teacher: Record the result with a picture or a tick. Children: Child draws or ticks the result."
+      ],
+      "practical": {
+        "title": "Fair test",
+        "steps": [
+          "Say your guess.",
+          "Test it carefully.",
+          "Draw what happened."
+        ],
+        "safety": "Place ramps on the floor with cushions at the end. An adult stays at each group and keeps others behind the line."
+      },
+      "differentiation": {
+        "support": "Test with an adult and tick the result.",
+        "extension": "Ask the child to repeat the test and say if it is the same."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you guess?",
+            "expected": "What they thought would happen."
+          },
+          {
+            "question": "What happened?",
+            "expected": "The result they saw."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Predicts and tests",
+        "Records a result"
+      ],
+      "conclusion": "Clean up and say what we learned.",
+      "homeConnection": "Test something at home with a family member and tell us the result.",
+      "teacherReflection": [
+        "Which children could show \"predict, test and watch what happens in a fair test\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GUESS",
+          "TEST"
+        ],
+        "pictures": [
+          "A ramp test"
+        ]
+      },
+      "activities": [
+        "Fair test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W05-D03",
+      "title": "Test it again",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Testing and watching",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will repeat a test to check their result and compare with a friend."
+      ],
+      "successCriteria": [
+        "Repeats a test",
+        "Compares results"
+      ],
+      "previousKnowledge": "Children have explored forces, ramps, light and sound and are ready to ask and test a question of their own.",
+      "vocabulary": [
+        "question",
+        "test",
+        "predict",
+        "found out",
+        "fair",
+        "results"
+      ],
+      "resources": [
+        "The same equipment as the last lesson",
+        "Recording pictures",
+        "Stickers"
+      ],
+      "starter": "Say \"Is the result the same if we try again? Let us see.\"",
+      "teacherActivities": [
+        "Remind children of their question and result.",
+        "Let groups repeat the test.",
+        "Ask whether the result was the same.",
+        "Let groups swap and compare results."
+      ],
+      "learnerActivities": [
+        "Children say their result.",
+        "Children repeat the test and watch.",
+        "Child says yes or no.",
+        "Children compare results with a friend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Remind children of their question and result. Children: Children say their result.",
+        "Step 2. Teacher: Let groups repeat the test. Children: Children repeat the test and watch.",
+        "Step 3. Teacher: Ask whether the result was the same. Children: Child says yes or no.",
+        "Step 4. Teacher: Let groups swap and compare results. Children: Children compare results with a friend."
+      ],
+      "practical": {
+        "title": "Check again",
+        "steps": [
+          "Test again.",
+          "Look at the result.",
+          "Tell a friend."
+        ],
+        "safety": "Keep ramps low and cushioned and an adult at each group. Children stay behind the line while cars move."
+      },
+      "differentiation": {
+        "support": "Repeat a test with an adult.",
+        "extension": "Ask the child to explain why we test twice."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Was the result the same?",
+            "expected": "Yes or no."
+          },
+          {
+            "question": "Why do we test again?",
+            "expected": "To check we are right."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Repeats a test",
+        "Compares with a friend"
+      ],
+      "conclusion": "Say well done to the scientists.",
+      "homeConnection": "Try the test again at home and see if the result is the same.",
+      "teacherReflection": [
+        "Which children could show \"repeat a test to check their result and compare with a friend\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "AGAIN"
+        ],
+        "pictures": [
+          "Children comparing results"
+        ]
+      },
+      "activities": [
+        "Check again"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W05-D04",
+      "title": "Tell what we found",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Telling what we found",
+      "dayType": "apply",
+      "objectives": [
+        "Children will tell the class what they found out in their test."
+      ],
+      "successCriteria": [
+        "Tells what they found",
+        "Listens to others"
+      ],
+      "previousKnowledge": "Children have explored forces, ramps, light and sound and are ready to ask and test a question of their own.",
+      "vocabulary": [
+        "question",
+        "test",
+        "predict",
+        "found out",
+        "fair",
+        "results"
+      ],
+      "resources": [
+        "Recording pictures",
+        "A puppet",
+        "Stickers"
+      ],
+      "starter": "Say \"Scientists tell each other what they find. It is your turn.\"",
+      "teacherActivities": [
+        "Model telling: we asked, we guessed, we tested and we found.",
+        "Let each group show their picture and tell what they found.",
+        "Ask the class to clap and ask one friendly question.",
+        "Give each scientist a sticker for telling."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Child tells a finding.",
+        "Children listen and ask.",
+        "Child says thank you."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model telling: we asked, we guessed, we tested and we found. Children: Children listen.",
+        "Step 2. Teacher: Let each group show their picture and tell what they found. Children: Child tells a finding.",
+        "Step 3. Teacher: Ask the class to clap and ask one friendly question. Children: Children listen and ask.",
+        "Step 4. Teacher: Give each scientist a sticker for telling. Children: Child says thank you."
+      ],
+      "practical": {
+        "title": "Science talk",
+        "steps": [
+          "Hold your picture.",
+          "Say what you found.",
+          "Listen to a friend."
+        ],
+        "safety": "Use non-toxic stickers and check for allergies. Be kind and listen to each friend."
+      },
+      "differentiation": {
+        "support": "Tell the teacher in a small group.",
+        "extension": "Ask the child to ask a friend a question about their test."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you find?",
+            "expected": "The result of their test."
+          },
+          {
+            "question": "What question did your friend answer?",
+            "expected": "Their own question."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells their findings",
+        "Listens to a friend"
+      ],
+      "conclusion": "Clap for the scientists and say goodbye.",
+      "homeConnection": "Tell someone at home what you found out in school.",
+      "teacherReflection": [
+        "Which children could show \"tell the class what they found out in their test\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FOUND",
+          "TELL"
+        ],
+        "pictures": [
+          "Children telling findings"
+        ]
+      },
+      "activities": [
+        "Science talk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W05-D05",
+      "title": "Investigation review",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Choosing a question to test",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child investigating a simple question."
+      ],
+      "successCriteria": [
+        "Asks and tests a question",
+        "Tells what they found"
+      ],
+      "previousKnowledge": "Children have explored forces, ramps, light and sound and are ready to ask and test a question of their own.",
+      "vocabulary": [
+        "question",
+        "test",
+        "predict",
+        "found out",
+        "fair",
+        "results"
+      ],
+      "resources": [
+        "Cars",
+        "Ramp",
+        "Drum",
+        "Torch held by the teacher",
+        "Record sheet"
+      ],
+      "starter": "Say \"Choose a question and show me how you test it.\"",
+      "teacherActivities": [
+        "Ask the child to choose a question card.",
+        "Ask the child to guess and then test.",
+        "Ask the child to tell what they found."
+      ],
+      "learnerActivities": [
+        "Child chooses a card.",
+        "Child guesses and tests.",
+        "Child tells a finding."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to choose a question card. Children: Child chooses a card.",
+        "Step 2. Teacher: Ask the child to guess and then test. Children: Child guesses and tests.",
+        "Step 3. Teacher: Ask the child to tell what they found. Children: Child tells a finding."
+      ],
+      "practical": {
+        "title": "Mini investigation",
+        "steps": [
+          "Choose a question.",
+          "Guess and test.",
+          "Tell what you found."
+        ],
+        "safety": "Supervise each child, keep the ramp low and keep the torch with the teacher."
+      },
+      "differentiation": {
+        "support": "Offer one question and an adult partner.",
+        "extension": "Ask the child to change one thing and test again."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: asks a question; makes a guess; tests carefully; tells what they found.",
+        "questions": [
+          {
+            "question": "What did you guess?",
+            "expected": "What they thought."
+          },
+          {
+            "question": "What did you find?",
+            "expected": "The result."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an investigation record",
+        "Uses guess, test and find"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Do a small test at home and share what you find.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child investigating a simple question\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A child with a ramp"
+        ]
+      },
+      "activities": [
+        "Mini investigation"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

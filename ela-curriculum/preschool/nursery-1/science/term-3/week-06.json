@@ -1,0 +1,607 @@
+{
+  "id": "ELA-PS-N1-SCI-T3-W06",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 3,
+  "week": 6,
+  "title": "Magnets",
+  "topic": "Forces",
+  "subtopics": [
+    "What magnets pick up",
+    "Magnets push and pull",
+    "Magnetic and not magnetic"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will test which objects a magnet attracts.",
+    "Children will sort things into magnetic and not magnetic."
+  ],
+  "vocabulary": [
+    "magnet",
+    "attract",
+    "metal",
+    "iron",
+    "stick",
+    "magnetic"
+  ],
+  "content": "What magnets pick up, magnets push and pull, and magnetic and not magnetic things.",
+  "teachingActivities": "Use only large, strong-enough but child-safe magnets (bar or horseshoe, too big to swallow) held with the teacher nearby; keep small magnets and magnetic beads out of the room because swallowing them is dangerous; keep magnets away from phones, cards and screens; use the words magnet, stick, push, pull, magnetic and not magnetic; test steel paper clips, a key, a coin, plastic, wood and paper.",
+  "learnerActivities": "Say that magnets pull some things, such as iron and steel, and not others, and that magnets can push or pull each other.",
+  "resources": [
+    "Two or more large bar magnets",
+    "A horseshoe magnet",
+    "Steel paper clips (large), a key, a spoon, a coin",
+    "Plastic, wood, paper, cloth and rubber objects",
+    "Two hoops",
+    "A tray"
+  ],
+  "assessment": "Observe whether each child tests objects with a magnet and sorts them into magnetic and not magnetic.",
+  "expectedOutcomes": [
+    "Tests objects with a magnet.",
+    "Sorts objects into two groups."
+  ],
+  "crossCurricular": [
+    "Numeracy: sorting and counting",
+    "Literacy: stick, pull, push",
+    "Art: magnet pictures"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T3-W06-D01",
+      "title": "Meet the magnet",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "What magnets pick up",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will find out what a magnet can pick up and say that a magnet pulls some things."
+      ],
+      "successCriteria": [
+        "Holds a magnet safely",
+        "Says what the magnet picked up"
+      ],
+      "previousKnowledge": "Children have explored forces, light and sound and have run their own simple investigations.",
+      "vocabulary": [
+        "magnet",
+        "attract",
+        "metal",
+        "iron",
+        "stick",
+        "magnetic"
+      ],
+      "resources": [
+        "A large bar magnet",
+        "Large steel paper clips",
+        "A key",
+        "A plastic toy",
+        "A tray"
+      ],
+      "starter": "Hold the magnet above a paper clip and say \"Watch what happens.\"",
+      "teacherActivities": [
+        "Let the magnet pick up a paper clip and say the magnet pulls it.",
+        "Show the magnet to each child and let them hold it with a helper.",
+        "Let a child try the key and then a plastic toy.",
+        "Say that magnets only pull some things."
+      ],
+      "learnerActivities": [
+        "Children say pull.",
+        "Child holds the magnet.",
+        "Child tests and says sticks or does not stick.",
+        "Children repeat the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Let the magnet pick up a paper clip and say the magnet pulls it. Children: Children say pull.",
+        "Step 2. Teacher: Show the magnet to each child and let them hold it with a helper. Children: Child holds the magnet.",
+        "Step 3. Teacher: Let a child try the key and then a plastic toy. Children: Child tests and says sticks or does not stick.",
+        "Step 4. Teacher: Say that magnets only pull some things. Children: Children repeat the sentence."
+      ],
+      "practical": {
+        "title": "Try the magnet",
+        "steps": [
+          "Hold the magnet.",
+          "Touch it to an object.",
+          "Say if it sticks."
+        ],
+        "safety": "Use only large magnets that cannot be swallowed and keep them away from mouths. Count the magnets in and out and keep them away from phones and cards."
+      },
+      "differentiation": {
+        "support": "Test two objects with a helper.",
+        "extension": "Ask the child to guess what else will stick."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did the magnet pick up?",
+            "expected": "A paper clip or a key."
+          },
+          {
+            "question": "Did it pick up the plastic toy?",
+            "expected": "No."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses a magnet safely",
+        "Says what sticks"
+      ],
+      "conclusion": "Count the magnets back in and say well done.",
+      "homeConnection": "Tell family what a magnet picks up. Do not use small magnets.",
+      "teacherReflection": [
+        "Which children could show \"find out what a magnet can pick up and say that a magnet pulls some things\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MAGNET",
+          "STICK"
+        ],
+        "pictures": [
+          "A magnet with paper clips"
+        ]
+      },
+      "activities": [
+        "Try the magnet"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W06-D02",
+      "title": "Push and pull with magnets",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Magnets push and pull",
+      "dayType": "explore",
+      "objectives": [
+        "Children will feel two magnets push apart or pull together."
+      ],
+      "successCriteria": [
+        "Feels a push and a pull",
+        "Says what the magnets did"
+      ],
+      "previousKnowledge": "Children have explored forces, light and sound and have run their own simple investigations.",
+      "vocabulary": [
+        "magnet",
+        "attract",
+        "metal",
+        "iron",
+        "stick",
+        "magnetic"
+      ],
+      "resources": [
+        "Two large bar magnets with marked ends",
+        "A smooth table",
+        "Two toy cars with magnets taped in"
+      ],
+      "starter": "Say \"Magnets can do something special with each other. Let us feel.\"",
+      "teacherActivities": [
+        "Bring two magnets together slowly and let a child feel them pull.",
+        "Turn one magnet around and let the child feel the push.",
+        "Say that magnets can pull together or push apart.",
+        "Push a magnet car away with another magnet and watch."
+      ],
+      "learnerActivities": [
+        "Child feels the pull.",
+        "Child feels the push.",
+        "Children repeat push apart and pull together.",
+        "Children watch the car move."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Bring two magnets together slowly and let a child feel them pull. Children: Child feels the pull.",
+        "Step 2. Teacher: Turn one magnet around and let the child feel the push. Children: Child feels the push.",
+        "Step 3. Teacher: Say that magnets can pull together or push apart. Children: Children repeat push apart and pull together.",
+        "Step 4. Teacher: Push a magnet car away with another magnet and watch. Children: Children watch the car move."
+      ],
+      "practical": {
+        "title": "Feel the magnets",
+        "steps": [
+          "Hold one magnet.",
+          "Slowly bring the other near.",
+          "Say push or pull."
+        ],
+        "safety": "Hold magnets at arm’s length to avoid pinching fingers. Use large magnets only, count them in and out and keep them away from mouths."
+      },
+      "differentiation": {
+        "support": "Feel the pull with the teacher.",
+        "extension": "Ask the child to find the end where magnets push."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did the magnets do?",
+            "expected": "They pulled together or pushed apart."
+          },
+          {
+            "question": "What happens if you turn a magnet around?",
+            "expected": "It pushes instead of pulls."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Feels push and pull of magnets",
+        "Uses push and pull for magnets"
+      ],
+      "conclusion": "Put the magnets away and say well done.",
+      "homeConnection": "Tell family that magnets can push and pull.",
+      "teacherReflection": [
+        "Which children could show \"feel two magnets push apart or pull together\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PUSH",
+          "PULL"
+        ],
+        "pictures": [
+          "Two magnets"
+        ]
+      },
+      "activities": [
+        "Feel the magnets"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W06-D03",
+      "title": "Magnetic or not?",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Magnetic and not magnetic",
+      "dayType": "practise",
+      "objectives": [
+        "Children will test objects and sort them into magnetic and not magnetic."
+      ],
+      "successCriteria": [
+        "Tests each object",
+        "Sorts into the right hoop"
+      ],
+      "previousKnowledge": "Children have explored forces, light and sound and have run their own simple investigations.",
+      "vocabulary": [
+        "magnet",
+        "attract",
+        "metal",
+        "iron",
+        "stick",
+        "magnetic"
+      ],
+      "resources": [
+        "A large magnet",
+        "A key",
+        "A steel spoon",
+        "A coin",
+        "A plastic cup",
+        "A wooden block",
+        "A paper cup",
+        "Two hoops"
+      ],
+      "starter": "Say \"Which of these will the magnet pick up? Guess first.\"",
+      "teacherActivities": [
+        "Show the objects and ask children to guess which will stick.",
+        "Let a child test each object with the magnet.",
+        "Place objects in the magnetic hoop or the not magnetic hoop.",
+        "Look at what the magnetic things are made of."
+      ],
+      "learnerActivities": [
+        "Children guess yes or no.",
+        "Child tests and says sticks or not.",
+        "Child places an object.",
+        "Children say metal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the objects and ask children to guess which will stick. Children: Children guess yes or no.",
+        "Step 2. Teacher: Let a child test each object with the magnet. Children: Child tests and says sticks or not.",
+        "Step 3. Teacher: Place objects in the magnetic hoop or the not magnetic hoop. Children: Child places an object.",
+        "Step 4. Teacher: Look at what the magnetic things are made of. Children: Children say metal."
+      ],
+      "practical": {
+        "title": "Magnet sort",
+        "steps": [
+          "Guess what will stick.",
+          "Test with the magnet.",
+          "Sort into the hoops."
+        ],
+        "safety": "Use only large magnets and count them in and out. Keep objects too big to swallow and clean hands afterwards."
+      },
+      "differentiation": {
+        "support": "Sort two objects with a helper.",
+        "extension": "Ask the child to find more metal things in the room and test them."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which things are magnetic?",
+            "expected": "The key and the steel spoon."
+          },
+          {
+            "question": "Is plastic magnetic?",
+            "expected": "No."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tests and sorts",
+        "Says magnetic things are metal"
+      ],
+      "conclusion": "Tidy up and say well done.",
+      "homeConnection": "Look for metal things at home and ask an adult to test them with a fridge magnet.",
+      "teacherReflection": [
+        "Which children could show \"test objects and sort them into magnetic and not magnetic\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "METAL",
+          "Letter NO"
+        ],
+        "pictures": [
+          "A key and a spoon"
+        ]
+      },
+      "activities": [
+        "Magnet sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W06-D04",
+      "title": "Magnet treasure hunt",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "What magnets pick up",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use a magnet to find magnetic objects in the classroom."
+      ],
+      "successCriteria": [
+        "Tests objects around the room",
+        "Collects magnetic things"
+      ],
+      "previousKnowledge": "Children have explored forces, light and sound and have run their own simple investigations.",
+      "vocabulary": [
+        "magnet",
+        "attract",
+        "metal",
+        "iron",
+        "stick",
+        "magnetic"
+      ],
+      "resources": [
+        "Large magnets",
+        "Baskets",
+        "A pre-checked list of safe objects to test",
+        "Stickers"
+      ],
+      "starter": "Say \"A treasure hunt! Use the magnet to find things that stick.\"",
+      "teacherActivities": [
+        "Show a basket and say we will find magnetic things.",
+        "Pair children with a magnet and send them to test objects the teacher has marked as safe.",
+        "Place magnetic finds in the basket.",
+        "Count how many things were found and say what they are made of."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Children test objects.",
+        "Child places an object in the basket.",
+        "Children count and say metal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a basket and say we will find magnetic things. Children: Children listen.",
+        "Step 2. Teacher: Pair children with a magnet and send them to test objects the teacher has marked as safe. Children: Children test objects.",
+        "Step 3. Teacher: Place magnetic finds in the basket. Children: Child places an object in the basket.",
+        "Step 4. Teacher: Count how many things were found and say what they are made of. Children: Children count and say metal."
+      ],
+      "practical": {
+        "title": "Treasure hunt",
+        "steps": [
+          "Hold the magnet.",
+          "Test an object.",
+          "Collect what sticks."
+        ],
+        "safety": "Only test marked objects, never plugs, electric items, phones or cards. Keep magnets away from mouths and count them in and out."
+      },
+      "differentiation": {
+        "support": "Hunt in one small area with an adult.",
+        "extension": "Ask the child to find the strongest place on the magnet."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you find?",
+            "expected": "A key or a spoon."
+          },
+          {
+            "question": "What are they made of?",
+            "expected": "Metal."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses a magnet to find things",
+        "Counts finds"
+      ],
+      "conclusion": "Count the magnets back and say well done.",
+      "homeConnection": "Find magnetic things at home with an adult, away from phones and cards.",
+      "teacherReflection": [
+        "Which children could show \"use a magnet to find magnetic objects in the classroom\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FIND",
+          "METAL"
+        ],
+        "pictures": [
+          "A treasure basket"
+        ]
+      },
+      "activities": [
+        "Treasure hunt"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T3-W06-D05",
+      "title": "Magnet review",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 3,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Magnetic and not magnetic",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child testing and sorting with a magnet and using the words push, pull and stick."
+      ],
+      "successCriteria": [
+        "Tests with a magnet",
+        "Says what is magnetic"
+      ],
+      "previousKnowledge": "Children have explored forces, light and sound and have run their own simple investigations.",
+      "vocabulary": [
+        "magnet",
+        "attract",
+        "metal",
+        "iron",
+        "stick",
+        "magnetic"
+      ],
+      "resources": [
+        "A large magnet",
+        "Six objects",
+        "Two hoops",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about magnets.\"",
+      "teacherActivities": [
+        "Ask the child to test two objects and say which is magnetic.",
+        "Ask the child to sort the other objects into the two hoops.",
+        "Ask what magnets can do."
+      ],
+      "learnerActivities": [
+        "Child tests two objects.",
+        "Child sorts the objects.",
+        "Child says they can push and pull."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to test two objects and say which is magnetic. Children: Child tests two objects.",
+        "Step 2. Teacher: Ask the child to sort the other objects into the two hoops. Children: Child sorts the objects.",
+        "Step 3. Teacher: Ask what magnets can do. Children: Child says they can push and pull."
+      ],
+      "practical": {
+        "title": "Show me magnets",
+        "steps": [
+          "Test objects.",
+          "Sort them.",
+          "Say what magnets do."
+        ],
+        "safety": "Use large magnets only, keep them away from mouths and count them back in at the end. Supervise one child at a time."
+      },
+      "differentiation": {
+        "support": "Offer two objects and a helper.",
+        "extension": "Ask the child to explain what they know about metal and magnets."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: uses a magnet safely; tests and sorts; says magnets pull some things; says magnets push and pull each other.",
+        "questions": [
+          {
+            "question": "Which is magnetic?",
+            "expected": "A key or a spoon."
+          },
+          {
+            "question": "What can magnets do?",
+            "expected": "Push and pull."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a record for magnets",
+        "Uses the magnet words"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell someone what you learned about magnets.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child testing and sorting with a magnet and using the words push, pull and stick\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children with magnets"
+        ]
+      },
+      "activities": [
+        "Show me magnets"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
