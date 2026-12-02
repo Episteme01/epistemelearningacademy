@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-N1-LIT-T3-W09",
+  "class": "Nursery 1",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 9,
+  "title": "Making our own book",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Choosing a topic",
+    "Making pages with pictures and letters",
+    "Sharing our book"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will make a simple book with pictures and letters.",
+    "Children will share their book with a friend."
+  ],
+  "vocabulary": [
+    "book",
+    "page",
+    "picture",
+    "draw",
+    "write",
+    "share"
+  ],
+  "content": "Choosing a topic, making pages with pictures and letters, and sharing our book.",
+  "teachingActivities": "Making a book shows children that reading and writing connect and mean something; keep the book small (four to six pages) and based on something children know, such as my family, my school or my favourite animal; children draw, then add a letter, a word or a caption with help; display the finished books in the book corner; every child’s book is celebrated and none is corrected harshly.",
+  "learnerActivities": "Make a simple book with pictures and letters or words and share it with a friend.",
+  "resources": [
+    "Folded paper booklets",
+    "Crayons and pencils",
+    "Caption strips",
+    "Letter cards",
+    "Staples used by the teacher only",
+    "A display table"
+  ],
+  "assessment": "Observe whether each child makes a book with several pages and shares it.",
+  "expectedOutcomes": [
+    "Makes a book with several pages.",
+    "Shares and talks about their book."
+  ],
+  "crossCurricular": [
+    "Creative Development: drawing",
+    "Social Habits: pride in work",
+    "Understanding the World: my school and family"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-LIT-T3-W09-D01",
+      "title": "Choosing a topic",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Choosing a topic",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will choose a topic for their own book and talk about what to put in it."
+      ],
+      "successCriteria": [
+        "Chooses a topic",
+        "Says what will be on a page"
+      ],
+      "previousKnowledge": "Children can read short captions, handle books and write letters, words and their name.",
+      "vocabulary": [
+        "book",
+        "page",
+        "picture",
+        "draw",
+        "write",
+        "share"
+      ],
+      "resources": [
+        "Example books made by the teacher",
+        "Topic pictures: family, animals, school, food",
+        "Paper"
+      ],
+      "starter": "Show a small book made by the teacher and say \"Today we plan our own books.\"",
+      "teacherActivities": [
+        "Show the example book and talk about its pages.",
+        "Show topic pictures and ask what each child wants to write about.",
+        "Ask each child what will be on page one.",
+        "Let children draw a quick plan on paper."
+      ],
+      "learnerActivities": [
+        "Children look and say what they see.",
+        "Child chooses a topic.",
+        "Child says what they will draw.",
+        "Child draws a plan."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the example book and talk about its pages. Children: Children look and say what they see.",
+        "Step 2. Teacher: Show topic pictures and ask what each child wants to write about. Children: Child chooses a topic.",
+        "Step 3. Teacher: Ask each child what will be on page one. Children: Child says what they will draw.",
+        "Step 4. Teacher: Let children draw a quick plan on paper. Children: Child draws a plan."
+      ],
+      "practical": {
+        "title": "Book planning",
+        "steps": [
+          "Look at the topic pictures.",
+          "Choose your topic.",
+          "Draw your plan."
+        ],
+        "safety": "Use non-toxic crayons and blunt pencils and keep them away from mouths. Supervise sharing of materials."
+      },
+      "differentiation": {
+        "support": "Choose between two topics and draw one picture.",
+        "extension": "Ask the child to plan three pages."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your book about?",
+            "expected": "The topic chosen."
+          },
+          {
+            "question": "What will be on page one?",
+            "expected": "A picture or idea."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses a topic",
+        "Plans the first page"
+      ],
+      "conclusion": "Put plans away safely and say well done.",
+      "homeConnection": "Think about what you would like to put in your book.",
+      "teacherReflection": [
+        "Which children could show \"choose a topic for their own book and talk about what to put in it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MY BOOK",
+          "TOPIC"
+        ],
+        "pictures": [
+          "Topic pictures"
+        ]
+      },
+      "activities": [
+        "Book planning"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W09-D02",
+      "title": "Pages with pictures",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making pages with pictures and letters",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will draw pictures on the pages of their book."
+      ],
+      "successCriteria": [
+        "Draws a picture on each page",
+        "Talks about the picture"
+      ],
+      "previousKnowledge": "Children can read short captions, handle books and write letters, words and their name.",
+      "vocabulary": [
+        "book",
+        "page",
+        "picture",
+        "draw",
+        "write",
+        "share"
+      ],
+      "resources": [
+        "Folded paper booklets",
+        "Crayons",
+        "Pencils"
+      ],
+      "starter": "Say \"Take your little book and draw on each page.\"",
+      "teacherActivities": [
+        "Show how to open the booklet and draw on page one.",
+        "Let children draw on the first two pages.",
+        "Ask each child to tell what is in the picture.",
+        "Let children continue and draw on the other pages."
+      ],
+      "learnerActivities": [
+        "Children watch and listen.",
+        "Child draws a picture.",
+        "Child tells about the picture.",
+        "Child draws more pages."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to open the booklet and draw on page one. Children: Children watch and listen.",
+        "Step 2. Teacher: Let children draw on the first two pages. Children: Child draws a picture.",
+        "Step 3. Teacher: Ask each child to tell what is in the picture. Children: Child tells about the picture.",
+        "Step 4. Teacher: Let children continue and draw on the other pages. Children: Child draws more pages."
+      ],
+      "practical": {
+        "title": "Book pictures",
+        "steps": [
+          "Open your booklet.",
+          "Draw a picture on each page.",
+          "Tell me about it."
+        ],
+        "safety": "Use non-toxic crayons and blunt pencils and keep them away from mouths. Staples are used by the teacher only."
+      },
+      "differentiation": {
+        "support": "Draw one big picture on one page.",
+        "extension": "Ask the child to draw a picture on every page."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you draw?",
+            "expected": "The picture drawn."
+          },
+          {
+            "question": "Who is in it?",
+            "expected": "A person or animal."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Draws pictures for a book",
+        "Tells about the pictures"
+      ],
+      "conclusion": "Put the books in a basket and say well done.",
+      "homeConnection": "Look at your own drawing and tell a family member about it.",
+      "teacherReflection": [
+        "Which children could show \"draw pictures on the pages of their book\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DRAW",
+          "PAGE"
+        ],
+        "pictures": [
+          "A child drawing in a booklet"
+        ]
+      },
+      "activities": [
+        "Book pictures"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W09-D03",
+      "title": "Words and letters in our books",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making pages with pictures and letters",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will add a letter, a word or a caption to each page with help."
+      ],
+      "successCriteria": [
+        "Adds a letter or word to a page",
+        "Reads it"
+      ],
+      "previousKnowledge": "Children can read short captions, handle books and write letters, words and their name.",
+      "vocabulary": [
+        "book",
+        "page",
+        "picture",
+        "draw",
+        "write",
+        "share"
+      ],
+      "resources": [
+        "The booklets",
+        "Caption strips",
+        "Letter cards",
+        "Pencils"
+      ],
+      "starter": "Say \"Now we add words to our pictures.\"",
+      "teacherActivities": [
+        "Show how to say the sounds of a word and write letters beside the picture.",
+        "Let children choose a word or caption for each page.",
+        "Help children copy or write the letters.",
+        "Ask children to read their words to a friend."
+      ],
+      "learnerActivities": [
+        "Children watch and listen.",
+        "Child chooses a word or caption.",
+        "Child writes with help.",
+        "Child reads their words."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to say the sounds of a word and write letters beside the picture. Children: Children watch and listen.",
+        "Step 2. Teacher: Let children choose a word or caption for each page. Children: Child chooses a word or caption.",
+        "Step 3. Teacher: Help children copy or write the letters. Children: Child writes with help.",
+        "Step 4. Teacher: Ask children to read their words to a friend. Children: Child reads their words."
+      ],
+      "practical": {
+        "title": "Book words",
+        "steps": [
+          "Look at your picture.",
+          "Choose a word.",
+          "Write it next to the picture."
+        ],
+        "safety": "Use blunt pencils and keep them away from mouths. Seat children comfortably with feet flat."
+      },
+      "differentiation": {
+        "support": "Copy a word from a card for one page.",
+        "extension": "Ask the child to write a caption for every page."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you write?",
+            "expected": "A letter, word or caption."
+          },
+          {
+            "question": "Can you read it?",
+            "expected": "The words read aloud."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Adds words to pages",
+        "Reads them aloud"
+      ],
+      "conclusion": "Put the books in a basket and say well done.",
+      "homeConnection": "Write a word under a drawing at home.",
+      "teacherReflection": [
+        "Which children could show \"add a letter, a word or a caption to each page with help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WORDS",
+          "BOOK"
+        ],
+        "pictures": [
+          "A booklet with words"
+        ]
+      },
+      "activities": [
+        "Book words"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W09-D04",
+      "title": "Cover and title",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making pages with pictures and letters",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will make a cover with a title and their name."
+      ],
+      "successCriteria": [
+        "Makes a cover",
+        "Writes their name as the author"
+      ],
+      "previousKnowledge": "Children can read short captions, handle books and write letters, words and their name.",
+      "vocabulary": [
+        "book",
+        "page",
+        "picture",
+        "draw",
+        "write",
+        "share"
+      ],
+      "resources": [
+        "The booklets",
+        "Cover paper",
+        "Crayons",
+        "Name cards"
+      ],
+      "starter": "Say \"Every book has a cover, a title and an author. The author is you.\"",
+      "teacherActivities": [
+        "Show a book cover and point to the title and the author’s name.",
+        "Help children choose a title for their book.",
+        "Let children write their name as author on the cover.",
+        "Let children decorate the cover."
+      ],
+      "learnerActivities": [
+        "Children point to the title and name.",
+        "Child chooses a title.",
+        "Child writes their name.",
+        "Child decorates the cover."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a book cover and point to the title and the author’s name. Children: Children point to the title and name.",
+        "Step 2. Teacher: Help children choose a title for their book. Children: Child chooses a title.",
+        "Step 3. Teacher: Let children write their name as author on the cover. Children: Child writes their name.",
+        "Step 4. Teacher: Let children decorate the cover. Children: Child decorates the cover."
+      ],
+      "practical": {
+        "title": "Book cover",
+        "steps": [
+          "Choose a title.",
+          "Write your name on the cover.",
+          "Decorate your cover."
+        ],
+        "safety": "Use non-toxic crayons and keep them away from mouths. Staples are used by the teacher only."
+      },
+      "differentiation": {
+        "support": "Write the first letter of your name and decorate.",
+        "extension": "Ask the child to write a title with help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the title?",
+            "expected": "The title chosen."
+          },
+          {
+            "question": "Who is the author?",
+            "expected": "The child."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a book cover",
+        "Writes their name as author"
+      ],
+      "conclusion": "Put the finished books on the table and say well done.",
+      "homeConnection": "Make a cover for a drawing book at home.",
+      "teacherReflection": [
+        "Which children could show \"make a cover with a title and their name\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TITLE",
+          "AUTHOR"
+        ],
+        "pictures": [
+          "A book cover with a name"
+        ]
+      },
+      "activities": [
+        "Book cover"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W09-D05",
+      "title": "Sharing our books",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sharing our book",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will share their finished books and teachers will record each child’s book making."
+      ],
+      "successCriteria": [
+        "Shares their book",
+        "Talks about what is in it"
+      ],
+      "previousKnowledge": "Children can read short captions, handle books and write letters, words and their name.",
+      "vocabulary": [
+        "book",
+        "page",
+        "picture",
+        "draw",
+        "write",
+        "share"
+      ],
+      "resources": [
+        "The finished books",
+        "A display table",
+        "Class record sheet",
+        "Stickers"
+      ],
+      "starter": "Say \"Today we share our books with a friend and with visitors.\"",
+      "teacherActivities": [
+        "Display the books on the table and let children look.",
+        "Pair children and ask them to share their book with a friend.",
+        "Ask each child to tell one thing about their book.",
+        "Record each child’s level and give a sticker for the book."
+      ],
+      "learnerActivities": [
+        "Children look at the books.",
+        "Child shares their book.",
+        "Child says one thing about their book.",
+        "Child receives a sticker and says thank you."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Display the books on the table and let children look. Children: Children look at the books.",
+        "Step 2. Teacher: Pair children and ask them to share their book with a friend. Children: Child shares their book.",
+        "Step 3. Teacher: Ask each child to tell one thing about their book. Children: Child says one thing about their book.",
+        "Step 4. Teacher: Record each child’s level and give a sticker for the book. Children: Child receives a sticker and says thank you."
+      ],
+      "practical": {
+        "title": "Book sharing",
+        "steps": [
+          "Hold your book.",
+          "Show your friend.",
+          "Say one thing about it."
+        ],
+        "safety": "Use non-toxic stickers and keep books off the floor. Supervise sharing and keep the display table steady."
+      },
+      "differentiation": {
+        "support": "Share the book with the teacher.",
+        "extension": "Ask the child to read a caption from their book."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: chooses a topic; draws pictures on pages; adds letters or words; shares and talks about their book.",
+        "questions": [
+          {
+            "question": "What is your book about?",
+            "expected": "The topic chosen."
+          },
+          {
+            "question": "What is your favourite page?",
+            "expected": "A page chosen."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 9",
+        "Shares their own book"
+      ],
+      "conclusion": "Clap for every author and say well done.",
+      "homeConnection": "Read your book to your family.",
+      "teacherReflection": [
+        "Which children could show \"share their finished books and teachers will record each child’s book making\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "AUTHOR"
+        ],
+        "pictures": [
+          "Children sharing their books"
+        ]
+      },
+      "activities": [
+        "Book sharing"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

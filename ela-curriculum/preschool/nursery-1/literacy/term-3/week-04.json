@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N1-LIT-T3-W04",
+  "class": "Nursery 1",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 4,
+  "title": "Reading more words",
+  "topic": "Reading",
+  "subtopics": [
+    "Reading words with Sets 1 and 2",
+    "Reading words with Set 3",
+    "Reading a word and doing it"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will read simple words that use sounds from Sets 1 to 3.",
+    "Children will read a word and do the action."
+  ],
+  "vocabulary": [
+    "read",
+    "dog",
+    "run",
+    "cat",
+    "sit",
+    "hop"
+  ],
+  "content": "Reading words with Sets 1 and 2, reading words with Set 3, and reading a word and doing it.",
+  "teachingActivities": "Use only words made of taught sounds: dog, dig, mat, map, mop, cat, cap, cup, kit, pig, dad, mad, kid; with Set 3: red, run, rug, sun, mug, bed, pen, ten, net, sock, duck; keep dots under the letters and treat ck as one dot; give a picture each time; read each word twice; end with a smooth reading.",
+  "learnerActivities": "Read simple words from Sets 1 to 3 and follow a one-word written instruction.",
+  "resources": [
+    "Word cards with dots",
+    "Picture cards",
+    "Action cards",
+    "A pocket chart",
+    "Counters",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child reads at least eight simple words with support.",
+  "expectedOutcomes": [
+    "Reads at least eight simple words with support.",
+    "Follows a one-word written instruction."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting sounds",
+    "Social Habits: working with a partner",
+    "Physical Development: actions"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-LIT-T3-W04-D01",
+      "title": "Reading words with Sets 1 and 2",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading words with Sets 1 and 2",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will read simple words that use letters from Sets 1 and 2."
+      ],
+      "successCriteria": [
+        "Reads a word with Set 2 letters",
+        "Chooses its picture"
+      ],
+      "previousKnowledge": "Children can read simple words made from Set 1 letters by touching dots and blending.",
+      "vocabulary": [
+        "read",
+        "dog",
+        "run",
+        "cat",
+        "sit",
+        "hop"
+      ],
+      "resources": [
+        "Word cards with dots: dog, mat, cap, cup, kit, mop",
+        "Picture cards"
+      ],
+      "starter": "Say \"We know lots of sounds now. Let us read words that use them.\"",
+      "teacherActivities": [
+        "Show dog with dots and read it: d . o . g, dog.",
+        "Show mat, cap and cup and let children read each.",
+        "Show two pictures and ask which matches.",
+        "Let a child choose a word and lead the blending."
+      ],
+      "learnerActivities": [
+        "Children touch dots and blend.",
+        "Children read each word.",
+        "Child points to the right picture.",
+        "Child leads and friends blend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show dog with dots and read it: d . o . g, dog. Children: Children touch dots and blend.",
+        "Step 2. Teacher: Show mat, cap and cup and let children read each. Children: Children read each word.",
+        "Step 3. Teacher: Show two pictures and ask which matches. Children: Child points to the right picture.",
+        "Step 4. Teacher: Let a child choose a word and lead the blending. Children: Child leads and friends blend."
+      ],
+      "practical": {
+        "title": "Read and choose",
+        "steps": [
+          "Read the word.",
+          "Look at the pictures.",
+          "Choose the right one."
+        ],
+        "safety": "Use large cards with rounded corners and keep cards at child height. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Read two-sound words and give a picture clue.",
+        "extension": "Ask the child to read three words in a row."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does this word say?",
+            "expected": "The word shown."
+          },
+          {
+            "question": "Which picture is it?",
+            "expected": "The matching picture."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads simple words with Sets 1 and 2",
+        "Matches a word to a picture"
+      ],
+      "conclusion": "Put the cards away and say well done.",
+      "homeConnection": "Read short words from home-made cards.",
+      "teacherReflection": [
+        "Which children could show \"read simple words that use letters from Sets 1 and 2\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "dog",
+          "mat",
+          "cup"
+        ],
+        "pictures": [
+          "A dog",
+          "A mat",
+          "A cup"
+        ]
+      },
+      "activities": [
+        "Read and choose"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W04-D02",
+      "title": "Reading words with Set 3",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading words with Set 3",
+      "dayType": "explore",
+      "objectives": [
+        "Children will read simple words that use e, u, r and ck."
+      ],
+      "successCriteria": [
+        "Reads a word with a Set 3 letter",
+        "Treats ck as one sound"
+      ],
+      "previousKnowledge": "Children can read simple words made from Set 1 letters by touching dots and blending.",
+      "vocabulary": [
+        "read",
+        "dog",
+        "run",
+        "cat",
+        "sit",
+        "hop"
+      ],
+      "resources": [
+        "Word cards with dots: red, run, sun, mug, sock, duck",
+        "Picture cards"
+      ],
+      "starter": "Say \"Today we read words with our newest letters.\"",
+      "teacherActivities": [
+        "Show red with dots and read it: r . e . d, red.",
+        "Show sock with ck as one dot and read it: s . o . ck, sock.",
+        "Show run, sun, mug and duck and let children read each.",
+        "Show two pictures and ask which matches."
+      ],
+      "learnerActivities": [
+        "Children touch dots and blend.",
+        "Children touch dots and blend.",
+        "Children read each word.",
+        "Child points to the right picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show red with dots and read it: r . e . d, red. Children: Children touch dots and blend.",
+        "Step 2. Teacher: Show sock with ck as one dot and read it: s . o . ck, sock. Children: Children touch dots and blend.",
+        "Step 3. Teacher: Show run, sun, mug and duck and let children read each. Children: Children read each word.",
+        "Step 4. Teacher: Show two pictures and ask which matches. Children: Child points to the right picture."
+      ],
+      "practical": {
+        "title": "Read and choose",
+        "steps": [
+          "Read the word.",
+          "Look at the pictures.",
+          "Choose the right one."
+        ],
+        "safety": "Use large cards with rounded corners and keep cards at child height. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Read two-sound words such as up and give a picture clue.",
+        "extension": "Ask the child to read three Set 3 words in a row."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does this word say?",
+            "expected": "The word shown."
+          },
+          {
+            "question": "How many dots in sock?",
+            "expected": "Three."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads words with Set 3 letters",
+        "Treats ck as one sound"
+      ],
+      "conclusion": "Put the cards away and say well done.",
+      "homeConnection": "Read short words from home-made cards.",
+      "teacherReflection": [
+        "Which children could show \"read simple words that use e, u, r and ck\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "red",
+          "sun",
+          "sock"
+        ],
+        "pictures": [
+          "A red crayon",
+          "The sun",
+          "A sock"
+        ]
+      },
+      "activities": [
+        "Read and choose"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W04-D03",
+      "title": "Read the word and do it",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading a word and doing it",
+      "dayType": "practise",
+      "objectives": [
+        "Children will read a one-word instruction and do the action."
+      ],
+      "successCriteria": [
+        "Reads an action word",
+        "Does the action"
+      ],
+      "previousKnowledge": "Children can read simple words made from Set 1 letters by touching dots and blending.",
+      "vocabulary": [
+        "read",
+        "dog",
+        "run",
+        "cat",
+        "sit",
+        "hop"
+      ],
+      "resources": [
+        "Action word cards: sit, tap, dig, run, nod",
+        "A mat"
+      ],
+      "starter": "Say \"Read the word and show me what it says.\"",
+      "teacherActivities": [
+        "Show the word run and let children read it with dots.",
+        "Ask children to do the action on the spot.",
+        "Show sit, tap and dig and repeat.",
+        "Let a child choose a card for the group."
+      ],
+      "learnerActivities": [
+        "Children read the word run.",
+        "Children run on the spot.",
+        "Children read and do each action.",
+        "Child shows a card and friends do the action."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the word run and let children read it with dots. Children: Children read the word run.",
+        "Step 2. Teacher: Ask children to do the action on the spot. Children: Children run on the spot.",
+        "Step 3. Teacher: Show sit, tap and dig and repeat. Children: Children read and do each action.",
+        "Step 4. Teacher: Let a child choose a card for the group. Children: Child shows a card and friends do the action."
+      ],
+      "practical": {
+        "title": "Read and do",
+        "steps": [
+          "Read the word card.",
+          "Do the action.",
+          "Show a friend."
+        ],
+        "safety": "Give children space and keep the floor clear. Keep running on the spot only and supervise closely."
+      },
+      "differentiation": {
+        "support": "Read with a friend and do the action together.",
+        "extension": "Ask the child to read two words and do both actions."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does this say?",
+            "expected": "Run, sit, tap or dig."
+          },
+          {
+            "question": "What do you do?",
+            "expected": "The action."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads action words",
+        "Does the matching action"
+      ],
+      "conclusion": "Sit down together and say well done.",
+      "homeConnection": "Make action word cards at home with your child.",
+      "teacherReflection": [
+        "Which children could show \"read a one-word instruction and do the action\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "run",
+          "sit",
+          "tap"
+        ],
+        "pictures": [
+          "A child running on the spot"
+        ]
+      },
+      "activities": [
+        "Read and do"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W04-D04",
+      "title": "Mixed words in a bag",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading words with Sets 1 and 2",
+      "dayType": "apply",
+      "objectives": [
+        "Children will pull a word card from a bag and read it."
+      ],
+      "successCriteria": [
+        "Reads a word from the bag",
+        "Says what it means"
+      ],
+      "previousKnowledge": "Children can read simple words made from Set 1 letters by touching dots and blending.",
+      "vocabulary": [
+        "read",
+        "dog",
+        "run",
+        "cat",
+        "sit",
+        "hop"
+      ],
+      "resources": [
+        "A cloth bag",
+        "Word cards with dots",
+        "Matching toys: dog, cup, pig, mug, sun picture"
+      ],
+      "starter": "Say \"What word will you find in the bag?\"",
+      "teacherActivities": [
+        "Show how to pull a card and read the word with dots.",
+        "Let each child pull a card and read it.",
+        "Ask the child to find the matching toy or picture.",
+        "Put the card back and let a friend choose."
+      ],
+      "learnerActivities": [
+        "Children watch and listen.",
+        "Child reads a word.",
+        "Child finds the toy or picture.",
+        "Friend takes a turn."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to pull a card and read the word with dots. Children: Children watch and listen.",
+        "Step 2. Teacher: Let each child pull a card and read it. Children: Child reads a word.",
+        "Step 3. Teacher: Ask the child to find the matching toy or picture. Children: Child finds the toy or picture.",
+        "Step 4. Teacher: Put the card back and let a friend choose. Children: Friend takes a turn."
+      ],
+      "practical": {
+        "title": "Word bag",
+        "steps": [
+          "Put your hand in the bag.",
+          "Pull out a word.",
+          "Read it and find its picture."
+        ],
+        "safety": "Use large laminated cards with no sharp edges and large toys only. Supervise handling and take turns."
+      },
+      "differentiation": {
+        "support": "Read two-sound words with a friend.",
+        "extension": "Ask the child to read a word and say a sentence with it."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What word did you find?",
+            "expected": "The word on the card."
+          },
+          {
+            "question": "What does it mean?",
+            "expected": "The thing or action."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads words from a bag",
+        "Matches words to toys or pictures"
+      ],
+      "conclusion": "Put the words away and say well done.",
+      "homeConnection": "Play the word bag game at home with safe cards.",
+      "teacherReflection": [
+        "Which children could show \"pull a word card from a bag and read it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WORD",
+          "BAG"
+        ],
+        "pictures": [
+          "A bag of word cards"
+        ]
+      },
+      "activities": [
+        "Word bag"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W04-D05",
+      "title": "Week 4 reading check",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading a word and doing it",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child reads words from Sets 1 to 3."
+      ],
+      "successCriteria": [
+        "Reads at least eight simple words",
+        "Follows a one-word instruction"
+      ],
+      "previousKnowledge": "Children can read simple words made from Set 1 letters by touching dots and blending.",
+      "vocabulary": [
+        "read",
+        "dog",
+        "run",
+        "cat",
+        "sit",
+        "hop"
+      ],
+      "resources": [
+        "Word cards",
+        "Picture cards",
+        "Class record sheet"
+      ],
+      "starter": "Sing the sound song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: read and choose, read and do, and word bag.",
+        "At each station watch and record which words each child reads.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child reads and matches.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: read and choose, read and do, and word bag. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station watch and record which words each child reads. Children: Child reads and matches.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Reading stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use large cards. Keep floors clear and cards out of mouths."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two-sound words.",
+        "extension": "Ask a confident child to read a new word alone."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: reads Set 1 and 2 words; reads Set 3 words; follows a written one-word instruction; reads without help.",
+        "questions": [
+          {
+            "question": "What does this word say?",
+            "expected": "The word shown."
+          },
+          {
+            "question": "What do you do for run?",
+            "expected": "Run on the spot."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 4",
+        "Reads simple words with support"
+      ],
+      "conclusion": "Sing the sound song and wave goodbye.",
+      "homeConnection": "Keep reading short words at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child reads words from Sets 1 to 3\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Reading"
+        ],
+        "pictures": [
+          "Photos of reading stations"
+        ]
+      },
+      "activities": [
+        "Reading stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

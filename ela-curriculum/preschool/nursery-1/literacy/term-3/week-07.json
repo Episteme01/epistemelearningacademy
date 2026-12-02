@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N1-LIT-T3-W07",
+  "class": "Nursery 1",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 7,
+  "title": "Our favourite books",
+  "topic": "Stories",
+  "subtopics": [
+    "Holding and turning pages",
+    "Talking about pictures and characters",
+    "Sharing a favourite book"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will handle a book correctly and talk about its pictures.",
+    "Children will share a favourite book with a friend."
+  ],
+  "vocabulary": [
+    "book",
+    "page",
+    "front",
+    "back",
+    "picture",
+    "favourite"
+  ],
+  "content": "Holding and turning pages, talking about pictures and characters, and sharing a favourite book.",
+  "teachingActivities": "Children who love books become readers; show how to hold a book, turn pages and look at the front and back; read favourite books again and again; ask open questions such as \"What do you think will happen?\"; let children choose books and talk about them in any language; keep a book corner with a variety of picture books and handle books with respect.",
+  "learnerActivities": "Handle a book correctly, talk about pictures and characters and share a favourite book.",
+  "resources": [
+    "A book corner with picture books",
+    "A big book",
+    "Puppets of story characters",
+    "Paper and crayons",
+    "A basket of books"
+  ],
+  "assessment": "Observe whether each child handles a book correctly and talks about a favourite page.",
+  "expectedOutcomes": [
+    "Handles a book correctly.",
+    "Talks about a favourite page."
+  ],
+  "crossCurricular": [
+    "Social Habits: caring for things",
+    "Creative Development: drawing characters",
+    "Understanding the World: stories from home"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-LIT-T3-W07-D01",
+      "title": "How to hold a book",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Stories",
+      "subtopic": "Holding and turning pages",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will hold a book the right way up and turn pages carefully."
+      ],
+      "successCriteria": [
+        "Holds a book the right way up",
+        "Turns pages one at a time"
+      ],
+      "previousKnowledge": "Children can read short captions and enjoy stories read to them.",
+      "vocabulary": [
+        "book",
+        "page",
+        "front",
+        "back",
+        "picture",
+        "favourite"
+      ],
+      "resources": [
+        "Picture books",
+        "A big book",
+        "A puppet"
+      ],
+      "starter": "Show a book held upside down and say \"Is the puppet holding it correctly?\"",
+      "teacherActivities": [
+        "Show the front, back and spine of a book and name them.",
+        "Show how to turn pages one at a time from the right.",
+        "Give each child a book to hold and look at.",
+        "Ask each child to show their favourite page."
+      ],
+      "learnerActivities": [
+        "Children point to the front and back.",
+        "Children copy page turning in the air.",
+        "Child holds and turns pages carefully.",
+        "Child shows a favourite page."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the front, back and spine of a book and name them. Children: Children point to the front and back.",
+        "Step 2. Teacher: Show how to turn pages one at a time from the right. Children: Children copy page turning in the air.",
+        "Step 3. Teacher: Give each child a book to hold and look at. Children: Child holds and turns pages carefully.",
+        "Step 4. Teacher: Ask each child to show their favourite page. Children: Child shows a favourite page."
+      ],
+      "practical": {
+        "title": "Book care",
+        "steps": [
+          "Hold the book the right way up.",
+          "Turn the pages gently.",
+          "Show a favourite page."
+        ],
+        "safety": "Use sturdy picture books and keep food and drinks away from them. Wash and dry hands before handling books."
+      },
+      "differentiation": {
+        "support": "Look at a book together with an adult.",
+        "extension": "Ask the child to show a friend how to care for a book."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which is the front of the book?",
+            "expected": "The cover with the title."
+          },
+          {
+            "question": "How do we turn pages?",
+            "expected": "Gently, one at a time."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Handles a book correctly",
+        "Turns pages one at a time"
+      ],
+      "conclusion": "Put the books back carefully and say well done.",
+      "homeConnection": "Look at a book together and show your child how to turn pages.",
+      "teacherReflection": [
+        "Which children could show \"hold a book the right way up and turn pages carefully\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BOOK",
+          "FRONT",
+          "BACK"
+        ],
+        "pictures": [
+          "A child holding a book"
+        ]
+      },
+      "activities": [
+        "Book care"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W07-D02",
+      "title": "Talking about pictures",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Stories",
+      "subtopic": "Talking about pictures and characters",
+      "dayType": "explore",
+      "objectives": [
+        "Children will look closely at pictures and say what they see and what a character feels."
+      ],
+      "successCriteria": [
+        "Says what they see in a picture",
+        "Names a character"
+      ],
+      "previousKnowledge": "Children can read short captions and enjoy stories read to them.",
+      "vocabulary": [
+        "book",
+        "page",
+        "front",
+        "back",
+        "picture",
+        "favourite"
+      ],
+      "resources": [
+        "A big book with large pictures",
+        "Puppets of story characters",
+        "A pointer"
+      ],
+      "starter": "Show a picture and say \"What can you see? Who is this?\"",
+      "teacherActivities": [
+        "Show a picture from the big book and ask what children see.",
+        "Ask \"Who is this? How is he feeling?\"",
+        "Ask \"What do you think will happen next?\"",
+        "Turn the page and see if the prediction was right."
+      ],
+      "learnerActivities": [
+        "Children say what they see.",
+        "Child names the character and a feeling.",
+        "Child predicts what will happen.",
+        "Children say whether they were right."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture from the big book and ask what children see. Children: Children say what they see.",
+        "Step 2. Teacher: Ask \"Who is this? How is he feeling?\" Children: Child names the character and a feeling.",
+        "Step 3. Teacher: Ask \"What do you think will happen next?\" Children: Child predicts what will happen.",
+        "Step 4. Teacher: Turn the page and see if the prediction was right. Children: Children say whether they were right."
+      ],
+      "practical": {
+        "title": "Picture talk",
+        "steps": [
+          "Look at the picture.",
+          "Say what you see.",
+          "Say what may happen next."
+        ],
+        "safety": "Sit children on a clean rug with space around each and hold the book at child height. Keep the pointer soft."
+      },
+      "differentiation": {
+        "support": "Point to what you see and say one word.",
+        "extension": "Ask the child to tell a short story about the picture."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What can you see?",
+            "expected": "Things in the picture."
+          },
+          {
+            "question": "How does the character feel?",
+            "expected": "Happy, sad or surprised."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Talks about a picture",
+        "Names a character and a feeling"
+      ],
+      "conclusion": "Close the book and say goodbye to the characters.",
+      "homeConnection": "Talk about the pictures in a book at bedtime.",
+      "teacherReflection": [
+        "Which children could show \"look closely at pictures and say what they see and what a character feels\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PICTURE",
+          "CHARACTER"
+        ],
+        "pictures": [
+          "A big book picture"
+        ]
+      },
+      "activities": [
+        "Picture talk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W07-D03",
+      "title": "Choosing a favourite",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Stories",
+      "subtopic": "Sharing a favourite book",
+      "dayType": "practise",
+      "objectives": [
+        "Children will choose a favourite book and say why they like it."
+      ],
+      "successCriteria": [
+        "Chooses a book",
+        "Says why they like it"
+      ],
+      "previousKnowledge": "Children can read short captions and enjoy stories read to them.",
+      "vocabulary": [
+        "book",
+        "page",
+        "front",
+        "back",
+        "picture",
+        "favourite"
+      ],
+      "resources": [
+        "A basket of picture books",
+        "A mat",
+        "A puppet"
+      ],
+      "starter": "Say \"Choose a book that you like. Tell the puppet why.\"",
+      "teacherActivities": [
+        "Let children look through the basket and choose a book.",
+        "Ask each child to show a favourite page.",
+        "Ask why they like it.",
+        "Let children listen to a friend’s choice."
+      ],
+      "learnerActivities": [
+        "Child chooses a book.",
+        "Child shows a page.",
+        "Child says why in a word or a sentence.",
+        "Friend listens and says thank you."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Let children look through the basket and choose a book. Children: Child chooses a book.",
+        "Step 2. Teacher: Ask each child to show a favourite page. Children: Child shows a page.",
+        "Step 3. Teacher: Ask why they like it. Children: Child says why in a word or a sentence.",
+        "Step 4. Teacher: Let children listen to a friend’s choice. Children: Friend listens and says thank you."
+      ],
+      "practical": {
+        "title": "My favourite book",
+        "steps": [
+          "Choose a book.",
+          "Find a favourite page.",
+          "Tell a friend why."
+        ],
+        "safety": "Use sturdy picture books and keep them off the floor. Supervise sharing and wash hands before handling."
+      },
+      "differentiation": {
+        "support": "Point to the favourite page and say one word.",
+        "extension": "Ask the child to retell part of the book."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which book did you choose?",
+            "expected": "The book chosen."
+          },
+          {
+            "question": "Why do you like it?",
+            "expected": "A reason or a favourite part."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses a favourite book",
+        "Gives a reason"
+      ],
+      "conclusion": "Put the books back and say well done.",
+      "homeConnection": "Tell your family about a book you like.",
+      "teacherReflection": [
+        "Which children could show \"choose a favourite book and say why they like it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAVOURITE",
+          "BOOK"
+        ],
+        "pictures": [
+          "A basket of books"
+        ]
+      },
+      "activities": [
+        "My favourite book"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W07-D04",
+      "title": "Share a book with a friend",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Stories",
+      "subtopic": "Sharing a favourite book",
+      "dayType": "apply",
+      "objectives": [
+        "Children will share a book with a partner, taking turns to look and talk."
+      ],
+      "successCriteria": [
+        "Shares a book with a friend",
+        "Takes turns"
+      ],
+      "previousKnowledge": "Children can read short captions and enjoy stories read to them.",
+      "vocabulary": [
+        "book",
+        "page",
+        "front",
+        "back",
+        "picture",
+        "favourite"
+      ],
+      "resources": [
+        "Picture books",
+        "Mats",
+        "A timer"
+      ],
+      "starter": "Say \"Find a friend and share a book. Take turns to turn the pages.\"",
+      "teacherActivities": [
+        "Show how two children share a book, one turning and one talking.",
+        "Pair the children and give each pair a book.",
+        "After a few minutes ask them to swap roles.",
+        "Ask each pair to say one thing about the book."
+      ],
+      "learnerActivities": [
+        "Children watch the demonstration.",
+        "Pairs share a book.",
+        "Pairs swap roles.",
+        "Pair says one thing about the book."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how two children share a book, one turning and one talking. Children: Children watch the demonstration.",
+        "Step 2. Teacher: Pair the children and give each pair a book. Children: Pairs share a book.",
+        "Step 3. Teacher: After a few minutes ask them to swap roles. Children: Pairs swap roles.",
+        "Step 4. Teacher: Ask each pair to say one thing about the book. Children: Pair says one thing about the book."
+      ],
+      "practical": {
+        "title": "Share a book",
+        "steps": [
+          "Sit with your friend.",
+          "Take turns to turn pages.",
+          "Talk about the pictures."
+        ],
+        "safety": "Seat pairs on mats with enough space and supervise sharing. Wash and dry hands before handling books."
+      },
+      "differentiation": {
+        "support": "Share a book with an adult.",
+        "extension": "Ask the child to read a caption or word aloud to their partner."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you look at?",
+            "expected": "A book."
+          },
+          {
+            "question": "What did your friend say?",
+            "expected": "Something about a picture."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shares a book",
+        "Takes turns"
+      ],
+      "conclusion": "Put the books back and say thank you to your friend.",
+      "homeConnection": "Share a book with a brother or sister.",
+      "teacherReflection": [
+        "Which children could show \"share a book with a partner, taking turns to look and talk\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHARE",
+          "TURNS"
+        ],
+        "pictures": [
+          "Two children sharing a book"
+        ]
+      },
+      "activities": [
+        "Share a book"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W07-D05",
+      "title": "Week 7 book check",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Stories",
+      "subtopic": "Sharing a favourite book",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child handles books and talks about them."
+      ],
+      "successCriteria": [
+        "Handles a book correctly",
+        "Talks about a favourite page"
+      ],
+      "previousKnowledge": "Children can read short captions and enjoy stories read to them.",
+      "vocabulary": [
+        "book",
+        "page",
+        "front",
+        "back",
+        "picture",
+        "favourite"
+      ],
+      "resources": [
+        "Picture books",
+        "A big book",
+        "Class record sheet"
+      ],
+      "starter": "Sing a book song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: handling a book, picture talk and sharing.",
+        "At each station watch and record how each child behaves.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child handles books and talks.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: handling a book, picture talk and sharing. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station watch and record how each child behaves. Children: Child handles books and talks.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Book stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and keep books off the floor. Wash and dry hands before handling."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use one book.",
+        "extension": "Ask a confident child to tell a friend about their book."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: holds a book correctly; turns pages carefully; talks about pictures and characters; shares and takes turns.",
+        "questions": [
+          {
+            "question": "Which is your favourite page?",
+            "expected": "A page chosen."
+          },
+          {
+            "question": "What can you see?",
+            "expected": "Things in the picture."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 7",
+        "Handles books and talks about them with support"
+      ],
+      "conclusion": "Sing the book song and wave goodbye.",
+      "homeConnection": "Keep sharing books at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child handles books and talks about them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Books"
+        ],
+        "pictures": [
+          "Photos of book stations"
+        ]
+      },
+      "activities": [
+        "Book stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

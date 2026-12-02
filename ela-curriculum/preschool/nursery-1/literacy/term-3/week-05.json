@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-N1-LIT-T3-W05",
+  "class": "Nursery 1",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 5,
+  "title": "Sound games with Sets 1, 2 and 3",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Sound hunt",
+    "Sound bingo",
+    "Word snap"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will play games that practise all the sounds taught this year.",
+    "Children will read simple words in games."
+  ],
+  "vocabulary": [
+    "hunt",
+    "bingo",
+    "snap",
+    "letter",
+    "sound",
+    "word"
+  ],
+  "content": "Sound and word hunt, word bingo and word snap with all the sounds and words taught this year.",
+  "teachingActivities": "No new sounds this week; play games that revise all the sounds and the words children can read; keep games short and joyful; record sounds that are not yet secure and give extra practice in Weeks 6 to 9; praise effort.",
+  "learnerActivities": "Say all the sounds with confidence and read simple words in games.",
+  "resources": [
+    "Letter cards, several sets",
+    "Word cards with dots",
+    "Bingo boards with words",
+    "Snap cards with words and pictures",
+    "Counters",
+    "Baskets"
+  ],
+  "assessment": "Observe which sounds and words each child knows securely and record those that need more practice.",
+  "expectedOutcomes": [
+    "Says the sounds of Sets 1 to 3 with confidence.",
+    "Reads simple words in games with support."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting counters",
+    "Social Habits: taking turns",
+    "Physical Development: moving and hunting"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-LIT-T3-W05-D01",
+      "title": "Letter and word hunt",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sound hunt",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will find hidden letters and words and say or read them."
+      ],
+      "successCriteria": [
+        "Finds a letter or word",
+        "Says the sound or reads the word"
+      ],
+      "previousKnowledge": "Children have been taught all sixteen sounds of Sets 1 to 3 and have started reading simple words.",
+      "vocabulary": [
+        "hunt",
+        "bingo",
+        "snap",
+        "letter",
+        "sound",
+        "word"
+      ],
+      "resources": [
+        "Letter and word cards hidden around the room",
+        "Baskets for letters and words"
+      ],
+      "starter": "Say \"We are on a letter and word hunt. Find one and say or read it.\"",
+      "teacherActivities": [
+        "Remind children of the sounds and some words with cards.",
+        "Let children hunt for hidden cards.",
+        "Ask each child to say or read their card.",
+        "Sort the cards into letter and word baskets."
+      ],
+      "learnerActivities": [
+        "Children say sounds and read words.",
+        "Child finds a card and brings it.",
+        "Child says the sound or reads the word.",
+        "Child puts the card in the right basket."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Remind children of the sounds and some words with cards. Children: Children say sounds and read words.",
+        "Step 2. Teacher: Let children hunt for hidden cards. Children: Child finds a card and brings it.",
+        "Step 3. Teacher: Ask each child to say or read their card. Children: Child says the sound or reads the word.",
+        "Step 4. Teacher: Sort the cards into letter and word baskets. Children: Child puts the card in the right basket."
+      ],
+      "practical": {
+        "title": "Letter and word hunt",
+        "steps": [
+          "Look around the room.",
+          "Find a card.",
+          "Say or read it and bring it back."
+        ],
+        "safety": "Keep cards at child height and remove tripping hazards. Supervise movement and keep children walking."
+      },
+      "differentiation": {
+        "support": "Hunt with a partner and find two letters.",
+        "extension": "Ask the child to find three words and read them."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is on your card?",
+            "expected": "A letter or a word."
+          },
+          {
+            "question": "What does it say?",
+            "expected": "The sound or word."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds letters and words",
+        "Says sounds and reads words"
+      ],
+      "conclusion": "Count the cards found and say well done.",
+      "homeConnection": "Hunt for letters on packets and signs at home.",
+      "teacherReflection": [
+        "Which children could show \"find hidden letters and words and say or read them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HUNT",
+          "WORDS"
+        ],
+        "pictures": [
+          "Cards hidden around a room"
+        ]
+      },
+      "activities": [
+        "Letter and word hunt"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W05-D02",
+      "title": "Word bingo",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sound bingo",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will read a word and find it on their bingo board."
+      ],
+      "successCriteria": [
+        "Finds the word on the board",
+        "Waits for turns"
+      ],
+      "previousKnowledge": "Children have been taught all sixteen sounds of Sets 1 to 3 and have started reading simple words.",
+      "vocabulary": [
+        "hunt",
+        "bingo",
+        "snap",
+        "letter",
+        "sound",
+        "word"
+      ],
+      "resources": [
+        "Bingo boards with six words each: dog, cat, sun, mat, pin, cup",
+        "Counters",
+        "A bag of word cards"
+      ],
+      "starter": "Show a word bingo board and say \"I show a word. You find it on your board.\"",
+      "teacherActivities": [
+        "Hand out the boards and counters and read the words together.",
+        "Show a word card from the bag and ask children to find it.",
+        "Continue until a child covers all of the words.",
+        "Play again with a child showing the cards."
+      ],
+      "learnerActivities": [
+        "Children take a board and read the words.",
+        "Child covers the word with a counter.",
+        "Child reads the words and calls bingo.",
+        "Child draws a card and shows it."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Hand out the boards and counters and read the words together. Children: Children take a board and read the words.",
+        "Step 2. Teacher: Show a word card from the bag and ask children to find it. Children: Child covers the word with a counter.",
+        "Step 3. Teacher: Continue until a child covers all of the words. Children: Child reads the words and calls bingo.",
+        "Step 4. Teacher: Play again with a child showing the cards. Children: Child draws a card and shows it."
+      ],
+      "practical": {
+        "title": "Word bingo",
+        "steps": [
+          "Look at the word shown.",
+          "Find it on your board.",
+          "Cover it with a counter."
+        ],
+        "safety": "Use large counters that cannot be swallowed and supervise closely. Keep counters away from mouths."
+      },
+      "differentiation": {
+        "support": "Use boards with three words and play with a partner.",
+        "extension": "Ask the child to call the words for the group."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which word did you cover?",
+            "expected": "The word shown."
+          },
+          {
+            "question": "Can you read it?",
+            "expected": "The word read aloud."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads words in bingo",
+        "Takes turns"
+      ],
+      "conclusion": "Count the counters and tidy.",
+      "homeConnection": "Make a word bingo board with six words at home.",
+      "teacherReflection": [
+        "Which children could show \"read a word and find it on their bingo board\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BINGO",
+          "WORDS"
+        ],
+        "pictures": [
+          "A word bingo board"
+        ]
+      },
+      "activities": [
+        "Word bingo"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W05-D03",
+      "title": "Word snap",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Word snap",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will play snap by matching a word card to a picture."
+      ],
+      "successCriteria": [
+        "Reads a word",
+        "Matches it to a picture"
+      ],
+      "previousKnowledge": "Children have been taught all sixteen sounds of Sets 1 to 3 and have started reading simple words.",
+      "vocabulary": [
+        "hunt",
+        "bingo",
+        "snap",
+        "letter",
+        "sound",
+        "word"
+      ],
+      "resources": [
+        "Snap cards: words and pictures",
+        "A table",
+        "A puppet"
+      ],
+      "starter": "Say \"Snap! When a word and a picture match, we shout snap.\"",
+      "teacherActivities": [
+        "Show how to read a word and match it to a picture.",
+        "Deal the cards to pairs and let them turn cards one by one.",
+        "When a match appears, shout snap.",
+        "Check matches with the whole class."
+      ],
+      "learnerActivities": [
+        "Children watch the demonstration.",
+        "Pairs turn cards and read the words.",
+        "Child shouts snap and reads the word.",
+        "Children read each word and say the picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to read a word and match it to a picture. Children: Children watch the demonstration.",
+        "Step 2. Teacher: Deal the cards to pairs and let them turn cards one by one. Children: Pairs turn cards and read the words.",
+        "Step 3. Teacher: When a match appears, shout snap. Children: Child shouts snap and reads the word.",
+        "Step 4. Teacher: Check matches with the whole class. Children: Children read each word and say the picture."
+      ],
+      "practical": {
+        "title": "Word snap",
+        "steps": [
+          "Turn over a card.",
+          "Read the word.",
+          "Shout snap when they match."
+        ],
+        "safety": "Seat children at a table with enough space and take turns calmly. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Play with fewer cards and an adult partner.",
+        "extension": "Ask the child to make a new snap pair."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What word is on your card?",
+            "expected": "The word shown."
+          },
+          {
+            "question": "Do they match?",
+            "expected": "Yes or no."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads words in a game",
+        "Matches words to pictures"
+      ],
+      "conclusion": "Put the cards away and say well done.",
+      "homeConnection": "Make snap cards with words and pictures at home.",
+      "teacherReflection": [
+        "Which children could show \"play snap by matching a word card to a picture\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SNAP",
+          "WORDS"
+        ],
+        "pictures": [
+          "Word and picture snap cards"
+        ]
+      },
+      "activities": [
+        "Word snap"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W05-D04",
+      "title": "Build a word",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sound hunt",
+      "dayType": "apply",
+      "objectives": [
+        "Children will pick letters and build a simple word, then read it."
+      ],
+      "successCriteria": [
+        "Builds a word from letters",
+        "Reads the word"
+      ],
+      "previousKnowledge": "Children have been taught all sixteen sounds of Sets 1 to 3 and have started reading simple words.",
+      "vocabulary": [
+        "hunt",
+        "bingo",
+        "snap",
+        "letter",
+        "sound",
+        "word"
+      ],
+      "resources": [
+        "Letter cards",
+        "A pocket chart",
+        "Picture cards"
+      ],
+      "starter": "Say \"Pick three letters and make a word.\"",
+      "teacherActivities": [
+        "Show how to pick letters and place them in a row, then blend.",
+        "Let each child pick letters and make a word.",
+        "Ask the child to read their word with dots.",
+        "Let children show their words to a friend."
+      ],
+      "learnerActivities": [
+        "Children watch and blend.",
+        "Child builds a word.",
+        "Child reads the word.",
+        "Friend reads the word."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to pick letters and place them in a row, then blend. Children: Children watch and blend.",
+        "Step 2. Teacher: Let each child pick letters and make a word. Children: Child builds a word.",
+        "Step 3. Teacher: Ask the child to read their word with dots. Children: Child reads the word.",
+        "Step 4. Teacher: Let children show their words to a friend. Children: Friend reads the word."
+      ],
+      "practical": {
+        "title": "Build a word",
+        "steps": [
+          "Pick three letters.",
+          "Put them in a row.",
+          "Read your word."
+        ],
+        "safety": "Use large letter cards with rounded corners and sit in a circle. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Build two-letter words such as at or up with an adult.",
+        "extension": "Ask the child to build three words and read them."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What word did you make?",
+            "expected": "The word made."
+          },
+          {
+            "question": "What sounds does it have?",
+            "expected": "The separate sounds."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Builds simple words",
+        "Reads the words made"
+      ],
+      "conclusion": "Put the letters away and say well done.",
+      "homeConnection": "Make words with letters from paper at home.",
+      "teacherReflection": [
+        "Which children could show \"pick letters and build a simple word, then read it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BUILD",
+          "WORD"
+        ],
+        "pictures": [
+          "A word made from letters"
+        ]
+      },
+      "activities": [
+        "Build a word"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W05-D05",
+      "title": "Week 5 sound games check",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Word snap",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe which sounds and words each child knows securely."
+      ],
+      "successCriteria": [
+        "Says the sounds of Sets 1 to 3",
+        "Reads simple words"
+      ],
+      "previousKnowledge": "Children have been taught all sixteen sounds of Sets 1 to 3 and have started reading simple words.",
+      "vocabulary": [
+        "hunt",
+        "bingo",
+        "snap",
+        "letter",
+        "sound",
+        "word"
+      ],
+      "resources": [
+        "Letter cards",
+        "Games",
+        "Class record sheet"
+      ],
+      "starter": "Sing the sound song and show three game stations.",
+      "teacherActivities": [
+        "Set up three stations: word bingo, word snap and build a word.",
+        "At each station watch and record which sounds and words each child knows.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child plays and reads.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: word bingo, word snap and build a word. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station watch and record which sounds and words each child knows. Children: Child plays and reads.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Game stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use large counters. Keep floors clear and cards out of mouths."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use fewer letters.",
+        "extension": "Ask a confident child to run a game for friends."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says the Set 1 sounds; says the Set 2 sounds; says the Set 3 sounds; reads simple words.",
+        "questions": [
+          {
+            "question": "What sound is this letter?",
+            "expected": "The sound of the letter shown."
+          },
+          {
+            "question": "What does this word say?",
+            "expected": "The word shown."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 5",
+        "Says sounds and reads words with support"
+      ],
+      "conclusion": "Sing the sound song and wave goodbye.",
+      "homeConnection": "Keep playing sound and word games at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe which sounds and words each child knows securely\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Sounds"
+        ],
+        "pictures": [
+          "Photos of game stations"
+        ]
+      },
+      "activities": [
+        "Game stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

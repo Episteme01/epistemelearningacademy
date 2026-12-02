@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-N1-LIT-T3-W06",
+  "class": "Nursery 1",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 6,
+  "title": "Reading captions",
+  "topic": "Reading",
+  "subtopics": [
+    "Reading a short caption",
+    "Tricky words in captions",
+    "Matching captions to pictures"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will read short captions made of taught sounds and tricky words.",
+    "Children will match captions to pictures."
+  ],
+  "vocabulary": [
+    "caption",
+    "read",
+    "I",
+    "the",
+    "my",
+    "picture"
+  ],
+  "content": "Reading a short caption, tricky words in captions, and matching captions to pictures.",
+  "teachingActivities": "A caption is a short line of two to four words under a picture; use only decodable words and the six tricky words (the cat sat; my red mug; I run; go to the mat; no dog; the sun is up); put dots under decodable words only; read the caption twice, first word by word and then smoothly; always give the picture first and never ask children to guess.",
+  "learnerActivities": "Read a short caption with decodable and tricky words and match it to a picture.",
+  "resources": [
+    "Caption strips with pictures",
+    "Word cards: I, the, to, no, go, my",
+    "A pointer",
+    "A pocket chart",
+    "A puppet",
+    "Counters"
+  ],
+  "assessment": "Observe whether each child reads a short caption with support and matches it to its picture.",
+  "expectedOutcomes": [
+    "Reads a short caption with support.",
+    "Matches a caption to its picture."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting words",
+    "Social Habits: taking turns",
+    "Creative Development: drawing captions"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-LIT-T3-W06-D01",
+      "title": "Reading a caption",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading a short caption",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will read a short caption word by word and then smoothly."
+      ],
+      "successCriteria": [
+        "Reads each word of a caption",
+        "Reads it again smoothly"
+      ],
+      "previousKnowledge": "Children can read simple words made of taught sounds and the tricky words I, the, to, no, go and my.",
+      "vocabulary": [
+        "caption",
+        "read",
+        "I",
+        "the",
+        "my",
+        "picture"
+      ],
+      "resources": [
+        "Picture cards with captions: the cat sat, I run, my red mug",
+        "A pointer"
+      ],
+      "starter": "Show a picture of a cat sitting and say \"A caption tells us about a picture.\"",
+      "teacherActivities": [
+        "Show the caption \"the cat sat\" and point to each word as you read it.",
+        "Read the caption smoothly and show how the words join.",
+        "Show \"I run\" and \"my red mug\" and read each.",
+        "Let a child point and the group read."
+      ],
+      "learnerActivities": [
+        "Children read each word as you point.",
+        "Children read the whole caption.",
+        "Children read each caption with you.",
+        "Child points and friends read."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the caption \"the cat sat\" and point to each word as you read it. Children: Children read each word as you point.",
+        "Step 2. Teacher: Read the caption smoothly and show how the words join. Children: Children read the whole caption.",
+        "Step 3. Teacher: Show \"I run\" and \"my red mug\" and read each. Children: Children read each caption with you.",
+        "Step 4. Teacher: Let a child point and the group read. Children: Child points and friends read."
+      ],
+      "practical": {
+        "title": "Point and read",
+        "steps": [
+          "Point to the first word.",
+          "Read each word.",
+          "Read the caption smoothly."
+        ],
+        "safety": "Use large laminated cards with rounded corners and sit in a circle. Keep the pointer soft and held by the teacher."
+      },
+      "differentiation": {
+        "support": "Read two-word captions such as I run.",
+        "extension": "Ask the child to read three captions in a row."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does the caption say?",
+            "expected": "The caption shown."
+          },
+          {
+            "question": "Which picture goes with it?",
+            "expected": "The matching picture."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads a short caption",
+        "Matches it to a picture"
+      ],
+      "conclusion": "Read the captions again together and wave goodbye.",
+      "homeConnection": "Read the words under pictures in a book with your child.",
+      "teacherReflection": [
+        "Which children could show \"read a short caption word by word and then smoothly\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "the cat sat",
+          "I run"
+        ],
+        "pictures": [
+          "A cat sitting",
+          "A child running"
+        ]
+      },
+      "activities": [
+        "Point and read"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W06-D02",
+      "title": "Tricky words in captions",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Tricky words in captions",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find the tricky words I, the, to, no, go and my in captions."
+      ],
+      "successCriteria": [
+        "Finds a tricky word in a caption",
+        "Reads the caption"
+      ],
+      "previousKnowledge": "Children can read simple words made of taught sounds and the tricky words I, the, to, no, go and my.",
+      "vocabulary": [
+        "caption",
+        "read",
+        "I",
+        "the",
+        "my",
+        "picture"
+      ],
+      "resources": [
+        "Caption strips",
+        "Word cards: I, the, to, no, go, my",
+        "Counters"
+      ],
+      "starter": "Say \"Some words in captions are tricky words. Let us find them.\"",
+      "teacherActivities": [
+        "Show the tricky word cards and read each aloud.",
+        "Show the caption \"go to the mat\" and ask which words are tricky.",
+        "Read the caption using dots for decodable words and no dots for tricky ones.",
+        "Give a counter for each tricky word found in other captions."
+      ],
+      "learnerActivities": [
+        "Children read each tricky word.",
+        "Child points to go, to and the.",
+        "Children read the caption.",
+        "Child finds and collects counters."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the tricky word cards and read each aloud. Children: Children read each tricky word.",
+        "Step 2. Teacher: Show the caption \"go to the mat\" and ask which words are tricky. Children: Child points to go, to and the.",
+        "Step 3. Teacher: Read the caption using dots for decodable words and no dots for tricky ones. Children: Children read the caption.",
+        "Step 4. Teacher: Give a counter for each tricky word found in other captions. Children: Child finds and collects counters."
+      ],
+      "practical": {
+        "title": "Find tricky words",
+        "steps": [
+          "Look at the caption.",
+          "Find a tricky word.",
+          "Read the caption."
+        ],
+        "safety": "Use large cards with rounded corners and large counters that cannot be swallowed. Keep counters away from mouths."
+      },
+      "differentiation": {
+        "support": "Find one tricky word in a two-word caption.",
+        "extension": "Ask the child to find all tricky words in three captions."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which word is a tricky word?",
+            "expected": "To, go, the, I, no or my."
+          },
+          {
+            "question": "What does the caption say?",
+            "expected": "The caption shown."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds tricky words in captions",
+        "Reads captions with tricky words"
+      ],
+      "conclusion": "Put the cards away and say well done.",
+      "homeConnection": "Look for I, the, to, no, go and my in a book.",
+      "teacherReflection": [
+        "Which children could show \"find the tricky words I, the, to, no, go and my in captions\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "go to the mat",
+          "no dog"
+        ],
+        "pictures": [
+          "A child going to a mat",
+          "A dog"
+        ]
+      },
+      "activities": [
+        "Find tricky words"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W06-D03",
+      "title": "Match caption and picture",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Matching captions to pictures",
+      "dayType": "practise",
+      "objectives": [
+        "Children will read a caption and choose its picture."
+      ],
+      "successCriteria": [
+        "Reads a caption",
+        "Chooses the right picture"
+      ],
+      "previousKnowledge": "Children can read simple words made of taught sounds and the tricky words I, the, to, no, go and my.",
+      "vocabulary": [
+        "caption",
+        "read",
+        "I",
+        "the",
+        "my",
+        "picture"
+      ],
+      "resources": [
+        "Caption strips",
+        "Picture cards",
+        "A mat"
+      ],
+      "starter": "Say \"Read the caption, then find the picture that goes with it.\"",
+      "teacherActivities": [
+        "Spread three pictures and show a caption strip.",
+        "Ask a child to place the caption by the right picture.",
+        "Check by reading the caption and describing the picture.",
+        "Let pairs match captions and pictures themselves."
+      ],
+      "learnerActivities": [
+        "Children read the caption.",
+        "Child places the caption by the picture.",
+        "Children read and describe the picture.",
+        "Pairs match captions and pictures."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Spread three pictures and show a caption strip. Children: Children read the caption.",
+        "Step 2. Teacher: Ask a child to place the caption by the right picture. Children: Child places the caption by the picture.",
+        "Step 3. Teacher: Check by reading the caption and describing the picture. Children: Children read and describe the picture.",
+        "Step 4. Teacher: Let pairs match captions and pictures themselves. Children: Pairs match captions and pictures."
+      ],
+      "practical": {
+        "title": "Caption match",
+        "steps": [
+          "Read a caption.",
+          "Find its picture.",
+          "Place them together."
+        ],
+        "safety": "Use large cards with rounded corners and sit around the mat. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Match two captions and pictures with an adult.",
+        "extension": "Ask the child to match six captions alone."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does your caption say?",
+            "expected": "The caption shown."
+          },
+          {
+            "question": "Which picture is it?",
+            "expected": "The matching picture."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads and matches captions",
+        "Checks by reading again"
+      ],
+      "conclusion": "Tidy the cards and say well done.",
+      "homeConnection": "Make caption and picture cards at home.",
+      "teacherReflection": [
+        "Which children could show \"read a caption and choose its picture\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MATCH",
+          "CAPTION"
+        ],
+        "pictures": [
+          "Captions and pictures"
+        ]
+      },
+      "activities": [
+        "Caption match"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W06-D04",
+      "title": "Write a caption",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading a short caption",
+      "dayType": "apply",
+      "objectives": [
+        "Children will choose a caption for their own picture and copy it."
+      ],
+      "successCriteria": [
+        "Chooses a caption",
+        "Copies it under a picture"
+      ],
+      "previousKnowledge": "Children can read simple words made of taught sounds and the tricky words I, the, to, no, go and my.",
+      "vocabulary": [
+        "caption",
+        "read",
+        "I",
+        "the",
+        "my",
+        "picture"
+      ],
+      "resources": [
+        "Paper and crayons",
+        "Caption strips to choose from",
+        "Pencils"
+      ],
+      "starter": "Say \"Draw a picture, then choose a caption for it.\"",
+      "teacherActivities": [
+        "Show how to choose a caption that goes with a picture.",
+        "Let children draw a picture of a dog, a cat or a run.",
+        "Let children choose a caption strip and copy it under the picture.",
+        "Let children read their caption to a friend."
+      ],
+      "learnerActivities": [
+        "Children watch and listen.",
+        "Child draws a picture.",
+        "Child copies the caption.",
+        "Child reads their caption."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to choose a caption that goes with a picture. Children: Children watch and listen.",
+        "Step 2. Teacher: Let children draw a picture of a dog, a cat or a run. Children: Child draws a picture.",
+        "Step 3. Teacher: Let children choose a caption strip and copy it under the picture. Children: Child copies the caption.",
+        "Step 4. Teacher: Let children read their caption to a friend. Children: Child reads their caption."
+      ],
+      "practical": {
+        "title": "My caption",
+        "steps": [
+          "Draw a picture.",
+          "Choose a caption.",
+          "Copy it under the picture."
+        ],
+        "safety": "Use blunt pencils and non-toxic crayons and keep them away from mouths. Seat children comfortably."
+      },
+      "differentiation": {
+        "support": "Copy a two-word caption with a model.",
+        "extension": "Ask the child to write their own caption with help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your picture?",
+            "expected": "The picture drawn."
+          },
+          {
+            "question": "What is your caption?",
+            "expected": "The caption chosen."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a caption for a picture",
+        "Reads it to a friend"
+      ],
+      "conclusion": "Display the pictures and say well done.",
+      "homeConnection": "Draw a picture and write a short caption with your child.",
+      "teacherReflection": [
+        "Which children could show \"choose a caption for their own picture and copy it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CAPTION",
+          "PICTURE"
+        ],
+        "pictures": [
+          "A child with a caption"
+        ]
+      },
+      "activities": [
+        "My caption"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T3-W06-D05",
+      "title": "Week 6 caption check",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Matching captions to pictures",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child reads captions."
+      ],
+      "successCriteria": [
+        "Reads a short caption",
+        "Matches it to a picture"
+      ],
+      "previousKnowledge": "Children can read simple words made of taught sounds and the tricky words I, the, to, no, go and my.",
+      "vocabulary": [
+        "caption",
+        "read",
+        "I",
+        "the",
+        "my",
+        "picture"
+      ],
+      "resources": [
+        "Caption strips",
+        "Picture cards",
+        "Class record sheet"
+      ],
+      "starter": "Sing the sound song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: read with pointers, find tricky words and match.",
+        "At each station watch and record how each child reads.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child reads and matches.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: read with pointers, find tricky words and match. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station watch and record how each child reads. Children: Child reads and matches.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Caption stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use large cards. Keep floors clear and cards out of mouths."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two-word captions.",
+        "extension": "Ask a confident child to read a new caption alone."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: reads word by word; reads smoothly; finds tricky words; matches captions to pictures.",
+        "questions": [
+          {
+            "question": "What does this caption say?",
+            "expected": "The caption shown."
+          },
+          {
+            "question": "Which word is a tricky word?",
+            "expected": "A tricky word in the caption."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 6",
+        "Reads captions with support"
+      ],
+      "conclusion": "Sing the sound song and wave goodbye.",
+      "homeConnection": "Keep reading captions at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child reads captions\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Captions"
+        ],
+        "pictures": [
+          "Photos of caption stations"
+        ]
+      },
+      "activities": [
+        "Caption stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
