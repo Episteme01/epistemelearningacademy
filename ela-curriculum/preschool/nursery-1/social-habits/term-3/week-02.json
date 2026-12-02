@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-N1-SOC-T3-W02",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 3,
+  "week": 2,
+  "title": "Calming big feelings",
+  "topic": "Feelings",
+  "subtopics": [
+    "Big feelings in my body",
+    "Calm-down steps",
+    "Asking for help"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will notice how big feelings feel in the body.",
+    "Children will use calm-down steps and ask a grown-up for help."
+  ],
+  "vocabulary": [
+    "calm",
+    "breathe",
+    "angry",
+    "body",
+    "help",
+    "quiet"
+  ],
+  "content": "Big feelings in my body, calm-down steps, and asking for help.",
+  "teachingActivities": "Big feelings are normal and not bad; teach children to notice where they feel them in the body (hot face, tight tummy, fast heart), then use a calm-down plan: stop, breathe, name the feeling, ask for help; use a calm corner with soft objects as a place to recover, never as punishment; stay calm and connected yourself.",
+  "learnerActivities": "Notice big feelings in my body, use calm-down steps and ask a grown-up for help.",
+  "resources": [
+    "A body outline picture",
+    "Calm-down cards",
+    "A calm corner with cushions",
+    "A puppet",
+    "A feelings thermometer picture",
+    "Bubbles"
+  ],
+  "assessment": "Observe whether each child names a big feeling, uses a calm-down step and asks for help.",
+  "expectedOutcomes": [
+    "Names how a big feeling feels in the body.",
+    "Uses one calm-down step."
+  ],
+  "crossCurricular": [
+    "Science: heartbeat and breathing",
+    "Literacy: feelings vocabulary",
+    "Art: feelings colours"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T3-W02-D01",
+      "title": "Big feelings in my body",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Big feelings in my body",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will notice how big feelings feel in their bodies."
+      ],
+      "successCriteria": [
+        "Points to where a feeling is in the body",
+        "Names a big feeling"
+      ],
+      "previousKnowledge": "Children can name feelings and use simple calm-down steps and are ready to handle bigger feelings.",
+      "vocabulary": [
+        "calm",
+        "breathe",
+        "angry",
+        "body",
+        "help",
+        "quiet"
+      ],
+      "resources": [
+        "A body outline picture",
+        "Feelings faces",
+        "A puppet"
+      ],
+      "starter": "Say \"When you are very angry or scared, where do you feel it in your body?\"",
+      "teacherActivities": [
+        "Show the body outline and say that feelings live in the body too.",
+        "Talk about feelings: angry makes a hot face and fast heart and scared makes a tight tummy.",
+        "Let children show how their bodies look when they feel big feelings.",
+        "Say that big feelings are okay and we can learn what to do with them."
+      ],
+      "learnerActivities": [
+        "Children look at the picture.",
+        "Children point to a body part.",
+        "Child shows a feeling with their body.",
+        "Children say big feelings are okay."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the body outline and say that feelings live in the body too. Children: Children look at the picture.",
+        "Step 2. Teacher: Talk about feelings: angry makes a hot face and fast heart and scared makes a tight tummy. Children: Children point to a body part.",
+        "Step 3. Teacher: Let children show how their bodies look when they feel big feelings. Children: Child shows a feeling with their body.",
+        "Step 4. Teacher: Say that big feelings are okay and we can learn what to do with them. Children: Children say big feelings are okay."
+      ],
+      "practical": {
+        "title": "Feelings in my body",
+        "steps": [
+          "Look at the body picture.",
+          "Point where you feel it.",
+          "Name the feeling."
+        ],
+        "safety": "Accept every answer and never say a feeling is wrong. Do not ask children to relive upsetting events."
+      },
+      "differentiation": {
+        "support": "Point with the teacher.",
+        "extension": "Ask the child to say what happens to their body when they run."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where do you feel angry?",
+            "expected": "In my face or my hands."
+          },
+          {
+            "question": "Are big feelings okay?",
+            "expected": "Yes, they are okay."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Notices feelings in the body",
+        "Knows big feelings are okay"
+      ],
+      "conclusion": "Take a deep breath and wave goodbye.",
+      "homeConnection": "Tell someone at home where you feel a feeling.",
+      "teacherReflection": [
+        "Which children could show \"notice how big feelings feel in their bodies\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ANGRY",
+          "SCARED"
+        ],
+        "pictures": [
+          "A body outline"
+        ]
+      },
+      "activities": [
+        "Feelings in my body"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T3-W02-D02",
+      "title": "Calm-down steps",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Calm-down steps",
+      "dayType": "explore",
+      "objectives": [
+        "Children will learn a four-step calm-down plan: stop, breathe, name it and ask for help."
+      ],
+      "successCriteria": [
+        "Names the calm-down steps",
+        "Tries the steps"
+      ],
+      "previousKnowledge": "Children can name feelings and use simple calm-down steps and are ready to handle bigger feelings.",
+      "vocabulary": [
+        "calm",
+        "breathe",
+        "angry",
+        "body",
+        "help",
+        "quiet"
+      ],
+      "resources": [
+        "Four calm-down cards",
+        "A puppet",
+        "A bubble bottle"
+      ],
+      "starter": "Show the puppet who is very cross and say \"What can he do so his body calms down?\"",
+      "teacherActivities": [
+        "Show the four cards: stop, breathe, name the feeling and ask for help.",
+        "Model the steps with the puppet.",
+        "Practise stop with a hand signal and slow breathing.",
+        "Practise saying I feel angry and I need help."
+      ],
+      "learnerActivities": [
+        "Children name each step.",
+        "Children watch carefully.",
+        "Children stop and breathe.",
+        "Child says the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the four cards: stop, breathe, name the feeling and ask for help. Children: Children name each step.",
+        "Step 2. Teacher: Model the steps with the puppet. Children: Children watch carefully.",
+        "Step 3. Teacher: Practise stop with a hand signal and slow breathing. Children: Children stop and breathe.",
+        "Step 4. Teacher: Practise saying I feel angry and I need help. Children: Child says the sentence."
+      ],
+      "practical": {
+        "title": "Four steps",
+        "steps": [
+          "Stop and freeze.",
+          "Breathe slowly.",
+          "Name your feeling."
+        ],
+        "safety": "Keep the practice calm and short and never use a real upset child as an example. Offer the calm corner as a safe choice."
+      },
+      "differentiation": {
+        "support": "Breathe slowly with the teacher.",
+        "extension": "Ask the child to teach the steps to the puppet."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the first step?",
+            "expected": "Stop."
+          },
+          {
+            "question": "What is the last step?",
+            "expected": "Ask for help."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows four calm-down steps",
+        "Tries the steps"
+      ],
+      "conclusion": "Show the stop sign and breathe together.",
+      "homeConnection": "Show your family the stop and breathe steps.",
+      "teacherReflection": [
+        "Which children could show \"learn a four-step calm-down plan: stop, breathe, name it and ask for help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STOP",
+          "BREATHE"
+        ],
+        "pictures": [
+          "Calm-down cards"
+        ]
+      },
+      "activities": [
+        "Four steps"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T3-W02-D03",
+      "title": "The calm corner",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Calm-down steps",
+      "dayType": "practise",
+      "objectives": [
+        "Children will use the calm corner to recover and say how they feel when ready."
+      ],
+      "successCriteria": [
+        "Uses the calm corner",
+        "Says when they are ready"
+      ],
+      "previousKnowledge": "Children can name feelings and use simple calm-down steps and are ready to handle bigger feelings.",
+      "vocabulary": [
+        "calm",
+        "breathe",
+        "angry",
+        "body",
+        "help",
+        "quiet"
+      ],
+      "resources": [
+        "A calm corner with cushions",
+        "Soft toys",
+        "Picture books",
+        "A feelings thermometer"
+      ],
+      "starter": "Say \"This is our calm corner. It is a place to rest our feelings.\"",
+      "teacherActivities": [
+        "Show the calm corner and say it is for feeling better, not for being in trouble.",
+        "Show how to use it: sit, breathe, hold a soft toy and look at a book.",
+        "Let each child visit the corner for one minute and then say how they feel.",
+        "Show the feelings thermometer: how big is my feeling now?"
+      ],
+      "learnerActivities": [
+        "Children look at the corner.",
+        "Children copy the actions.",
+        "Child visits and says how they feel.",
+        "Child points to the thermometer."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the calm corner and say it is for feeling better, not for being in trouble. Children: Children look at the corner.",
+        "Step 2. Teacher: Show how to use it: sit, breathe, hold a soft toy and look at a book. Children: Children copy the actions.",
+        "Step 3. Teacher: Let each child visit the corner for one minute and then say how they feel. Children: Child visits and says how they feel.",
+        "Step 4. Teacher: Show the feelings thermometer: how big is my feeling now? Children: Child points to the thermometer."
+      ],
+      "practical": {
+        "title": "Visit the calm corner",
+        "steps": [
+          "Walk to the corner.",
+          "Breathe slowly.",
+          "Say how you feel."
+        ],
+        "safety": "Never use the calm corner as a punishment and keep an adult in view of the space. Keep items soft and clean."
+      },
+      "differentiation": {
+        "support": "Visit the corner with the teacher.",
+        "extension": "Ask the child to choose what helps them most in the corner."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the calm corner for?",
+            "expected": "To feel better."
+          },
+          {
+            "question": "What can you do there?",
+            "expected": "Breathe and hold a soft toy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses the calm corner",
+        "Shows how big a feeling is"
+      ],
+      "conclusion": "Take a calm breath and wave goodbye.",
+      "homeConnection": "Make a calm place at home with a cushion.",
+      "teacherReflection": [
+        "Which children could show \"use the calm corner to recover and say how they feel when ready\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CALM"
+        ],
+        "pictures": [
+          "A calm corner"
+        ]
+      },
+      "activities": [
+        "Visit the calm corner"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T3-W02-D04",
+      "title": "Asking for help",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Asking for help",
+      "dayType": "apply",
+      "objectives": [
+        "Children will ask a grown-up for help when they feel a big feeling."
+      ],
+      "successCriteria": [
+        "Asks for help in words",
+        "Names a grown-up to ask"
+      ],
+      "previousKnowledge": "Children can name feelings and use simple calm-down steps and are ready to handle bigger feelings.",
+      "vocabulary": [
+        "calm",
+        "breathe",
+        "angry",
+        "body",
+        "help",
+        "quiet"
+      ],
+      "resources": [
+        "A puppet",
+        "Pictures of safe grown-ups at school",
+        "Role-play props"
+      ],
+      "starter": "Say \"The puppet is too upset to calm down by himself. What can he do?\"",
+      "teacherActivities": [
+        "Show pictures of grown-ups at school who help: teacher, helper and head.",
+        "Teach the words: I feel upset. Please can you help me?",
+        "Let pairs role-play asking an adult for help.",
+        "Say that asking for help is brave and clever."
+      ],
+      "learnerActivities": [
+        "Children name them.",
+        "Children repeat the words.",
+        "Child asks for help in words.",
+        "Children say asking is brave."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of grown-ups at school who help: teacher, helper and head. Children: Children name them.",
+        "Step 2. Teacher: Teach the words: I feel upset. Please can you help me? Children: Children repeat the words.",
+        "Step 3. Teacher: Let pairs role-play asking an adult for help. Children: Child asks for help in words.",
+        "Step 4. Teacher: Say that asking for help is brave and clever. Children: Children say asking is brave."
+      ],
+      "practical": {
+        "title": "Ask for help",
+        "steps": [
+          "Find a grown-up.",
+          "Say I feel upset.",
+          "Say please help me."
+        ],
+        "safety": "Use puppets for the upset role and never act out real distress. Always thank a child who asks for help."
+      },
+      "differentiation": {
+        "support": "Say the words with the teacher.",
+        "extension": "Ask the child to say how to help a friend who is upset."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who can help you?",
+            "expected": "A teacher."
+          },
+          {
+            "question": "What do you say?",
+            "expected": "I feel upset. Please help me."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Asks for help",
+        "Names safe grown-ups"
+      ],
+      "conclusion": "Say thank you to the helpers and wave goodbye.",
+      "homeConnection": "Ask for help at home when you feel upset.",
+      "teacherReflection": [
+        "Which children could show \"ask a grown-up for help when they feel a big feeling\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HELP"
+        ],
+        "pictures": [
+          "A child asking for help"
+        ]
+      },
+      "activities": [
+        "Ask for help"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T3-W02-D05",
+      "title": "Big feelings check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Big feelings in my body",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child noticing and managing big feelings."
+      ],
+      "successCriteria": [
+        "Names a big feeling",
+        "Uses a calm-down step"
+      ],
+      "previousKnowledge": "Children can name feelings and use simple calm-down steps and are ready to handle bigger feelings.",
+      "vocabulary": [
+        "calm",
+        "breathe",
+        "angry",
+        "body",
+        "help",
+        "quiet"
+      ],
+      "resources": [
+        "Calm-down cards",
+        "A puppet",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about big feelings and staying calm.\"",
+      "teacherActivities": [
+        "Ask the child to name a big feeling and show it in the body.",
+        "Ask the child to show a calm-down step.",
+        "Ask who they can ask for help."
+      ],
+      "learnerActivities": [
+        "Child names and shows a feeling.",
+        "Child shows a step.",
+        "Child names a grown-up."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to name a big feeling and show it in the body. Children: Child names and shows a feeling.",
+        "Step 2. Teacher: Ask the child to show a calm-down step. Children: Child shows a step.",
+        "Step 3. Teacher: Ask who they can ask for help. Children: Child names a grown-up."
+      ],
+      "practical": {
+        "title": "Big feelings show",
+        "steps": [
+          "Name a feeling.",
+          "Show a calm-down step.",
+          "Name a helper."
+        ],
+        "safety": "Observe quietly and never expect a child to show a real upset. Provide a calm corner if needed."
+      },
+      "differentiation": {
+        "support": "Point to a calm-down card.",
+        "extension": "Ask the child to teach the steps to a friend."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names a big feeling; says where it is in the body; uses a calm-down step; asks for help.",
+        "questions": [
+          {
+            "question": "What can you do when you are angry?",
+            "expected": "Stop and breathe."
+          },
+          {
+            "question": "Who can you ask for help?",
+            "expected": "A teacher."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a big feelings record",
+        "Uses calm-down steps"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family how you calm down.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child noticing and managing big feelings\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A calm child"
+        ]
+      },
+      "activities": [
+        "Big feelings show"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

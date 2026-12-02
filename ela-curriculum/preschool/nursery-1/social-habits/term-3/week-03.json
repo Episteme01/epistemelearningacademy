@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N1-SOC-T3-W03",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 3,
+  "week": 3,
+  "title": "Working together",
+  "topic": "Cooperation",
+  "subtopics": [
+    "Building together",
+    "Sharing jobs",
+    "Team games"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will work with a partner or group to finish a task.",
+    "Children will share jobs and say what helped the team."
+  ],
+  "vocabulary": [
+    "team",
+    "together",
+    "share",
+    "job",
+    "build",
+    "help"
+  ],
+  "content": "Building together, sharing jobs, and team games.",
+  "teachingActivities": "Teamwork is practised with tasks that need more than one pair of hands: building a tower, carrying a long mat, passing a ball in a circle; assign roles, use \"we\" language, praise how the team worked, not who finished first; give every child a role and avoid competitive scoring.",
+  "learnerActivities": "Work with a partner or group to finish a task and say how the team helped.",
+  "resources": [
+    "Large blocks",
+    "A long mat or cloth to carry",
+    "A big ball",
+    "A parachute or sheet",
+    "A puppet",
+    "Pictures of teams"
+  ],
+  "assessment": "Observe whether each child takes a role and works with others on a task.",
+  "expectedOutcomes": [
+    "Works with others on a task.",
+    "Says one way the team helped."
+  ],
+  "crossCurricular": [
+    "PE: team games",
+    "Numeracy: counting together",
+    "Literacy: we and together words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T3-W03-D01",
+      "title": "We can do it together",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Cooperation",
+      "subtopic": "Building together",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will build something together and say how working as a team helped."
+      ],
+      "successCriteria": [
+        "Builds with a partner",
+        "Says how working together helped"
+      ],
+      "previousKnowledge": "Children have learnt to try, calm big feelings and ask for help and are ready to work together.",
+      "vocabulary": [
+        "team",
+        "together",
+        "share",
+        "job",
+        "build",
+        "help"
+      ],
+      "resources": [
+        "Large blocks",
+        "A puppet",
+        "A picture of a team"
+      ],
+      "starter": "Show a very big block and say \"I cannot lift this on my own. How can we move it?\"",
+      "teacherActivities": [
+        "Show how two people can lift the block together.",
+        "Pair children and give them blocks to build one tower together.",
+        "Ask children what each person did to help.",
+        "Say that when we work together, we can do big things."
+      ],
+      "learnerActivities": [
+        "Children watch and say together.",
+        "Pairs build a tower together.",
+        "Child says what they did.",
+        "Children repeat the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how two people can lift the block together. Children: Children watch and say together.",
+        "Step 2. Teacher: Pair children and give them blocks to build one tower together. Children: Pairs build a tower together.",
+        "Step 3. Teacher: Ask children what each person did to help. Children: Child says what they did.",
+        "Step 4. Teacher: Say that when we work together, we can do big things. Children: Children repeat the sentence."
+      ],
+      "practical": {
+        "title": "Team tower",
+        "steps": [
+          "Sit with a partner.",
+          "Add a block each.",
+          "Say we did it."
+        ],
+        "safety": "Use light blocks and keep towers low so that they do not fall on anyone. Keep other children at a safe distance."
+      },
+      "differentiation": {
+        "support": "Build with the teacher as the partner.",
+        "extension": "Ask the child to build with two friends."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you build?",
+            "expected": "A tower."
+          },
+          {
+            "question": "How did working together help?",
+            "expected": "We could build it faster."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Builds with a partner",
+        "Says teamwork helps"
+      ],
+      "conclusion": "Cheer for the team and wave goodbye.",
+      "homeConnection": "Do a job with a family member as a team.",
+      "teacherReflection": [
+        "Which children could show \"build something together and say how working as a team helped\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEAM",
+          "TOGETHER"
+        ],
+        "pictures": [
+          "Children building together"
+        ]
+      },
+      "activities": [
+        "Team tower"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T3-W03-D02",
+      "title": "Carry it together",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Cooperation",
+      "subtopic": "Sharing jobs",
+      "dayType": "explore",
+      "objectives": [
+        "Children will share the jobs in a group task of carrying a long mat."
+      ],
+      "successCriteria": [
+        "Takes a part of a shared job",
+        "Says what each person did"
+      ],
+      "previousKnowledge": "Children have learnt to try, calm big feelings and ask for help and are ready to work together.",
+      "vocabulary": [
+        "team",
+        "together",
+        "share",
+        "job",
+        "build",
+        "help"
+      ],
+      "resources": [
+        "A long mat",
+        "A small basket of toys",
+        "A puppet"
+      ],
+      "starter": "Say \"This mat is long. How can we carry it to the story corner?\"",
+      "teacherActivities": [
+        "Ask children for ideas about how to carry the long mat together.",
+        "Give each child a place along the mat to hold.",
+        "Walk together slowly to the story corner on the signal.",
+        "Talk about how everyone helped."
+      ],
+      "learnerActivities": [
+        "Children suggest ideas.",
+        "Child holds the mat.",
+        "Children walk together carefully.",
+        "Child says what they did."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children for ideas about how to carry the long mat together. Children: Children suggest ideas.",
+        "Step 2. Teacher: Give each child a place along the mat to hold. Children: Child holds the mat.",
+        "Step 3. Teacher: Walk together slowly to the story corner on the signal. Children: Children walk together carefully.",
+        "Step 4. Teacher: Talk about how everyone helped. Children: Child says what they did."
+      ],
+      "practical": {
+        "title": "Carry the mat",
+        "steps": [
+          "Hold your place.",
+          "Walk slowly together.",
+          "Put the mat down."
+        ],
+        "safety": "Use a light mat and clear the route. Walk slowly and stop at once on the signal so nobody trips."
+      },
+      "differentiation": {
+        "support": "Hold the mat beside the teacher.",
+        "extension": "Ask the child to be the leader who calls the signal."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How did we carry the mat?",
+            "expected": "Together with everyone holding."
+          },
+          {
+            "question": "What did you do?",
+            "expected": "Held the mat."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shares a job",
+        "Walks together carefully"
+      ],
+      "conclusion": "Sit on the mat and say well done.",
+      "homeConnection": "Carry something light with a family member.",
+      "teacherReflection": [
+        "Which children could show \"share the jobs in a group task of carrying a long mat\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHARE",
+          "JOB"
+        ],
+        "pictures": [
+          "Children carrying a mat"
+        ]
+      },
+      "activities": [
+        "Carry the mat"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T3-W03-D03",
+      "title": "Team games",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Cooperation",
+      "subtopic": "Team games",
+      "dayType": "practise",
+      "objectives": [
+        "Children will play team games that need everyone to help."
+      ],
+      "successCriteria": [
+        "Plays a team game",
+        "Says well done to teammates"
+      ],
+      "previousKnowledge": "Children have learnt to try, calm big feelings and ask for help and are ready to work together.",
+      "vocabulary": [
+        "team",
+        "together",
+        "share",
+        "job",
+        "build",
+        "help"
+      ],
+      "resources": [
+        "A big ball",
+        "A sheet or parachute",
+        "Soft balls"
+      ],
+      "starter": "Say \"In this game, nobody wins alone. We all win together.\"",
+      "teacherActivities": [
+        "Teach the sheet game: hold the edge and make the ball roll without falling off.",
+        "Let the group hold the sheet and keep the ball moving.",
+        "Try a second game: pass the ball round the circle without dropping it.",
+        "Say well done to the team and talk about how it worked."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Children play together with the sheet.",
+        "Children pass the ball.",
+        "Child says well done to teammates."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Teach the sheet game: hold the edge and make the ball roll without falling off. Children: Children listen.",
+        "Step 2. Teacher: Let the group hold the sheet and keep the ball moving. Children: Children play together with the sheet.",
+        "Step 3. Teacher: Try a second game: pass the ball round the circle without dropping it. Children: Children pass the ball.",
+        "Step 4. Teacher: Say well done to the team and talk about how it worked. Children: Child says well done to teammates."
+      ],
+      "practical": {
+        "title": "Sheet and ball",
+        "steps": [
+          "Hold the edge.",
+          "Lift together.",
+          "Keep the ball moving."
+        ],
+        "safety": "Use a soft ball and a clean sheet and keep the group small. Play on a clear floor and stop at the signal."
+      },
+      "differentiation": {
+        "support": "Hold the sheet with a helper.",
+        "extension": "Ask the child to make a new rule for the game."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did the team do?",
+            "expected": "Kept the ball moving."
+          },
+          {
+            "question": "What do we say to the team?",
+            "expected": "Well done."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays team games",
+        "Encourages teammates"
+      ],
+      "conclusion": "Clap for the team and say goodbye.",
+      "homeConnection": "Play a team game with family.",
+      "teacherReflection": [
+        "Which children could show \"play team games that need everyone to help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEAM",
+          "GAME"
+        ],
+        "pictures": [
+          "Children with a sheet"
+        ]
+      },
+      "activities": [
+        "Sheet and ball"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T3-W03-D04",
+      "title": "Team project",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Cooperation",
+      "subtopic": "Building together",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a group picture or model with each child taking a role."
+      ],
+      "successCriteria": [
+        "Takes a role in a group",
+        "Says what the team made"
+      ],
+      "previousKnowledge": "Children have learnt to try, calm big feelings and ask for help and are ready to work together.",
+      "vocabulary": [
+        "team",
+        "together",
+        "share",
+        "job",
+        "build",
+        "help"
+      ],
+      "resources": [
+        "A large sheet",
+        "Paint or crayons",
+        "Boxes and tubes",
+        "Glue"
+      ],
+      "starter": "Say \"Today our team will make one big picture. Everyone has a job.\"",
+      "teacherActivities": [
+        "Explain the project and assign roles: drawing, colouring, sticking and tidying.",
+        "Let groups work on the large sheet.",
+        "Remind children to say please and thank you to teammates.",
+        "Show the finished picture and say what the team made."
+      ],
+      "learnerActivities": [
+        "Children choose roles.",
+        "Children work on the picture together.",
+        "Child says please and thank you.",
+        "Child says what the team made."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the project and assign roles: drawing, colouring, sticking and tidying. Children: Children choose roles.",
+        "Step 2. Teacher: Let groups work on the large sheet. Children: Children work on the picture together.",
+        "Step 3. Teacher: Remind children to say please and thank you to teammates. Children: Child says please and thank you.",
+        "Step 4. Teacher: Show the finished picture and say what the team made. Children: Child says what the team made."
+      ],
+      "practical": {
+        "title": "Group picture",
+        "steps": [
+          "Choose a role.",
+          "Work on the picture.",
+          "Tidy up together."
+        ],
+        "safety": "Use non-toxic paint or crayons and cover tables. Keep scissors for adults only and wipe spills at once."
+      },
+      "differentiation": {
+        "support": "Work beside a helper.",
+        "extension": "Ask the child to lead a small team."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did your team make?",
+            "expected": "A big picture."
+          },
+          {
+            "question": "What was your role?",
+            "expected": "Drawing or sticking."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Works in a team",
+        "Takes a role"
+      ],
+      "conclusion": "Display the picture and say well done.",
+      "homeConnection": "Tell your family about our team picture.",
+      "teacherReflection": [
+        "Which children could show \"make a group picture or model with each child taking a role\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEAM"
+        ],
+        "pictures": [
+          "A group picture"
+        ]
+      },
+      "activities": [
+        "Group picture"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T3-W03-D05",
+      "title": "Teamwork check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Cooperation",
+      "subtopic": "Building together",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child working with others on a task."
+      ],
+      "successCriteria": [
+        "Takes a role",
+        "Works with others"
+      ],
+      "previousKnowledge": "Children have learnt to try, calm big feelings and ask for help and are ready to work together.",
+      "vocabulary": [
+        "team",
+        "together",
+        "share",
+        "job",
+        "build",
+        "help"
+      ],
+      "resources": [
+        "Large blocks",
+        "A long mat",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you work together to build or carry.\"",
+      "teacherActivities": [
+        "Give a group blocks and ask them to build one big thing.",
+        "Observe who takes a role and who encourages others.",
+        "Ask each child what they did to help."
+      ],
+      "learnerActivities": [
+        "Group builds together.",
+        "Children work and talk.",
+        "Child says what they did."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give a group blocks and ask them to build one big thing. Children: Group builds together.",
+        "Step 2. Teacher: Observe who takes a role and who encourages others. Children: Children work and talk.",
+        "Step 3. Teacher: Ask each child what they did to help. Children: Child says what they did."
+      ],
+      "practical": {
+        "title": "Team task",
+        "steps": [
+          "Plan together.",
+          "Build together.",
+          "Say what you did."
+        ],
+        "safety": "Keep towers low and the area clear. Observe quietly and never compare groups."
+      },
+      "differentiation": {
+        "support": "Work beside a helper.",
+        "extension": "Ask the child to explain how the team solved a problem."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: works with a partner or group; takes a role; says well done to others; says how the team helped.",
+        "questions": [
+          {
+            "question": "What did the team do?",
+            "expected": "Built together."
+          },
+          {
+            "question": "How did you help?",
+            "expected": "I added blocks."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a teamwork record",
+        "Works with others"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about our team.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child working with others on a task\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children building"
+        ]
+      },
+      "activities": [
+        "Team task"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
