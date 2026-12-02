@@ -1,0 +1,596 @@
+{
+  "id": "ELA-PS-N1-SOC-T2-W03",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 3,
+  "title": "Telling the truth",
+  "topic": "Honesty",
+  "subtopics": [
+    "What is true",
+    "Why truth matters",
+    "Saying sorry honestly"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say the difference between true and not true.",
+    "Children will say why telling the truth is good and say it when they have made a mistake."
+  ],
+  "vocabulary": [
+    "true",
+    "truth",
+    "honest",
+    "mistake",
+    "trust",
+    "sorry"
+  ],
+  "content": "What is true, why truth matters, and saying sorry honestly.",
+  "teachingActivities": "Teach true and not true with simple, clear examples (the sky is blue, a cat is a bird); use stories where a child tells the truth after a small mistake and is thanked for it; never trick or interrogate a child; praise honesty, even when it admits a mistake, so children learn that telling the truth is safe; use puppets and gentle role-play.",
+  "learnerActivities": "Say the difference between true and not true and tell the truth about a small mistake.",
+  "resources": [
+    "A puppet",
+    "A story about a broken cup",
+    "Picture cards: true and not true",
+    "Two hoops",
+    "A thumbs-up and thumbs-down"
+  ],
+  "assessment": "Observe whether each child tells true from not true and says why truth is good.",
+  "expectedOutcomes": [
+    "Tells true from not true in a story.",
+    "Tells the truth about a small mistake with support."
+  ],
+  "crossCurricular": [
+    "Literacy: story words",
+    "Numeracy: sorting true and not true",
+    "Art: honesty poster"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T2-W03-D01",
+      "title": "True or not true?",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Honesty",
+      "subtopic": "What is true",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say whether simple statements are true or not true."
+      ],
+      "successCriteria": [
+        "Says true or not true",
+        "Gives a true statement"
+      ],
+      "previousKnowledge": "Children have learnt respect for elders and are ready to learn about telling the truth.",
+      "vocabulary": [
+        "true",
+        "truth",
+        "honest",
+        "mistake",
+        "trust",
+        "sorry"
+      ],
+      "resources": [
+        "Picture cards",
+        "Two hoops: true and not true",
+        "A puppet"
+      ],
+      "starter": "Say \"A fish can fly. Is that true? A fish can swim. Is that true?\"",
+      "teacherActivities": [
+        "Say a true statement and a not true statement and explain which is which.",
+        "Show pictures and ask whether each statement about it is true.",
+        "Place picture cards into the true or not true hoop.",
+        "Ask each child to say one true thing about themselves."
+      ],
+      "learnerActivities": [
+        "Children say true or not true.",
+        "Child decides true or not true.",
+        "Child places a card.",
+        "Child says a true thing."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say a true statement and a not true statement and explain which is which. Children: Children say true or not true.",
+        "Step 2. Teacher: Show pictures and ask whether each statement about it is true. Children: Child decides true or not true.",
+        "Step 3. Teacher: Place picture cards into the true or not true hoop. Children: Child places a card.",
+        "Step 4. Teacher: Ask each child to say one true thing about themselves. Children: Child says a true thing."
+      ],
+      "practical": {
+        "title": "True hoops",
+        "steps": [
+          "Look at the card.",
+          "Say true or not true.",
+          "Place it in a hoop."
+        ],
+        "safety": "Use silly and safe statements and never use real names or family secrets. Keep the game light and kind."
+      },
+      "differentiation": {
+        "support": "Sort two cards with the teacher.",
+        "extension": "Ask the child to make a not true statement and say why."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is a fish able to fly?",
+            "expected": "No, that is not true."
+          },
+          {
+            "question": "What is true about you?",
+            "expected": "Their name or age."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells true from not true",
+        "Says a true statement"
+      ],
+      "conclusion": "Say one true thing and wave goodbye.",
+      "homeConnection": "Tell your family three true things about your day.",
+      "teacherReflection": [
+        "Which children could show \"say whether simple statements are true or not true\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TRUE",
+          "NOT TRUE"
+        ],
+        "pictures": [
+          "A fish swimming"
+        ]
+      },
+      "activities": [
+        "True hoops"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W03-D02",
+      "title": "The broken cup",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Honesty",
+      "subtopic": "Why truth matters",
+      "dayType": "explore",
+      "objectives": [
+        "Children will hear a story about telling the truth and say why truth matters."
+      ],
+      "successCriteria": [
+        "Says what the child in the story did",
+        "Says why truth is good"
+      ],
+      "previousKnowledge": "Children have learnt respect for elders and are ready to learn about telling the truth.",
+      "vocabulary": [
+        "true",
+        "truth",
+        "honest",
+        "mistake",
+        "trust",
+        "sorry"
+      ],
+      "resources": [
+        "A story with pictures",
+        "A cup",
+        "A puppet"
+      ],
+      "starter": "Hold up a cup and say \"Something happened to this cup. Let us hear the story.\"",
+      "teacherActivities": [
+        "Tell the story of Ada who drops a cup and tells her mother the truth.",
+        "Ask what Ada did and how her mother felt.",
+        "Explain that when we tell the truth, people trust us.",
+        "Ask how it feels to be honest."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Child says she told the truth.",
+        "Children repeat people trust us.",
+        "Child says it feels good."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Tell the story of Ada who drops a cup and tells her mother the truth. Children: Children listen.",
+        "Step 2. Teacher: Ask what Ada did and how her mother felt. Children: Child says she told the truth.",
+        "Step 3. Teacher: Explain that when we tell the truth, people trust us. Children: Children repeat people trust us.",
+        "Step 4. Teacher: Ask how it feels to be honest. Children: Child says it feels good."
+      ],
+      "practical": {
+        "title": "Story and talk",
+        "steps": [
+          "Listen to the story.",
+          "Say what Ada did.",
+          "Say how it felt."
+        ],
+        "safety": "Keep the story gentle and show that honesty is thanked. Do not use real accidents from the class as examples."
+      },
+      "differentiation": {
+        "support": "Point to Ada in the picture.",
+        "extension": "Ask the child to say what Ada could have done instead."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did Ada do?",
+            "expected": "She told the truth."
+          },
+          {
+            "question": "Why is telling the truth good?",
+            "expected": "People trust us."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Retells a truth story",
+        "Says why truth matters"
+      ],
+      "conclusion": "Say thank you for the truth and wave goodbye.",
+      "homeConnection": "Tell your family the broken cup story.",
+      "teacherReflection": [
+        "Which children could show \"hear a story about telling the truth and say why truth matters\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TRUTH",
+          "TRUST"
+        ],
+        "pictures": [
+          "A broken cup story"
+        ]
+      },
+      "activities": [
+        "Story and talk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W03-D03",
+      "title": "Telling the truth",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Honesty",
+      "subtopic": "Saying sorry honestly",
+      "dayType": "practise",
+      "objectives": [
+        "Children will practise saying the truth and sorry about a small mistake."
+      ],
+      "successCriteria": [
+        "Says what happened",
+        "Says sorry honestly"
+      ],
+      "previousKnowledge": "Children have learnt respect for elders and are ready to learn about telling the truth.",
+      "vocabulary": [
+        "true",
+        "truth",
+        "honest",
+        "mistake",
+        "trust",
+        "sorry"
+      ],
+      "resources": [
+        "A puppet",
+        "A spilled water scene with a cloth",
+        "A sorry card"
+      ],
+      "starter": "Say \"The puppet spilled water. He wants to say what happened. What should he say?\"",
+      "teacherActivities": [
+        "Show a puppet with spilled water and ask what he should do.",
+        "Model saying I spilled the water. I am sorry.",
+        "Let a child play the puppet and say what happened and sorry.",
+        "Thank the child and show the cloth to clean up together."
+      ],
+      "learnerActivities": [
+        "Children say tell the truth.",
+        "Children repeat the sentence.",
+        "Child says the truth and sorry.",
+        "Child helps to wipe up."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a puppet with spilled water and ask what he should do. Children: Children say tell the truth.",
+        "Step 2. Teacher: Model saying I spilled the water. I am sorry. Children: Children repeat the sentence.",
+        "Step 3. Teacher: Let a child play the puppet and say what happened and sorry. Children: Child says the truth and sorry.",
+        "Step 4. Teacher: Thank the child and show the cloth to clean up together. Children: Child helps to wipe up."
+      ],
+      "practical": {
+        "title": "Truth and sorry",
+        "steps": [
+          "Say what happened.",
+          "Say sorry.",
+          "Help to fix it."
+        ],
+        "safety": "Use a small amount of water on a tray and mop up at once to prevent slips. Always thank children for telling the truth."
+      },
+      "differentiation": {
+        "support": "Say the sentence with the teacher.",
+        "extension": "Ask the child to say what to do if you break something."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you say if you spill water?",
+            "expected": "I spilled it. I am sorry."
+          },
+          {
+            "question": "What do you do next?",
+            "expected": "Help to wipe it up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells the truth about a mistake",
+        "Helps to fix it"
+      ],
+      "conclusion": "Wipe hands and say well done.",
+      "homeConnection": "Tell the truth when something goes wrong at home.",
+      "teacherReflection": [
+        "Which children could show \"practise saying the truth and sorry about a small mistake\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SORRY"
+        ],
+        "pictures": [
+          "A puppet with spilled water"
+        ]
+      },
+      "activities": [
+        "Truth and sorry"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W03-D04",
+      "title": "Honest helpers",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Honesty",
+      "subtopic": "Why truth matters",
+      "dayType": "apply",
+      "objectives": [
+        "Children will act out telling the truth in a short role-play and make an honesty poster."
+      ],
+      "successCriteria": [
+        "Acts telling the truth",
+        "Adds to an honesty poster"
+      ],
+      "previousKnowledge": "Children have learnt respect for elders and are ready to learn about telling the truth.",
+      "vocabulary": [
+        "true",
+        "truth",
+        "honest",
+        "mistake",
+        "trust",
+        "sorry"
+      ],
+      "resources": [
+        "A large sheet",
+        "Crayons",
+        "Role-play props",
+        "A puppet"
+      ],
+      "starter": "Say \"Today you are honest helpers. Let us act out telling the truth.\"",
+      "teacherActivities": [
+        "Show a short scene: a child forgets to put away a toy and tells the teacher.",
+        "Let pairs act a similar scene and say what they tell.",
+        "Draw or stick pictures of honesty on the poster.",
+        "Read the poster words together."
+      ],
+      "learnerActivities": [
+        "Children watch.",
+        "Pairs act a scene.",
+        "Child adds a picture.",
+        "Children say the words."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a short scene: a child forgets to put away a toy and tells the teacher. Children: Children watch.",
+        "Step 2. Teacher: Let pairs act a similar scene and say what they tell. Children: Pairs act a scene.",
+        "Step 3. Teacher: Draw or stick pictures of honesty on the poster. Children: Child adds a picture.",
+        "Step 4. Teacher: Read the poster words together. Children: Children say the words."
+      ],
+      "practical": {
+        "title": "Honesty role-play",
+        "steps": [
+          "Act the scene.",
+          "Tell the truth.",
+          "Add to the poster."
+        ],
+        "safety": "Keep scenes light and use toys only. Praise every honest word and never act out frightening situations."
+      },
+      "differentiation": {
+        "support": "Act with the teacher.",
+        "extension": "Ask the child to think of a new honest scene."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you tell the teacher?",
+            "expected": "That I forgot the toy."
+          },
+          {
+            "question": "What is on our poster?",
+            "expected": "Truth and trust."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Acts honest behaviour",
+        "Contributes to a poster"
+      ],
+      "conclusion": "Hang the poster and say well done.",
+      "homeConnection": "Tell your family about the honesty poster.",
+      "teacherReflection": [
+        "Which children could show \"act out telling the truth in a short role-play and make an honesty poster\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HONEST"
+        ],
+        "pictures": [
+          "An honesty poster"
+        ]
+      },
+      "activities": [
+        "Honesty role-play"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W03-D05",
+      "title": "Truth check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Honesty",
+      "subtopic": "What is true",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child telling true from not true and saying why truth matters."
+      ],
+      "successCriteria": [
+        "Says true or not true",
+        "Says why truth matters"
+      ],
+      "previousKnowledge": "Children have learnt respect for elders and are ready to learn about telling the truth.",
+      "vocabulary": [
+        "true",
+        "truth",
+        "honest",
+        "mistake",
+        "trust",
+        "sorry"
+      ],
+      "resources": [
+        "Picture cards",
+        "A puppet",
+        "Record sheet"
+      ],
+      "starter": "Say \"Tell me what you know about telling the truth.\"",
+      "teacherActivities": [
+        "Show a card and ask the child if a statement is true.",
+        "Ask the child what to do when they make a mistake.",
+        "Ask why telling the truth is good."
+      ],
+      "learnerActivities": [
+        "Child says true or not true.",
+        "Child says tell the truth.",
+        "Child says people trust us."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a card and ask the child if a statement is true. Children: Child says true or not true.",
+        "Step 2. Teacher: Ask the child what to do when they make a mistake. Children: Child says tell the truth.",
+        "Step 3. Teacher: Ask why telling the truth is good. Children: Child says people trust us."
+      ],
+      "practical": {
+        "title": "Truth talk",
+        "steps": [
+          "Say true or not true.",
+          "Say what to do after a mistake.",
+          "Say why truth is good."
+        ],
+        "safety": "Observe kindly and never accuse a child. Offer a calm space if a child is upset."
+      },
+      "differentiation": {
+        "support": "Point to true or not true.",
+        "extension": "Ask the child to explain a story about truth."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: tells true from not true; says why truth matters; says what happened after a small mistake; says sorry honestly.",
+        "questions": [
+          {
+            "question": "What is true?",
+            "expected": "Something that really happened."
+          },
+          {
+            "question": "What do you do after a mistake?",
+            "expected": "Tell the truth and say sorry."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a truth record",
+        "Says why truth matters"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family one true thing about your day.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child telling true from not true and saying why truth matters\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A thumbs up"
+        ]
+      },
+      "activities": [
+        "Truth talk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

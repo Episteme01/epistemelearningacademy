@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-N1-SOC-T2-W06",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 6,
+  "title": "Good table manners",
+  "topic": "Manners",
+  "subtopics": [
+    "Washing before eating",
+    "Eating politely",
+    "Thanking for food"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will wash before eating and use polite words at meals.",
+    "Children will say thank you for food and for the people who made it."
+  ],
+  "vocabulary": [
+    "wash",
+    "eat",
+    "chew",
+    "spoon",
+    "thank you",
+    "food"
+  ],
+  "content": "Washing before eating, eating politely, and thanking for food.",
+  "teachingActivities": "Table manners are practised at the real snack or lunch time and in role-play with play food; teach washing hands first, sitting down to eat, chewing with the mouth closed, using a spoon or hand in the way the family does, not talking with a full mouth, and saying thank you; check allergies and follow the school food policy; never force a child to eat and respect different foods and customs.",
+  "learnerActivities": "Wash before eating, eat politely and say thank you for food.",
+  "resources": [
+    "A basin, soap and water",
+    "Play food, plates and cups",
+    "A picnic mat",
+    "Picture cards of table manners",
+    "A puppet who eats messily"
+  ],
+  "assessment": "Observe whether each child washes before eating and uses polite habits at snack time.",
+  "expectedOutcomes": [
+    "Washes before eating.",
+    "Uses polite eating habits and says thank you."
+  ],
+  "crossCurricular": [
+    "Science: healthy eating",
+    "Literacy: thank-you words",
+    "Numeracy: counting plates and spoons"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T2-W06-D01",
+      "title": "Wash before we eat",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Washing before eating",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say why and when to wash hands before eating and do it correctly."
+      ],
+      "successCriteria": [
+        "Washes hands before eating",
+        "Says why"
+      ],
+      "previousKnowledge": "Children have learnt about responsibility, truth and sorry and are ready to learn good table manners.",
+      "vocabulary": [
+        "wash",
+        "eat",
+        "chew",
+        "spoon",
+        "thank you",
+        "food"
+      ],
+      "resources": [
+        "A basin and water",
+        "Soap",
+        "A towel",
+        "Step pictures"
+      ],
+      "starter": "Say \"It is nearly snack time. What must we do first before we eat?\"",
+      "teacherActivities": [
+        "Show a picture of hands with germs and a clean hands picture.",
+        "Remind children of the hand-washing steps and song.",
+        "Let each child wash hands with soap at the basin before snack.",
+        "Ask why we wash before eating."
+      ],
+      "learnerActivities": [
+        "Children point to the clean hands.",
+        "Children sing and rub hands.",
+        "Child washes hands properly.",
+        "Child says to get germs off."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture of hands with germs and a clean hands picture. Children: Children point to the clean hands.",
+        "Step 2. Teacher: Remind children of the hand-washing steps and song. Children: Children sing and rub hands.",
+        "Step 3. Teacher: Let each child wash hands with soap at the basin before snack. Children: Child washes hands properly.",
+        "Step 4. Teacher: Ask why we wash before eating. Children: Child says to get germs off."
+      ],
+      "practical": {
+        "title": "Wash and dry",
+        "steps": [
+          "Wet your hands.",
+          "Rub with soap and sing.",
+          "Rinse and dry well."
+        ],
+        "safety": "Supervise at the basin and mop spills at once to prevent slips. Use mild soap and clean water and check for skin sensitivity."
+      },
+      "differentiation": {
+        "support": "Wash hands with the teacher’s help.",
+        "extension": "Ask the child to remind a friend to wash before eating."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we do before we eat?",
+            "expected": "Wash our hands."
+          },
+          {
+            "question": "Why do we wash?",
+            "expected": "To get germs off."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Washes before eating",
+        "Says why we wash"
+      ],
+      "conclusion": "Show clean hands and say goodbye.",
+      "homeConnection": "Wash your hands with soap before every meal.",
+      "teacherReflection": [
+        "Which children could show \"say why and when to wash hands before eating and do it correctly\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WASH",
+          "EAT"
+        ],
+        "pictures": [
+          "A basin and soap"
+        ]
+      },
+      "activities": [
+        "Wash and dry"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W06-D02",
+      "title": "Eating politely",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Eating politely",
+      "dayType": "explore",
+      "objectives": [
+        "Children will show polite ways to eat: sitting, chewing with the mouth closed and waiting for everyone."
+      ],
+      "successCriteria": [
+        "Sits to eat",
+        "Chews with the mouth closed"
+      ],
+      "previousKnowledge": "Children have learnt about responsibility, truth and sorry and are ready to learn good table manners.",
+      "vocabulary": [
+        "wash",
+        "eat",
+        "chew",
+        "spoon",
+        "thank you",
+        "food"
+      ],
+      "resources": [
+        "Play food and plates",
+        "A picnic mat",
+        "Manners picture cards",
+        "A puppet"
+      ],
+      "starter": "Show the puppet eating with his mouth open and talking and say \"Is this polite? What should he do?\"",
+      "teacherActivities": [
+        "Show manners cards: sit down, chew quietly, wait for everyone and use a napkin.",
+        "Show the puppet doing each manner right.",
+        "Let children practise with play food on a mat.",
+        "Talk about different ways families eat, with spoon, hand or fork, all with clean hands."
+      ],
+      "learnerActivities": [
+        "Children name each manner.",
+        "Children copy the actions.",
+        "Child pretends to eat politely.",
+        "Child says how their family eats."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show manners cards: sit down, chew quietly, wait for everyone and use a napkin. Children: Children name each manner.",
+        "Step 2. Teacher: Show the puppet doing each manner right. Children: Children copy the actions.",
+        "Step 3. Teacher: Let children practise with play food on a mat. Children: Child pretends to eat politely.",
+        "Step 4. Teacher: Talk about different ways families eat, with spoon, hand or fork, all with clean hands. Children: Child says how their family eats."
+      ],
+      "practical": {
+        "title": "Polite picnic",
+        "steps": [
+          "Sit on the mat.",
+          "Pretend to eat slowly.",
+          "Wait for everyone."
+        ],
+        "safety": "Use only play food unless allergies have been checked. Respect every family’s way of eating and never force a child to eat."
+      },
+      "differentiation": {
+        "support": "Eat with the teacher beside you.",
+        "extension": "Ask the child to tell the puppet one polite habit."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we chew?",
+            "expected": "With our mouth closed."
+          },
+          {
+            "question": "What do we do before we start?",
+            "expected": "Wait for everyone."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows polite eating habits",
+        "Respects different customs"
+      ],
+      "conclusion": "Clean the mat together and say goodbye.",
+      "homeConnection": "Eat politely with your family and tell us what you did.",
+      "teacherReflection": [
+        "Which children could show \"show polite ways to eat: sitting, chewing with the mouth closed and waiting for everyone\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CHEW",
+          "SIT"
+        ],
+        "pictures": [
+          "A polite picnic"
+        ]
+      },
+      "activities": [
+        "Polite picnic"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W06-D03",
+      "title": "Thank you for the food",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Thanking for food",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say thank you for food and for the people who prepare it."
+      ],
+      "successCriteria": [
+        "Says thank you for food",
+        "Names who made the food"
+      ],
+      "previousKnowledge": "Children have learnt about responsibility, truth and sorry and are ready to learn good table manners.",
+      "vocabulary": [
+        "wash",
+        "eat",
+        "chew",
+        "spoon",
+        "thank you",
+        "food"
+      ],
+      "resources": [
+        "Pictures of a farmer, a cook and a parent",
+        "A puppet",
+        "Play food"
+      ],
+      "starter": "Show a picture of a meal and say \"Who helped to bring this food to us?\"",
+      "teacherActivities": [
+        "Show pictures: the farmer grows food, the market sells it and the cook makes it.",
+        "Teach saying thank you for the food in a polite way.",
+        "Let children act serving play food and thanking.",
+        "Ask how it feels when someone says thank you for what we made."
+      ],
+      "learnerActivities": [
+        "Children name each person.",
+        "Children say thank you for the food.",
+        "Child serves and says thank you.",
+        "Child says it feels nice."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures: the farmer grows food, the market sells it and the cook makes it. Children: Children name each person.",
+        "Step 2. Teacher: Teach saying thank you for the food in a polite way. Children: Children say thank you for the food.",
+        "Step 3. Teacher: Let children act serving play food and thanking. Children: Child serves and says thank you.",
+        "Step 4. Teacher: Ask how it feels when someone says thank you for what we made. Children: Child says it feels nice."
+      ],
+      "practical": {
+        "title": "Thank the cook",
+        "steps": [
+          "Serve play food.",
+          "Say thank you.",
+          "Say who made it."
+        ],
+        "safety": "Respect all family and faith customs about thanks before meals and let children use their own words. Use play food only."
+      },
+      "differentiation": {
+        "support": "Say thank you with the teacher.",
+        "extension": "Ask the child to thank the school cook in person."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who grows our food?",
+            "expected": "The farmer."
+          },
+          {
+            "question": "What do we say for our food?",
+            "expected": "Thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Thanks for food",
+        "Names people who help"
+      ],
+      "conclusion": "Say thank you for today and wave goodbye.",
+      "homeConnection": "Say thank you to the person who cooks at home.",
+      "teacherReflection": [
+        "Which children could show \"say thank you for food and for the people who prepare it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "THANK YOU",
+          "FOOD"
+        ],
+        "pictures": [
+          "A farmer and a cook"
+        ]
+      },
+      "activities": [
+        "Thank the cook"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W06-D04",
+      "title": "Snack time manners",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Eating politely",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use table manners at a real snack time."
+      ],
+      "successCriteria": [
+        "Washes hands and sits to eat",
+        "Says please and thank you"
+      ],
+      "previousKnowledge": "Children have learnt about responsibility, truth and sorry and are ready to learn good table manners.",
+      "vocabulary": [
+        "wash",
+        "eat",
+        "chew",
+        "spoon",
+        "thank you",
+        "food"
+      ],
+      "resources": [
+        "A safe snack checked for allergies",
+        "Plates and cups",
+        "A basin and soap",
+        "Napkins"
+      ],
+      "starter": "Say \"It is snack time. Let us show our good table manners.\"",
+      "teacherActivities": [
+        "Check allergies and confirm the snack is safe for all children.",
+        "Let children wash hands in small groups.",
+        "Serve the snack and model please and thank you.",
+        "Eat slowly together and then tidy plates."
+      ],
+      "learnerActivities": [
+        "Children wait at their places.",
+        "Children wash their hands.",
+        "Child says please and thank you.",
+        "Child clears their plate."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Check allergies and confirm the snack is safe for all children. Children: Children wait at their places.",
+        "Step 2. Teacher: Let children wash hands in small groups. Children: Children wash their hands.",
+        "Step 3. Teacher: Serve the snack and model please and thank you. Children: Child says please and thank you.",
+        "Step 4. Teacher: Eat slowly together and then tidy plates. Children: Child clears their plate."
+      ],
+      "practical": {
+        "title": "Real snack manners",
+        "steps": [
+          "Wash your hands.",
+          "Sit and wait.",
+          "Eat politely and clear up."
+        ],
+        "safety": "Always check allergies and follow the school food policy. Sit children to eat and watch for choking on small or hard foods."
+      },
+      "differentiation": {
+        "support": "Eat with a helper.",
+        "extension": "Ask the child to help serve a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you do first?",
+            "expected": "Washed my hands."
+          },
+          {
+            "question": "What did you say?",
+            "expected": "Please and thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses manners at snack time",
+        "Clears up after eating"
+      ],
+      "conclusion": "Wipe tables and say well done.",
+      "homeConnection": "Show good manners at your next family meal.",
+      "teacherReflection": [
+        "Which children could show \"use table manners at a real snack time\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SNACK"
+        ],
+        "pictures": [
+          "Children at snack time"
+        ]
+      },
+      "activities": [
+        "Real snack manners"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W06-D05",
+      "title": "Table manners check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Eating politely",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child washing before eating and using polite habits."
+      ],
+      "successCriteria": [
+        "Washes before eating",
+        "Uses polite eating habits"
+      ],
+      "previousKnowledge": "Children have learnt about responsibility, truth and sorry and are ready to learn good table manners.",
+      "vocabulary": [
+        "wash",
+        "eat",
+        "chew",
+        "spoon",
+        "thank you",
+        "food"
+      ],
+      "resources": [
+        "Snack or play food",
+        "A basin and soap",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you get ready to eat and how you eat politely.\"",
+      "teacherActivities": [
+        "Watch each child wash hands.",
+        "Watch how the child sits and eats.",
+        "Ask the child to say thank you for the food."
+      ],
+      "learnerActivities": [
+        "Child washes hands.",
+        "Child eats politely.",
+        "Child says thank you for the food."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Watch each child wash hands. Children: Child washes hands.",
+        "Step 2. Teacher: Watch how the child sits and eats. Children: Child eats politely.",
+        "Step 3. Teacher: Ask the child to say thank you for the food. Children: Child says thank you for the food."
+      ],
+      "practical": {
+        "title": "Manners check",
+        "steps": [
+          "Wash your hands.",
+          "Eat politely.",
+          "Say thank you."
+        ],
+        "safety": "Check allergies and observe quietly. Never comment on how much a child eats."
+      },
+      "differentiation": {
+        "support": "Wash and eat with a helper.",
+        "extension": "Ask the child to explain why we wash before eating."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: washes before eating; sits to eat; chews with the mouth closed; says thank you for food.",
+        "questions": [
+          {
+            "question": "What do we do before eating?",
+            "expected": "Wash our hands."
+          },
+          {
+            "question": "What do we say after?",
+            "expected": "Thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a table manners record",
+        "Eats politely"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how to eat politely.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child washing before eating and using polite habits\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children eating politely"
+        ]
+      },
+      "activities": [
+        "Manners check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

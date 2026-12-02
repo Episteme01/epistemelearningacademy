@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-N1-SOC-T2-W05",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 5,
+  "title": "Taking responsibility",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Classroom jobs",
+    "Looking after my things",
+    "Tidying up"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will do a classroom job reliably.",
+    "Children will look after their own things and tidy up with their group."
+  ],
+  "vocabulary": [
+    "job",
+    "tidy",
+    "responsible",
+    "bag",
+    "look after",
+    "help"
+  ],
+  "content": "Classroom jobs, looking after my things, and tidying up.",
+  "teachingActivities": "Give every child a real job in the classroom on a rotation chart, teach where things belong and how to look after their own bag, shoes and cup, and practise a tidy-up routine with a song; praise effort, not perfection; stay calm when things go wrong; link responsibility to being trusted.",
+  "learnerActivities": "Do a classroom job, look after my things and tidy up with my group.",
+  "resources": [
+    "A job chart with pictures",
+    "Baskets and labelled shelves",
+    "Brooms, cloths and dustpans (child size)",
+    "A tidy-up song",
+    "Pictures of bags and shoes"
+  ],
+  "assessment": "Observe whether each child does a job and looks after their own things.",
+  "expectedOutcomes": [
+    "Does a classroom job.",
+    "Tidies up their own things."
+  ],
+  "crossCurricular": [
+    "Numeracy: sorting and counting items",
+    "Literacy: job words",
+    "Music: tidy-up song"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T2-W05-D01",
+      "title": "Classroom jobs",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Classroom jobs",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will choose and do a classroom job and say why jobs matter."
+      ],
+      "successCriteria": [
+        "Does a classroom job",
+        "Says why jobs matter"
+      ],
+      "previousKnowledge": "Children have learnt about family, respect, truth and sorry and are ready to take responsibility.",
+      "vocabulary": [
+        "job",
+        "tidy",
+        "responsible",
+        "bag",
+        "look after",
+        "help"
+      ],
+      "resources": [
+        "A job chart with pictures",
+        "Aprons or badges",
+        "A bell",
+        "A puppet"
+      ],
+      "starter": "Show the job chart and say \"Every helper has a job. Who will do which?\"",
+      "teacherActivities": [
+        "Show job pictures: line leader, door helper, plant waterer, book tidier.",
+        "Place each child’s name on a job for the day.",
+        "Let children do their jobs during the lesson.",
+        "Ask how it felt to do a job and why jobs help."
+      ],
+      "learnerActivities": [
+        "Children name the jobs.",
+        "Child takes a badge.",
+        "Child does the job.",
+        "Child says it helps everyone."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show job pictures: line leader, door helper, plant waterer, book tidier. Children: Children name the jobs.",
+        "Step 2. Teacher: Place each child’s name on a job for the day. Children: Child takes a badge.",
+        "Step 3. Teacher: Let children do their jobs during the lesson. Children: Child does the job.",
+        "Step 4. Teacher: Ask how it felt to do a job and why jobs help. Children: Child says it helps everyone."
+      ],
+      "practical": {
+        "title": "My job today",
+        "steps": [
+          "Find your job.",
+          "Do it carefully.",
+          "Say how it helped."
+        ],
+        "safety": "Choose safe jobs that suit the age and keep any water or tools supervised. Rotate jobs so that every child has a turn."
+      },
+      "differentiation": {
+        "support": "Do the job with a helper.",
+        "extension": "Ask the child to teach the job to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your job?",
+            "expected": "Line leader, plant waterer or book tidier."
+          },
+          {
+            "question": "Why do we have jobs?",
+            "expected": "To help the class."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Does a job",
+        "Says why jobs help"
+      ],
+      "conclusion": "Thank every helper and say goodbye.",
+      "homeConnection": "Do a job at home and tell us what you did.",
+      "teacherReflection": [
+        "Which children could show \"choose and do a classroom job and say why jobs matter\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "JOB",
+          "HELP"
+        ],
+        "pictures": [
+          "A job chart"
+        ]
+      },
+      "activities": [
+        "My job today"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W05-D02",
+      "title": "Looking after my things",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Looking after my things",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say where their things belong and look after them."
+      ],
+      "successCriteria": [
+        "Puts their things in the right place",
+        "Says why we look after things"
+      ],
+      "previousKnowledge": "Children have learnt about family, respect, truth and sorry and are ready to take responsibility.",
+      "vocabulary": [
+        "job",
+        "tidy",
+        "responsible",
+        "bag",
+        "look after",
+        "help"
+      ],
+      "resources": [
+        "Bags",
+        "Shoes",
+        "Cups",
+        "Labelled shelves",
+        "A puppet who loses things"
+      ],
+      "starter": "Show the puppet who cannot find his shoe and say \"What can he do to look after his things?\"",
+      "teacherActivities": [
+        "Show the places for bags, shoes and cups.",
+        "Show how to fold or hang a coat or put shoes in a pair.",
+        "Let children practise putting their own things away.",
+        "Ask why it helps to keep our things in the right place."
+      ],
+      "learnerActivities": [
+        "Children point to each place.",
+        "Children copy the action.",
+        "Child puts their things away.",
+        "Child says we can find them."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the places for bags, shoes and cups. Children: Children point to each place.",
+        "Step 2. Teacher: Show how to fold or hang a coat or put shoes in a pair. Children: Children copy the action.",
+        "Step 3. Teacher: Let children practise putting their own things away. Children: Child puts their things away.",
+        "Step 4. Teacher: Ask why it helps to keep our things in the right place. Children: Child says we can find them."
+      ],
+      "practical": {
+        "title": "My things",
+        "steps": [
+          "Pick up your bag.",
+          "Put it in its place.",
+          "Pair your shoes."
+        ],
+        "safety": "Keep walkways clear so nobody trips over bags. Label items with names and never compare belongings."
+      },
+      "differentiation": {
+        "support": "Put away one thing with help.",
+        "extension": "Ask the child to find and help a friend with theirs."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where does your bag go?",
+            "expected": "On the hook or shelf."
+          },
+          {
+            "question": "Why do we put things away?",
+            "expected": "So we can find them."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Looks after belongings",
+        "Knows where things go"
+      ],
+      "conclusion": "Check everything is in place and say well done.",
+      "homeConnection": "Put your bag and shoes in the same place every day.",
+      "teacherReflection": [
+        "Which children could show \"say where their things belong and look after them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BAG",
+          "SHOES"
+        ],
+        "pictures": [
+          "Bags on hooks"
+        ]
+      },
+      "activities": [
+        "My things"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W05-D03",
+      "title": "Tidy-up time",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Tidying up",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will tidy up the classroom with a group using a song."
+      ],
+      "successCriteria": [
+        "Tidies toys into the right place",
+        "Works with a group"
+      ],
+      "previousKnowledge": "Children have learnt about family, respect, truth and sorry and are ready to take responsibility.",
+      "vocabulary": [
+        "job",
+        "tidy",
+        "responsible",
+        "bag",
+        "look after",
+        "help"
+      ],
+      "resources": [
+        "Toys in baskets",
+        "A tidy-up song",
+        "Child-size brooms and cloths",
+        "Labelled shelves"
+      ],
+      "starter": "Play the tidy-up song and say \"When we hear the song, we all help.\"",
+      "teacherActivities": [
+        "Teach the tidy-up song and the signal.",
+        "Show where each kind of toy belongs by matching the picture on the shelf.",
+        "Let groups tidy different areas with the song.",
+        "Check the room together and say well done."
+      ],
+      "learnerActivities": [
+        "Children sing the song.",
+        "Children match toys to pictures.",
+        "Children tidy their area.",
+        "Children look at the tidy room."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Teach the tidy-up song and the signal. Children: Children sing the song.",
+        "Step 2. Teacher: Show where each kind of toy belongs by matching the picture on the shelf. Children: Children match toys to pictures.",
+        "Step 3. Teacher: Let groups tidy different areas with the song. Children: Children tidy their area.",
+        "Step 4. Teacher: Check the room together and say well done. Children: Children look at the tidy room."
+      ],
+      "practical": {
+        "title": "Tidy-up team",
+        "steps": [
+          "Listen to the song.",
+          "Put toys in baskets.",
+          "Check your area."
+        ],
+        "safety": "Keep floors clear and use only safe tools such as child-size brooms. Remind children not to run while carrying things."
+      },
+      "differentiation": {
+        "support": "Tidy with a helper.",
+        "extension": "Ask the child to be the tidy-up leader."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we do when we hear the song?",
+            "expected": "Tidy up."
+          },
+          {
+            "question": "Where does this toy go?",
+            "expected": "In the right basket."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tidies up with a group",
+        "Matches toys to places"
+      ],
+      "conclusion": "Clap for the tidy room and say goodbye.",
+      "homeConnection": "Help tidy your room at home.",
+      "teacherReflection": [
+        "Which children could show \"tidy up the classroom with a group using a song\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TIDY"
+        ],
+        "pictures": [
+          "A tidy classroom"
+        ]
+      },
+      "activities": [
+        "Tidy-up team"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W05-D04",
+      "title": "Responsible helpers",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Classroom jobs",
+      "dayType": "apply",
+      "objectives": [
+        "Children will carry out a short real task for the class without being reminded."
+      ],
+      "successCriteria": [
+        "Starts a job without being told",
+        "Finishes the job"
+      ],
+      "previousKnowledge": "Children have learnt about family, respect, truth and sorry and are ready to take responsibility.",
+      "vocabulary": [
+        "job",
+        "tidy",
+        "responsible",
+        "bag",
+        "look after",
+        "help"
+      ],
+      "resources": [
+        "Plant pots and water",
+        "A book shelf",
+        "A job list with pictures",
+        "Stickers"
+      ],
+      "starter": "Say \"Today you are the responsible helpers. You know your job. Can you do it without a reminder?\"",
+      "teacherActivities": [
+        "Show the list of jobs and ask each child to choose one.",
+        "Let children carry out the jobs while you watch quietly.",
+        "Notice and thank children who start without a reminder.",
+        "Talk about how it felt to be trusted."
+      ],
+      "learnerActivities": [
+        "Child chooses a job.",
+        "Child does the job alone.",
+        "Child receives thanks.",
+        "Child says it felt good."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the list of jobs and ask each child to choose one. Children: Child chooses a job.",
+        "Step 2. Teacher: Let children carry out the jobs while you watch quietly. Children: Child does the job alone.",
+        "Step 3. Teacher: Notice and thank children who start without a reminder. Children: Child receives thanks.",
+        "Step 4. Teacher: Talk about how it felt to be trusted. Children: Child says it felt good."
+      ],
+      "practical": {
+        "title": "Do it yourself",
+        "steps": [
+          "Choose a job.",
+          "Do it without a reminder.",
+          "Tell what you did."
+        ],
+        "safety": "Supervise any water use and keep floors dry. Use safe, light tasks only."
+      },
+      "differentiation": {
+        "support": "Start the job with an adult.",
+        "extension": "Ask the child to remind a friend kindly."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What job did you do?",
+            "expected": "Watering or tidying."
+          },
+          {
+            "question": "How did you feel?",
+            "expected": "Proud or happy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Does a job without a reminder",
+        "Feels trusted"
+      ],
+      "conclusion": "Say well done to the helpers and wave goodbye.",
+      "homeConnection": "Do a job at home without being asked.",
+      "teacherReflection": [
+        "Which children could show \"carry out a short real task for the class without being reminded\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TRUST"
+        ],
+        "pictures": [
+          "Children doing jobs"
+        ]
+      },
+      "activities": [
+        "Do it yourself"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W05-D05",
+      "title": "Responsibility check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Classroom jobs",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child doing jobs and looking after their things."
+      ],
+      "successCriteria": [
+        "Does a job",
+        "Looks after their things"
+      ],
+      "previousKnowledge": "Children have learnt about family, respect, truth and sorry and are ready to take responsibility.",
+      "vocabulary": [
+        "job",
+        "tidy",
+        "responsible",
+        "bag",
+        "look after",
+        "help"
+      ],
+      "resources": [
+        "Job chart",
+        "Bags and shoes",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you look after our class and your things.\"",
+      "teacherActivities": [
+        "Ask the child to do their job and watch.",
+        "Ask the child to put their things away.",
+        "Ask what a responsible helper does."
+      ],
+      "learnerActivities": [
+        "Child does the job.",
+        "Child puts things away.",
+        "Child says helps and tidies."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to do their job and watch. Children: Child does the job.",
+        "Step 2. Teacher: Ask the child to put their things away. Children: Child puts things away.",
+        "Step 3. Teacher: Ask what a responsible helper does. Children: Child says helps and tidies."
+      ],
+      "practical": {
+        "title": "Show responsibility",
+        "steps": [
+          "Do your job.",
+          "Put your things away.",
+          "Say what a helper does."
+        ],
+        "safety": "Observe quietly and never compare children. Keep floors clear."
+      },
+      "differentiation": {
+        "support": "Do one job with a helper.",
+        "extension": "Ask the child to explain why jobs matter."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: does a classroom job; looks after their things; tidies up with a group; starts a task without being reminded.",
+        "questions": [
+          {
+            "question": "What is a job?",
+            "expected": "Something we do to help."
+          },
+          {
+            "question": "What does a helper do?",
+            "expected": "Helps and tidies."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a responsibility record",
+        "Does jobs reliably"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family how you look after your things.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child doing jobs and looking after their things\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A tidy bag"
+        ]
+      },
+      "activities": [
+        "Show responsibility"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

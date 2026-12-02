@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-N1-SOC-T2-W07",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 7,
+  "title": "Helping at home and school",
+  "topic": "Responsibility",
+  "subtopics": [
+    "Helping at home",
+    "Helping at school",
+    "Helping in the community"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name jobs they can do to help at home and school.",
+    "Children will say how helping makes others feel."
+  ],
+  "vocabulary": [
+    "help",
+    "job",
+    "home",
+    "school",
+    "sweep",
+    "fetch"
+  ],
+  "content": "Helping at home, helping at school, and helping in the community.",
+  "teachingActivities": "Help is taught as an act of love: notice what needs doing, offer, do it kindly and say you are welcome; link to real jobs children can do safely such as setting a mat, fetching a cup, carrying a light bag, watering plants; accept all home practices and never judge a family’s jobs; praise noticing, not just doing.",
+  "learnerActivities": "Name ways to help at home, at school and in the community and say how helping makes others feel.",
+  "resources": [
+    "Pictures of helping at home, school and the community",
+    "Play kitchen items",
+    "A broom (child size)",
+    "A bag",
+    "A puppet",
+    "Stickers"
+  ],
+  "assessment": "Observe whether each child names a way to help and offers help in play.",
+  "expectedOutcomes": [
+    "Names a job they do at home.",
+    "Says how helping makes others feel."
+  ],
+  "crossCurricular": [
+    "Literacy: helping words",
+    "Numeracy: counting jobs",
+    "Art: a helping hands tree"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T2-W07-D01",
+      "title": "Helping at home",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Responsibility",
+      "subtopic": "Helping at home",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name jobs they can safely do to help at home."
+      ],
+      "successCriteria": [
+        "Names a job at home",
+        "Shows how to do it"
+      ],
+      "previousKnowledge": "Children have practised manners and responsibility and are ready to think about helping.",
+      "vocabulary": [
+        "help",
+        "job",
+        "home",
+        "school",
+        "sweep",
+        "fetch"
+      ],
+      "resources": [
+        "Pictures of home jobs",
+        "A child-size broom",
+        "A cloth",
+        "A mat"
+      ],
+      "starter": "Say \"What do you do to help at home? Show me with your hands.\"",
+      "teacherActivities": [
+        "Show pictures: sweeping, laying a mat, fetching a cup, folding clothes.",
+        "Show how to do one job safely and kindly.",
+        "Let children practise sweeping the mat or laying a cloth.",
+        "Ask how helping makes the family feel."
+      ],
+      "learnerActivities": [
+        "Children name each job.",
+        "Children watch carefully.",
+        "Child practises a job.",
+        "Child says happy and loved."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures: sweeping, laying a mat, fetching a cup, folding clothes. Children: Children name each job.",
+        "Step 2. Teacher: Show how to do one job safely and kindly. Children: Children watch carefully.",
+        "Step 3. Teacher: Let children practise sweeping the mat or laying a cloth. Children: Child practises a job.",
+        "Step 4. Teacher: Ask how helping makes the family feel. Children: Child says happy and loved."
+      ],
+      "practical": {
+        "title": "Helping hands",
+        "steps": [
+          "Choose a job picture.",
+          "Practise the job.",
+          "Say how it helps."
+        ],
+        "safety": "Use child-size, safe tools only and never ask children to use anything hot or sharp. Keep floors clear."
+      },
+      "differentiation": {
+        "support": "Practise a job with the teacher’s hand.",
+        "extension": "Ask the child to name three jobs they can do."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What job can you do at home?",
+            "expected": "Sweep or fetch a cup."
+          },
+          {
+            "question": "How does your family feel?",
+            "expected": "Happy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names helping jobs",
+        "Shows safe helping"
+      ],
+      "conclusion": "Show helping hands and say goodbye.",
+      "homeConnection": "Do one helping job at home today.",
+      "teacherReflection": [
+        "Which children could show \"name jobs they can safely do to help at home\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HELP",
+          "HOME"
+        ],
+        "pictures": [
+          "A child sweeping"
+        ]
+      },
+      "activities": [
+        "Helping hands"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W07-D02",
+      "title": "Helping at school",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Responsibility",
+      "subtopic": "Helping at school",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find ways to help teachers and friends at school."
+      ],
+      "successCriteria": [
+        "Names a way to help at school",
+        "Helps a friend"
+      ],
+      "previousKnowledge": "Children have practised manners and responsibility and are ready to think about helping.",
+      "vocabulary": [
+        "help",
+        "job",
+        "home",
+        "school",
+        "sweep",
+        "fetch"
+      ],
+      "resources": [
+        "A picture of a teacher and helpers",
+        "A puppet",
+        "A dropped bag scene"
+      ],
+      "starter": "Say \"A friend drops their bag. What can you do to help?\"",
+      "teacherActivities": [
+        "Show scenes at school where someone needs help.",
+        "Teach the helping words: Can I help you? and You are welcome.",
+        "Act out the scenes in pairs.",
+        "Notice real helping in the room and thank children for it."
+      ],
+      "learnerActivities": [
+        "Children say how to help.",
+        "Children repeat the words.",
+        "Pairs act helping.",
+        "Child receives thanks."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show scenes at school where someone needs help. Children: Children say how to help.",
+        "Step 2. Teacher: Teach the helping words: Can I help you? and You are welcome. Children: Children repeat the words.",
+        "Step 3. Teacher: Act out the scenes in pairs. Children: Pairs act helping.",
+        "Step 4. Teacher: Notice real helping in the room and thank children for it. Children: Child receives thanks."
+      ],
+      "practical": {
+        "title": "Help a friend",
+        "steps": [
+          "See a friend who needs help.",
+          "Ask can I help you.",
+          "Say you are welcome."
+        ],
+        "safety": "Use soft toys and light bags and never act out a real fall. Offer help only when asked or when it is safe."
+      },
+      "differentiation": {
+        "support": "Help with the teacher’s hand.",
+        "extension": "Ask the child to notice who needs help during the day."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What can you say to help?",
+            "expected": "Can I help you?"
+          },
+          {
+            "question": "What do you say after?",
+            "expected": "You are welcome."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Offers help politely",
+        "Names school helping jobs"
+      ],
+      "conclusion": "Say you are welcome and wave goodbye.",
+      "homeConnection": "Help someone and say you are welcome.",
+      "teacherReflection": [
+        "Which children could show \"find ways to help teachers and friends at school\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HELP",
+          "WELCOME"
+        ],
+        "pictures": [
+          "A child helping a friend"
+        ]
+      },
+      "activities": [
+        "Help a friend"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W07-D03",
+      "title": "Helpers in our community",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Responsibility",
+      "subtopic": "Helping in the community",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say how people and children help in the neighbourhood."
+      ],
+      "successCriteria": [
+        "Names a way to help the neighbourhood",
+        "Practises one"
+      ],
+      "previousKnowledge": "Children have practised manners and responsibility and are ready to think about helping.",
+      "vocabulary": [
+        "help",
+        "job",
+        "home",
+        "school",
+        "sweep",
+        "fetch"
+      ],
+      "resources": [
+        "Pictures of litter picking, watering plants, helping a neighbour",
+        "A basket",
+        "Gloves (adult use)"
+      ],
+      "starter": "Say \"Our school and homes are part of a neighbourhood. How can we help?\"",
+      "teacherActivities": [
+        "Show pictures of neighbours helping each other.",
+        "Ask children how they could help: greet, carry, share and keep clean.",
+        "Practise a role-play: help a neighbour carry a light basket.",
+        "Say that when we help, our neighbourhood is happy."
+      ],
+      "learnerActivities": [
+        "Children describe what they see.",
+        "Child gives an idea.",
+        "Child carries a light basket.",
+        "Children repeat the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of neighbours helping each other. Children: Children describe what they see.",
+        "Step 2. Teacher: Ask children how they could help: greet, carry, share and keep clean. Children: Child gives an idea.",
+        "Step 3. Teacher: Practise a role-play: help a neighbour carry a light basket. Children: Child carries a light basket.",
+        "Step 4. Teacher: Say that when we help, our neighbourhood is happy. Children: Children repeat the sentence."
+      ],
+      "practical": {
+        "title": "Neighbourhood helpers",
+        "steps": [
+          "Look at the picture.",
+          "Say how to help.",
+          "Act the help."
+        ],
+        "safety": "Use only light baskets and clean items and never ask children to pick up litter without adult supervision and gloves."
+      },
+      "differentiation": {
+        "support": "Act with the teacher.",
+        "extension": "Ask the child to think of a way to help an elderly neighbour."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How can you help your neighbours?",
+            "expected": "Greet them or carry things."
+          },
+          {
+            "question": "How do neighbours feel?",
+            "expected": "Happy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names community helping",
+        "Acts a helping scene"
+      ],
+      "conclusion": "Wave to the neighbourhood and say goodbye.",
+      "homeConnection": "Greet a neighbour and offer to help.",
+      "teacherReflection": [
+        "Which children could show \"say how people and children help in the neighbourhood\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "NEIGHBOUR"
+        ],
+        "pictures": [
+          "Neighbours helping"
+        ]
+      },
+      "activities": [
+        "Neighbourhood helpers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W07-D04",
+      "title": "Helping hands tree",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Responsibility",
+      "subtopic": "Helping at home",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a helping hands tree to show ways they help."
+      ],
+      "successCriteria": [
+        "Makes a hand cut-out",
+        "Says what they helped with"
+      ],
+      "previousKnowledge": "Children have practised manners and responsibility and are ready to think about helping.",
+      "vocabulary": [
+        "help",
+        "job",
+        "home",
+        "school",
+        "sweep",
+        "fetch"
+      ],
+      "resources": [
+        "Paper hands (pre-cut)",
+        "A tree drawn on a board",
+        "Crayons",
+        "Tape"
+      ],
+      "starter": "Say \"Each hand on our tree is a way we helped. What did you do today?\"",
+      "teacherActivities": [
+        "Show the empty tree and explain the helping hands idea.",
+        "Give each child a pre-cut hand to decorate.",
+        "Ask each child to say how they helped and write or draw it.",
+        "Stick the hands on the tree together."
+      ],
+      "learnerActivities": [
+        "Children look at the tree.",
+        "Child decorates a hand.",
+        "Child says how they helped.",
+        "Child places their hand on the tree."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the empty tree and explain the helping hands idea. Children: Children look at the tree.",
+        "Step 2. Teacher: Give each child a pre-cut hand to decorate. Children: Child decorates a hand.",
+        "Step 3. Teacher: Ask each child to say how they helped and write or draw it. Children: Child says how they helped.",
+        "Step 4. Teacher: Stick the hands on the tree together. Children: Child places their hand on the tree."
+      ],
+      "practical": {
+        "title": "Helping hands tree",
+        "steps": [
+          "Decorate a hand.",
+          "Say how you helped.",
+          "Stick it on the tree."
+        ],
+        "safety": "Use blunt tools and pre-cut shapes and non-toxic crayons. An adult handles the tape and scissors."
+      },
+      "differentiation": {
+        "support": "Decorate a hand with a helper.",
+        "extension": "Ask the child to add a new hand each week."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How did you help today?",
+            "expected": "I tidied or helped a friend."
+          },
+          {
+            "question": "What does the tree show?",
+            "expected": "Many ways we help."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Records how they helped",
+        "Contributes to a display"
+      ],
+      "conclusion": "Look at the tree and say well done.",
+      "homeConnection": "Tell your family one helping hand you added.",
+      "teacherReflection": [
+        "Which children could show \"make a helping hands tree to show ways they help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HANDS"
+        ],
+        "pictures": [
+          "A helping hands tree"
+        ]
+      },
+      "activities": [
+        "Helping hands tree"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W07-D05",
+      "title": "Helping check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Responsibility",
+      "subtopic": "Helping at home",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child offering help and naming ways to help."
+      ],
+      "successCriteria": [
+        "Names a way to help",
+        "Offers help politely"
+      ],
+      "previousKnowledge": "Children have practised manners and responsibility and are ready to think about helping.",
+      "vocabulary": [
+        "help",
+        "job",
+        "home",
+        "school",
+        "sweep",
+        "fetch"
+      ],
+      "resources": [
+        "Picture cards",
+        "A puppet",
+        "A light bag",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you help at home, at school and in the community.\"",
+      "teacherActivities": [
+        "Ask the child to name a way to help at home.",
+        "Show the puppet dropping a bag and ask what the child does.",
+        "Ask how helping makes people feel."
+      ],
+      "learnerActivities": [
+        "Child names a job.",
+        "Child offers help.",
+        "Child says happy."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to name a way to help at home. Children: Child names a job.",
+        "Step 2. Teacher: Show the puppet dropping a bag and ask what the child does. Children: Child offers help.",
+        "Step 3. Teacher: Ask how helping makes people feel. Children: Child says happy."
+      ],
+      "practical": {
+        "title": "Helping show",
+        "steps": [
+          "Name a way to help.",
+          "Help the puppet.",
+          "Say how it feels."
+        ],
+        "safety": "Observe quietly and use only a light bag. Never judge a family’s way of working."
+      },
+      "differentiation": {
+        "support": "Point to a picture of helping.",
+        "extension": "Ask the child to explain why helping is kind."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names a way to help at home; offers help politely; helps at school; says how helping feels.",
+        "questions": [
+          {
+            "question": "How can you help?",
+            "expected": "Sweep or carry."
+          },
+          {
+            "question": "What do you say?",
+            "expected": "Can I help you?"
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a helping record",
+        "Offers help kindly"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family how you help.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child offering help and naming ways to help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A child helping"
+        ]
+      },
+      "activities": [
+        "Helping show"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

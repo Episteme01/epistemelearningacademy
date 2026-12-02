@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N1-SOC-T2-W08",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 8,
+  "title": "Being patient",
+  "topic": "Self-control",
+  "subtopics": [
+    "Waiting calmly",
+    "Patience in a queue",
+    "Calm-down steps"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will wait calmly for something they want.",
+    "Children will use a simple calm-down step when they feel impatient."
+  ],
+  "vocabulary": [
+    "wait",
+    "patient",
+    "queue",
+    "calm",
+    "breathe",
+    "later"
+  ],
+  "content": "Waiting calmly, patience in a queue, and calm-down steps.",
+  "teachingActivities": "Patience is a skill built a little at a time: waiting two minutes, then three, with something to do; teach a queue with a clear spot, calm-down steps (breathe, count, think of something good) and the words \"I can wait\"; praise waiting; never leave a child to wait a long time without comfort; model patience yourself.",
+  "learnerActivities": "Wait calmly, stand in a queue and use a calm-down step when I feel impatient.",
+  "resources": [
+    "A sand timer",
+    "A line on the floor",
+    "A puppet who cannot wait",
+    "Calm-down cards",
+    "A bubble bottle for breathing",
+    "A song"
+  ],
+  "assessment": "Observe whether each child waits in a queue and uses a calm-down step with support.",
+  "expectedOutcomes": [
+    "Waits for a short time calmly.",
+    "Uses a calm-down step with support."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting while waiting",
+    "PE: queue games",
+    "Literacy: waiting words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T2-W08-D01",
+      "title": "Waiting calmly",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Self-control",
+      "subtopic": "Waiting calmly",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will wait for a short time calmly and say what they can do while they wait."
+      ],
+      "successCriteria": [
+        "Waits for a short time",
+        "Says one thing to do while waiting"
+      ],
+      "previousKnowledge": "Children have practised helping and manners and are ready to learn patience and waiting calmly.",
+      "vocabulary": [
+        "wait",
+        "patient",
+        "queue",
+        "calm",
+        "breathe",
+        "later"
+      ],
+      "resources": [
+        "A sand timer",
+        "A puppet",
+        "A small treat card",
+        "A song"
+      ],
+      "starter": "Show the puppet who cannot wait and say \"He wants it now! What can he do?\"",
+      "teacherActivities": [
+        "Show the sand timer and say we wait until the sand is done.",
+        "Suggest things to do while waiting: sing, count, breathe.",
+        "Wait together for a short time using a song or counting.",
+        "Praise waiting and say it gets easier with practice."
+      ],
+      "learnerActivities": [
+        "Children watch the sand.",
+        "Children choose a waiting activity.",
+        "Children wait calmly.",
+        "Child says I can wait."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the sand timer and say we wait until the sand is done. Children: Children watch the sand.",
+        "Step 2. Teacher: Suggest things to do while waiting: sing, count, breathe. Children: Children choose a waiting activity.",
+        "Step 3. Teacher: Wait together for a short time using a song or counting. Children: Children wait calmly.",
+        "Step 4. Teacher: Praise waiting and say it gets easier with practice. Children: Child says I can wait."
+      ],
+      "practical": {
+        "title": "Wait with the sand",
+        "steps": [
+          "Watch the timer.",
+          "Count quietly.",
+          "Say I can wait."
+        ],
+        "safety": "Keep waiting times short for young children and give a calm corner. Never make children wait for a long time without comfort."
+      },
+      "differentiation": {
+        "support": "Wait with the teacher’s hand.",
+        "extension": "Ask the child to wait and tell a friend how."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What can you do while you wait?",
+            "expected": "Count or breathe or sing."
+          },
+          {
+            "question": "What do you say?",
+            "expected": "I can wait."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Waits calmly",
+        "Says what to do while waiting"
+      ],
+      "conclusion": "Sing a short song and wave goodbye.",
+      "homeConnection": "Wait calmly for your meal at home and tell us how.",
+      "teacherReflection": [
+        "Which children could show \"wait for a short time calmly and say what they can do while they wait\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WAIT",
+          "CALM"
+        ],
+        "pictures": [
+          "A sand timer"
+        ]
+      },
+      "activities": [
+        "Wait with the sand"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W08-D02",
+      "title": "Standing in a queue",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Self-control",
+      "subtopic": "Patience in a queue",
+      "dayType": "explore",
+      "objectives": [
+        "Children will stand in a queue and wait for their turn."
+      ],
+      "successCriteria": [
+        "Stands in a line",
+        "Waits without pushing"
+      ],
+      "previousKnowledge": "Children have practised helping and manners and are ready to learn patience and waiting calmly.",
+      "vocabulary": [
+        "wait",
+        "patient",
+        "queue",
+        "calm",
+        "breathe",
+        "later"
+      ],
+      "resources": [
+        "A floor line",
+        "Footprint markers",
+        "A water jug and cups",
+        "A puppet"
+      ],
+      "starter": "Say \"Everyone wants water at the same time. How can we be fair?\"",
+      "teacherActivities": [
+        "Put footprint markers on the floor and ask children to stand on one.",
+        "Explain that the first one goes first and the rest wait.",
+        "Practise a queue to get a drink of water.",
+        "Talk about how it feels to wait and what helped."
+      ],
+      "learnerActivities": [
+        "Children stand on markers.",
+        "Children repeat first and last.",
+        "Child waits for a turn.",
+        "Child says counting helped."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put footprint markers on the floor and ask children to stand on one. Children: Children stand on markers.",
+        "Step 2. Teacher: Explain that the first one goes first and the rest wait. Children: Children repeat first and last.",
+        "Step 3. Teacher: Practise a queue to get a drink of water. Children: Child waits for a turn.",
+        "Step 4. Teacher: Talk about how it feels to wait and what helped. Children: Child says counting helped."
+      ],
+      "practical": {
+        "title": "Queue for water",
+        "steps": [
+          "Stand on a footprint.",
+          "Wait for your turn.",
+          "Say thank you."
+        ],
+        "safety": "Use unbreakable cups and a small amount of water and mop up spills. Keep a clear space between children and no pushing."
+      },
+      "differentiation": {
+        "support": "Stand beside the teacher.",
+        "extension": "Ask the child to be the queue leader."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who goes first in a queue?",
+            "expected": "The person at the front."
+          },
+          {
+            "question": "What do we do while we wait?",
+            "expected": "Stand still and be calm."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Waits in a queue",
+        "Does not push"
+      ],
+      "conclusion": "Walk back to the circle calmly and say goodbye.",
+      "homeConnection": "Wait your turn in a queue with a grown-up.",
+      "teacherReflection": [
+        "Which children could show \"stand in a queue and wait for their turn\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "QUEUE",
+          "LINE"
+        ],
+        "pictures": [
+          "Children in a queue"
+        ]
+      },
+      "activities": [
+        "Queue for water"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W08-D03",
+      "title": "Calm-down steps",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Self-control",
+      "subtopic": "Calm-down steps",
+      "dayType": "practise",
+      "objectives": [
+        "Children will use breathing and counting to calm down when they feel impatient."
+      ],
+      "successCriteria": [
+        "Takes a slow breath",
+        "Counts to calm down"
+      ],
+      "previousKnowledge": "Children have practised helping and manners and are ready to learn patience and waiting calmly.",
+      "vocabulary": [
+        "wait",
+        "patient",
+        "queue",
+        "calm",
+        "breathe",
+        "later"
+      ],
+      "resources": [
+        "Calm-down cards: breathe, count, think of something nice",
+        "A bubble bottle",
+        "A feather"
+      ],
+      "starter": "Blow a bubble slowly and say \"Slow breaths can help our bodies feel calm.\"",
+      "teacherActivities": [
+        "Show calm-down cards and name each step.",
+        "Practise breathing in through the nose and out like blowing a bubble.",
+        "Practise counting slowly to five.",
+        "Ask children to think of something that makes them happy."
+      ],
+      "learnerActivities": [
+        "Children repeat each step.",
+        "Children take slow breaths.",
+        "Children count to five.",
+        "Child shares a happy thing."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show calm-down cards and name each step. Children: Children repeat each step.",
+        "Step 2. Teacher: Practise breathing in through the nose and out like blowing a bubble. Children: Children take slow breaths.",
+        "Step 3. Teacher: Practise counting slowly to five. Children: Children count to five.",
+        "Step 4. Teacher: Ask children to think of something that makes them happy. Children: Child shares a happy thing."
+      ],
+      "practical": {
+        "title": "Calm bubbles",
+        "steps": [
+          "Breathe in slowly.",
+          "Blow out like a bubble.",
+          "Count to five."
+        ],
+        "safety": "Make sure bubble solution stays away from eyes and mouths and use gentle blowing. Offer a quiet space to any child who needs it."
+      },
+      "differentiation": {
+        "support": "Breathe slowly with the teacher.",
+        "extension": "Ask the child to teach the steps to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What can you do to calm down?",
+            "expected": "Breathe and count."
+          },
+          {
+            "question": "What can you think of?",
+            "expected": "Something that makes me happy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses calm-down steps",
+        "Names calming actions"
+      ],
+      "conclusion": "Take three slow breaths and wave goodbye.",
+      "homeConnection": "Show your family the bubble breath.",
+      "teacherReflection": [
+        "Which children could show \"use breathing and counting to calm down when they feel impatient\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BREATHE"
+        ],
+        "pictures": [
+          "A bubble bottle"
+        ]
+      },
+      "activities": [
+        "Calm bubbles"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W08-D04",
+      "title": "Patience game",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Self-control",
+      "subtopic": "Patience in a queue",
+      "dayType": "apply",
+      "objectives": [
+        "Children will play a game that needs patience and talk about how it felt to wait."
+      ],
+      "successCriteria": [
+        "Waits for a turn in a game",
+        "Uses a calm-down step"
+      ],
+      "previousKnowledge": "Children have practised helping and manners and are ready to learn patience and waiting calmly.",
+      "vocabulary": [
+        "wait",
+        "patient",
+        "queue",
+        "calm",
+        "breathe",
+        "later"
+      ],
+      "resources": [
+        "A balloon game or soft ball",
+        "A timer",
+        "Calm-down cards"
+      ],
+      "starter": "Say \"In this game, you must be patient to win a smile.\"",
+      "teacherActivities": [
+        "Explain the game: wait for the signal and then pass the soft ball.",
+        "Play in small groups and praise waiting for the signal.",
+        "Remind children to use a calm-down step if they feel impatient.",
+        "Talk about how it felt to wait."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Children wait for the signal.",
+        "Child breathes calmly.",
+        "Child says how it felt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the game: wait for the signal and then pass the soft ball. Children: Children listen.",
+        "Step 2. Teacher: Play in small groups and praise waiting for the signal. Children: Children wait for the signal.",
+        "Step 3. Teacher: Remind children to use a calm-down step if they feel impatient. Children: Child breathes calmly.",
+        "Step 4. Teacher: Talk about how it felt to wait. Children: Child says how it felt."
+      ],
+      "practical": {
+        "title": "Wait for the signal",
+        "steps": [
+          "Hold the ball gently.",
+          "Wait for the signal.",
+          "Pass the ball."
+        ],
+        "safety": "Use a soft ball and a clear floor and keep groups small. Never make the game a race."
+      },
+      "differentiation": {
+        "support": "Play with a helper.",
+        "extension": "Ask the child to be the signal giver."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you wait for?",
+            "expected": "The signal."
+          },
+          {
+            "question": "What helped you wait?",
+            "expected": "Breathing or counting."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Waits for a signal",
+        "Uses a calm-down step"
+      ],
+      "conclusion": "Clap for patient players and say goodbye.",
+      "homeConnection": "Play a waiting game with your family.",
+      "teacherReflection": [
+        "Which children could show \"play a game that needs patience and talk about how it felt to wait\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PATIENT"
+        ],
+        "pictures": [
+          "Children playing a game"
+        ]
+      },
+      "activities": [
+        "Wait for the signal"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T2-W08-D05",
+      "title": "Patience check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Self-control",
+      "subtopic": "Waiting calmly",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child waiting calmly and using calm-down steps."
+      ],
+      "successCriteria": [
+        "Waits calmly",
+        "Uses a calm-down step"
+      ],
+      "previousKnowledge": "Children have practised helping and manners and are ready to learn patience and waiting calmly.",
+      "vocabulary": [
+        "wait",
+        "patient",
+        "queue",
+        "calm",
+        "breathe",
+        "later"
+      ],
+      "resources": [
+        "A sand timer",
+        "A queue line",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you wait and how you calm down.\"",
+      "teacherActivities": [
+        "Ask the child to wait in the queue for a short time.",
+        "Ask the child to show a calm-down step.",
+        "Ask what to do when waiting is hard."
+      ],
+      "learnerActivities": [
+        "Child waits calmly.",
+        "Child shows a step.",
+        "Child says breathe or count."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to wait in the queue for a short time. Children: Child waits calmly.",
+        "Step 2. Teacher: Ask the child to show a calm-down step. Children: Child shows a step.",
+        "Step 3. Teacher: Ask what to do when waiting is hard. Children: Child says breathe or count."
+      ],
+      "practical": {
+        "title": "Patience show",
+        "steps": [
+          "Wait in the queue.",
+          "Show a calm-down step.",
+          "Say what helps."
+        ],
+        "safety": "Observe quietly and never test patience with a long wait. Offer a calm corner."
+      },
+      "differentiation": {
+        "support": "Wait with a helper.",
+        "extension": "Ask the child to explain why patience is good."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: waits calmly; stands in a queue; uses a calm-down step; says what helps when waiting is hard.",
+        "questions": [
+          {
+            "question": "How can you calm down?",
+            "expected": "Breathe and count."
+          },
+          {
+            "question": "Why do we wait?",
+            "expected": "To be fair."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a patience record",
+        "Waits calmly"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family how you wait calmly.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child waiting calmly and using calm-down steps\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A calm child"
+        ]
+      },
+      "activities": [
+        "Patience show"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
