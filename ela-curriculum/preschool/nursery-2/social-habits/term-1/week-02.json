@@ -1,0 +1,596 @@
+{
+  "id": "ELA-PS-N2-SOC-T1-W02",
+  "class": "Nursery 2",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 2,
+  "title": "Courtesy in conversation",
+  "topic": "Manners",
+  "subtopics": [
+    "Greeting visitors",
+    "Waiting to speak",
+    "Saying excuse me and thank you"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will greet visitors politely and look at the person they greet.",
+    "Children will wait for their turn to speak and say excuse me when they need to interrupt."
+  ],
+  "vocabulary": [
+    "greet",
+    "visitor",
+    "wait",
+    "listen",
+    "excuse me",
+    "turn"
+  ],
+  "content": "Greeting visitors, waiting to speak, and saying excuse me and thank you.",
+  "teachingActivities": "Teach courtesy as a set of small habits that make talking pleasant: look at the person, say their title or name, wait until they finish, and say excuse me if you must interrupt; practise greeting visitors with a handshake or a bow or kneel according to the family and local custom, never forcing a form of greeting on a child; invite a real visitor to the class in Day 4; use a talking object to show whose turn it is to speak.",
+  "learnerActivities": "Greet visitors, wait to speak and use excuse me and thank you.",
+  "resources": [
+    "A talking object such as a soft toy",
+    "Role-play phone",
+    "Pictures of people greeting",
+    "A class visitor",
+    "Puppets"
+  ],
+  "assessment": "Observe whether each child greets a visitor, waits for a turn to speak and uses excuse me.",
+  "expectedOutcomes": [
+    "Greets a visitor politely.",
+    "Waits for a turn to speak."
+  ],
+  "crossCurricular": [
+    "Literacy: speaking and listening",
+    "Numeracy: counting turns",
+    "Social: manners at home"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SOC-T1-W02-D01",
+      "title": "Greeting visitors",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Greeting visitors",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will greet a visitor with a smile, eye contact and a polite greeting."
+      ],
+      "successCriteria": [
+        "Greets a visitor politely",
+        "Looks at the person while greeting"
+      ],
+      "previousKnowledge": "Children know greetings and polite words from Nursery 1 and have a class promise.",
+      "vocabulary": [
+        "greet",
+        "visitor",
+        "wait",
+        "listen",
+        "excuse me",
+        "turn"
+      ],
+      "resources": [
+        "Pictures of people greeting in different ways",
+        "A puppet visitor",
+        "A door picture"
+      ],
+      "starter": "Knock on the door as the puppet visitor and say \"Good morning!\" then ask \"How should we greet our visitor?\"",
+      "teacherActivities": [
+        "Show pictures of greetings and talk about how families greet visitors.",
+        "Model a greeting: smile, look at the person, say good morning and their name.",
+        "Let each child greet the puppet visitor in turn.",
+        "Say how a visitor feels when we greet them kindly."
+      ],
+      "learnerActivities": [
+        "Children describe how they greet at home.",
+        "Children copy the greeting.",
+        "Child greets the puppet visitor.",
+        "Child says the visitor feels welcome."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of greetings and talk about how families greet visitors. Children: Children describe how they greet at home.",
+        "Step 2. Teacher: Model a greeting: smile, look at the person, say good morning and their name. Children: Children copy the greeting.",
+        "Step 3. Teacher: Let each child greet the puppet visitor in turn. Children: Child greets the puppet visitor.",
+        "Step 4. Teacher: Say how a visitor feels when we greet them kindly. Children: Child says the visitor feels welcome."
+      ],
+      "practical": {
+        "title": "Greet the visitor",
+        "steps": [
+          "Look at the visitor.",
+          "Smile and say good morning.",
+          "Say the visitor's name."
+        ],
+        "safety": "Respect each family's way of greeting and never force a child to touch or hug. Let shy children wave or smile instead."
+      },
+      "differentiation": {
+        "support": "Greet the puppet with an adult.",
+        "extension": "Ask the child to greet the visitor and ask how they are."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say to a visitor?",
+            "expected": "Good morning or welcome."
+          },
+          {
+            "question": "How do we look at a visitor?",
+            "expected": "We smile and look at them."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Greets visitors politely",
+        "Uses eye contact and a smile"
+      ],
+      "conclusion": "Wave goodbye to the puppet visitor.",
+      "homeConnection": "Greet a visitor to your home in a polite way.",
+      "teacherReflection": [
+        "Which children could show \"greet a visitor with a smile, eye contact and a polite greeting\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GREET",
+          "VISITOR"
+        ],
+        "pictures": [
+          "A child greeting a visitor"
+        ]
+      },
+      "activities": [
+        "Greet the visitor"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T1-W02-D02",
+      "title": "Waiting to speak",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Waiting to speak",
+      "dayType": "explore",
+      "objectives": [
+        "Children will wait for the talking object before speaking and listen to a friend."
+      ],
+      "successCriteria": [
+        "Waits for the talking object",
+        "Listens until a friend has finished"
+      ],
+      "previousKnowledge": "Children know greetings and polite words from Nursery 1 and have a class promise.",
+      "vocabulary": [
+        "greet",
+        "visitor",
+        "wait",
+        "listen",
+        "excuse me",
+        "turn"
+      ],
+      "resources": [
+        "A soft toy talking object",
+        "A circle of cushions",
+        "A puppet who talks too much"
+      ],
+      "starter": "Say \"The puppet talks and talks and nobody can say anything. What can we do?\"",
+      "teacherActivities": [
+        "Explain that only the child holding the talking toy speaks and all others listen.",
+        "Pass the toy and ask each child to say one thing about their favourite food.",
+        "Notice anyone who waits well and say what they did.",
+        "Talk about how it feels when somebody listens to us."
+      ],
+      "learnerActivities": [
+        "Children repeat the rule with a finger on lips.",
+        "Child speaks while holding the toy.",
+        "Child says they waited.",
+        "Child says it feels good."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain that only the child holding the talking toy speaks and all others listen. Children: Children repeat the rule with a finger on lips.",
+        "Step 2. Teacher: Pass the toy and ask each child to say one thing about their favourite food. Children: Child speaks while holding the toy.",
+        "Step 3. Teacher: Notice anyone who waits well and say what they did. Children: Child says they waited.",
+        "Step 4. Teacher: Talk about how it feels when somebody listens to us. Children: Child says it feels good."
+      ],
+      "practical": {
+        "title": "Talking toy circle",
+        "steps": [
+          "Wait for the toy.",
+          "Speak clearly.",
+          "Pass it on."
+        ],
+        "safety": "Sit with space between children and pass the toy gently. Never rush a child who is thinking and allow children to pass."
+      },
+      "differentiation": {
+        "support": "Hold the toy with a helper and say one word.",
+        "extension": "Ask the child to repeat what the friend said before they speak."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who can speak?",
+            "expected": "The child holding the toy."
+          },
+          {
+            "question": "What do others do?",
+            "expected": "They listen."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Waits to speak",
+        "Listens to a friend"
+      ],
+      "conclusion": "Pass the toy once more and say goodbye.",
+      "homeConnection": "Listen to a family member without interrupting and tell us.",
+      "teacherReflection": [
+        "Which children could show \"wait for the talking object before speaking and listen to a friend\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LISTEN",
+          "WAIT"
+        ],
+        "pictures": [
+          "A talking toy circle"
+        ]
+      },
+      "activities": [
+        "Talking toy circle"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T1-W02-D03",
+      "title": "Excuse me and thank you",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Saying excuse me and thank you",
+      "dayType": "practise",
+      "objectives": [
+        "Children will use excuse me to ask for attention and thank you to show gratitude in role-play."
+      ],
+      "successCriteria": [
+        "Says excuse me politely",
+        "Says thank you after help"
+      ],
+      "previousKnowledge": "Children know greetings and polite words from Nursery 1 and have a class promise.",
+      "vocabulary": [
+        "greet",
+        "visitor",
+        "wait",
+        "listen",
+        "excuse me",
+        "turn"
+      ],
+      "resources": [
+        "Role-play phone",
+        "A teacher puppet who is busy",
+        "Situation cards: need the toilet, need help, someone helped me"
+      ],
+      "starter": "Say \"I am busy talking with the puppet. How can you get my attention politely?\"",
+      "teacherActivities": [
+        "Model standing near, waiting a moment and saying excuse me, please.",
+        "Read a situation card and ask which words fit.",
+        "Let pairs role-play asking for help and thanking the helper.",
+        "Talk about how people feel when we are polite."
+      ],
+      "learnerActivities": [
+        "Children copy excuse me, please.",
+        "Child chooses excuse me or thank you.",
+        "Pairs role-play the scene.",
+        "Child says people feel happy."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model standing near, waiting a moment and saying excuse me, please. Children: Children copy excuse me, please.",
+        "Step 2. Teacher: Read a situation card and ask which words fit. Children: Child chooses excuse me or thank you.",
+        "Step 3. Teacher: Let pairs role-play asking for help and thanking the helper. Children: Pairs role-play the scene.",
+        "Step 4. Teacher: Talk about how people feel when we are polite. Children: Child says people feel happy."
+      ],
+      "practical": {
+        "title": "Excuse me role-play",
+        "steps": [
+          "Wait nearby.",
+          "Say excuse me, please.",
+          "Say thank you."
+        ],
+        "safety": "Keep role-play calm and gentle and never pull a person's clothes to get attention. Teach tapping an arm only when an adult has said it is fine."
+      },
+      "differentiation": {
+        "support": "Role-play with an adult.",
+        "extension": "Ask the child to teach a friend how to ask politely."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say to get attention?",
+            "expected": "Excuse me, please."
+          },
+          {
+            "question": "What do we say after help?",
+            "expected": "Thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses excuse me politely",
+        "Says thank you after help"
+      ],
+      "conclusion": "Say goodbye with polite words.",
+      "homeConnection": "Use excuse me and thank you three times at home.",
+      "teacherReflection": [
+        "Which children could show \"use excuse me to ask for attention and thank you to show gratitude in role-play\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "EXCUSE ME"
+        ],
+        "pictures": [
+          "A child waiting politely"
+        ]
+      },
+      "activities": [
+        "Excuse me role-play"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T1-W02-D04",
+      "title": "A visitor comes to class",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Greeting visitors",
+      "dayType": "apply",
+      "objectives": [
+        "Children will greet a real visitor, take turns to speak and thank them."
+      ],
+      "successCriteria": [
+        "Greets the visitor",
+        "Takes a turn to speak and says thank you"
+      ],
+      "previousKnowledge": "Children know greetings and polite words from Nursery 1 and have a class promise.",
+      "vocabulary": [
+        "greet",
+        "visitor",
+        "wait",
+        "listen",
+        "excuse me",
+        "turn"
+      ],
+      "resources": [
+        "A real visitor such as the head teacher or a parent",
+        "The talking toy",
+        "A thank-you card",
+        "Crayons"
+      ],
+      "starter": "Say \"A special visitor is coming. Let us show our best courtesy.\"",
+      "teacherActivities": [
+        "Prepare the class with the greeting and the talking toy rule.",
+        "Welcome the visitor and let each child greet them in turn.",
+        "Let the visitor share a short story or answer questions while children wait for the toy.",
+        "Make a thank-you card and say thank you as the visitor leaves."
+      ],
+      "learnerActivities": [
+        "Children practise the greeting.",
+        "Child greets the visitor politely.",
+        "Child waits and then asks a question.",
+        "Child says thank you."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Prepare the class with the greeting and the talking toy rule. Children: Children practise the greeting.",
+        "Step 2. Teacher: Welcome the visitor and let each child greet them in turn. Children: Child greets the visitor politely.",
+        "Step 3. Teacher: Let the visitor share a short story or answer questions while children wait for the toy. Children: Child waits and then asks a question.",
+        "Step 4. Teacher: Make a thank-you card and say thank you as the visitor leaves. Children: Child says thank you."
+      ],
+      "practical": {
+        "title": "Our visitor",
+        "steps": [
+          "Greet the visitor.",
+          "Wait for the toy.",
+          "Say thank you."
+        ],
+        "safety": "The visitor must be known to the school and always accompanied by a teacher. Keep the visit short and let shy children wave."
+      },
+      "differentiation": {
+        "support": "Greet with an adult beside you.",
+        "extension": "Ask the child to introduce the visitor to the class."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you say to the visitor?",
+            "expected": "Good morning."
+          },
+          {
+            "question": "What did you say at the end?",
+            "expected": "Thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Greets a real visitor",
+        "Takes a turn and thanks them"
+      ],
+      "conclusion": "Wave goodbye to the visitor.",
+      "homeConnection": "Tell your family about our visitor.",
+      "teacherReflection": [
+        "Which children could show \"greet a real visitor, take turns to speak and thank them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "THANK YOU"
+        ],
+        "pictures": [
+          "A visitor in class"
+        ]
+      },
+      "activities": [
+        "Our visitor"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T1-W02-D05",
+      "title": "Courtesy check",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Saying excuse me and thank you",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child greeting, waiting to speak and using excuse me and thank you."
+      ],
+      "successCriteria": [
+        "Greets politely",
+        "Uses excuse me and thank you"
+      ],
+      "previousKnowledge": "Children know greetings and polite words from Nursery 1 and have a class promise.",
+      "vocabulary": [
+        "greet",
+        "visitor",
+        "wait",
+        "listen",
+        "excuse me",
+        "turn"
+      ],
+      "resources": [
+        "A puppet",
+        "Situation cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me your best courtesy.\"",
+      "teacherActivities": [
+        "Ask the child to greet the puppet visitor.",
+        "Present a situation card and ask what the child would say.",
+        "Ask the child to wait for the talking toy and then speak."
+      ],
+      "learnerActivities": [
+        "Child greets the puppet.",
+        "Child uses excuse me or thank you.",
+        "Child waits and speaks."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to greet the puppet visitor. Children: Child greets the puppet.",
+        "Step 2. Teacher: Present a situation card and ask what the child would say. Children: Child uses excuse me or thank you.",
+        "Step 3. Teacher: Ask the child to wait for the talking toy and then speak. Children: Child waits and speaks."
+      ],
+      "practical": {
+        "title": "Courtesy check",
+        "steps": [
+          "Greet the puppet.",
+          "Use polite words.",
+          "Wait to speak."
+        ],
+        "safety": "Observe one by one in a quiet corner. Never compare children aloud and let shy children show with gestures."
+      },
+      "differentiation": {
+        "support": "Offer the puppet and a helper.",
+        "extension": "Ask the child to give an example of impolite talk and say how to make it polite."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: greets visitors politely; waits to speak; uses excuse me; says thank you without being reminded.",
+        "questions": [
+          {
+            "question": "What do you say to a visitor?",
+            "expected": "Good morning."
+          },
+          {
+            "question": "What do you say to get attention?",
+            "expected": "Excuse me."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a courtesy record",
+        "Uses polite words in conversation"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family how you greet a visitor.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child greeting, waiting to speak and using excuse me and thank you\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Polite children"
+        ]
+      },
+      "activities": [
+        "Courtesy check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

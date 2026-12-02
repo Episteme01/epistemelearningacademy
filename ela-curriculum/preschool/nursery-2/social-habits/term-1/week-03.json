@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N2-SOC-T1-W03",
+  "class": "Nursery 2",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 3,
+  "title": "How others feel",
+  "topic": "Empathy",
+  "subtopics": [
+    "Reading faces and feelings",
+    "Feeling with a friend",
+    "Kind things to do and say"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will read feelings on faces and in voices.",
+    "Children will choose a kind action for a friend who feels sad or worried."
+  ],
+  "vocabulary": [
+    "feeling",
+    "face",
+    "sad",
+    "worried",
+    "kind",
+    "comfort"
+  ],
+  "content": "Reading faces and feelings, feeling with a friend, and kind things to do and say.",
+  "teachingActivities": "Empathy begins with noticing: look at the face, the body and the voice; use feeling cards, mirrors and short stories with clear emotions; teach that we cannot see inside someone's head so we watch and ask; link feeling to kind action such as sit beside, say kind words, offer a toy, fetch a teacher; never ask children to share private family troubles; use puppets and stories rather than real incidents.",
+  "learnerActivities": "Read how a friend feels and choose a kind thing to do or say.",
+  "resources": [
+    "Feeling face cards",
+    "A mirror",
+    "A story about a child who loses a toy",
+    "Puppets",
+    "Paper hearts",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child names a friend's feeling and chooses a kind action.",
+  "expectedOutcomes": [
+    "Names how a friend might feel.",
+    "Chooses a kind action for a sad friend."
+  ],
+  "crossCurricular": [
+    "Literacy: feeling words",
+    "Art: face drawings",
+    "Science: faces and senses"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SOC-T1-W03-D01",
+      "title": "Reading faces",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Empathy",
+      "subtopic": "Reading faces and feelings",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will read feelings on faces and in voices and name them."
+      ],
+      "successCriteria": [
+        "Names a feeling from a face",
+        "Says how they know"
+      ],
+      "previousKnowledge": "Children can name basic feelings and use calm-down steps.",
+      "vocabulary": [
+        "feeling",
+        "face",
+        "sad",
+        "worried",
+        "kind",
+        "comfort"
+      ],
+      "resources": [
+        "Feeling face cards: happy, sad, worried, cross, surprised",
+        "A mirror",
+        "A puppet"
+      ],
+      "starter": "Pull a sad face and say \"What am I feeling? How do you know?\"",
+      "teacherActivities": [
+        "Show each face card and ask children to name the feeling.",
+        "Look in the mirror and make each face with the eyes, mouth and eyebrows.",
+        "Say a sentence in a happy voice and then a sad voice and ask which is which.",
+        "Say that we can ask a friend how they feel when we are not sure."
+      ],
+      "learnerActivities": [
+        "Children name each feeling.",
+        "Children make the faces.",
+        "Children name the feeling from the voice.",
+        "Child asks how are you feeling."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each face card and ask children to name the feeling. Children: Children name each feeling.",
+        "Step 2. Teacher: Look in the mirror and make each face with the eyes, mouth and eyebrows. Children: Children make the faces.",
+        "Step 3. Teacher: Say a sentence in a happy voice and then a sad voice and ask which is which. Children: Children name the feeling from the voice.",
+        "Step 4. Teacher: Say that we can ask a friend how they feel when we are not sure. Children: Child asks how are you feeling."
+      ],
+      "practical": {
+        "title": "Face detectives",
+        "steps": [
+          "Look at the card.",
+          "Name the feeling.",
+          "Make the face."
+        ],
+        "safety": "Use cards and mirrors only and never point out a real child's feelings in front of others. Keep the mood gentle."
+      },
+      "differentiation": {
+        "support": "Match a face to a name with a helper.",
+        "extension": "Ask the child to act a feeling for a friend to guess."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do you know someone is sad?",
+            "expected": "Their face looks down."
+          },
+          {
+            "question": "What can you ask a friend?",
+            "expected": "How are you feeling?"
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names feelings from faces",
+        "Says how they know"
+      ],
+      "conclusion": "Smile and wave goodbye.",
+      "homeConnection": "Look at the faces of your family and name how they feel.",
+      "teacherReflection": [
+        "Which children could show \"read feelings on faces and in voices and name them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HAPPY",
+          "SAD"
+        ],
+        "pictures": [
+          "Feeling face cards"
+        ]
+      },
+      "activities": [
+        "Face detectives"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T1-W03-D02",
+      "title": "Feeling with a friend",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Empathy",
+      "subtopic": "Feeling with a friend",
+      "dayType": "explore",
+      "objectives": [
+        "Children will listen to a story and say how a character feels and why."
+      ],
+      "successCriteria": [
+        "Says how the character feels",
+        "Says why"
+      ],
+      "previousKnowledge": "Children can name basic feelings and use calm-down steps.",
+      "vocabulary": [
+        "feeling",
+        "face",
+        "sad",
+        "worried",
+        "kind",
+        "comfort"
+      ],
+      "resources": [
+        "A short story with picture cards: Bisi loses her toy",
+        "A puppet Bisi",
+        "Feeling cards"
+      ],
+      "starter": "Say \"Bisi lost her favourite toy. How do you think Bisi feels? Let us find out.\"",
+      "teacherActivities": [
+        "Tell the story slowly showing each picture.",
+        "Pause and ask how Bisi feels now and how you know.",
+        "Ask whether the children have ever felt like Bisi.",
+        "Say that feeling with a friend is called being kind and caring."
+      ],
+      "learnerActivities": [
+        "Children listen and look at the pictures.",
+        "Child names the feeling and says why.",
+        "Child says when they felt like Bisi.",
+        "Child says caring."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Tell the story slowly showing each picture. Children: Children listen and look at the pictures.",
+        "Step 2. Teacher: Pause and ask how Bisi feels now and how you know. Children: Child names the feeling and says why.",
+        "Step 3. Teacher: Ask whether the children have ever felt like Bisi. Children: Child says when they felt like Bisi.",
+        "Step 4. Teacher: Say that feeling with a friend is called being kind and caring. Children: Child says caring."
+      ],
+      "practical": {
+        "title": "Bisi's feelings",
+        "steps": [
+          "Look at the picture.",
+          "Pick a feeling card.",
+          "Say why Bisi feels it."
+        ],
+        "safety": "Use only the story characters and never ask a child to share a private or painful family event. Offer a quiet space if a child becomes sad."
+      },
+      "differentiation": {
+        "support": "Pick a feeling card with a helper.",
+        "extension": "Ask the child to say how Bisi will feel when she gets help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How does Bisi feel?",
+            "expected": "Sad."
+          },
+          {
+            "question": "Why does she feel sad?",
+            "expected": "She lost her toy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names how a character feels",
+        "Gives a reason for the feeling"
+      ],
+      "conclusion": "Say goodbye to Bisi.",
+      "homeConnection": "Tell your family the story of Bisi and her toy.",
+      "teacherReflection": [
+        "Which children could show \"listen to a story and say how a character feels and why\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CARING"
+        ],
+        "pictures": [
+          "A child who lost a toy"
+        ]
+      },
+      "activities": [
+        "Bisi's feelings"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T1-W03-D03",
+      "title": "Kind things to do",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Empathy",
+      "subtopic": "Kind things to do and say",
+      "dayType": "practise",
+      "objectives": [
+        "Children will choose a kind action or kind words for a friend who feels sad or worried."
+      ],
+      "successCriteria": [
+        "Chooses a kind action",
+        "Says kind words"
+      ],
+      "previousKnowledge": "Children can name basic feelings and use calm-down steps.",
+      "vocabulary": [
+        "feeling",
+        "face",
+        "sad",
+        "worried",
+        "kind",
+        "comfort"
+      ],
+      "resources": [
+        "Puppets for a sad friend",
+        "Action cards: sit beside, share a toy, say kind words, get a teacher",
+        "Paper hearts"
+      ],
+      "starter": "Say \"Bisi is still sad. What kind things could we do to help her feel better?\"",
+      "teacherActivities": [
+        "Show each action card and talk about what it means.",
+        "Let children choose an action card for the sad puppet.",
+        "Practise the kind words: I am here, do you want to play, shall I get the teacher.",
+        "Act it out with a partner."
+      ],
+      "learnerActivities": [
+        "Children say what each card means.",
+        "Child chooses a card and says why.",
+        "Children say the kind words.",
+        "Pairs act kind words and actions."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each action card and talk about what it means. Children: Children say what each card means.",
+        "Step 2. Teacher: Let children choose an action card for the sad puppet. Children: Child chooses a card and says why.",
+        "Step 3. Teacher: Practise the kind words: I am here, do you want to play, shall I get the teacher. Children: Children say the kind words.",
+        "Step 4. Teacher: Act it out with a partner. Children: Pairs act kind words and actions."
+      ],
+      "practical": {
+        "title": "Help the sad friend",
+        "steps": [
+          "Choose a card.",
+          "Say kind words.",
+          "Do a kind action."
+        ],
+        "safety": "Use puppets for the sad friend and never force a hug. Ask permission before touching a friend and get a teacher for real upset."
+      },
+      "differentiation": {
+        "support": "Choose one card with an adult.",
+        "extension": "Ask the child to give another kind idea."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What kind words can we say?",
+            "expected": "I am here."
+          },
+          {
+            "question": "Who can we get to help?",
+            "expected": "A teacher."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses kind actions",
+        "Says kind words to a friend"
+      ],
+      "conclusion": "Give a paper heart to a friend and say goodbye.",
+      "homeConnection": "Do one kind thing for someone at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"choose a kind action or kind words for a friend who feels sad or worried\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "KIND",
+          "HELP"
+        ],
+        "pictures": [
+          "Kind action cards"
+        ]
+      },
+      "activities": [
+        "Help the sad friend"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T1-W03-D04",
+      "title": "Kindness hearts",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Empathy",
+      "subtopic": "Kind things to do and say",
+      "dayType": "apply",
+      "objectives": [
+        "Children will give a kind word or action to a friend and make a kindness heart."
+      ],
+      "successCriteria": [
+        "Gives a kind word or action",
+        "Makes a heart to give"
+      ],
+      "previousKnowledge": "Children can name basic feelings and use calm-down steps.",
+      "vocabulary": [
+        "feeling",
+        "face",
+        "sad",
+        "worried",
+        "kind",
+        "comfort"
+      ],
+      "resources": [
+        "Paper hearts",
+        "Crayons",
+        "A box for kindness",
+        "A puppet"
+      ],
+      "starter": "Say \"Today we are kindness detectives. We look for kind things in our friends and give them a heart.\"",
+      "teacherActivities": [
+        "Model giving a heart with a kind word to a friend.",
+        "Let children make a heart and draw a kind picture on it.",
+        "Let children give their heart to a friend with a kind word.",
+        "Talk about how it feels to give and to receive a kind word."
+      ],
+      "learnerActivities": [
+        "Children watch the model.",
+        "Child draws a heart.",
+        "Child gives a heart and says a kind word.",
+        "Child says how it feels."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model giving a heart with a kind word to a friend. Children: Children watch the model.",
+        "Step 2. Teacher: Let children make a heart and draw a kind picture on it. Children: Child draws a heart.",
+        "Step 3. Teacher: Let children give their heart to a friend with a kind word. Children: Child gives a heart and says a kind word.",
+        "Step 4. Teacher: Talk about how it feels to give and to receive a kind word. Children: Child says how it feels."
+      ],
+      "practical": {
+        "title": "Kindness hearts",
+        "steps": [
+          "Draw a heart.",
+          "Choose a friend.",
+          "Give it with a kind word."
+        ],
+        "safety": "Use blunt crayons and make sure every child receives a heart. Keep paper off the floor."
+      },
+      "differentiation": {
+        "support": "Give a heart with an adult beside you.",
+        "extension": "Ask the child to give a heart to someone who is often left out."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you give?",
+            "expected": "A heart."
+          },
+          {
+            "question": "What did you say?",
+            "expected": "A kind word."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Gives kind words",
+        "Makes a kindness heart"
+      ],
+      "conclusion": "Put hearts in the box and say goodbye.",
+      "homeConnection": "Give a kind word and a hug-free thank you to someone at home.",
+      "teacherReflection": [
+        "Which children could show \"give a kind word or action to a friend and make a kindness heart\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HEART"
+        ],
+        "pictures": [
+          "Paper hearts"
+        ]
+      },
+      "activities": [
+        "Kindness hearts"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T1-W03-D05",
+      "title": "Empathy check",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Empathy",
+      "subtopic": "Reading faces and feelings",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child naming how others feel and choosing a kind response."
+      ],
+      "successCriteria": [
+        "Names how a friend feels",
+        "Chooses a kind response"
+      ],
+      "previousKnowledge": "Children can name basic feelings and use calm-down steps.",
+      "vocabulary": [
+        "feeling",
+        "face",
+        "sad",
+        "worried",
+        "kind",
+        "comfort"
+      ],
+      "resources": [
+        "Feeling cards",
+        "A story card",
+        "A puppet",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you know what someone feels and how you help.\"",
+      "teacherActivities": [
+        "Show a face card and ask the child how the person feels.",
+        "Ask the child why they think so.",
+        "Ask what kind thing they could do or say."
+      ],
+      "learnerActivities": [
+        "Child names the feeling.",
+        "Child gives a reason.",
+        "Child chooses a kind response."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a face card and ask the child how the person feels. Children: Child names the feeling.",
+        "Step 2. Teacher: Ask the child why they think so. Children: Child gives a reason.",
+        "Step 3. Teacher: Ask what kind thing they could do or say. Children: Child chooses a kind response."
+      ],
+      "practical": {
+        "title": "Empathy check",
+        "steps": [
+          "Name the feeling.",
+          "Say why it is so.",
+          "Choose a kind response."
+        ],
+        "safety": "Observe one by one in a quiet corner. Never compare children aloud and use cards and puppets only."
+      },
+      "differentiation": {
+        "support": "Offer two face cards and a helper.",
+        "extension": "Ask the child to say how two different people might feel in the same story."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names feelings from faces; gives a reason for a feeling; chooses a kind action; uses kind words.",
+        "questions": [
+          {
+            "question": "How does this person feel?",
+            "expected": "Sad or worried or happy."
+          },
+          {
+            "question": "What could you do?",
+            "expected": "Say kind words."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an empathy record",
+        "Responds kindly to feelings"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how someone felt today.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child naming how others feel and choosing a kind response\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Feeling faces"
+        ]
+      },
+      "activities": [
+        "Empathy check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
