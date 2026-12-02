@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N2-SCI-T2-W09",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 2,
+  "week": 9,
+  "title": "Caring for our garden",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Watering and weeding",
+    "Looking after minibeasts",
+    "Our garden journal"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will care for the class garden by watering and weeding.",
+    "Children will keep a garden journal with drawings."
+  ],
+  "vocabulary": [
+    "garden",
+    "water",
+    "weed",
+    "care",
+    "journal",
+    "grow"
+  ],
+  "content": "Watering and weeding, looking after minibeasts, and our garden journal.",
+  "teachingActivities": "Consolidate plant and animal learning by caring for a small class garden or pots; use child-sized tools that are blunt and used only with an adult; teach to water at the roots in the early morning or evening, to pull weeds with an adult and to leave minibeasts alone and safe; keep a garden journal with drawings, tallies and sentences; make sure all children wash hands after soil work; the teacher checks the area for thorns, glass and snakes first.",
+  "learnerActivities": "Water, weed and care for the garden and record it in a journal.",
+  "resources": [
+    "Pots or a garden bed",
+    "Small watering cans",
+    "Child-size trowels",
+    "Gloves",
+    "Garden journal pages",
+    "Minibeast pictures",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child waters, weeds safely, protects minibeasts and keeps a journal.",
+  "expectedOutcomes": [
+    "Cares for plants in the garden.",
+    "Draws in a garden journal."
+  ],
+  "crossCurricular": [
+    "Social Habits: responsibility",
+    "Literacy: journal sentences",
+    "Numeracy: counting plants"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T2-W09-D01",
+      "title": "Watering and weeding",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Watering and weeding",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will water plants and remove weeds with care, saying why each job matters."
+      ],
+      "successCriteria": [
+        "Waters at the roots",
+        "Pulls a weed with an adult"
+      ],
+      "previousKnowledge": "Children have grown beans, studied plants and hunted for minibeasts.",
+      "vocabulary": [
+        "garden",
+        "water",
+        "weed",
+        "care",
+        "journal",
+        "grow"
+      ],
+      "resources": [
+        "Small watering cans",
+        "Pots or a garden bed",
+        "Gloves",
+        "Weed pictures"
+      ],
+      "starter": "Say \"Our garden needs us. Plants need water and the weeds take their food.\"",
+      "teacherActivities": [
+        "Show how to water gently at the roots and not on the leaves.",
+        "Explain that weeds are plants in the wrong place that take water and light.",
+        "Pull weeds with an adult holding the base of the weed.",
+        "Check the soil and decide which plants need water."
+      ],
+      "learnerActivities": [
+        "Children copy the gentle pouring.",
+        "Children say weeds take food.",
+        "Child pulls a weed with help.",
+        "Child decides which plant needs water."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to water gently at the roots and not on the leaves. Children: Children copy the gentle pouring.",
+        "Step 2. Teacher: Explain that weeds are plants in the wrong place that take water and light. Children: Children say weeds take food.",
+        "Step 3. Teacher: Pull weeds with an adult holding the base of the weed. Children: Child pulls a weed with help.",
+        "Step 4. Teacher: Check the soil and decide which plants need water. Children: Child decides which plant needs water."
+      ],
+      "practical": {
+        "title": "Care for the garden",
+        "steps": [
+          "Water at the roots.",
+          "Pull a weed.",
+          "Check the soil."
+        ],
+        "safety": "An adult checks the area for thorns, glass and snakes first. Wear gloves, use blunt tools only and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Water one pot with a helper.",
+        "extension": "Ask the child to explain how weeds harm other plants."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do we water at the roots?",
+            "expected": "The roots drink water."
+          },
+          {
+            "question": "What is a weed?",
+            "expected": "A plant in the wrong place."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Waters and weeds safely",
+        "Says why the jobs matter"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Help water a plant at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"water plants and remove weeds with care, saying why each job matters\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WEED",
+          "WATER"
+        ],
+        "pictures": [
+          "Children watering plants"
+        ]
+      },
+      "activities": [
+        "Care for the garden"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W09-D02",
+      "title": "Minibeasts in our garden",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Looking after minibeasts",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will make a safe home for minibeasts and say why they are helpful."
+      ],
+      "successCriteria": [
+        "Names a helpful minibeast",
+        "Helps make a minibeast home"
+      ],
+      "previousKnowledge": "Children have grown beans, studied plants and hunted for minibeasts.",
+      "vocabulary": [
+        "garden",
+        "water",
+        "weed",
+        "care",
+        "journal",
+        "grow"
+      ],
+      "resources": [
+        "Pictures of worms, bees and ladybirds",
+        "Dry leaves",
+        "Small logs",
+        "Stones",
+        "A garden corner"
+      ],
+      "starter": "Say \"Some minibeasts help the garden. Worms mix the soil and bees help flowers. How can we look after them?\"",
+      "teacherActivities": [
+        "Show pictures of worms, bees and ladybirds and say how each helps.",
+        "Explain that we keep a quiet corner with leaves, logs and stones for minibeasts to live.",
+        "Let children place leaves, logs and stones in the corner with an adult.",
+        "Agree to look but not touch and to keep the corner safe."
+      ],
+      "learnerActivities": [
+        "Children say how each one helps.",
+        "Children say a quiet corner helps them.",
+        "Child places leaves in the corner.",
+        "Child says the corner rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of worms, bees and ladybirds and say how each helps. Children: Children say how each one helps.",
+        "Step 2. Teacher: Explain that we keep a quiet corner with leaves, logs and stones for minibeasts to live. Children: Children say a quiet corner helps them.",
+        "Step 3. Teacher: Let children place leaves, logs and stones in the corner with an adult. Children: Child places leaves in the corner.",
+        "Step 4. Teacher: Agree to look but not touch and to keep the corner safe. Children: Child says the corner rule."
+      ],
+      "practical": {
+        "title": "Minibeast corner",
+        "steps": [
+          "Collect dry leaves.",
+          "Place them in the corner.",
+          "Say the corner rule."
+        ],
+        "safety": "An adult lifts and places logs and stones and checks the corner for bees nests and snakes. Children never touch animals and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Place leaves with a helper.",
+        "extension": "Ask the child to explain how bees help flowers."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do worms help?",
+            "expected": "They mix the soil."
+          },
+          {
+            "question": "How can we care for minibeasts?",
+            "expected": "Leave them safe in a corner."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names helpful minibeasts",
+        "Builds a minibeast corner"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Look for a helpful minibeast in your yard.",
+      "teacherReflection": [
+        "Which children could show \"make a safe home for minibeasts and say why they are helpful\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WORM",
+          "BEE"
+        ],
+        "pictures": [
+          "A minibeast corner"
+        ]
+      },
+      "activities": [
+        "Minibeast corner"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W09-D03",
+      "title": "Counting our garden",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our garden journal",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will count and measure plants in the garden and record the numbers."
+      ],
+      "successCriteria": [
+        "Counts plants",
+        "Records the number"
+      ],
+      "previousKnowledge": "Children have grown beans, studied plants and hunted for minibeasts.",
+      "vocabulary": [
+        "garden",
+        "water",
+        "weed",
+        "care",
+        "journal",
+        "grow"
+      ],
+      "resources": [
+        "Journal pages",
+        "Cubes for measuring",
+        "A tally chart",
+        "Pencils"
+      ],
+      "starter": "Say \"A good gardener counts and measures. How many plants do we have?\"",
+      "teacherActivities": [
+        "Count the plants in each pot or row aloud together.",
+        "Measure two plants with cubes and compare which is taller.",
+        "Record the number of plants on a tally chart.",
+        "Say one sentence about the garden, such as there are five plants."
+      ],
+      "learnerActivities": [
+        "Children count the plants aloud.",
+        "Child measures a plant with cubes.",
+        "Child makes tally marks.",
+        "Child says a garden sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Count the plants in each pot or row aloud together. Children: Children count the plants aloud.",
+        "Step 2. Teacher: Measure two plants with cubes and compare which is taller. Children: Child measures a plant with cubes.",
+        "Step 3. Teacher: Record the number of plants on a tally chart. Children: Child makes tally marks.",
+        "Step 4. Teacher: Say one sentence about the garden, such as there are five plants. Children: Child says a garden sentence."
+      ],
+      "practical": {
+        "title": "Garden counting",
+        "steps": [
+          "Count the plants.",
+          "Measure with cubes.",
+          "Record on the chart."
+        ],
+        "safety": "Work in a small group beside an adult and keep pots on a flat surface. Wash hands after touching soil."
+      },
+      "differentiation": {
+        "support": "Count to five with a helper.",
+        "extension": "Ask the child to find the difference between two plant heights."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many plants have we?",
+            "expected": "The number they counted."
+          },
+          {
+            "question": "Which plant is taller?",
+            "expected": "The one measured longer."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts and measures plants",
+        "Records numbers"
+      ],
+      "conclusion": "Put the cubes away and say goodbye.",
+      "homeConnection": "Count the plants or pots at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"count and measure plants in the garden and record the numbers\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "COUNT"
+        ],
+        "pictures": [
+          "A garden tally chart"
+        ]
+      },
+      "activities": [
+        "Garden counting"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W09-D04",
+      "title": "Our garden journal",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our garden journal",
+      "dayType": "apply",
+      "objectives": [
+        "Children will keep a garden journal with a drawing, a tally and a sentence."
+      ],
+      "successCriteria": [
+        "Draws the garden",
+        "Writes or says a sentence"
+      ],
+      "previousKnowledge": "Children have grown beans, studied plants and hunted for minibeasts.",
+      "vocabulary": [
+        "garden",
+        "water",
+        "weed",
+        "care",
+        "journal",
+        "grow"
+      ],
+      "resources": [
+        "Garden journal pages",
+        "Crayons",
+        "Sentence starters on a card",
+        "Photographs of the garden"
+      ],
+      "starter": "Say \"A journal is a diary for our garden. Let us write what we did and what we saw.\"",
+      "teacherActivities": [
+        "Model a journal page with a drawing, a tally and a sentence.",
+        "Let children draw the part of the garden they like best.",
+        "Help children add a tally or number and a sentence starter.",
+        "Share pages in pairs and talk about what they noticed."
+      ],
+      "learnerActivities": [
+        "Children look at the model page.",
+        "Child draws a part of the garden.",
+        "Child writes or says a sentence.",
+        "Child shares a journal page."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model a journal page with a drawing, a tally and a sentence. Children: Children look at the model page.",
+        "Step 2. Teacher: Let children draw the part of the garden they like best. Children: Child draws a part of the garden.",
+        "Step 3. Teacher: Help children add a tally or number and a sentence starter. Children: Child writes or says a sentence.",
+        "Step 4. Teacher: Share pages in pairs and talk about what they noticed. Children: Child shares a journal page."
+      ],
+      "practical": {
+        "title": "Garden journal",
+        "steps": [
+          "Draw the garden.",
+          "Add a number.",
+          "Say a sentence."
+        ],
+        "safety": "Use blunt crayons at a table and keep paper off the floor. Tidy crayons into a pot and wash hands after soil work."
+      },
+      "differentiation": {
+        "support": "Draw one plant and tell a helper.",
+        "extension": "Ask the child to write two sentences about what changed in the garden."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you draw?",
+            "expected": "Something in the garden."
+          },
+          {
+            "question": "What did you notice?",
+            "expected": "A change or a minibeast."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Keeps a garden journal",
+        "Describes the garden in a sentence"
+      ],
+      "conclusion": "Display the journals and say goodbye.",
+      "homeConnection": "Draw something from your yard and tell your family about it.",
+      "teacherReflection": [
+        "Which children could show \"keep a garden journal with a drawing, a tally and a sentence\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "JOURNAL"
+        ],
+        "pictures": [
+          "A garden journal page"
+        ]
+      },
+      "activities": [
+        "Garden journal"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W09-D05",
+      "title": "Garden care check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Watering and weeding",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child caring for the garden safely and recording in a journal."
+      ],
+      "successCriteria": [
+        "Cares for plants safely",
+        "Records in a journal"
+      ],
+      "previousKnowledge": "Children have grown beans, studied plants and hunted for minibeasts.",
+      "vocabulary": [
+        "garden",
+        "water",
+        "weed",
+        "care",
+        "journal",
+        "grow"
+      ],
+      "resources": [
+        "Watering cans",
+        "A garden journal",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you care for our garden.\"",
+      "teacherActivities": [
+        "Ask the child to water a pot at the roots and say why.",
+        "Ask the child to name a helpful minibeast and say how it helps.",
+        "Ask the child to show a journal page."
+      ],
+      "learnerActivities": [
+        "Child waters and says why.",
+        "Child names a helpful minibeast.",
+        "Child shows and explains a journal page."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to water a pot at the roots and say why. Children: Child waters and says why.",
+        "Step 2. Teacher: Ask the child to name a helpful minibeast and say how it helps. Children: Child names a helpful minibeast.",
+        "Step 3. Teacher: Ask the child to show a journal page. Children: Child shows and explains a journal page."
+      ],
+      "practical": {
+        "title": "Garden check",
+        "steps": [
+          "Water a pot.",
+          "Name a helper minibeast.",
+          "Show the journal."
+        ],
+        "safety": "Observe one by one near a tray for water. Never compare children aloud and wash hands after soil work."
+      },
+      "differentiation": {
+        "support": "Offer one task and a helper.",
+        "extension": "Ask the child to teach a friend how to water."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: waters and weeds safely; names helpful minibeasts; counts and measures plants; keeps a journal.",
+        "questions": [
+          {
+            "question": "Why do we water plants?",
+            "expected": "Plants need water to live."
+          },
+          {
+            "question": "Why do we protect minibeasts?",
+            "expected": "They help the garden."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a garden care record",
+        "Cares for plants safely"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how we care for our garden.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child caring for the garden safely and recording in a journal\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A school garden"
+        ]
+      },
+      "activities": [
+        "Garden check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

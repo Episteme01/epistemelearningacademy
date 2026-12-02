@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N2-SCI-T2-W01",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 2,
+  "week": 1,
+  "title": "Living and not living",
+  "topic": "Living things",
+  "subtopics": [
+    "Things that are living",
+    "Things that were once living",
+    "Things that were never alive"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say what living things do: move, grow, eat, breathe and have babies.",
+    "Children will sort things into living, once living and never alive."
+  ],
+  "vocabulary": [
+    "living",
+    "alive",
+    "dead",
+    "grow",
+    "move",
+    "never alive"
+  ],
+  "content": "Things that are living, things that were once living, and things that were never alive.",
+  "teachingActivities": "Teach the simple signs of living things: they move, grow, need food and water, and have young; use real examples such as a plant, an ant, a child and a pet; introduce \"once living\" with a dry leaf, a wooden spoon and a bone from a picture; things never alive include stones, plastic and water; accept that wind makes things move and clouds seem to move without being alive; handle plants and insects gently and wash hands after.",
+  "learnerActivities": "Sort things into living, once living and never alive.",
+  "resources": [
+    "A potted plant",
+    "A dry leaf and a twig",
+    "A stone and a plastic toy",
+    "Pictures of animals and people",
+    "Three sorting hoops",
+    "A magnifier"
+  ],
+  "assessment": "Observe whether each child sorts things into three groups and gives a reason.",
+  "expectedOutcomes": [
+    "Names things living things do.",
+    "Sorts things into three groups."
+  ],
+  "crossCurricular": [
+    "Literacy: describing words",
+    "Numeracy: sorting and counting",
+    "Social Habits: caring for living things"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T2-W01-D01",
+      "title": "Living things",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Living things",
+      "subtopic": "Things that are living",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name signs that show something is living."
+      ],
+      "successCriteria": [
+        "Names a living thing",
+        "Says one sign of life"
+      ],
+      "previousKnowledge": "Children finished Term 1 investigating senses, the body, materials, water and weather.",
+      "vocabulary": [
+        "living",
+        "alive",
+        "dead",
+        "grow",
+        "move",
+        "never alive"
+      ],
+      "resources": [
+        "A potted plant",
+        "Pictures of a child, a dog and a tree",
+        "A puppet",
+        "A magnifier"
+      ],
+      "starter": "Say \"Look at the plant and at me. What is the same? We both need water and we both grow.\"",
+      "teacherActivities": [
+        "Show the plant and ask if it grows, needs water and has young ones.",
+        "Show pictures of a child, a dog and a tree and ask if each is living.",
+        "Say that living things move, grow, eat or drink and have young.",
+        "Let children look at the plant with a magnifier and name one sign of life."
+      ],
+      "learnerActivities": [
+        "Children say yes to each question.",
+        "Children say each one is living.",
+        "Children repeat the four signs with actions.",
+        "Child names one sign of life."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the plant and ask if it grows, needs water and has young ones. Children: Children say yes to each question.",
+        "Step 2. Teacher: Show pictures of a child, a dog and a tree and ask if each is living. Children: Children say each one is living.",
+        "Step 3. Teacher: Say that living things move, grow, eat or drink and have young. Children: Children repeat the four signs with actions.",
+        "Step 4. Teacher: Let children look at the plant with a magnifier and name one sign of life. Children: Child names one sign of life."
+      ],
+      "practical": {
+        "title": "Signs of life",
+        "steps": [
+          "Look at the picture.",
+          "Ask if it grows.",
+          "Say it is living."
+        ],
+        "safety": "Handle the plant gently and keep the pot on a tray. Wash hands afterwards and mop any spilled soil or water at once."
+      },
+      "differentiation": {
+        "support": "Match two living things with a helper.",
+        "extension": "Ask the child to find a living thing outside and name its signs of life."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is a tree living?",
+            "expected": "Yes, it grows."
+          },
+          {
+            "question": "Name one sign of life.",
+            "expected": "It grows or moves."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names living things",
+        "Says signs of life"
+      ],
+      "conclusion": "Wave goodbye to the plant and sing a goodbye song.",
+      "homeConnection": "Find three living things at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"name signs that show something is living\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LIVING",
+          "GROWS"
+        ],
+        "pictures": [
+          "A plant and a dog"
+        ]
+      },
+      "activities": [
+        "Signs of life"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W01-D02",
+      "title": "Once living things",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Living things",
+      "subtopic": "Things that were once living",
+      "dayType": "explore",
+      "objectives": [
+        "Children will explore things that were once living and say what they came from."
+      ],
+      "successCriteria": [
+        "Names a once-living thing",
+        "Says what it came from"
+      ],
+      "previousKnowledge": "Children finished Term 1 investigating senses, the body, materials, water and weather.",
+      "vocabulary": [
+        "living",
+        "alive",
+        "dead",
+        "grow",
+        "move",
+        "never alive"
+      ],
+      "resources": [
+        "A dry leaf",
+        "A wooden spoon",
+        "A cotton cloth",
+        "A paper sheet",
+        "A bone picture"
+      ],
+      "starter": "Hold up a wooden spoon and say \"This was once part of a tree. It is not alive now.\"",
+      "teacherActivities": [
+        "Show the wooden spoon and explain that it came from a tree.",
+        "Show the dry leaf, cotton cloth and paper and talk about plants they came from.",
+        "Explain that once-living things do not grow or eat now.",
+        "Let children find once-living things in the classroom."
+      ],
+      "learnerActivities": [
+        "Children say it came from a tree.",
+        "Children touch each and say what it came from.",
+        "Children say it does not grow now.",
+        "Child finds a once-living thing."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the wooden spoon and explain that it came from a tree. Children: Children say it came from a tree.",
+        "Step 2. Teacher: Show the dry leaf, cotton cloth and paper and talk about plants they came from. Children: Children touch each and say what it came from.",
+        "Step 3. Teacher: Explain that once-living things do not grow or eat now. Children: Children say it does not grow now.",
+        "Step 4. Teacher: Let children find once-living things in the classroom. Children: Child finds a once-living thing."
+      ],
+      "practical": {
+        "title": "Once-living hunt",
+        "steps": [
+          "Look around the room.",
+          "Find something from a plant.",
+          "Show your friend."
+        ],
+        "safety": "Use only dry, clean and large items and no sharp edges. Wash hands after touching leaves and wood."
+      },
+      "differentiation": {
+        "support": "Touch the objects with a helper and say tree.",
+        "extension": "Ask the child to explain how paper comes from a tree."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did the wooden spoon come from?",
+            "expected": "A tree."
+          },
+          {
+            "question": "Does a dry leaf grow now?",
+            "expected": "No, it does not grow."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names once-living things",
+        "Knows what they came from"
+      ],
+      "conclusion": "Put objects back and say goodbye.",
+      "homeConnection": "Find something made of wood or cotton and tell us.",
+      "teacherReflection": [
+        "Which children could show \"explore things that were once living and say what they came from\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ONCE",
+          "WOOD"
+        ],
+        "pictures": [
+          "A wooden spoon and dry leaf"
+        ]
+      },
+      "activities": [
+        "Once-living hunt"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W01-D03",
+      "title": "Never alive",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Living things",
+      "subtopic": "Things that were never alive",
+      "dayType": "practise",
+      "objectives": [
+        "Children will sort things that were never alive from living and once-living things."
+      ],
+      "successCriteria": [
+        "Names a never-alive thing",
+        "Sorts into three groups"
+      ],
+      "previousKnowledge": "Children finished Term 1 investigating senses, the body, materials, water and weather.",
+      "vocabulary": [
+        "living",
+        "alive",
+        "dead",
+        "grow",
+        "move",
+        "never alive"
+      ],
+      "resources": [
+        "A stone",
+        "A plastic toy",
+        "A cup of water",
+        "A plant",
+        "A dry leaf",
+        "Three hoops"
+      ],
+      "starter": "Show a stone and say \"Does it grow? Does it eat? It was never alive.\"",
+      "teacherActivities": [
+        "Show the stone, plastic toy and water and say they were never alive.",
+        "Label three hoops: living, once living and never alive.",
+        "Give each child an item to place in the right hoop and say why.",
+        "Check the hoops together and fix any mistakes kindly."
+      ],
+      "learnerActivities": [
+        "Children say never alive for each.",
+        "Children look at the labels.",
+        "Child places an item and gives a reason.",
+        "Children check and agree on the sorting."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the stone, plastic toy and water and say they were never alive. Children: Children say never alive for each.",
+        "Step 2. Teacher: Label three hoops: living, once living and never alive. Children: Children look at the labels.",
+        "Step 3. Teacher: Give each child an item to place in the right hoop and say why. Children: Child places an item and gives a reason.",
+        "Step 4. Teacher: Check the hoops together and fix any mistakes kindly. Children: Children check and agree on the sorting."
+      ],
+      "practical": {
+        "title": "Sort into three",
+        "steps": [
+          "Pick an item.",
+          "Decide which group.",
+          "Place it in a hoop."
+        ],
+        "safety": "Use only large, smooth objects and keep water in a sealed bottle. Mop spills at once and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Sort into two hoops only with a helper.",
+        "extension": "Ask the child to find something hard to sort and explain why."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is a stone living?",
+            "expected": "No, it was never alive."
+          },
+          {
+            "question": "Where does a dry leaf go?",
+            "expected": "In the once-living hoop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts into three groups",
+        "Gives reasons for sorting"
+      ],
+      "conclusion": "Tidy the hoops and say goodbye.",
+      "homeConnection": "Sort the things in your bag into living, once living and never alive.",
+      "teacherReflection": [
+        "Which children could show \"sort things that were never alive from living and once-living things\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STONE",
+          "PLASTIC"
+        ],
+        "pictures": [
+          "Three sorting hoops"
+        ]
+      },
+      "activities": [
+        "Sort into three"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W01-D04",
+      "title": "Living or not",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Living things",
+      "subtopic": "Things that are living",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use signs of life to decide whether new things are living and explain why."
+      ],
+      "successCriteria": [
+        "Uses signs of life to decide",
+        "Explains with because"
+      ],
+      "previousKnowledge": "Children finished Term 1 investigating senses, the body, materials, water and weather.",
+      "vocabulary": [
+        "living",
+        "alive",
+        "dead",
+        "grow",
+        "move",
+        "never alive"
+      ],
+      "resources": [
+        "Pictures: a snail, a car, a seed, a cloud, a bird, a doll",
+        "A puppet",
+        "Yes and no cards"
+      ],
+      "starter": "Say \"The puppet thinks a car is living because it moves. Is he right?\"",
+      "teacherActivities": [
+        "Show the car picture and discuss whether moving alone means living.",
+        "Hold up each new picture and ask children to vote with a yes or no card.",
+        "Talk about the seed that looks still but can grow.",
+        "Let pairs pick a picture and explain the decision to another pair."
+      ],
+      "learnerActivities": [
+        "Children say a car does not eat or grow.",
+        "Children vote and say because.",
+        "Child says the seed can grow.",
+        "Pairs explain their decision."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the car picture and discuss whether moving alone means living. Children: Children say a car does not eat or grow.",
+        "Step 2. Teacher: Hold up each new picture and ask children to vote with a yes or no card. Children: Children vote and say because.",
+        "Step 3. Teacher: Talk about the seed that looks still but can grow. Children: Child says the seed can grow.",
+        "Step 4. Teacher: Let pairs pick a picture and explain the decision to another pair. Children: Pairs explain their decision."
+      ],
+      "practical": {
+        "title": "Living detectives",
+        "steps": [
+          "Look at the picture.",
+          "Check the signs of life.",
+          "Vote yes or no."
+        ],
+        "safety": "Sit with space between children and take turns to speak. Keep pictures on the table, off the floor, to avoid slips."
+      },
+      "differentiation": {
+        "support": "Vote on two pictures with a helper.",
+        "extension": "Ask the child to explain why a seed is living even if it does not move."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is a car living?",
+            "expected": "No, it does not grow or eat."
+          },
+          {
+            "question": "Is a seed living?",
+            "expected": "Yes, it can grow."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses signs of life",
+        "Explains decisions with because"
+      ],
+      "conclusion": "Thank the puppet and say goodbye.",
+      "homeConnection": "Ask your family if a clock is living and tell us why.",
+      "teacherReflection": [
+        "Which children could show \"use signs of life to decide whether new things are living and explain why\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BECAUSE"
+        ],
+        "pictures": [
+          "A seed and a car"
+        ]
+      },
+      "activities": [
+        "Living detectives"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W01-D05",
+      "title": "Living things check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Living things",
+      "subtopic": "Things that were never alive",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child sorting living, once-living and never-alive things and giving reasons."
+      ],
+      "successCriteria": [
+        "Sorts into three groups",
+        "Gives a reason"
+      ],
+      "previousKnowledge": "Children finished Term 1 investigating senses, the body, materials, water and weather.",
+      "vocabulary": [
+        "living",
+        "alive",
+        "dead",
+        "grow",
+        "move",
+        "never alive"
+      ],
+      "resources": [
+        "Real items and pictures",
+        "Three hoops",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you sort living and not living things.\"",
+      "teacherActivities": [
+        "Give the child four items and ask them to sort into three hoops.",
+        "Ask the child to say why one item belongs in its hoop.",
+        "Ask the child to name one sign of life."
+      ],
+      "learnerActivities": [
+        "Child sorts the items.",
+        "Child gives a reason.",
+        "Child names a sign of life."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child four items and ask them to sort into three hoops. Children: Child sorts the items.",
+        "Step 2. Teacher: Ask the child to say why one item belongs in its hoop. Children: Child gives a reason.",
+        "Step 3. Teacher: Ask the child to name one sign of life. Children: Child names a sign of life."
+      ],
+      "practical": {
+        "title": "Living check",
+        "steps": [
+          "Sort the items.",
+          "Say why it goes there.",
+          "Name a sign of life."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep water sealed and the floor dry."
+      },
+      "differentiation": {
+        "support": "Offer two items and a helper.",
+        "extension": "Ask the child to sort a harder item such as a seed."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names living things; knows signs of life; knows once-living things; sorts into three groups with a reason.",
+        "questions": [
+          {
+            "question": "What is a sign of life?",
+            "expected": "It grows."
+          },
+          {
+            "question": "Is plastic ever alive?",
+            "expected": "No, never alive."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a living things record",
+        "Sorts and explains"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family one living thing you saw today.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child sorting living, once-living and never-alive things and giving reasons\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Living and non-living things"
+        ]
+      },
+      "activities": [
+        "Living check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

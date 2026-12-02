@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-N2-SCI-T2-W04",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 2,
+  "week": 4,
+  "title": "Habitats and food chains",
+  "topic": "Animals",
+  "subtopics": [
+    "Where animals live",
+    "A habitat in the school garden",
+    "Who eats whom"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say where animals live and why.",
+    "Children will build a simple food chain of three things."
+  ],
+  "vocabulary": [
+    "habitat",
+    "home",
+    "garden",
+    "food chain",
+    "eat",
+    "prey"
+  ],
+  "content": "Where animals live, a habitat in the school garden, and who eats whom.",
+  "teachingActivities": "A habitat is the place where an animal finds food, water and shelter; use local habitats such as pond, tree, soil, grass and house roof; take a garden walk with a safe route and a rule not to touch animals; build a very simple food chain of three links such as grass, goat, person, or leaf, caterpillar, bird; use arrows to mean is eaten by; keep language simple and kind about animals eating each other.",
+  "learnerActivities": "Say where animals live and build a simple food chain.",
+  "resources": [
+    "Habitat pictures: pond, tree, soil, grass",
+    "Animal cards",
+    "A garden or school ground",
+    "Food chain cards with arrows",
+    "A clipboard and paper"
+  ],
+  "assessment": "Observe whether each child matches an animal to a habitat and builds a three-link food chain.",
+  "expectedOutcomes": [
+    "Matches an animal to its habitat.",
+    "Makes a three-step food chain with support."
+  ],
+  "crossCurricular": [
+    "Social Habits: caring for the environment",
+    "Numeracy: counting animals",
+    "Literacy: habitat words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T2-W04-D01",
+      "title": "Where animals live",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Where animals live",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will match animals to the habitats where they live."
+      ],
+      "successCriteria": [
+        "Names a habitat",
+        "Matches an animal to its home"
+      ],
+      "previousKnowledge": "Children know animal groups and life cycles.",
+      "vocabulary": [
+        "habitat",
+        "home",
+        "garden",
+        "food chain",
+        "eat",
+        "prey"
+      ],
+      "resources": [
+        "Habitat pictures: pond, tree, soil, grass",
+        "Animal cards: fish, bird, worm, goat",
+        "A puppet"
+      ],
+      "starter": "Say \"Every animal has a home that gives it food, water and shelter. This is its habitat.\"",
+      "teacherActivities": [
+        "Show the pond picture and say fish and frogs live there.",
+        "Show the tree, soil and grass pictures and say who lives in each.",
+        "Explain that a habitat gives food, water and shelter.",
+        "Let children match animal cards to the habitat pictures."
+      ],
+      "learnerActivities": [
+        "Children say fish live in a pond.",
+        "Children say who lives in each habitat.",
+        "Children repeat food, water, shelter.",
+        "Child matches a card to a habitat."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the pond picture and say fish and frogs live there. Children: Children say fish live in a pond.",
+        "Step 2. Teacher: Show the tree, soil and grass pictures and say who lives in each. Children: Children say who lives in each habitat.",
+        "Step 3. Teacher: Explain that a habitat gives food, water and shelter. Children: Children repeat food, water, shelter.",
+        "Step 4. Teacher: Let children match animal cards to the habitat pictures. Children: Child matches a card to a habitat."
+      ],
+      "practical": {
+        "title": "Match the homes",
+        "steps": [
+          "Take an animal card.",
+          "Find its habitat.",
+          "Place it there."
+        ],
+        "safety": "Use cards and pictures only. Keep the floor clear of cards and wash hands after any outdoor visit."
+      },
+      "differentiation": {
+        "support": "Match two cards with a helper.",
+        "extension": "Ask the child to say why a fish cannot live in a tree."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where does a fish live?",
+            "expected": "In a pond or river."
+          },
+          {
+            "question": "What does a habitat give?",
+            "expected": "Food, water and shelter."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names habitats",
+        "Matches animals to habitats"
+      ],
+      "conclusion": "Wave goodbye to the habitat animals.",
+      "homeConnection": "Find where an animal lives near your home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"match animals to the habitats where they live\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HABITAT",
+          "HOME"
+        ],
+        "pictures": [
+          "Habitat pictures"
+        ]
+      },
+      "activities": [
+        "Match the homes"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W04-D02",
+      "title": "Garden habitat walk",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "A habitat in the school garden",
+      "dayType": "explore",
+      "objectives": [
+        "Children will look for signs of animal habitats in the school garden."
+      ],
+      "successCriteria": [
+        "Finds a habitat",
+        "Says what lives there"
+      ],
+      "previousKnowledge": "Children know animal groups and life cycles.",
+      "vocabulary": [
+        "habitat",
+        "home",
+        "garden",
+        "food chain",
+        "eat",
+        "prey"
+      ],
+      "resources": [
+        "Clipboards and paper",
+        "Magnifiers",
+        "A rope to hold",
+        "A garden area"
+      ],
+      "starter": "Say \"We are going on a garden walk. We look but we do not touch the animals.\"",
+      "teacherActivities": [
+        "Set the rules: walk, hold the rope, look and do not touch animals.",
+        "Walk to a tree, a wall and a patch of soil and look for signs of animals.",
+        "Ask what lives in each place and why it likes that place.",
+        "Draw one habitat on the clipboard."
+      ],
+      "learnerActivities": [
+        "Children repeat the rules.",
+        "Children look and point.",
+        "Child says what lives there.",
+        "Child draws a habitat."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set the rules: walk, hold the rope, look and do not touch animals. Children: Children repeat the rules.",
+        "Step 2. Teacher: Walk to a tree, a wall and a patch of soil and look for signs of animals. Children: Children look and point.",
+        "Step 3. Teacher: Ask what lives in each place and why it likes that place. Children: Child says what lives there.",
+        "Step 4. Teacher: Draw one habitat on the clipboard. Children: Child draws a habitat."
+      ],
+      "practical": {
+        "title": "Garden habitat walk",
+        "steps": [
+          "Hold the rope.",
+          "Look carefully.",
+          "Draw what you saw."
+        ],
+        "safety": "An adult must check the area for snakes, thorns and sharp objects first. Never touch animals and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Look and draw one thing with a helper.",
+        "extension": "Ask the child to find three different habitats in the garden."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you find?",
+            "expected": "A habitat or animal."
+          },
+          {
+            "question": "Who lives there?",
+            "expected": "The animal they saw."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds habitats outdoors",
+        "Draws a habitat"
+      ],
+      "conclusion": "Walk back with the rope and wash hands.",
+      "homeConnection": "Look for an animal home in your yard and tell us.",
+      "teacherReflection": [
+        "Which children could show \"look for signs of animal habitats in the school garden\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GARDEN"
+        ],
+        "pictures": [
+          "A garden walk"
+        ]
+      },
+      "activities": [
+        "Garden habitat walk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W04-D03",
+      "title": "Who eats whom",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Who eats whom",
+      "dayType": "practise",
+      "objectives": [
+        "Children will build a three-link food chain with arrows."
+      ],
+      "successCriteria": [
+        "Builds a food chain",
+        "Says what eats what"
+      ],
+      "previousKnowledge": "Children know animal groups and life cycles.",
+      "vocabulary": [
+        "habitat",
+        "home",
+        "garden",
+        "food chain",
+        "eat",
+        "prey"
+      ],
+      "resources": [
+        "Cards: grass, goat, person; leaf, caterpillar, bird",
+        "Arrow cards",
+        "A string line"
+      ],
+      "starter": "Say \"The goat eats the grass. The person eats the goat. This is a food chain.\"",
+      "teacherActivities": [
+        "Lay out grass, goat and person with arrows between them.",
+        "Explain that an arrow means is eaten by and that energy goes along the chain.",
+        "Lay out leaf, caterpillar and bird and let children build it.",
+        "Mix the cards and let pairs rebuild the chains."
+      ],
+      "learnerActivities": [
+        "Children say the goat eats the grass.",
+        "Children trace the arrows.",
+        "Child places the cards and arrows.",
+        "Pairs rebuild a food chain."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Lay out grass, goat and person with arrows between them. Children: Children say the goat eats the grass.",
+        "Step 2. Teacher: Explain that an arrow means is eaten by and that energy goes along the chain. Children: Children trace the arrows.",
+        "Step 3. Teacher: Lay out leaf, caterpillar and bird and let children build it. Children: Child places the cards and arrows.",
+        "Step 4. Teacher: Mix the cards and let pairs rebuild the chains. Children: Pairs rebuild a food chain."
+      ],
+      "practical": {
+        "title": "Build a chain",
+        "steps": [
+          "Take the cards.",
+          "Put them in order.",
+          "Add the arrows."
+        ],
+        "safety": "Use large cards on a table and keep the floor clear. Share the cards fairly and take turns."
+      },
+      "differentiation": {
+        "support": "Build one chain with a helper.",
+        "extension": "Ask the child to add a fourth link to a chain."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does the caterpillar eat?",
+            "expected": "Leaves."
+          },
+          {
+            "question": "What eats the caterpillar?",
+            "expected": "A bird."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Builds a food chain",
+        "Says who eats whom"
+      ],
+      "conclusion": "Tidy the cards and say goodbye.",
+      "homeConnection": "Make a food chain with your family from the foods you ate today.",
+      "teacherReflection": [
+        "Which children could show \"build a three-link food chain with arrows\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FOOD CHAIN"
+        ],
+        "pictures": [
+          "A food chain with arrows"
+        ]
+      },
+      "activities": [
+        "Build a chain"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W04-D04",
+      "title": "Habitat and chain challenge",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Where animals live",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use habitats and food chains to solve an animal puzzle."
+      ],
+      "successCriteria": [
+        "Chooses a habitat",
+        "Builds a matching food chain"
+      ],
+      "previousKnowledge": "Children know animal groups and life cycles.",
+      "vocabulary": [
+        "habitat",
+        "home",
+        "garden",
+        "food chain",
+        "eat",
+        "prey"
+      ],
+      "resources": [
+        "Animal puzzle cards",
+        "Habitat mats",
+        "Food chain cards",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet found an animal but does not know where it lives or what it eats.\"",
+      "teacherActivities": [
+        "Show an animal card and ask where it lives.",
+        "Ask what it eats and what might eat it.",
+        "Let pairs build the habitat and the food chain for a chosen animal.",
+        "Let pairs show their work to another pair."
+      ],
+      "learnerActivities": [
+        "Children say the habitat.",
+        "Children say what it eats.",
+        "Pairs build a habitat and a chain.",
+        "Pair shows and explains."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show an animal card and ask where it lives. Children: Children say the habitat.",
+        "Step 2. Teacher: Ask what it eats and what might eat it. Children: Children say what it eats.",
+        "Step 3. Teacher: Let pairs build the habitat and the food chain for a chosen animal. Children: Pairs build a habitat and a chain.",
+        "Step 4. Teacher: Let pairs show their work to another pair. Children: Pair shows and explains."
+      ],
+      "practical": {
+        "title": "Habitat puzzle",
+        "steps": [
+          "Choose a card.",
+          "Find the habitat.",
+          "Build the chain."
+        ],
+        "safety": "Use cards and mats at tables only and keep the floor clear. Take turns and share the cards."
+      },
+      "differentiation": {
+        "support": "Solve one puzzle with a helper.",
+        "extension": "Ask the child to explain what would happen if the habitat disappeared."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where does your animal live?",
+            "expected": "Its habitat."
+          },
+          {
+            "question": "What does it eat?",
+            "expected": "Its food."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Links habitats and food chains",
+        "Explains to a partner"
+      ],
+      "conclusion": "Thank the puppet and say goodbye.",
+      "homeConnection": "Tell your family where a bird lives and what it eats.",
+      "teacherReflection": [
+        "Which children could show \"use habitats and food chains to solve an animal puzzle\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "EATS"
+        ],
+        "pictures": [
+          "Habitat puzzle cards"
+        ]
+      },
+      "activities": [
+        "Habitat puzzle"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W04-D05",
+      "title": "Habitats check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Who eats whom",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child matching animals to habitats and building a three-link food chain."
+      ],
+      "successCriteria": [
+        "Matches animals to habitats",
+        "Builds a food chain"
+      ],
+      "previousKnowledge": "Children know animal groups and life cycles.",
+      "vocabulary": [
+        "habitat",
+        "home",
+        "garden",
+        "food chain",
+        "eat",
+        "prey"
+      ],
+      "resources": [
+        "Habitat pictures",
+        "Animal cards",
+        "Food chain cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me where animals live and what they eat.\"",
+      "teacherActivities": [
+        "Give the child three animal cards and ask them to find each habitat.",
+        "Ask the child to build a three-link food chain.",
+        "Ask the child to say what a habitat gives to animals."
+      ],
+      "learnerActivities": [
+        "Child matches the animals.",
+        "Child builds the chain.",
+        "Child says food, water and shelter."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child three animal cards and ask them to find each habitat. Children: Child matches the animals.",
+        "Step 2. Teacher: Ask the child to build a three-link food chain. Children: Child builds the chain.",
+        "Step 3. Teacher: Ask the child to say what a habitat gives to animals. Children: Child says food, water and shelter."
+      ],
+      "practical": {
+        "title": "Habitat check",
+        "steps": [
+          "Match the animals.",
+          "Build the chain.",
+          "Say what a habitat gives."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep the floor clear of cards."
+      },
+      "differentiation": {
+        "support": "Offer two cards and a helper.",
+        "extension": "Ask the child to say what could happen if the pond dried up."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names habitats; matches animals to homes; builds a food chain; uses habitat and food chain words.",
+        "questions": [
+          {
+            "question": "Where does a worm live?",
+            "expected": "In the soil."
+          },
+          {
+            "question": "What does a goat eat?",
+            "expected": "Grass."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a habitats record",
+        "Matches and builds"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family where a fish lives.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child matching animals to habitats and building a three-link food chain\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Habitat cards"
+        ]
+      },
+      "activities": [
+        "Habitat check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

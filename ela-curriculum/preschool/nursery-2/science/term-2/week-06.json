@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-N2-SCI-T2-W06",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 2,
+  "week": 6,
+  "title": "How plants work",
+  "topic": "Plants",
+  "subtopics": [
+    "What roots and stems do",
+    "What leaves do",
+    "Flowers, fruits and seeds"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say what each part of a plant does.",
+    "Children will describe how flowers become fruits with seeds."
+  ],
+  "vocabulary": [
+    "root",
+    "stem",
+    "leaf",
+    "flower",
+    "fruit",
+    "seed"
+  ],
+  "content": "What roots and stems do, what leaves do, and flowers, fruits and seeds.",
+  "teachingActivities": "Teach each plant part by its job: roots hold the plant and drink water, stems carry water up and hold the plant tall, leaves make food using light, flowers make fruits and seeds; use a real small plant, a stalk of celery in coloured water prepared by the teacher, a leaf and a fruit with seeds such as a cut orange or tomato; the teacher cuts all fruit and checks allergies before any tasting; avoid thorny or poisonous plants and wash hands after handling soil or plants.",
+  "learnerActivities": "Name the parts of a plant and say what each part does.",
+  "resources": [
+    "A small potted plant with roots",
+    "Celery in coloured water",
+    "Large leaves",
+    "Cut fruit with seeds",
+    "Plant part cards",
+    "A magnifier",
+    "Play dough"
+  ],
+  "assessment": "Observe whether each child names the main plant parts and says the job of each.",
+  "expectedOutcomes": [
+    "Says the job of at least two plant parts.",
+    "Describes how a flower makes a fruit."
+  ],
+  "crossCurricular": [
+    "Literacy: labelling",
+    "Numeracy: counting seeds",
+    "Creative Development: making plants"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T2-W06-D01",
+      "title": "Roots and stems",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "What roots and stems do",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that roots take in water and hold the plant and stems carry water up."
+      ],
+      "successCriteria": [
+        "Names roots and stem",
+        "Says what each one does"
+      ],
+      "previousKnowledge": "Children know plants are living things and have looked for minibeasts in the garden.",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf",
+        "flower",
+        "fruit",
+        "seed"
+      ],
+      "resources": [
+        "A small plant with roots",
+        "Celery stalk in coloured water",
+        "Plant part cards",
+        "A magnifier"
+      ],
+      "starter": "Show a plant with its roots and say \"Look at the part under the soil. What do you think it is for?\"",
+      "teacherActivities": [
+        "Hold up the plant and point to the roots, stem and leaves while saying the names.",
+        "Explain that roots hold the plant in the soil and drink water.",
+        "Show the celery stalk with coloured water and point to the colour in the stem.",
+        "Let children match the root and stem cards to the plant picture."
+      ],
+      "learnerActivities": [
+        "Children point to each part when named.",
+        "Children pretend to be roots drinking.",
+        "Children say the water goes up the stem.",
+        "Child places a card on the picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Hold up the plant and point to the roots, stem and leaves while saying the names. Children: Children point to each part when named.",
+        "Step 2. Teacher: Explain that roots hold the plant in the soil and drink water. Children: Children pretend to be roots drinking.",
+        "Step 3. Teacher: Show the celery stalk with coloured water and point to the colour in the stem. Children: Children say the water goes up the stem.",
+        "Step 4. Teacher: Let children match the root and stem cards to the plant picture. Children: Child places a card on the picture."
+      ],
+      "practical": {
+        "title": "Roots and stems",
+        "steps": [
+          "Look at the plant.",
+          "Find the roots.",
+          "Trace the stem upwards."
+        ],
+        "safety": "Handle the plant gently and keep the pot on a tray. Wash hands after touching soil and mop spilled water at once."
+      },
+      "differentiation": {
+        "support": "Point to the roots with a helper.",
+        "extension": "Ask the child to explain what would happen to a plant with no roots."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do roots do?",
+            "expected": "They drink water."
+          },
+          {
+            "question": "What does the stem carry?",
+            "expected": "Water to the leaves."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names roots and stems",
+        "Says what they do"
+      ],
+      "conclusion": "Wave goodbye to the plant.",
+      "homeConnection": "Find the stem of a plant at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"say that roots take in water and hold the plant and stems carry water up\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ROOT",
+          "STEM"
+        ],
+        "pictures": [
+          "A plant with roots"
+        ]
+      },
+      "activities": [
+        "Roots and stems"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W06-D02",
+      "title": "What leaves do",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "What leaves do",
+      "dayType": "explore",
+      "objectives": [
+        "Children will explore leaves and say that leaves use light to make food for the plant."
+      ],
+      "successCriteria": [
+        "Describes a leaf",
+        "Says leaves make food"
+      ],
+      "previousKnowledge": "Children know plants are living things and have looked for minibeasts in the garden.",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf",
+        "flower",
+        "fruit",
+        "seed"
+      ],
+      "resources": [
+        "Different large leaves",
+        "A magnifier",
+        "Paper and crayons",
+        "Two pots of plants, one in light and one in a dark cupboard prepared earlier"
+      ],
+      "starter": "Say \"Plants cannot eat like us. Leaves make the food. What do leaves need?\"",
+      "teacherActivities": [
+        "Look at leaves with a magnifier and talk about the shape, colour and lines.",
+        "Explain that leaves use light, air and water to make food.",
+        "Show the plant kept in the light and the one kept in the dark and compare.",
+        "Make leaf rubbings with crayons."
+      ],
+      "learnerActivities": [
+        "Children describe the leaf shape and colour.",
+        "Children say light, air and water.",
+        "Child says which plant looks healthier.",
+        "Child makes a leaf rubbing."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Look at leaves with a magnifier and talk about the shape, colour and lines. Children: Children describe the leaf shape and colour.",
+        "Step 2. Teacher: Explain that leaves use light, air and water to make food. Children: Children say light, air and water.",
+        "Step 3. Teacher: Show the plant kept in the light and the one kept in the dark and compare. Children: Child says which plant looks healthier.",
+        "Step 4. Teacher: Make leaf rubbings with crayons. Children: Child makes a leaf rubbing."
+      ],
+      "practical": {
+        "title": "Leaf rubbings",
+        "steps": [
+          "Place a leaf under paper.",
+          "Rub with a crayon.",
+          "Look at the lines."
+        ],
+        "safety": "Use clean leaves from safe plants chosen by the teacher. Wash hands after touching leaves and keep crayons in a tray."
+      },
+      "differentiation": {
+        "support": "Make one rubbing with a helper.",
+        "extension": "Ask the child to find leaves of three different shapes."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do leaves need?",
+            "expected": "Light, air and water."
+          },
+          {
+            "question": "What do leaves make?",
+            "expected": "Food for the plant."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes leaves",
+        "Knows leaves make food"
+      ],
+      "conclusion": "Show the rubbings and say goodbye.",
+      "homeConnection": "Collect a fallen leaf and bring it to show us.",
+      "teacherReflection": [
+        "Which children could show \"explore leaves and say that leaves use light to make food for the plant\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LEAF",
+          "LIGHT"
+        ],
+        "pictures": [
+          "A leaf rubbing"
+        ]
+      },
+      "activities": [
+        "Leaf rubbings"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W06-D03",
+      "title": "Flowers, fruits and seeds",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Flowers, fruits and seeds",
+      "dayType": "practise",
+      "objectives": [
+        "Children will follow how a flower becomes a fruit that holds seeds."
+      ],
+      "successCriteria": [
+        "Names flower, fruit and seed",
+        "Orders the three"
+      ],
+      "previousKnowledge": "Children know plants are living things and have looked for minibeasts in the garden.",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf",
+        "flower",
+        "fruit",
+        "seed"
+      ],
+      "resources": [
+        "Pictures of a flower, a young fruit, and a ripe fruit",
+        "A cut orange or tomato with seeds",
+        "A tray"
+      ],
+      "starter": "Show a cut tomato and say \"Where did these seeds come from? They grew inside a fruit.\"",
+      "teacherActivities": [
+        "Show the flower picture and explain that flowers grow into fruits.",
+        "Show the cut fruit and point out the seeds inside.",
+        "Explain that each seed can grow into a new plant.",
+        "Put flower, fruit and seed pictures in order."
+      ],
+      "learnerActivities": [
+        "Children say a flower becomes a fruit.",
+        "Children look and count seeds.",
+        "Child says a seed makes a new plant.",
+        "Child puts the pictures in order."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the flower picture and explain that flowers grow into fruits. Children: Children say a flower becomes a fruit.",
+        "Step 2. Teacher: Show the cut fruit and point out the seeds inside. Children: Children look and count seeds.",
+        "Step 3. Teacher: Explain that each seed can grow into a new plant. Children: Child says a seed makes a new plant.",
+        "Step 4. Teacher: Put flower, fruit and seed pictures in order. Children: Child puts the pictures in order."
+      ],
+      "practical": {
+        "title": "Look inside a fruit",
+        "steps": [
+          "Look at the cut fruit.",
+          "Find the seeds.",
+          "Count the seeds together."
+        ],
+        "safety": "The teacher cuts the fruit and checks for allergies before any child touches it. No child eats the fruit in this lesson and hands are washed after."
+      },
+      "differentiation": {
+        "support": "Count three seeds with a helper.",
+        "extension": "Ask the child to compare the seeds of two different fruits."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What grows from a flower?",
+            "expected": "A fruit."
+          },
+          {
+            "question": "What is inside a fruit?",
+            "expected": "Seeds."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Orders flower, fruit and seed",
+        "Counts seeds"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Find seeds in a fruit at home and show us.",
+      "teacherReflection": [
+        "Which children could show \"follow how a flower becomes a fruit that holds seeds\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FLOWER",
+          "SEED"
+        ],
+        "pictures": [
+          "A flower and a fruit"
+        ]
+      },
+      "activities": [
+        "Look inside a fruit"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W06-D04",
+      "title": "Build a plant",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "What roots and stems do",
+      "dayType": "apply",
+      "objectives": [
+        "Children will build a model plant and say what each part does."
+      ],
+      "successCriteria": [
+        "Builds a plant with all parts",
+        "Says the job of each part"
+      ],
+      "previousKnowledge": "Children know plants are living things and have looked for minibeasts in the garden.",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf",
+        "flower",
+        "fruit",
+        "seed"
+      ],
+      "resources": [
+        "Play dough in green, brown and red",
+        "Straws or sticks",
+        "Part label cards",
+        "A tray"
+      ],
+      "starter": "Say \"Let us build a plant with every part it needs. Which part goes first?\"",
+      "teacherActivities": [
+        "Model building roots, a stem, leaves and a flower from play dough.",
+        "Let children build their own plant model on a tray.",
+        "Add label cards and say the job of each part.",
+        "Show the model to a partner and explain how the plant lives."
+      ],
+      "learnerActivities": [
+        "Children watch and name each part.",
+        "Child builds a plant model.",
+        "Child places a label and says its job.",
+        "Child explains the model to a partner."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model building roots, a stem, leaves and a flower from play dough. Children: Children watch and name each part.",
+        "Step 2. Teacher: Let children build their own plant model on a tray. Children: Child builds a plant model.",
+        "Step 3. Teacher: Add label cards and say the job of each part. Children: Child places a label and says its job.",
+        "Step 4. Teacher: Show the model to a partner and explain how the plant lives. Children: Child explains the model to a partner."
+      ],
+      "practical": {
+        "title": "Plant model",
+        "steps": [
+          "Roll the dough.",
+          "Build each part.",
+          "Say its job."
+        ],
+        "safety": "Use non-toxic play dough and check for allergies first. Keep sticks blunt and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Build roots and a stem with a helper.",
+        "extension": "Ask the child to add a fruit and seeds to the model."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which part holds the plant?",
+            "expected": "The roots."
+          },
+          {
+            "question": "Which part makes food?",
+            "expected": "The leaves."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Builds a plant model",
+        "Says the job of each part"
+      ],
+      "conclusion": "Display the plants and say goodbye.",
+      "homeConnection": "Draw a plant and label its parts to show your family.",
+      "teacherReflection": [
+        "Which children could show \"build a model plant and say what each part does\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PARTS"
+        ],
+        "pictures": [
+          "A play dough plant"
+        ]
+      },
+      "activities": [
+        "Plant model"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W06-D05",
+      "title": "Plant parts check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Flowers, fruits and seeds",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child naming plant parts and saying what each part does."
+      ],
+      "successCriteria": [
+        "Names plant parts",
+        "Says the job of each"
+      ],
+      "previousKnowledge": "Children know plants are living things and have looked for minibeasts in the garden.",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf",
+        "flower",
+        "fruit",
+        "seed"
+      ],
+      "resources": [
+        "A small plant",
+        "Part cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about plants.\"",
+      "teacherActivities": [
+        "Show a plant and ask the child to point to roots, stem and leaves.",
+        "Ask the child what roots and leaves do.",
+        "Ask the child to say what a seed becomes."
+      ],
+      "learnerActivities": [
+        "Child points to each part.",
+        "Child says what each part does.",
+        "Child says a new plant."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a plant and ask the child to point to roots, stem and leaves. Children: Child points to each part.",
+        "Step 2. Teacher: Ask the child what roots and leaves do. Children: Child says what each part does.",
+        "Step 3. Teacher: Ask the child to say what a seed becomes. Children: Child says a new plant."
+      ],
+      "practical": {
+        "title": "Plant check",
+        "steps": [
+          "Point to the parts.",
+          "Say what they do.",
+          "Say what a seed becomes."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep soil off the floor."
+      },
+      "differentiation": {
+        "support": "Offer two parts and a helper.",
+        "extension": "Ask the child to explain how a fruit helps the plant."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names plant parts; says what roots do; says what leaves do; knows seeds grow into plants.",
+        "questions": [
+          {
+            "question": "What do roots do?",
+            "expected": "They drink water."
+          },
+          {
+            "question": "Where are seeds found?",
+            "expected": "Inside fruits."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a plant parts record",
+        "Names parts and jobs"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family one job of a leaf.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child naming plant parts and saying what each part does\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A labelled plant"
+        ]
+      },
+      "activities": [
+        "Plant check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

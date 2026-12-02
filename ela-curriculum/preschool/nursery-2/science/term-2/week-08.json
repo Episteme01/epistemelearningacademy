@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-N2-SCI-T2-W08",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 2,
+  "week": 8,
+  "title": "What plants give us",
+  "topic": "Plants",
+  "subtopics": [
+    "Foods from plants",
+    "Things made from plants",
+    "Farming in Nigeria"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name foods and other things that come from plants.",
+    "Children will talk about farming and farm crops in Nigeria."
+  ],
+  "vocabulary": [
+    "crop",
+    "farm",
+    "cassava",
+    "yam",
+    "cotton",
+    "harvest"
+  ],
+  "content": "Foods from plants, things made from plants, and farming in Nigeria.",
+  "teachingActivities": "Show that plants give us food, cloth, wood, medicine plants only by name through adults and shelter; use familiar foods such as yam, cassava, beans, maize, rice, mango and orange; name the plant part we eat such as root, stem, leaf, fruit or seed; things from plants include cotton cloth, wooden chairs, paper and baskets; teach local farming gently using crops such as cocoa, groundnut and millet; the teacher checks allergies before any tasting; never taste plants unless an adult says it is safe.",
+  "learnerActivities": "Name foods and things we get from plants and say how farmers help us.",
+  "resources": [
+    "Food pictures and safe samples",
+    "Cotton, paper and wood samples",
+    "Farm tools pictures",
+    "A basket",
+    "Sorting mats",
+    "Maps or pictures of farms"
+  ],
+  "assessment": "Observe whether each child names foods and things from plants and says what farmers do.",
+  "expectedOutcomes": [
+    "Names three things that come from plants.",
+    "Describes a farm crop."
+  ],
+  "crossCurricular": [
+    "Social Habits: thanking farmers",
+    "Literacy: food words",
+    "Numeracy: sorting and counting"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T2-W08-D01",
+      "title": "Foods from plants",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Foods from plants",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name foods that come from plants and say which plant part we eat."
+      ],
+      "successCriteria": [
+        "Names plant foods",
+        "Says the part we eat"
+      ],
+      "previousKnowledge": "Children know plants grow from seeds and have grown their own beans.",
+      "vocabulary": [
+        "crop",
+        "farm",
+        "cassava",
+        "yam",
+        "cotton",
+        "harvest"
+      ],
+      "resources": [
+        "Pictures or safe samples: yam, beans, maize, orange, spinach, carrot",
+        "A basket",
+        "Plant part labels"
+      ],
+      "starter": "Say \"Every meal we eat has something from a plant. Let us find out which part we eat.\"",
+      "teacherActivities": [
+        "Show each food picture and name it with the children.",
+        "Explain that yam and carrot are roots, spinach is a leaf and orange is a fruit.",
+        "Sort the foods by the part we eat.",
+        "Talk about the foods they ate at home today."
+      ],
+      "learnerActivities": [
+        "Children say each food name.",
+        "Children repeat the plant part for each.",
+        "Child sorts a food by its part.",
+        "Child names a plant food they ate."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each food picture and name it with the children. Children: Children say each food name.",
+        "Step 2. Teacher: Explain that yam and carrot are roots, spinach is a leaf and orange is a fruit. Children: Children repeat the plant part for each.",
+        "Step 3. Teacher: Sort the foods by the part we eat. Children: Child sorts a food by its part.",
+        "Step 4. Teacher: Talk about the foods they ate at home today. Children: Child names a plant food they ate."
+      ],
+      "practical": {
+        "title": "Plant food sort",
+        "steps": [
+          "Pick a food.",
+          "Say the plant part.",
+          "Place it in a group."
+        ],
+        "safety": "Use pictures only unless allergies have been checked with parents. No child tastes anything without teacher permission and hands are washed."
+      },
+      "differentiation": {
+        "support": "Name two foods with a helper.",
+        "extension": "Ask the child to find a food that is a seed."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which part of spinach do we eat?",
+            "expected": "The leaves."
+          },
+          {
+            "question": "Name a plant food.",
+            "expected": "Yam, beans or orange."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names plant foods",
+        "Says which part we eat"
+      ],
+      "conclusion": "Wave goodbye to the food friends.",
+      "homeConnection": "Tell your family which plant parts you ate today.",
+      "teacherReflection": [
+        "Which children could show \"name foods that come from plants and say which plant part we eat\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "YAM",
+          "FRUIT"
+        ],
+        "pictures": [
+          "Plant foods in a basket"
+        ]
+      },
+      "activities": [
+        "Plant food sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W08-D02",
+      "title": "Things made from plants",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Things made from plants",
+      "dayType": "explore",
+      "objectives": [
+        "Children will identify things in the classroom that are made from plants."
+      ],
+      "successCriteria": [
+        "Names things made from plants",
+        "Says the plant it came from"
+      ],
+      "previousKnowledge": "Children know plants grow from seeds and have grown their own beans.",
+      "vocabulary": [
+        "crop",
+        "farm",
+        "cassava",
+        "yam",
+        "cotton",
+        "harvest"
+      ],
+      "resources": [
+        "Cotton cloth",
+        "Paper",
+        "A wooden spoon",
+        "A raffia basket",
+        "A hunt tray"
+      ],
+      "starter": "Hold up a piece of paper and say \"This came from a tree. What else around us comes from plants?\"",
+      "teacherActivities": [
+        "Show cotton, paper, wood and a basket and say which plant each comes from.",
+        "Let children touch each material and describe it.",
+        "Go on a hunt around the room to find things made from plants.",
+        "Make a list of what we found."
+      ],
+      "learnerActivities": [
+        "Children say the plant for each.",
+        "Child describes the feel.",
+        "Child finds something made from a plant.",
+        "Child shares what they found."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show cotton, paper, wood and a basket and say which plant each comes from. Children: Children say the plant for each.",
+        "Step 2. Teacher: Let children touch each material and describe it. Children: Child describes the feel.",
+        "Step 3. Teacher: Go on a hunt around the room to find things made from plants. Children: Child finds something made from a plant.",
+        "Step 4. Teacher: Make a list of what we found. Children: Child shares what they found."
+      ],
+      "practical": {
+        "title": "Plant hunt",
+        "steps": [
+          "Look around the room.",
+          "Find a plant-made thing.",
+          "Show a friend."
+        ],
+        "safety": "Use only clean items with no splinters or sharp edges. Walk slowly and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Find one item with a helper.",
+        "extension": "Ask the child to sort the finds by which plant part they come from."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is cloth made from?",
+            "expected": "Cotton."
+          },
+          {
+            "question": "What do we get from trees?",
+            "expected": "Wood and paper."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds things made from plants",
+        "Names the plant source"
+      ],
+      "conclusion": "Put items back and say goodbye.",
+      "homeConnection": "Find five things at home made from plants.",
+      "teacherReflection": [
+        "Which children could show \"identify things in the classroom that are made from plants\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "COTTON",
+          "WOOD"
+        ],
+        "pictures": [
+          "Items made from plants"
+        ]
+      },
+      "activities": [
+        "Plant hunt"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W08-D03",
+      "title": "Farming in Nigeria",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Farming in Nigeria",
+      "dayType": "practise",
+      "objectives": [
+        "Children will describe what farmers do to grow food."
+      ],
+      "successCriteria": [
+        "Names farm jobs",
+        "Says why farmers matter"
+      ],
+      "previousKnowledge": "Children know plants grow from seeds and have grown their own beans.",
+      "vocabulary": [
+        "crop",
+        "farm",
+        "cassava",
+        "yam",
+        "cotton",
+        "harvest"
+      ],
+      "resources": [
+        "Pictures of farms in Nigeria",
+        "Tool pictures: hoe, basket, watering can",
+        "A puppet farmer",
+        "Sequence cards"
+      ],
+      "starter": "Say \"A farmer grows the food we eat. Let us find out how.\"",
+      "teacherActivities": [
+        "Show farm pictures and name crops such as yam, maize, cocoa and groundnut.",
+        "Show the steps: clear the land, plant seeds, water, weed and harvest.",
+        "Let children put the farm step cards in order.",
+        "Say thank you to farmers and talk about how food reaches the market."
+      ],
+      "learnerActivities": [
+        "Children say a crop name.",
+        "Children repeat each step with an action.",
+        "Child orders the cards.",
+        "Child says thank you to farmers."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show farm pictures and name crops such as yam, maize, cocoa and groundnut. Children: Children say a crop name.",
+        "Step 2. Teacher: Show the steps: clear the land, plant seeds, water, weed and harvest. Children: Children repeat each step with an action.",
+        "Step 3. Teacher: Let children put the farm step cards in order. Children: Child orders the cards.",
+        "Step 4. Teacher: Say thank you to farmers and talk about how food reaches the market. Children: Child says thank you to farmers."
+      ],
+      "practical": {
+        "title": "Farm steps",
+        "steps": [
+          "Take a card.",
+          "Put it in order.",
+          "Act the step."
+        ],
+        "safety": "Use pictures and pretend tools only and no real sharp tools. Clear the floor so children can move safely."
+      },
+      "differentiation": {
+        "support": "Order two cards with a helper.",
+        "extension": "Ask the child to explain what would happen if there were no farmers."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do farmers do?",
+            "expected": "They grow food."
+          },
+          {
+            "question": "What comes after planting?",
+            "expected": "Watering and weeding."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes farm steps",
+        "Values farmers"
+      ],
+      "conclusion": "Thank the farmer puppet and say goodbye.",
+      "homeConnection": "Say thank you to someone who grows or sells food.",
+      "teacherReflection": [
+        "Which children could show \"describe what farmers do to grow food\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FARM",
+          "HARVEST"
+        ],
+        "pictures": [
+          "A farm in Nigeria"
+        ]
+      },
+      "activities": [
+        "Farm steps"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W08-D04",
+      "title": "Market basket",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Foods from plants",
+      "dayType": "apply",
+      "objectives": [
+        "Children will fill a market basket with plant foods and things and say where each came from."
+      ],
+      "successCriteria": [
+        "Chooses plant items",
+        "Says which plant they came from"
+      ],
+      "previousKnowledge": "Children know plants grow from seeds and have grown their own beans.",
+      "vocabulary": [
+        "crop",
+        "farm",
+        "cassava",
+        "yam",
+        "cotton",
+        "harvest"
+      ],
+      "resources": [
+        "A play market with food and item pictures",
+        "Baskets",
+        "Play money",
+        "A puppet seller"
+      ],
+      "starter": "Say \"The puppet is selling things that all come from plants. Which will you buy?\"",
+      "teacherActivities": [
+        "Set out the play market and explain that every item comes from a plant.",
+        "Let each child choose three items and place them in a basket.",
+        "Ask each child to say which plant each item came from.",
+        "Pay with play money and say thank you."
+      ],
+      "learnerActivities": [
+        "Children look at the items.",
+        "Child chooses three items.",
+        "Child names the plant source.",
+        "Child pays and says thank you."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set out the play market and explain that every item comes from a plant. Children: Children look at the items.",
+        "Step 2. Teacher: Let each child choose three items and place them in a basket. Children: Child chooses three items.",
+        "Step 3. Teacher: Ask each child to say which plant each item came from. Children: Child names the plant source.",
+        "Step 4. Teacher: Pay with play money and say thank you. Children: Child pays and says thank you."
+      ],
+      "practical": {
+        "title": "Plant market",
+        "steps": [
+          "Choose three items.",
+          "Say the plant.",
+          "Pay with play money."
+        ],
+        "safety": "Use play money and picture items only and keep the pathways clear. Take turns and share fairly."
+      },
+      "differentiation": {
+        "support": "Choose one item with a helper.",
+        "extension": "Ask the child to find an item that comes from a root, a leaf and a fruit."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you buy?",
+            "expected": "A plant food or item."
+          },
+          {
+            "question": "Which plant did it come from?",
+            "expected": "The plant source."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names plant sources",
+        "Takes part in the play market"
+      ],
+      "conclusion": "Tidy the market and say goodbye.",
+      "homeConnection": "Go through your kitchen and find foods from plants.",
+      "teacherReflection": [
+        "Which children could show \"fill a market basket with plant foods and things and say where each came from\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MARKET"
+        ],
+        "pictures": [
+          "A play market"
+        ]
+      },
+      "activities": [
+        "Plant market"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W08-D05",
+      "title": "Plants give us check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Farming in Nigeria",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child naming foods and things from plants and saying what farmers do."
+      ],
+      "successCriteria": [
+        "Names plant foods and things",
+        "Says what farmers do"
+      ],
+      "previousKnowledge": "Children know plants grow from seeds and have grown their own beans.",
+      "vocabulary": [
+        "crop",
+        "farm",
+        "cassava",
+        "yam",
+        "cotton",
+        "harvest"
+      ],
+      "resources": [
+        "Food and item pictures",
+        "Farm step cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what plants give us.\"",
+      "teacherActivities": [
+        "Ask the child to name two foods that come from plants.",
+        "Ask the child to name something made from a plant.",
+        "Ask the child what a farmer does."
+      ],
+      "learnerActivities": [
+        "Child names two plant foods.",
+        "Child names something made from a plant.",
+        "Child says what a farmer does."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to name two foods that come from plants. Children: Child names two plant foods.",
+        "Step 2. Teacher: Ask the child to name something made from a plant. Children: Child names something made from a plant.",
+        "Step 3. Teacher: Ask the child what a farmer does. Children: Child says what a farmer does."
+      ],
+      "practical": {
+        "title": "Plants give us check",
+        "steps": [
+          "Name plant foods.",
+          "Name a plant-made thing.",
+          "Say what farmers do."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep pictures off the floor."
+      },
+      "differentiation": {
+        "support": "Offer two pictures and a helper.",
+        "extension": "Ask the child to explain how cotton becomes cloth."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names plant foods; knows plant parts we eat; names things made from plants; says what farmers do.",
+        "questions": [
+          {
+            "question": "Name a food from a plant.",
+            "expected": "Yam, beans or orange."
+          },
+          {
+            "question": "Name a thing made from a plant.",
+            "expected": "Paper or cloth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a plants give us record",
+        "Names foods and things"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family one thing farmers give us.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child naming foods and things from plants and saying what farmers do\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Plant foods"
+        ]
+      },
+      "activities": [
+        "Plants give us check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "id": "ELA-PS-N2-SCI-T2-W03",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 2,
+  "week": 3,
+  "title": "Life cycles",
+  "topic": "Animals",
+  "subtopics": [
+    "Egg to chick and hen",
+    "Caterpillar to butterfly",
+    "Tadpole to frog"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will put the stages of a life cycle in order.",
+    "Children will describe how animals change as they grow."
+  ],
+  "vocabulary": [
+    "life cycle",
+    "egg",
+    "chick",
+    "caterpillar",
+    "tadpole",
+    "adult"
+  ],
+  "content": "Egg to chick and hen, caterpillar to butterfly, and tadpole to frog.",
+  "teachingActivities": "Teach a life cycle as a circle of change: the young grow into adults that have young; use three familiar cycles with sequence pictures; use words first, then, next and last; show eggs only as pictures or clean boiled eggs for looking at; keep any caterpillars or tadpoles as pictures or watch them in the wild without taking them; wash hands after any contact with eggs or animals.",
+  "learnerActivities": "Put the stages of three life cycles in order.",
+  "resources": [
+    "Sequence cards for hen, butterfly and frog",
+    "A boiled egg shell",
+    "A string circle",
+    "Play dough",
+    "Pictures of a caterpillar and a frog"
+  ],
+  "assessment": "Observe whether each child orders the stages of a life cycle and says what comes next.",
+  "expectedOutcomes": [
+    "Orders the stages of one life cycle.",
+    "Describes how an animal changes as it grows."
+  ],
+  "crossCurricular": [
+    "Numeracy: first, second, third",
+    "Literacy: sequencing words",
+    "Creative Development: making models"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T2-W03-D01",
+      "title": "Egg to chick",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Egg to chick and hen",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will put the stages from egg to chick to hen in order."
+      ],
+      "successCriteria": [
+        "Names the stages",
+        "Orders the pictures"
+      ],
+      "previousKnowledge": "Children know animal groups and that living things have young that grow.",
+      "vocabulary": [
+        "life cycle",
+        "egg",
+        "chick",
+        "caterpillar",
+        "tadpole",
+        "adult"
+      ],
+      "resources": [
+        "Sequence cards: egg, chick, hen, egg",
+        "A clean eggshell",
+        "A string circle"
+      ],
+      "starter": "Show an eggshell and say \"A chick grew inside an egg. What will the chick become?\"",
+      "teacherActivities": [
+        "Show the egg picture and tell that the hen sits on eggs to keep them warm.",
+        "Show the chick coming out and then the chick growing into a hen.",
+        "Explain that the hen lays new eggs and the cycle begins again.",
+        "Let children order the cards around the string circle."
+      ],
+      "learnerActivities": [
+        "Children say the hen keeps the egg warm.",
+        "Children say egg, chick, hen.",
+        "Children trace the circle with a finger.",
+        "Child puts a card in order."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the egg picture and tell that the hen sits on eggs to keep them warm. Children: Children say the hen keeps the egg warm.",
+        "Step 2. Teacher: Show the chick coming out and then the chick growing into a hen. Children: Children say egg, chick, hen.",
+        "Step 3. Teacher: Explain that the hen lays new eggs and the cycle begins again. Children: Children trace the circle with a finger.",
+        "Step 4. Teacher: Let children order the cards around the string circle. Children: Child puts a card in order."
+      ],
+      "practical": {
+        "title": "Order the cycle",
+        "steps": [
+          "Take a card.",
+          "Place it in the circle.",
+          "Say the stages."
+        ],
+        "safety": "Use a clean empty shell and wash hands afterwards. Keep cards on the table, off the floor, and take turns."
+      },
+      "differentiation": {
+        "support": "Put two cards in order with a helper.",
+        "extension": "Ask the child to tell how long they think each stage takes."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes after the egg?",
+            "expected": "A chick."
+          },
+          {
+            "question": "What does a hen lay?",
+            "expected": "Eggs."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Orders the hen life cycle",
+        "Describes the stages"
+      ],
+      "conclusion": "Cluck goodbye like a hen.",
+      "homeConnection": "Tell your family the story of the egg and the chick.",
+      "teacherReflection": [
+        "Which children could show \"put the stages from egg to chick to hen in order\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "EGG",
+          "CHICK"
+        ],
+        "pictures": [
+          "A hen life cycle"
+        ]
+      },
+      "activities": [
+        "Order the cycle"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W03-D02",
+      "title": "Caterpillar to butterfly",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Caterpillar to butterfly",
+      "dayType": "explore",
+      "objectives": [
+        "Children will describe the four stages of a butterfly life cycle."
+      ],
+      "successCriteria": [
+        "Names four stages",
+        "Says what comes next"
+      ],
+      "previousKnowledge": "Children know animal groups and that living things have young that grow.",
+      "vocabulary": [
+        "life cycle",
+        "egg",
+        "chick",
+        "caterpillar",
+        "tadpole",
+        "adult"
+      ],
+      "resources": [
+        "Pictures: egg, caterpillar, chrysalis, butterfly",
+        "Green and brown play dough",
+        "A leaf"
+      ],
+      "starter": "Say \"A caterpillar eats and eats, then changes into something beautiful. What is it?\"",
+      "teacherActivities": [
+        "Show each picture and tell the story of the butterfly laying an egg on a leaf.",
+        "Explain that the caterpillar eats leaves and grows big.",
+        "Explain that the caterpillar makes a chrysalis and changes inside.",
+        "Show the butterfly coming out and flying away."
+      ],
+      "learnerActivities": [
+        "Children listen and echo each stage.",
+        "Children say the caterpillar eats leaves.",
+        "Children curl up like a chrysalis.",
+        "Children fly like butterflies."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each picture and tell the story of the butterfly laying an egg on a leaf. Children: Children listen and echo each stage.",
+        "Step 2. Teacher: Explain that the caterpillar eats leaves and grows big. Children: Children say the caterpillar eats leaves.",
+        "Step 3. Teacher: Explain that the caterpillar makes a chrysalis and changes inside. Children: Children curl up like a chrysalis.",
+        "Step 4. Teacher: Show the butterfly coming out and flying away. Children: Children fly like butterflies."
+      ],
+      "practical": {
+        "title": "Make the stages",
+        "steps": [
+          "Roll play dough.",
+          "Make a stage.",
+          "Say its name."
+        ],
+        "safety": "Use non-toxic play dough and check for allergies first. Wash hands afterwards and keep dough off the floor."
+      },
+      "differentiation": {
+        "support": "Make one stage with a helper.",
+        "extension": "Ask the child to make all four stages in order."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a caterpillar eat?",
+            "expected": "Leaves."
+          },
+          {
+            "question": "What comes out of the chrysalis?",
+            "expected": "A butterfly."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names four butterfly stages",
+        "Describes changes"
+      ],
+      "conclusion": "Fly like butterflies and say goodbye.",
+      "homeConnection": "Look for a butterfly or a caterpillar and tell us.",
+      "teacherReflection": [
+        "Which children could show \"describe the four stages of a butterfly life cycle\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BUTTERFLY"
+        ],
+        "pictures": [
+          "A caterpillar and a butterfly"
+        ]
+      },
+      "activities": [
+        "Make the stages"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W03-D03",
+      "title": "Tadpole to frog",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Tadpole to frog",
+      "dayType": "practise",
+      "objectives": [
+        "Children will order the stages from frogspawn to tadpole to frog."
+      ],
+      "successCriteria": [
+        "Orders the frog life cycle",
+        "Says how the tadpole changes"
+      ],
+      "previousKnowledge": "Children know animal groups and that living things have young that grow.",
+      "vocabulary": [
+        "life cycle",
+        "egg",
+        "chick",
+        "caterpillar",
+        "tadpole",
+        "adult"
+      ],
+      "resources": [
+        "Pictures: frogspawn, tadpole, tadpole with legs, frog",
+        "A string circle",
+        "Green paper"
+      ],
+      "starter": "Say \"A frog begins life in the water as a tiny egg. What does it look like next?\"",
+      "teacherActivities": [
+        "Show frogspawn and explain that eggs sit together in the water.",
+        "Show tadpoles with a tail and then with back legs and front legs.",
+        "Show the little frog that loses its tail and lives on land.",
+        "Let children order the pictures on the circle."
+      ],
+      "learnerActivities": [
+        "Children say frogspawn is in water.",
+        "Children say the tadpole grows legs.",
+        "Children say the frog hops.",
+        "Child orders the pictures."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show frogspawn and explain that eggs sit together in the water. Children: Children say frogspawn is in water.",
+        "Step 2. Teacher: Show tadpoles with a tail and then with back legs and front legs. Children: Children say the tadpole grows legs.",
+        "Step 3. Teacher: Show the little frog that loses its tail and lives on land. Children: Children say the frog hops.",
+        "Step 4. Teacher: Let children order the pictures on the circle. Children: Child orders the pictures."
+      ],
+      "practical": {
+        "title": "Order the frog cycle",
+        "steps": [
+          "Take a picture.",
+          "Put it in order.",
+          "Say what changed."
+        ],
+        "safety": "Use pictures only and never take tadpoles or frogs from ponds. Wash hands and mop any water spilled on the floor."
+      },
+      "differentiation": {
+        "support": "Order two pictures with a helper.",
+        "extension": "Ask the child to compare the frog and butterfly cycles."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a tadpole grow?",
+            "expected": "Legs."
+          },
+          {
+            "question": "Where does frogspawn live?",
+            "expected": "In water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Orders the frog cycle",
+        "Describes how tadpoles change"
+      ],
+      "conclusion": "Hop like frogs and say goodbye.",
+      "homeConnection": "Draw a frog and a tadpole and show your family.",
+      "teacherReflection": [
+        "Which children could show \"order the stages from frogspawn to tadpole to frog\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FROG",
+          "TADPOLE"
+        ],
+        "pictures": [
+          "A tadpole and a frog"
+        ]
+      },
+      "activities": [
+        "Order the frog cycle"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W03-D04",
+      "title": "Life cycle circles",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Egg to chick and hen",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make and explain a life cycle circle of their choice."
+      ],
+      "successCriteria": [
+        "Makes a cycle circle",
+        "Explains the stages"
+      ],
+      "previousKnowledge": "Children know animal groups and that living things have young that grow.",
+      "vocabulary": [
+        "life cycle",
+        "egg",
+        "chick",
+        "caterpillar",
+        "tadpole",
+        "adult"
+      ],
+      "resources": [
+        "Paper plates",
+        "Stage picture cards",
+        "Glue sticks",
+        "Crayons"
+      ],
+      "starter": "Say \"Choose a hen, a butterfly or a frog. Show how it grows in a circle.\"",
+      "teacherActivities": [
+        "Model making a circle by sticking four stages around a plate.",
+        "Let children choose a cycle and arrange the stage pictures.",
+        "Help children stick them in order and draw arrows.",
+        "Let children tell a partner how their animal grows."
+      ],
+      "learnerActivities": [
+        "Children watch and name the stages.",
+        "Child arranges the pictures.",
+        "Child sticks pictures and draws arrows.",
+        "Child tells a partner the story."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model making a circle by sticking four stages around a plate. Children: Children watch and name the stages.",
+        "Step 2. Teacher: Let children choose a cycle and arrange the stage pictures. Children: Child arranges the pictures.",
+        "Step 3. Teacher: Help children stick them in order and draw arrows. Children: Child sticks pictures and draws arrows.",
+        "Step 4. Teacher: Let children tell a partner how their animal grows. Children: Child tells a partner the story."
+      ],
+      "practical": {
+        "title": "Make a cycle plate",
+        "steps": [
+          "Choose a cycle.",
+          "Stick the stages.",
+          "Tell the story."
+        ],
+        "safety": "Use blunt tools and glue sticks only and keep paper off the floor. Tidy scraps into a bin."
+      },
+      "differentiation": {
+        "support": "Stick two pictures with a helper.",
+        "extension": "Ask the child to make a cycle for a different animal."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your animal?",
+            "expected": "A hen, butterfly or frog."
+          },
+          {
+            "question": "What comes last?",
+            "expected": "The adult animal."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a life cycle circle",
+        "Tells how an animal grows"
+      ],
+      "conclusion": "Display the plates and say goodbye.",
+      "homeConnection": "Show your family your life cycle plate and tell the story.",
+      "teacherReflection": [
+        "Which children could show \"make and explain a life cycle circle of their choice\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CYCLE"
+        ],
+        "pictures": [
+          "A life cycle plate"
+        ]
+      },
+      "activities": [
+        "Make a cycle plate"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W03-D05",
+      "title": "Life cycles check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Tadpole to frog",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child ordering the stages of one life cycle and saying what comes next."
+      ],
+      "successCriteria": [
+        "Orders a life cycle",
+        "Says what comes next"
+      ],
+      "previousKnowledge": "Children know animal groups and that living things have young that grow.",
+      "vocabulary": [
+        "life cycle",
+        "egg",
+        "chick",
+        "caterpillar",
+        "tadpole",
+        "adult"
+      ],
+      "resources": [
+        "Sequence cards for three cycles",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how an animal grows.\"",
+      "teacherActivities": [
+        "Give the child the four cards of one cycle and ask them to order them.",
+        "Ask the child what comes after the second stage.",
+        "Ask the child to tell the story of the cycle."
+      ],
+      "learnerActivities": [
+        "Child orders the cards.",
+        "Child says what comes next.",
+        "Child tells the story."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child the four cards of one cycle and ask them to order them. Children: Child orders the cards.",
+        "Step 2. Teacher: Ask the child what comes after the second stage. Children: Child says what comes next.",
+        "Step 3. Teacher: Ask the child to tell the story of the cycle. Children: Child tells the story."
+      ],
+      "practical": {
+        "title": "Life cycle check",
+        "steps": [
+          "Order the cards.",
+          "Say what comes next.",
+          "Tell the story."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep cards off the floor."
+      },
+      "differentiation": {
+        "support": "Offer three cards and a helper.",
+        "extension": "Ask the child to compare two cycles."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: orders a life cycle; says what comes next; uses first, then, next, last; compares two cycles.",
+        "questions": [
+          {
+            "question": "What does an egg become?",
+            "expected": "A chick."
+          },
+          {
+            "question": "What does a tadpole become?",
+            "expected": "A frog."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a life cycles record",
+        "Orders and describes cycles"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how a frog grows.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child ordering the stages of one life cycle and saying what comes next\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Life cycle cards"
+        ]
+      },
+      "activities": [
+        "Life cycle check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

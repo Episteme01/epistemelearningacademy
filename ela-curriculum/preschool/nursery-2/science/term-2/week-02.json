@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-N2-SCI-T2-W02",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 2,
+  "week": 2,
+  "title": "Animal groups",
+  "topic": "Animals",
+  "subtopics": [
+    "Mammals and birds",
+    "Fish, reptiles and insects",
+    "Sorting animals by features"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name animal groups and one feature of each.",
+    "Children will sort animals by their features."
+  ],
+  "vocabulary": [
+    "mammal",
+    "bird",
+    "fish",
+    "reptile",
+    "insect",
+    "feature"
+  ],
+  "content": "Mammals and birds, fish, reptiles and insects, and sorting animals by features.",
+  "teachingActivities": "Group animals by clear features: mammals have fur or hair and feed milk to their young, birds have feathers and wings and lay eggs, fish have scales and fins and live in water, reptiles have dry scaly skin, insects have six legs; use local animals such as goat, cow, hen, tilapia, lizard and ant; use pictures, toys and safe real observation; never touch wild animals and wash hands after any contact with animals.",
+  "learnerActivities": "Name animal groups and sort animals by their features.",
+  "resources": [
+    "Animal toys or pictures",
+    "A feather",
+    "Pictures of fish and lizards",
+    "A magnifier",
+    "Sorting mats",
+    "Animal sound recordings"
+  ],
+  "assessment": "Observe whether each child names an animal group and sorts animals by a feature.",
+  "expectedOutcomes": [
+    "Names at least three animal groups.",
+    "Sorts animals by a feature."
+  ],
+  "crossCurricular": [
+    "Literacy: animal words",
+    "Numeracy: counting legs",
+    "Social Habits: kindness to animals"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T2-W02-D01",
+      "title": "Mammals and birds",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Mammals and birds",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will describe mammals and birds by their body coverings and how they have young."
+      ],
+      "successCriteria": [
+        "Names a mammal and a bird",
+        "Says fur or feathers"
+      ],
+      "previousKnowledge": "Children know living things grow, move and need food and water.",
+      "vocabulary": [
+        "mammal",
+        "bird",
+        "fish",
+        "reptile",
+        "insect",
+        "feature"
+      ],
+      "resources": [
+        "Toys or pictures of a goat, a cow, a hen and an eagle",
+        "A feather",
+        "A piece of soft fur cloth"
+      ],
+      "starter": "Pass round a feather and a piece of soft fur and say \"Which animal wears each one?\"",
+      "teacherActivities": [
+        "Show a goat picture and say mammals have fur or hair and feed milk to their babies.",
+        "Show a hen and say birds have feathers, wings and lay eggs.",
+        "Let children touch the feather and fur and say which animal has each.",
+        "Act as a mammal and a bird together."
+      ],
+      "learnerActivities": [
+        "Children say goat is a mammal.",
+        "Children say hen is a bird.",
+        "Child matches the feel to an animal.",
+        "Children walk like a goat and flap like a hen."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a goat picture and say mammals have fur or hair and feed milk to their babies. Children: Children say goat is a mammal.",
+        "Step 2. Teacher: Show a hen and say birds have feathers, wings and lay eggs. Children: Children say hen is a bird.",
+        "Step 3. Teacher: Let children touch the feather and fur and say which animal has each. Children: Child matches the feel to an animal.",
+        "Step 4. Teacher: Act as a mammal and a bird together. Children: Children walk like a goat and flap like a hen."
+      ],
+      "practical": {
+        "title": "Fur or feathers",
+        "steps": [
+          "Touch the feather.",
+          "Touch the fur.",
+          "Match to an animal."
+        ],
+        "safety": "Use clean, new feathers or pictures only and wash hands afterwards. Keep animal toys off the floor to avoid trips."
+      },
+      "differentiation": {
+        "support": "Match one animal to fur or feathers with a helper.",
+        "extension": "Ask the child to name another animal for each group."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Does a hen have fur?",
+            "expected": "No, it has feathers."
+          },
+          {
+            "question": "What do mammals feed their babies?",
+            "expected": "Milk."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names mammals and birds",
+        "Describes fur and feathers"
+      ],
+      "conclusion": "Wave like a bird and say goodbye.",
+      "homeConnection": "Look for a mammal and a bird near your home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"describe mammals and birds by their body coverings and how they have young\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MAMMAL",
+          "BIRD"
+        ],
+        "pictures": [
+          "A goat and a hen"
+        ]
+      },
+      "activities": [
+        "Fur or feathers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W02-D02",
+      "title": "Fish, reptiles and insects",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Fish, reptiles and insects",
+      "dayType": "explore",
+      "objectives": [
+        "Children will compare fish, reptiles and insects by their bodies and where they live."
+      ],
+      "successCriteria": [
+        "Names a fish, a reptile and an insect",
+        "Says one feature of each"
+      ],
+      "previousKnowledge": "Children know living things grow, move and need food and water.",
+      "vocabulary": [
+        "mammal",
+        "bird",
+        "fish",
+        "reptile",
+        "insect",
+        "feature"
+      ],
+      "resources": [
+        "Pictures of tilapia, lizard and ant",
+        "A magnifier",
+        "Ant toy or picture",
+        "A clear tray of water"
+      ],
+      "starter": "Say \"Some animals swim, some crawl and some have six legs. Let us find out which.\"",
+      "teacherActivities": [
+        "Show a fish picture and say fish have scales and fins and live in water.",
+        "Show a lizard picture and say reptiles have dry, scaly skin.",
+        "Show an ant and count its six legs.",
+        "Match each animal to its home: water, rock or soil."
+      ],
+      "learnerActivities": [
+        "Children say fish swim.",
+        "Children say lizard has scales.",
+        "Children count six legs together.",
+        "Child matches an animal to a home."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a fish picture and say fish have scales and fins and live in water. Children: Children say fish swim.",
+        "Step 2. Teacher: Show a lizard picture and say reptiles have dry, scaly skin. Children: Children say lizard has scales.",
+        "Step 3. Teacher: Show an ant and count its six legs. Children: Children count six legs together.",
+        "Step 4. Teacher: Match each animal to its home: water, rock or soil. Children: Child matches an animal to a home."
+      ],
+      "practical": {
+        "title": "Animal features",
+        "steps": [
+          "Look at the picture.",
+          "Say the feature.",
+          "Name the group."
+        ],
+        "safety": "Use pictures and toys only and never touch wild animals. Keep the water tray on the table and mop spills at once."
+      },
+      "differentiation": {
+        "support": "Name one animal group with a helper.",
+        "extension": "Ask the child to count legs on three different insect pictures."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many legs has an insect?",
+            "expected": "Six legs."
+          },
+          {
+            "question": "Where does a fish live?",
+            "expected": "In water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names fish, reptiles and insects",
+        "Says features of each"
+      ],
+      "conclusion": "Wiggle like a fish and say goodbye.",
+      "homeConnection": "Look for an insect in the garden and count its legs.",
+      "teacherReflection": [
+        "Which children could show \"compare fish, reptiles and insects by their bodies and where they live\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FISH",
+          "INSECT"
+        ],
+        "pictures": [
+          "A fish and a lizard"
+        ]
+      },
+      "activities": [
+        "Animal features"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W02-D03",
+      "title": "Sorting animals",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Sorting animals by features",
+      "dayType": "practise",
+      "objectives": [
+        "Children will sort animals into groups by a feature they can see."
+      ],
+      "successCriteria": [
+        "Sorts animals by a feature",
+        "Says the feature"
+      ],
+      "previousKnowledge": "Children know living things grow, move and need food and water.",
+      "vocabulary": [
+        "mammal",
+        "bird",
+        "fish",
+        "reptile",
+        "insect",
+        "feature"
+      ],
+      "resources": [
+        "Animal toys or cards",
+        "Five sorting mats with group names",
+        "A puppet"
+      ],
+      "starter": "Say \"The farm animals got mixed up. Help the puppet put each animal in the right group.\"",
+      "teacherActivities": [
+        "Show the five mats and say the group names with their main feature.",
+        "Hold up an animal and ask which group it belongs in and why.",
+        "Give each pair a set of animals to sort onto the mats.",
+        "Check each mat and talk about any tricky animals."
+      ],
+      "learnerActivities": [
+        "Children repeat each group name.",
+        "Children say the group and the feature.",
+        "Pairs sort the animals.",
+        "Child explains a tricky animal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the five mats and say the group names with their main feature. Children: Children repeat each group name.",
+        "Step 2. Teacher: Hold up an animal and ask which group it belongs in and why. Children: Children say the group and the feature.",
+        "Step 3. Teacher: Give each pair a set of animals to sort onto the mats. Children: Pairs sort the animals.",
+        "Step 4. Teacher: Check each mat and talk about any tricky animals. Children: Child explains a tricky animal."
+      ],
+      "practical": {
+        "title": "Animal groups",
+        "steps": [
+          "Pick an animal.",
+          "Say its feature.",
+          "Place it on a mat."
+        ],
+        "safety": "Use large toys and cards only and count them back in. Keep the floor clear and mop any spills at once."
+      },
+      "differentiation": {
+        "support": "Sort three animals with a helper.",
+        "extension": "Ask the child to find an animal that could fit two groups."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which group is a goat?",
+            "expected": "A mammal."
+          },
+          {
+            "question": "Which group is an ant?",
+            "expected": "An insect."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts animals by features",
+        "Names animal groups"
+      ],
+      "conclusion": "Tidy the animals and say goodbye.",
+      "homeConnection": "Sort toy animals at home into groups and tell us.",
+      "teacherReflection": [
+        "Which children could show \"sort animals into groups by a feature they can see\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GROUPS"
+        ],
+        "pictures": [
+          "Animals on sorting mats"
+        ]
+      },
+      "activities": [
+        "Animal groups"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W02-D04",
+      "title": "Animal riddles",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Sorting animals by features",
+      "dayType": "apply",
+      "objectives": [
+        "Children will give and guess animal riddles using body features."
+      ],
+      "successCriteria": [
+        "Gives a feature clue",
+        "Guesses the animal"
+      ],
+      "previousKnowledge": "Children know living things grow, move and need food and water.",
+      "vocabulary": [
+        "mammal",
+        "bird",
+        "fish",
+        "reptile",
+        "insect",
+        "feature"
+      ],
+      "resources": [
+        "Animal cards in a bag",
+        "A feather and a fur cloth",
+        "A puppet"
+      ],
+      "starter": "Say \"I am thinking of an animal that has feathers and lays eggs. Who am I?\"",
+      "teacherActivities": [
+        "Model a riddle with two clues about features.",
+        "Let each child pick a card and give two clues without saying the name.",
+        "Ask the group to guess and say the animal group.",
+        "Talk about which clues helped most."
+      ],
+      "learnerActivities": [
+        "Children guess the animal.",
+        "Child gives two clues.",
+        "Children guess and name the group.",
+        "Child says which clue helped."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model a riddle with two clues about features. Children: Children guess the animal.",
+        "Step 2. Teacher: Let each child pick a card and give two clues without saying the name. Children: Child gives two clues.",
+        "Step 3. Teacher: Ask the group to guess and say the animal group. Children: Children guess and name the group.",
+        "Step 4. Teacher: Talk about which clues helped most. Children: Child says which clue helped."
+      ],
+      "practical": {
+        "title": "Riddle time",
+        "steps": [
+          "Pick a card.",
+          "Give two clues.",
+          "Let friends guess."
+        ],
+        "safety": "Sit in a circle with space and take turns. Keep cards in a bag and off the floor and be kind about wrong guesses."
+      },
+      "differentiation": {
+        "support": "Give one clue with a helper.",
+        "extension": "Ask the child to give three clues in order from hardest to easiest."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What clue did you give?",
+            "expected": "A feature such as feathers."
+          },
+          {
+            "question": "Which group is your animal?",
+            "expected": "The right animal group."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Gives feature clues",
+        "Guesses animals"
+      ],
+      "conclusion": "Clap for the riddles and say goodbye.",
+      "homeConnection": "Give your family a riddle about an animal.",
+      "teacherReflection": [
+        "Which children could show \"give and guess animal riddles using body features\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CLUE"
+        ],
+        "pictures": [
+          "Animal riddle cards"
+        ]
+      },
+      "activities": [
+        "Riddle time"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W02-D05",
+      "title": "Animal groups check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Mammals and birds",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child naming animal groups and giving a feature of each."
+      ],
+      "successCriteria": [
+        "Names animal groups",
+        "Gives a feature of each group"
+      ],
+      "previousKnowledge": "Children know living things grow, move and need food and water.",
+      "vocabulary": [
+        "mammal",
+        "bird",
+        "fish",
+        "reptile",
+        "insect",
+        "feature"
+      ],
+      "resources": [
+        "Animal cards",
+        "Sorting mats",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about animal groups.\"",
+      "teacherActivities": [
+        "Give the child four animal cards and ask them to sort onto mats.",
+        "Ask the child to say one feature of mammals and one of birds.",
+        "Ask the child to name an insect and count its legs."
+      ],
+      "learnerActivities": [
+        "Child sorts the cards.",
+        "Child says the features.",
+        "Child names an insect and counts legs."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child four animal cards and ask them to sort onto mats. Children: Child sorts the cards.",
+        "Step 2. Teacher: Ask the child to say one feature of mammals and one of birds. Children: Child says the features.",
+        "Step 3. Teacher: Ask the child to name an insect and count its legs. Children: Child names an insect and counts legs."
+      ],
+      "practical": {
+        "title": "Animal check",
+        "steps": [
+          "Sort the cards.",
+          "Say the features.",
+          "Count the legs."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep the floor clear of cards."
+      },
+      "differentiation": {
+        "support": "Offer two cards and a helper.",
+        "extension": "Ask the child to explain how a bat could be a mammal."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names animal groups; says features; sorts animals by a feature; uses words such as fur, feathers, scales and six legs.",
+        "questions": [
+          {
+            "question": "What covers a bird?",
+            "expected": "Feathers."
+          },
+          {
+            "question": "How many legs has an ant?",
+            "expected": "Six legs."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an animal groups record",
+        "Names groups and features"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family two animal groups you know.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child naming animal groups and giving a feature of each\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Animal group cards"
+        ]
+      },
+      "activities": [
+        "Animal check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

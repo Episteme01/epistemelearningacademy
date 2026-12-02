@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N2-SCI-T2-W07",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 2,
+  "week": 7,
+  "title": "Growing seeds",
+  "topic": "Plants",
+  "subtopics": [
+    "Planting and watering beans",
+    "Measuring growth",
+    "Recording changes"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will plant seeds and care for them.",
+    "Children will measure and record how the seedlings change."
+  ],
+  "vocabulary": [
+    "plant",
+    "seedling",
+    "measure",
+    "grow",
+    "record",
+    "change"
+  ],
+  "content": "Planting and watering beans, measuring growth, and recording changes.",
+  "teachingActivities": "Plant beans in clear cups or bags so roots and shoots can be seen; use dried beans from the market that the teacher has soaked overnight; teach that seeds need water, warmth and air to sprout; measure growth with a strip or with cubes and record weekly in a growth chart; some seeds will not grow and that is part of science; never eat the planted seeds; wash hands after handling soil and keep cups on a tray.",
+  "learnerActivities": "Plant beans, measure how they grow and record the changes.",
+  "resources": [
+    "Clear cups or bags",
+    "Soaked beans",
+    "Soil or damp cotton wool",
+    "A watering can",
+    "Paper strips and cubes",
+    "Growth charts",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child plants a bean, measures growth and records a change.",
+  "expectedOutcomes": [
+    "Plants a seed and waters it.",
+    "Records growth with a drawing or measure."
+  ],
+  "crossCurricular": [
+    "Numeracy: measuring with cubes",
+    "Literacy: record words",
+    "Social Habits: caring for plants"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T2-W07-D01",
+      "title": "Planting beans",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Planting and watering beans",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will plant a bean in a clear cup and say what it needs to grow."
+      ],
+      "successCriteria": [
+        "Plants a bean",
+        "Says seeds need water"
+      ],
+      "previousKnowledge": "Children know the parts of a plant and that seeds grow into new plants.",
+      "vocabulary": [
+        "plant",
+        "seedling",
+        "measure",
+        "grow",
+        "record",
+        "change"
+      ],
+      "resources": [
+        "Soaked beans",
+        "Clear cups with damp soil or cotton wool",
+        "A small watering can",
+        "Name labels"
+      ],
+      "starter": "Show a dry bean and say \"Inside this little seed is a baby plant. What does it need to wake up?\"",
+      "teacherActivities": [
+        "Show the soaked bean and point to the little baby plant inside.",
+        "Show how to push the bean into the damp soil near the side of the cup.",
+        "Let each child plant a bean and add a name label.",
+        "Water a little and say seeds need water, warmth and air."
+      ],
+      "learnerActivities": [
+        "Children look closely and say a baby plant.",
+        "Children watch where it goes.",
+        "Child plants a bean in a cup.",
+        "Child adds a little water."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the soaked bean and point to the little baby plant inside. Children: Children look closely and say a baby plant.",
+        "Step 2. Teacher: Show how to push the bean into the damp soil near the side of the cup. Children: Children watch where it goes.",
+        "Step 3. Teacher: Let each child plant a bean and add a name label. Children: Child plants a bean in a cup.",
+        "Step 4. Teacher: Water a little and say seeds need water, warmth and air. Children: Child adds a little water."
+      ],
+      "practical": {
+        "title": "Plant a bean",
+        "steps": [
+          "Take a cup.",
+          "Push in a bean.",
+          "Add a little water."
+        ],
+        "safety": "Beans are never eaten and children wash hands after touching soil. Keep cups on a tray and mop spilled water at once."
+      },
+      "differentiation": {
+        "support": "Plant the bean with a helper holding the cup.",
+        "extension": "Ask the child to plant a second bean in a different place to compare."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a seed need to grow?",
+            "expected": "Water, warmth and air."
+          },
+          {
+            "question": "Do we eat these beans?",
+            "expected": "No, we plant them."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plants a bean",
+        "Says what seeds need"
+      ],
+      "conclusion": "Place the cups on the sill and say goodbye.",
+      "homeConnection": "Look at a seed at home and tell us what it looks like.",
+      "teacherReflection": [
+        "Which children could show \"plant a bean in a clear cup and say what it needs to grow\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BEAN",
+          "WATER"
+        ],
+        "pictures": [
+          "A bean in a cup"
+        ]
+      },
+      "activities": [
+        "Plant a bean"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W07-D02",
+      "title": "Looking after our beans",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Planting and watering beans",
+      "dayType": "explore",
+      "objectives": [
+        "Children will check their beans each day and decide if they need water."
+      ],
+      "successCriteria": [
+        "Checks the soil",
+        "Decides if water is needed"
+      ],
+      "previousKnowledge": "Children know the parts of a plant and that seeds grow into new plants.",
+      "vocabulary": [
+        "plant",
+        "seedling",
+        "measure",
+        "grow",
+        "record",
+        "change"
+      ],
+      "resources": [
+        "The planted beans",
+        "A watering can",
+        "Magnifiers",
+        "A check chart"
+      ],
+      "starter": "Say \"Our beans are living things. How can we care for them every day?\"",
+      "teacherActivities": [
+        "Look at each cup and touch the soil gently to feel if it is damp.",
+        "Decide together if a cup needs a little water and why too much is bad.",
+        "Water the dry cups carefully.",
+        "Tick the check chart for each cup."
+      ],
+      "learnerActivities": [
+        "Children say damp or dry.",
+        "Child says needs water or not.",
+        "Child waters a cup.",
+        "Child ticks the chart."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Look at each cup and touch the soil gently to feel if it is damp. Children: Children say damp or dry.",
+        "Step 2. Teacher: Decide together if a cup needs a little water and why too much is bad. Children: Child says needs water or not.",
+        "Step 3. Teacher: Water the dry cups carefully. Children: Child waters a cup.",
+        "Step 4. Teacher: Tick the check chart for each cup. Children: Child ticks the chart."
+      ],
+      "practical": {
+        "title": "Care for the beans",
+        "steps": [
+          "Feel the soil.",
+          "Decide on water.",
+          "Tick the chart."
+        ],
+        "safety": "Use a small watering can on a tray and mop spilled water at once. Wash hands after touching the soil."
+      },
+      "differentiation": {
+        "support": "Water one cup with a helper.",
+        "extension": "Ask the child to predict which cup will sprout first."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we know the soil is dry?",
+            "expected": "It feels dry."
+          },
+          {
+            "question": "Why not give too much water?",
+            "expected": "The bean can rot."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Checks the beans",
+        "Waters carefully"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Help water a plant at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"check their beans each day and decide if they need water\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DAMP",
+          "DRY"
+        ],
+        "pictures": [
+          "Watering a bean"
+        ]
+      },
+      "activities": [
+        "Care for the beans"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W07-D03",
+      "title": "Measuring growth",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Measuring growth",
+      "dayType": "practise",
+      "objectives": [
+        "Children will measure the height of a bean shoot with cubes or a paper strip."
+      ],
+      "successCriteria": [
+        "Measures a shoot",
+        "Says how tall it is"
+      ],
+      "previousKnowledge": "Children know the parts of a plant and that seeds grow into new plants.",
+      "vocabulary": [
+        "plant",
+        "seedling",
+        "measure",
+        "grow",
+        "record",
+        "change"
+      ],
+      "resources": [
+        "Sprouting beans",
+        "Linking cubes",
+        "Paper strips",
+        "A growth chart"
+      ],
+      "starter": "Say \"Some beans have sprouted! How can we find out how tall they are?\"",
+      "teacherActivities": [
+        "Show how to line up cubes beside the shoot starting from the soil.",
+        "Let children measure their own shoot with cubes.",
+        "Count the cubes and say the number.",
+        "Cut a paper strip to the shoot height and stick it on the chart."
+      ],
+      "learnerActivities": [
+        "Children watch the cubes being lined up.",
+        "Child measures a shoot.",
+        "Child counts and says the number.",
+        "Child sticks a strip on the chart."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to line up cubes beside the shoot starting from the soil. Children: Children watch the cubes being lined up.",
+        "Step 2. Teacher: Let children measure their own shoot with cubes. Children: Child measures a shoot.",
+        "Step 3. Teacher: Count the cubes and say the number. Children: Child counts and says the number.",
+        "Step 4. Teacher: Cut a paper strip to the shoot height and stick it on the chart. Children: Child sticks a strip on the chart."
+      ],
+      "practical": {
+        "title": "Measure the shoot",
+        "steps": [
+          "Line up the cubes.",
+          "Count the cubes.",
+          "Stick the strip."
+        ],
+        "safety": "Handle the cups gently and keep them on a tray. Use blunt tools only and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Measure with two cubes and a helper.",
+        "extension": "Ask the child to measure again in two days and say how much it grew."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How tall is your shoot?",
+            "expected": "The number of cubes."
+          },
+          {
+            "question": "Is it taller than last time?",
+            "expected": "Yes, it grew."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Measures growth",
+        "Uses numbers to describe height"
+      ],
+      "conclusion": "Display the growth chart and say goodbye.",
+      "homeConnection": "Measure something at home with spoons or cups and tell us.",
+      "teacherReflection": [
+        "Which children could show \"measure the height of a bean shoot with cubes or a paper strip\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MEASURE"
+        ],
+        "pictures": [
+          "Measuring a shoot"
+        ]
+      },
+      "activities": [
+        "Measure the shoot"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W07-D04",
+      "title": "Our growth record",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Recording changes",
+      "dayType": "apply",
+      "objectives": [
+        "Children will record how their plant changes over time in a growth book."
+      ],
+      "successCriteria": [
+        "Draws the plant today",
+        "Says what changed"
+      ],
+      "previousKnowledge": "Children know the parts of a plant and that seeds grow into new plants.",
+      "vocabulary": [
+        "plant",
+        "seedling",
+        "measure",
+        "grow",
+        "record",
+        "change"
+      ],
+      "resources": [
+        "Growth book pages",
+        "Crayons",
+        "The bean plants",
+        "A magnifier"
+      ],
+      "starter": "Say \"A scientist records changes. Look at your plant. What is different from last time?\"",
+      "teacherActivities": [
+        "Look at the bean plant and talk about any roots, shoots or leaves.",
+        "Show how to draw the plant with colours and label shoot and root.",
+        "Let children draw their plant and add the date or day number.",
+        "Compare the drawing with earlier pages and say what changed."
+      ],
+      "learnerActivities": [
+        "Children describe what they see.",
+        "Children watch and listen.",
+        "Child draws the plant.",
+        "Child says what changed."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Look at the bean plant and talk about any roots, shoots or leaves. Children: Children describe what they see.",
+        "Step 2. Teacher: Show how to draw the plant with colours and label shoot and root. Children: Children watch and listen.",
+        "Step 3. Teacher: Let children draw their plant and add the date or day number. Children: Child draws the plant.",
+        "Step 4. Teacher: Compare the drawing with earlier pages and say what changed. Children: Child says what changed."
+      ],
+      "practical": {
+        "title": "Growth book",
+        "steps": [
+          "Look at the plant.",
+          "Draw what you see.",
+          "Say what changed."
+        ],
+        "safety": "Use blunt crayons at a table and keep paper off the floor. Keep cups on a tray and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Draw the shoot only with a helper.",
+        "extension": "Ask the child to write a number for each day of growth."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What changed since last time?",
+            "expected": "It grew taller."
+          },
+          {
+            "question": "What can you see now?",
+            "expected": "A shoot or leaves."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Records plant changes",
+        "Compares drawings over time"
+      ],
+      "conclusion": "Put the books away and say goodbye.",
+      "homeConnection": "Look at a plant at home and say how it has changed.",
+      "teacherReflection": [
+        "Which children could show \"record how their plant changes over time in a growth book\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CHANGE"
+        ],
+        "pictures": [
+          "A growth book page"
+        ]
+      },
+      "activities": [
+        "Growth book"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T2-W07-D05",
+      "title": "Growing check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Recording changes",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child planting, caring for, measuring and recording a growing plant."
+      ],
+      "successCriteria": [
+        "Cares for a plant",
+        "Measures and records growth"
+      ],
+      "previousKnowledge": "Children know the parts of a plant and that seeds grow into new plants.",
+      "vocabulary": [
+        "plant",
+        "seedling",
+        "measure",
+        "grow",
+        "record",
+        "change"
+      ],
+      "resources": [
+        "A bean plant",
+        "Cubes",
+        "A growth book",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you grow a bean plant.\"",
+      "teacherActivities": [
+        "Ask the child to say what a seed needs to grow.",
+        "Ask the child to measure the plant with cubes.",
+        "Ask the child to show a growth book page and say what changed."
+      ],
+      "learnerActivities": [
+        "Child says water, warmth and air.",
+        "Child measures the plant.",
+        "Child shows and explains the page."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say what a seed needs to grow. Children: Child says water, warmth and air.",
+        "Step 2. Teacher: Ask the child to measure the plant with cubes. Children: Child measures the plant.",
+        "Step 3. Teacher: Ask the child to show a growth book page and say what changed. Children: Child shows and explains the page."
+      ],
+      "practical": {
+        "title": "Growing check",
+        "steps": [
+          "Say what seeds need.",
+          "Measure the plant.",
+          "Show your growth book."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep cups on a tray."
+      },
+      "differentiation": {
+        "support": "Offer one task and a helper.",
+        "extension": "Ask the child to predict how tall the plant will be next week."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: knows what seeds need; cares for a plant; measures growth; records changes.",
+        "questions": [
+          {
+            "question": "What do seeds need to grow?",
+            "expected": "Water, warmth and air."
+          },
+          {
+            "question": "How do we measure growth?",
+            "expected": "With cubes or a strip."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a growing record",
+        "Measures and records"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how our bean grew.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child planting, caring for, measuring and recording a growing plant\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A growing bean"
+        ]
+      },
+      "activities": [
+        "Growing check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
