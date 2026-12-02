@@ -212,6 +212,8 @@ const IGNITE_PATHWAYS = [
 ];
 
 function IgnitePage({ cms }: { cms?: CmsPage | null }) {
+  // Render optional CMS body content only when a published page provides it.
+  const customCmsBody = cms?.body?.trim() ?? '';
   const title = cms?.title || 'ELA Ignite';
   const lead = cms?.summary || 'A practical development initiative for people ready to build skills, confidence and meaningful opportunities.';
   useSeo(title, lead, asset('images/ignite/digital.jpg'));
