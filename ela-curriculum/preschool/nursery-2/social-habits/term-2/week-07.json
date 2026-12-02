@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N2-SOC-T2-W07",
+  "class": "Nursery 2",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 7,
+  "title": "Our school and community",
+  "topic": "Community",
+  "subtopics": [
+    "People who work in our school",
+    "Places in our community",
+    "Being a helpful neighbour"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name people who work in the school and the jobs they do.",
+    "Children will name places in the community and say how to be a good neighbour."
+  ],
+  "vocabulary": [
+    "school",
+    "community",
+    "neighbour",
+    "helper",
+    "market",
+    "clinic"
+  ],
+  "content": "People who work in our school, places in our community, and being a helpful neighbour.",
+  "teachingActivities": "Use the school and the real neighbourhood: walk around the school to meet helpers and name their jobs; use pictures of local places such as the market, mosque, church, clinic, school, police station, bus stop and shop; take a short community walk only with enough adults, a signed permission and a risk assessment; teach neighbour as someone who lives or works close to us and being a good neighbour as greeting, sharing and helping; keep the stranger rule: we only go with people our parents and teacher have said are safe.",
+  "learnerActivities": "Name school helpers, places in our community and ways to be a good neighbour.",
+  "resources": [
+    "Pictures of school helpers",
+    "Pictures of local places",
+    "A map of the school",
+    "A rope for walking",
+    "Thank-you cards",
+    "A pretend market"
+  ],
+  "assessment": "Observe whether each child names a school helper and a community place and a way to be a good neighbour.",
+  "expectedOutcomes": [
+    "Names a school helper and their job.",
+    "Says one way to be a good neighbour."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting places",
+    "Literacy: place words",
+    "Geography: our neighbourhood"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SOC-T2-W07-D01",
+      "title": "People who work in our school",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Community",
+      "subtopic": "People who work in our school",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name people who work in the school and what they do."
+      ],
+      "successCriteria": [
+        "Names school workers",
+        "Says what each one does"
+      ],
+      "previousKnowledge": "Children know their families and have met school helpers.",
+      "vocabulary": [
+        "school",
+        "community",
+        "neighbour",
+        "helper",
+        "market",
+        "clinic"
+      ],
+      "resources": [
+        "A walking rope",
+        "Pictures of the head teacher, cleaner, cook, security guard and teacher",
+        "Thank-you cards"
+      ],
+      "starter": "Say \"Many people make our school safe and happy. Let us go and meet them.\"",
+      "teacherActivities": [
+        "Walk around the school holding the rope and greet each worker.",
+        "Ask each worker to say what their job is.",
+        "Back in class, match pictures to jobs.",
+        "Say one thing we can do to help each worker."
+      ],
+      "learnerActivities": [
+        "Children greet each worker politely.",
+        "Children listen to each worker.",
+        "Child matches a picture to a job.",
+        "Child says how to help a worker."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Walk around the school holding the rope and greet each worker. Children: Children greet each worker politely.",
+        "Step 2. Teacher: Ask each worker to say what their job is. Children: Children listen to each worker.",
+        "Step 3. Teacher: Back in class, match pictures to jobs. Children: Child matches a picture to a job.",
+        "Step 4. Teacher: Say one thing we can do to help each worker. Children: Child says how to help a worker."
+      ],
+      "practical": {
+        "title": "School walk",
+        "steps": [
+          "Hold the rope.",
+          "Greet each worker.",
+          "Match the pictures."
+        ],
+        "safety": "Two adults accompany the walk and children stay on the rope and keep to safe areas. Do not enter staff-only or hazard areas."
+      },
+      "differentiation": {
+        "support": "Greet one worker with an adult.",
+        "extension": "Ask the child to ask a worker a polite question."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who cleans the school?",
+            "expected": "The cleaner."
+          },
+          {
+            "question": "Who keeps the gate safe?",
+            "expected": "The security guard."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names school workers",
+        "Says what they do"
+      ],
+      "conclusion": "Walk back to class and say goodbye.",
+      "homeConnection": "Tell your family who works at your school.",
+      "teacherReflection": [
+        "Which children could show \"name people who work in the school and what they do\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SCHOOL",
+          "WORKER"
+        ],
+        "pictures": [
+          "School workers"
+        ]
+      },
+      "activities": [
+        "School walk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W07-D02",
+      "title": "Places in our community",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Community",
+      "subtopic": "Places in our community",
+      "dayType": "explore",
+      "objectives": [
+        "Children will name places in their community and say what people do there."
+      ],
+      "successCriteria": [
+        "Names a community place",
+        "Says what people do there"
+      ],
+      "previousKnowledge": "Children know their families and have met school helpers.",
+      "vocabulary": [
+        "school",
+        "community",
+        "neighbour",
+        "helper",
+        "market",
+        "clinic"
+      ],
+      "resources": [
+        "Pictures: market, clinic, mosque, church, school, bus stop, shop",
+        "A large floor map",
+        "Toy buildings"
+      ],
+      "starter": "Say \"Our community has many places. Which ones do you visit with your family?\"",
+      "teacherActivities": [
+        "Show the pictures and name each place.",
+        "Ask what people do in each place and who works there.",
+        "Let children place toy buildings on the floor map to build a community.",
+        "Talk about being safe and walking with a grown-up to each place."
+      ],
+      "learnerActivities": [
+        "Children name the places.",
+        "Child says what people do.",
+        "Child places a toy building.",
+        "Child says we go with a grown-up."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the pictures and name each place. Children: Children name the places.",
+        "Step 2. Teacher: Ask what people do in each place and who works there. Children: Child says what people do.",
+        "Step 3. Teacher: Let children place toy buildings on the floor map to build a community. Children: Child places a toy building.",
+        "Step 4. Teacher: Talk about being safe and walking with a grown-up to each place. Children: Child says we go with a grown-up."
+      ],
+      "practical": {
+        "title": "Build our community",
+        "steps": [
+          "Choose a place.",
+          "Put it on the map.",
+          "Say what people do there."
+        ],
+        "safety": "Use large toy buildings and keep the floor map clear of trip hazards. Take turns when placing items."
+      },
+      "differentiation": {
+        "support": "Place a building with an adult.",
+        "extension": "Ask the child to give directions from the school to the market."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where do we buy food?",
+            "expected": "At the market."
+          },
+          {
+            "question": "Who works at a clinic?",
+            "expected": "Nurses and doctors."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names community places",
+        "Says what people do there"
+      ],
+      "conclusion": "Tidy the map and say goodbye.",
+      "homeConnection": "Tell your family one place you visit in your community.",
+      "teacherReflection": [
+        "Which children could show \"name places in their community and say what people do there\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MARKET",
+          "CLINIC"
+        ],
+        "pictures": [
+          "A community map"
+        ]
+      },
+      "activities": [
+        "Build our community"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W07-D03",
+      "title": "Being a good neighbour",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Community",
+      "subtopic": "Being a helpful neighbour",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say what a neighbour is and show kind actions for neighbours."
+      ],
+      "successCriteria": [
+        "Says what a neighbour is",
+        "Shows a neighbourly action"
+      ],
+      "previousKnowledge": "Children know their families and have met school helpers.",
+      "vocabulary": [
+        "school",
+        "community",
+        "neighbour",
+        "helper",
+        "market",
+        "clinic"
+      ],
+      "resources": [
+        "Pictures of neighbours helping: greeting, sharing, helping with a bag",
+        "A puppet neighbour",
+        "Role-play door"
+      ],
+      "starter": "Knock at a pretend door as the puppet neighbour and say \"Hello! I live next door. How can we be good neighbours?\"",
+      "teacherActivities": [
+        "Say a neighbour is someone who lives or works close to us.",
+        "Show pictures of neighbours greeting, sharing and helping safely.",
+        "Act greeting and helping the puppet neighbour.",
+        "Remind that we only go to a neighbour's home with our parents or carer."
+      ],
+      "learnerActivities": [
+        "Children repeat the word neighbour.",
+        "Children name each action.",
+        "Child acts a neighbourly action.",
+        "Child says we go with a grown-up."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say a neighbour is someone who lives or works close to us. Children: Children repeat the word neighbour.",
+        "Step 2. Teacher: Show pictures of neighbours greeting, sharing and helping safely. Children: Children name each action.",
+        "Step 3. Teacher: Act greeting and helping the puppet neighbour. Children: Child acts a neighbourly action.",
+        "Step 4. Teacher: Remind that we only go to a neighbour's home with our parents or carer. Children: Child says we go with a grown-up."
+      ],
+      "practical": {
+        "title": "Good neighbours",
+        "steps": [
+          "Knock politely.",
+          "Greet the neighbour.",
+          "Offer to help."
+        ],
+        "safety": "Role-play only with the puppet and a pretend door. Teach never going into a home without a parent or carer's permission."
+      },
+      "differentiation": {
+        "support": "Act with an adult.",
+        "extension": "Ask the child to think of a way to help a neighbour safely."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a neighbour?",
+            "expected": "Someone who lives near us."
+          },
+          {
+            "question": "How can we be good neighbours?",
+            "expected": "Greet and help."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Understands neighbour",
+        "Acts kind neighbourly actions"
+      ],
+      "conclusion": "Wave goodbye to the neighbour puppet.",
+      "homeConnection": "Greet a neighbour with your family and tell us.",
+      "teacherReflection": [
+        "Which children could show \"say what a neighbour is and show kind actions for neighbours\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "NEIGHBOUR"
+        ],
+        "pictures": [
+          "Neighbours greeting"
+        ]
+      },
+      "activities": [
+        "Good neighbours"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W07-D04",
+      "title": "Our pretend market",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Community",
+      "subtopic": "Places in our community",
+      "dayType": "apply",
+      "objectives": [
+        "Children will run a pretend market and use good manners as buyers and sellers."
+      ],
+      "successCriteria": [
+        "Uses polite words as buyer or seller",
+        "Takes turns"
+      ],
+      "previousKnowledge": "Children know their families and have met school helpers.",
+      "vocabulary": [
+        "school",
+        "community",
+        "neighbour",
+        "helper",
+        "market",
+        "clinic"
+      ],
+      "resources": [
+        "Pretend market stalls",
+        "Play items and play money",
+        "Baskets",
+        "Role cards: buyer, seller"
+      ],
+      "starter": "Say \"Welcome to our market! Buyers greet and sellers say thank you.\"",
+      "teacherActivities": [
+        "Set up stalls and give out role cards.",
+        "Let buyers greet, ask for an item, pay and say thank you.",
+        "Let sellers greet, give the item and give thanks.",
+        "Swap roles and talk about how the market helps the community."
+      ],
+      "learnerActivities": [
+        "Children take buyer or seller roles.",
+        "Child uses polite words as a buyer.",
+        "Child uses polite words as a seller.",
+        "Child says how the market helps."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up stalls and give out role cards. Children: Children take buyer or seller roles.",
+        "Step 2. Teacher: Let buyers greet, ask for an item, pay and say thank you. Children: Child uses polite words as a buyer.",
+        "Step 3. Teacher: Let sellers greet, give the item and give thanks. Children: Child uses polite words as a seller.",
+        "Step 4. Teacher: Swap roles and talk about how the market helps the community. Children: Child says how the market helps."
+      ],
+      "practical": {
+        "title": "Pretend market",
+        "steps": [
+          "Greet the seller.",
+          "Pay with play money.",
+          "Say thank you."
+        ],
+        "safety": "Use only play items and play money and keep stalls apart so children can move safely. Take turns and share the roles."
+      },
+      "differentiation": {
+        "support": "Play with an adult as a partner.",
+        "extension": "Ask the child to be a seller who explains prices."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you say to a seller?",
+            "expected": "Good morning."
+          },
+          {
+            "question": "What do you say after buying?",
+            "expected": "Thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses manners in a market",
+        "Takes turns"
+      ],
+      "conclusion": "Tidy the market and say goodbye.",
+      "homeConnection": "Go to a shop with your family and use polite words.",
+      "teacherReflection": [
+        "Which children could show \"run a pretend market and use good manners as buyers and sellers\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BUY",
+          "SELL"
+        ],
+        "pictures": [
+          "A pretend market"
+        ]
+      },
+      "activities": [
+        "Pretend market"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W07-D05",
+      "title": "School and community check",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Community",
+      "subtopic": "People who work in our school",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child naming school workers, community places and ways to be a good neighbour."
+      ],
+      "successCriteria": [
+        "Names a school worker",
+        "Names a community place"
+      ],
+      "previousKnowledge": "Children know their families and have met school helpers.",
+      "vocabulary": [
+        "school",
+        "community",
+        "neighbour",
+        "helper",
+        "market",
+        "clinic"
+      ],
+      "resources": [
+        "Pictures of workers and places",
+        "A puppet",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about our school and community.\"",
+      "teacherActivities": [
+        "Show a picture of a school worker and ask what they do.",
+        "Show a community place and ask what people do there.",
+        "Ask the child how to be a good neighbour."
+      ],
+      "learnerActivities": [
+        "Child names the worker and job.",
+        "Child says what people do there.",
+        "Child says a neighbourly action."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture of a school worker and ask what they do. Children: Child names the worker and job.",
+        "Step 2. Teacher: Show a community place and ask what people do there. Children: Child says what people do there.",
+        "Step 3. Teacher: Ask the child how to be a good neighbour. Children: Child says a neighbourly action."
+      ],
+      "practical": {
+        "title": "Community check",
+        "steps": [
+          "Name a worker.",
+          "Name a place.",
+          "Say a neighbourly action."
+        ],
+        "safety": "Observe one by one in a quiet corner. Never compare children aloud and use pictures only."
+      },
+      "differentiation": {
+        "support": "Offer two pictures and a helper.",
+        "extension": "Ask the child to explain why a community needs helpers."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names school workers; names community places; says what a neighbour is; shows neighbourly manners.",
+        "questions": [
+          {
+            "question": "Who helps at school?",
+            "expected": "The cook or the teacher."
+          },
+          {
+            "question": "How can you be a good neighbour?",
+            "expected": "Greet and help."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a school and community record",
+        "Names workers and places"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about a worker at school.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child naming school workers, community places and ways to be a good neighbour\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Community helpers"
+        ]
+      },
+      "activities": [
+        "Community check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

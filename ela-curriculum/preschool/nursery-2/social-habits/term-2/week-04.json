@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-N2-SOC-T2-W04",
+  "class": "Nursery 2",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 4,
+  "title": "Patience and self-control",
+  "topic": "Self-regulation",
+  "subtopics": [
+    "Waiting and wanting",
+    "Stop and think before I act",
+    "Staying calm when I do not win"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will wait for something they want and say how it feels.",
+    "Children will use stop and think steps and stay calm when they do not win."
+  ],
+  "vocabulary": [
+    "patient",
+    "wait",
+    "stop",
+    "think",
+    "calm",
+    "win"
+  ],
+  "content": "Waiting and wanting, stop and think before I act, and staying calm when I do not win.",
+  "teachingActivities": "Self-control is a skill that grows with practice and supportive adults; teach that waiting is hard for everyone and can be made easier with a plan such as counting, singing, looking at something else or hugging a soft toy; teach stop and think: stop, think what might happen, choose; do not use food as a test of self-control and never make children wait for a real hunger need; use games where losing is safe; praise calm responses and name the strategy used.",
+  "learnerActivities": "Wait calmly, stop and think before acting and stay calm when I do not win.",
+  "resources": [
+    "A sand timer",
+    "A stop and think poster",
+    "A soft toy for comfort",
+    "Simple board games and card games",
+    "Pictures of waiting scenes",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child waits calmly, uses stop and think and handles not winning.",
+  "expectedOutcomes": [
+    "Waits calmly for a turn or a treat.",
+    "Uses stop and think steps."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting while waiting",
+    "Literacy: sequencing the steps",
+    "Music: waiting songs"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SOC-T2-W04-D01",
+      "title": "Waiting is hard",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Self-regulation",
+      "subtopic": "Waiting and wanting",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that waiting is hard and choose a plan that helps them wait."
+      ],
+      "successCriteria": [
+        "Says waiting is hard",
+        "Chooses a waiting plan"
+      ],
+      "previousKnowledge": "Children know calm-down steps and have practised waiting for turns.",
+      "vocabulary": [
+        "patient",
+        "wait",
+        "stop",
+        "think",
+        "calm",
+        "win"
+      ],
+      "resources": [
+        "A sand timer",
+        "Waiting plan cards: count, sing, breathe, look around",
+        "A puppet who cannot wait"
+      ],
+      "starter": "Say \"The puppet wants his turn now now now! Is waiting easy or hard?\"",
+      "teacherActivities": [
+        "Show the puppet struggling to wait and ask how it feels in the body.",
+        "Say that waiting is hard for everyone and we can have a plan.",
+        "Show the plan cards and try each one while the sand timer runs.",
+        "Ask which plan helped them most."
+      ],
+      "learnerActivities": [
+        "Children say hot, wriggly or cross.",
+        "Children say we can have a plan.",
+        "Children try a plan while waiting.",
+        "Child says which plan helped."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the puppet struggling to wait and ask how it feels in the body. Children: Children say hot, wriggly or cross.",
+        "Step 2. Teacher: Say that waiting is hard for everyone and we can have a plan. Children: Children say we can have a plan.",
+        "Step 3. Teacher: Show the plan cards and try each one while the sand timer runs. Children: Children try a plan while waiting.",
+        "Step 4. Teacher: Ask which plan helped them most. Children: Child says which plan helped."
+      ],
+      "practical": {
+        "title": "Waiting plans",
+        "steps": [
+          "Choose a plan card.",
+          "Try it while the sand runs.",
+          "Say if it helped."
+        ],
+        "safety": "Keep waits short and fun and never use food as a test. Sit with space between children and stop if a child becomes distressed."
+      },
+      "differentiation": {
+        "support": "Try one plan with an adult.",
+        "extension": "Ask the child to invent a new waiting plan."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is waiting hard?",
+            "expected": "Yes, for everyone."
+          },
+          {
+            "question": "What can help?",
+            "expected": "Counting or breathing."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows waiting is hard",
+        "Chooses a waiting plan"
+      ],
+      "conclusion": "Take a calm breath and say goodbye.",
+      "homeConnection": "Use a waiting plan at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"say that waiting is hard and choose a plan that helps them wait\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WAIT",
+          "PLAN"
+        ],
+        "pictures": [
+          "A sand timer"
+        ]
+      },
+      "activities": [
+        "Waiting plans"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W04-D02",
+      "title": "Stop and think",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Self-regulation",
+      "subtopic": "Stop and think before I act",
+      "dayType": "explore",
+      "objectives": [
+        "Children will use stop, think and choose before acting in a scene."
+      ],
+      "successCriteria": [
+        "Says the stop and think steps",
+        "Chooses a safe action"
+      ],
+      "previousKnowledge": "Children know calm-down steps and have practised waiting for turns.",
+      "vocabulary": [
+        "patient",
+        "wait",
+        "stop",
+        "think",
+        "calm",
+        "win"
+      ],
+      "resources": [
+        "A stop and think poster: stop, think, choose",
+        "Scene cards: someone has your toy, a friend is in your way, you want to run inside",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet always acts first and thinks later. What can we teach him?\"",
+      "teacherActivities": [
+        "Teach the three steps with hand actions: stop sign, finger on head, thumb up.",
+        "Read a scene card and ask what might happen if we act without thinking.",
+        "Ask what a better choice could be.",
+        "Act out stop and think with the puppet."
+      ],
+      "learnerActivities": [
+        "Children copy the three actions.",
+        "Children say what might happen.",
+        "Child says a better choice.",
+        "Child acts stop and think."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Teach the three steps with hand actions: stop sign, finger on head, thumb up. Children: Children copy the three actions.",
+        "Step 2. Teacher: Read a scene card and ask what might happen if we act without thinking. Children: Children say what might happen.",
+        "Step 3. Teacher: Ask what a better choice could be. Children: Child says a better choice.",
+        "Step 4. Teacher: Act out stop and think with the puppet. Children: Child acts stop and think."
+      ],
+      "practical": {
+        "title": "Stop, think, choose",
+        "steps": [
+          "Read the card.",
+          "Do the three actions.",
+          "Say the better choice."
+        ],
+        "safety": "Use puppets and role-play only with hands to yourself. Keep the space clear and stop any rough play."
+      },
+      "differentiation": {
+        "support": "Do the actions with an adult.",
+        "extension": "Ask the child to remind a friend to stop and think."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What are the three steps?",
+            "expected": "Stop, think, choose."
+          },
+          {
+            "question": "Why do we think first?",
+            "expected": "To stay safe and kind."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses stop and think steps",
+        "Chooses a safe action"
+      ],
+      "conclusion": "Show the stop and think hands and wave goodbye.",
+      "homeConnection": "Show your family the stop, think, choose steps.",
+      "teacherReflection": [
+        "Which children could show \"use stop, think and choose before acting in a scene\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STOP",
+          "THINK"
+        ],
+        "pictures": [
+          "A stop and think poster"
+        ]
+      },
+      "activities": [
+        "Stop, think, choose"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W04-D03",
+      "title": "Staying calm when I do not win",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Self-regulation",
+      "subtopic": "Staying calm when I do not win",
+      "dayType": "practise",
+      "objectives": [
+        "Children will play simple games and stay calm and kind when they do not win."
+      ],
+      "successCriteria": [
+        "Stays calm when not winning",
+        "Congratulates the winner"
+      ],
+      "previousKnowledge": "Children know calm-down steps and have practised waiting for turns.",
+      "vocabulary": [
+        "patient",
+        "wait",
+        "stop",
+        "think",
+        "calm",
+        "win"
+      ],
+      "resources": [
+        "Simple card or board games",
+        "Beanbags and a target",
+        "A puppet who does not like losing",
+        "A calm corner"
+      ],
+      "starter": "Say \"The puppet shouts when he loses. How can we show him a better way?\"",
+      "teacherActivities": [
+        "Teach good loser steps: breathe, say well played, try again.",
+        "Play a simple game and let the puppet lose first.",
+        "Let pairs play a game and practise the steps.",
+        "Talk about how it felt to lose or win well."
+      ],
+      "learnerActivities": [
+        "Children say the three steps.",
+        "Children watch the puppet use the steps.",
+        "Pairs play and use the steps.",
+        "Child says how it felt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Teach good loser steps: breathe, say well played, try again. Children: Children say the three steps.",
+        "Step 2. Teacher: Play a simple game and let the puppet lose first. Children: Children watch the puppet use the steps.",
+        "Step 3. Teacher: Let pairs play a game and practise the steps. Children: Pairs play and use the steps.",
+        "Step 4. Teacher: Talk about how it felt to lose or win well. Children: Child says how it felt."
+      ],
+      "practical": {
+        "title": "Win and lose well",
+        "steps": [
+          "Play the game.",
+          "Say well played.",
+          "Take a calm breath."
+        ],
+        "safety": "Use soft beanbags and a clear space and a calm corner for children who need it. Keep games short so there is a chance to win next time."
+      },
+      "differentiation": {
+        "support": "Play with an adult who models calm.",
+        "extension": "Ask the child to be the referee who says well played."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say to the winner?",
+            "expected": "Well played."
+          },
+          {
+            "question": "What do we do if we feel cross?",
+            "expected": "Breathe."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Stays calm when not winning",
+        "Congratulates others"
+      ],
+      "conclusion": "Tidy the games and say goodbye.",
+      "homeConnection": "Play a game with your family and say well played.",
+      "teacherReflection": [
+        "Which children could show \"play simple games and stay calm and kind when they do not win\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WELL PLAYED"
+        ],
+        "pictures": [
+          "Children playing a game"
+        ]
+      },
+      "activities": [
+        "Win and lose well"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W04-D04",
+      "title": "Self-control challenge",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Self-regulation",
+      "subtopic": "Stop and think before I act",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use waiting plans and stop and think in a set of fun challenges."
+      ],
+      "successCriteria": [
+        "Uses a plan to wait",
+        "Stops and thinks in a game"
+      ],
+      "previousKnowledge": "Children know calm-down steps and have practised waiting for turns.",
+      "vocabulary": [
+        "patient",
+        "wait",
+        "stop",
+        "think",
+        "calm",
+        "win"
+      ],
+      "resources": [
+        "Freeze game music",
+        "A sand timer",
+        "Challenge cards",
+        "A puppet"
+      ],
+      "starter": "Say \"Can you freeze when the music stops and wait for the signal? Let us try our self-control.\"",
+      "teacherActivities": [
+        "Play the freeze game and praise children who stop quickly.",
+        "Play a slow-motion walk where children move as slowly as they can.",
+        "Play a quiet game where children wait for a whisper signal before moving.",
+        "Talk about which was hardest and what helped."
+      ],
+      "learnerActivities": [
+        "Children freeze when the music stops.",
+        "Children walk in slow motion.",
+        "Children wait for the signal.",
+        "Child says what helped."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Play the freeze game and praise children who stop quickly. Children: Children freeze when the music stops.",
+        "Step 2. Teacher: Play a slow-motion walk where children move as slowly as they can. Children: Children walk in slow motion.",
+        "Step 3. Teacher: Play a quiet game where children wait for a whisper signal before moving. Children: Children wait for the signal.",
+        "Step 4. Teacher: Talk about which was hardest and what helped. Children: Child says what helped."
+      ],
+      "practical": {
+        "title": "Self-control games",
+        "steps": [
+          "Freeze when the music stops.",
+          "Walk slowly.",
+          "Wait for the signal."
+        ],
+        "safety": "Clear the floor of obstacles and keep a safe distance between children. Keep the games short and fun."
+      },
+      "differentiation": {
+        "support": "Play beside a helper.",
+        "extension": "Ask the child to lead the freeze game."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you do when the music stopped?",
+            "expected": "I froze."
+          },
+          {
+            "question": "What helped you wait?",
+            "expected": "Counting or breathing."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses self-control in games",
+        "Names what helped"
+      ],
+      "conclusion": "Take a calm breath and say goodbye.",
+      "homeConnection": "Play freeze with your family.",
+      "teacherReflection": [
+        "Which children could show \"use waiting plans and stop and think in a set of fun challenges\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FREEZE"
+        ],
+        "pictures": [
+          "Children frozen in a game"
+        ]
+      },
+      "activities": [
+        "Self-control games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W04-D05",
+      "title": "Patience check",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Self-regulation",
+      "subtopic": "Waiting and wanting",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child waiting calmly, using stop and think and staying calm when they do not win."
+      ],
+      "successCriteria": [
+        "Waits calmly",
+        "Uses stop and think"
+      ],
+      "previousKnowledge": "Children know calm-down steps and have practised waiting for turns.",
+      "vocabulary": [
+        "patient",
+        "wait",
+        "stop",
+        "think",
+        "calm",
+        "win"
+      ],
+      "resources": [
+        "A sand timer",
+        "A game",
+        "A puppet",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you wait and stay calm.\"",
+      "teacherActivities": [
+        "Ask the child to wait for the sand timer using a plan.",
+        "Present a scene and ask what the child would do after stopping to think.",
+        "Play a short game and watch how the child handles not winning."
+      ],
+      "learnerActivities": [
+        "Child waits using a plan.",
+        "Child says a safe choice.",
+        "Child says well played."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to wait for the sand timer using a plan. Children: Child waits using a plan.",
+        "Step 2. Teacher: Present a scene and ask what the child would do after stopping to think. Children: Child says a safe choice.",
+        "Step 3. Teacher: Play a short game and watch how the child handles not winning. Children: Child says well played."
+      ],
+      "practical": {
+        "title": "Patience check",
+        "steps": [
+          "Wait for the timer.",
+          "Stop and think.",
+          "Play and say well played."
+        ],
+        "safety": "Observe one by one in a quiet corner. Never compare children aloud and keep the game short and positive."
+      },
+      "differentiation": {
+        "support": "Offer one task and a helper.",
+        "extension": "Ask the child to explain why waiting matters."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: waits calmly; uses a waiting plan; uses stop and think; handles not winning.",
+        "questions": [
+          {
+            "question": "What is your waiting plan?",
+            "expected": "Counting or breathing."
+          },
+          {
+            "question": "What do you say to a winner?",
+            "expected": "Well played."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a patience record",
+        "Waits and stays calm"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how you wait for your turn.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child waiting calmly, using stop and think and staying calm when they do not win\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A sand timer"
+        ]
+      },
+      "activities": [
+        "Patience check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

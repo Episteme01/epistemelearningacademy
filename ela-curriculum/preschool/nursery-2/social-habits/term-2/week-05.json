@@ -1,0 +1,596 @@
+{
+  "id": "ELA-PS-N2-SOC-T2-W05",
+  "class": "Nursery 2",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 5,
+  "title": "Showing good habits",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Role-playing honesty and gratitude",
+    "Role-playing respect and patience",
+    "Our good habits book"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will role-play honesty, gratitude, respect and patience.",
+    "Children will make a class book of good habits."
+  ],
+  "vocabulary": [
+    "honest",
+    "grateful",
+    "respect",
+    "patient",
+    "habit",
+    "book"
+  ],
+  "content": "Role-playing honesty and gratitude, role-playing respect and patience, and our good habits book.",
+  "teachingActivities": "Consolidate Term 2 habits through a role-play week where children act short scenes and then make a good habits book; use real classroom moments to notice and praise habits as they appear; give each child a chance to be an actor, an audience member and a helper; keep scenes short and positive; record what you see against each habit.",
+  "learnerActivities": "Show honesty, gratitude, respect and patience in role-play and make a good habits book.",
+  "resources": [
+    "Scene cards",
+    "Puppets",
+    "A talking toy",
+    "A good habits book with pages",
+    "Crayons",
+    "Stickers"
+  ],
+  "assessment": "Observe whether each child acts and describes honesty, gratitude, respect and patience.",
+  "expectedOutcomes": [
+    "Role-plays a good habit clearly.",
+    "Draws a good habit for the class book."
+  ],
+  "crossCurricular": [
+    "Literacy: book making",
+    "Drama: role-play",
+    "Art: drawing habits"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SOC-T2-W05-D01",
+      "title": "Honesty and gratitude scenes",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Role-playing honesty and gratitude",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will act short scenes that show honesty and gratitude."
+      ],
+      "successCriteria": [
+        "Acts a scene with honesty",
+        "Acts a scene with gratitude"
+      ],
+      "previousKnowledge": "Children have learned honesty, respect for elders, gratitude and patience.",
+      "vocabulary": [
+        "honest",
+        "grateful",
+        "respect",
+        "patient",
+        "habit",
+        "book"
+      ],
+      "resources": [
+        "Scene cards for honesty and gratitude",
+        "Puppets",
+        "A talking toy"
+      ],
+      "starter": "Say \"Our class theatre is open. Today we show honesty and thank you.\"",
+      "teacherActivities": [
+        "Read the honesty scene card and ask for actors.",
+        "Let pairs act the scene showing the honest choice.",
+        "Read a gratitude scene and let pairs act thanking a helper.",
+        "Ask the audience what habit they saw."
+      ],
+      "learnerActivities": [
+        "Children volunteer to act.",
+        "Pair acts an honest scene.",
+        "Pair acts a thank-you scene.",
+        "Child names the habit."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read the honesty scene card and ask for actors. Children: Children volunteer to act.",
+        "Step 2. Teacher: Let pairs act the scene showing the honest choice. Children: Pair acts an honest scene.",
+        "Step 3. Teacher: Read a gratitude scene and let pairs act thanking a helper. Children: Pair acts a thank-you scene.",
+        "Step 4. Teacher: Ask the audience what habit they saw. Children: Child names the habit."
+      ],
+      "practical": {
+        "title": "Class theatre",
+        "steps": [
+          "Choose a card.",
+          "Act the scene.",
+          "Name the habit."
+        ],
+        "safety": "Use pretend items only and keep a clear stage area. Take turns and give the audience a rule to watch quietly."
+      },
+      "differentiation": {
+        "support": "Act with an adult.",
+        "extension": "Ask the child to write a new scene card."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What habit did you act?",
+            "expected": "Honesty or gratitude."
+          },
+          {
+            "question": "What did the actor say?",
+            "expected": "The truth or thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Acts honesty and gratitude",
+        "Names the habit"
+      ],
+      "conclusion": "Bow and say goodbye.",
+      "homeConnection": "Tell your family a scene you acted.",
+      "teacherReflection": [
+        "Which children could show \"act short scenes that show honesty and gratitude\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SCENE"
+        ],
+        "pictures": [
+          "Children acting a scene"
+        ]
+      },
+      "activities": [
+        "Class theatre"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W05-D02",
+      "title": "Respect and patience scenes",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Role-playing respect and patience",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will act short scenes that show respect for elders and patience."
+      ],
+      "successCriteria": [
+        "Acts respect for an elder",
+        "Acts patience in a scene"
+      ],
+      "previousKnowledge": "Children have learned honesty, respect for elders, gratitude and patience.",
+      "vocabulary": [
+        "honest",
+        "grateful",
+        "respect",
+        "patient",
+        "habit",
+        "book"
+      ],
+      "resources": [
+        "Scene cards for respect and patience",
+        "A puppet elder",
+        "A sand timer"
+      ],
+      "starter": "Say \"Today our theatre shows how we respect elders and how we wait with patience.\"",
+      "teacherActivities": [
+        "Read a respect scene and let pairs act greeting and helping the puppet elder.",
+        "Read a patience scene and let pairs act waiting for a turn with a plan.",
+        "Ask the audience which habit each scene showed.",
+        "Swap roles and act again."
+      ],
+      "learnerActivities": [
+        "Pair acts a respect scene.",
+        "Pair acts a patience scene.",
+        "Child names each habit.",
+        "Child acts a new role."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read a respect scene and let pairs act greeting and helping the puppet elder. Children: Pair acts a respect scene.",
+        "Step 2. Teacher: Read a patience scene and let pairs act waiting for a turn with a plan. Children: Pair acts a patience scene.",
+        "Step 3. Teacher: Ask the audience which habit each scene showed. Children: Child names each habit.",
+        "Step 4. Teacher: Swap roles and act again. Children: Child acts a new role."
+      ],
+      "practical": {
+        "title": "Class theatre two",
+        "steps": [
+          "Choose a card.",
+          "Act the scene.",
+          "Swap roles."
+        ],
+        "safety": "Use puppets and pretend items only and keep the stage area clear. Keep each scene short and cheerful."
+      },
+      "differentiation": {
+        "support": "Act with an adult.",
+        "extension": "Ask the child to direct a scene."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What habit did you show?",
+            "expected": "Respect or patience."
+          },
+          {
+            "question": "How did you wait?",
+            "expected": "With a plan."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Acts respect and patience",
+        "Names the habit"
+      ],
+      "conclusion": "Bow and say goodbye.",
+      "homeConnection": "Show your family a scene about patience.",
+      "teacherReflection": [
+        "Which children could show \"act short scenes that show respect for elders and patience\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RESPECT"
+        ],
+        "pictures": [
+          "Children acting respect"
+        ]
+      },
+      "activities": [
+        "Class theatre two"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W05-D03",
+      "title": "Habits in real life",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our good habits book",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will notice good habits in the class and name them."
+      ],
+      "successCriteria": [
+        "Notices a habit in a friend",
+        "Names the habit"
+      ],
+      "previousKnowledge": "Children have learned honesty, respect for elders, gratitude and patience.",
+      "vocabulary": [
+        "honest",
+        "grateful",
+        "respect",
+        "patient",
+        "habit",
+        "book"
+      ],
+      "resources": [
+        "A good habits chart",
+        "Stickers",
+        "Pictures of class moments",
+        "A talking toy"
+      ],
+      "starter": "Say \"Habits happen all day. Let us be habit detectives and spot them.\"",
+      "teacherActivities": [
+        "Show pictures of class moments and ask which habit each shows.",
+        "Let children look for habits during the activity time and report to the class.",
+        "Give a sticker to the child who showed the habit with a clear reason.",
+        "Check that every child gets a sticker over the week."
+      ],
+      "learnerActivities": [
+        "Children name the habits.",
+        "Child reports a habit they saw.",
+        "Child receives a sticker.",
+        "Child gives thanks for the sticker."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of class moments and ask which habit each shows. Children: Children name the habits.",
+        "Step 2. Teacher: Let children look for habits during the activity time and report to the class. Children: Child reports a habit they saw.",
+        "Step 3. Teacher: Give a sticker to the child who showed the habit with a clear reason. Children: Child receives a sticker.",
+        "Step 4. Teacher: Check that every child gets a sticker over the week. Children: Child gives thanks for the sticker."
+      ],
+      "practical": {
+        "title": "Habit detectives",
+        "steps": [
+          "Watch for a habit.",
+          "Say who did it.",
+          "Say the habit."
+        ],
+        "safety": "Make sure every child is noticed and praise the habit and not the child. Keep stickers non-toxic and watch for children who put them in mouths."
+      },
+      "differentiation": {
+        "support": "Spot a habit with an adult.",
+        "extension": "Ask the child to name a habit they want to grow."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What habit did you see?",
+            "expected": "Sharing or honesty."
+          },
+          {
+            "question": "Who showed it?",
+            "expected": "A friend."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Notices habits in others",
+        "Names habits"
+      ],
+      "conclusion": "Display the sticker chart and say goodbye.",
+      "homeConnection": "Notice a good habit at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"notice good habits in the class and name them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HABIT"
+        ],
+        "pictures": [
+          "A habits chart"
+        ]
+      },
+      "activities": [
+        "Habit detectives"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W05-D04",
+      "title": "Our good habits book",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our good habits book",
+      "dayType": "apply",
+      "objectives": [
+        "Children will draw a habit they are growing and share it in a class book."
+      ],
+      "successCriteria": [
+        "Draws a habit",
+        "Shares it with a friend"
+      ],
+      "previousKnowledge": "Children have learned honesty, respect for elders, gratitude and patience.",
+      "vocabulary": [
+        "honest",
+        "grateful",
+        "respect",
+        "patient",
+        "habit",
+        "book"
+      ],
+      "resources": [
+        "Book pages",
+        "Crayons",
+        "A cover",
+        "A glue stick"
+      ],
+      "starter": "Say \"We will make a book of our good habits to keep and read.\"",
+      "teacherActivities": [
+        "Show examples of good habit pages with a drawing and a sentence.",
+        "Let children choose a habit and draw it.",
+        "Add a sentence with help such as I am growing the habit of honesty.",
+        "Share the pages in pairs and put them in the book."
+      ],
+      "learnerActivities": [
+        "Children look at the examples.",
+        "Child draws a habit.",
+        "Child dictates a sentence.",
+        "Child shares a page."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show examples of good habit pages with a drawing and a sentence. Children: Children look at the examples.",
+        "Step 2. Teacher: Let children choose a habit and draw it. Children: Child draws a habit.",
+        "Step 3. Teacher: Add a sentence with help such as I am growing the habit of honesty. Children: Child dictates a sentence.",
+        "Step 4. Teacher: Share the pages in pairs and put them in the book. Children: Child shares a page."
+      ],
+      "practical": {
+        "title": "Habits book",
+        "steps": [
+          "Choose a habit.",
+          "Draw it neatly.",
+          "Share it kindly."
+        ],
+        "safety": "Use blunt crayons at a table and keep paper off the floor. Tidy crayons into a pot."
+      },
+      "differentiation": {
+        "support": "Draw with an adult scribing.",
+        "extension": "Ask the child to add a second habit page."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which habit did you draw?",
+            "expected": "Honesty or patience."
+          },
+          {
+            "question": "How are you growing it?",
+            "expected": "By trying every day."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a habits page",
+        "Shares a habit"
+      ],
+      "conclusion": "Read the book and say goodbye.",
+      "homeConnection": "Read your good habits book page to your family.",
+      "teacherReflection": [
+        "Which children could show \"draw a habit they are growing and share it in a class book\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BOOK"
+        ],
+        "pictures": [
+          "A good habits book"
+        ]
+      },
+      "activities": [
+        "Habits book"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T2-W05-D05",
+      "title": "Good habits check",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Role-playing honesty and gratitude",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child showing honesty, gratitude, respect and patience."
+      ],
+      "successCriteria": [
+        "Shows honesty and gratitude",
+        "Shows respect and patience"
+      ],
+      "previousKnowledge": "Children have learned honesty, respect for elders, gratitude and patience.",
+      "vocabulary": [
+        "honest",
+        "grateful",
+        "respect",
+        "patient",
+        "habit",
+        "book"
+      ],
+      "resources": [
+        "Scene cards",
+        "Puppets",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me your good habits.\"",
+      "teacherActivities": [
+        "Give the child a scene and ask what the honest choice is.",
+        "Ask the child to thank a puppet helper clearly.",
+        "Ask the child how they greet and wait."
+      ],
+      "learnerActivities": [
+        "Child says the honest choice.",
+        "Child thanks the puppet.",
+        "Child says how they greet and wait."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child a scene and ask what the honest choice is. Children: Child says the honest choice.",
+        "Step 2. Teacher: Ask the child to thank a puppet helper clearly. Children: Child thanks the puppet.",
+        "Step 3. Teacher: Ask the child how they greet and wait. Children: Child says how they greet and wait."
+      ],
+      "practical": {
+        "title": "Habits check",
+        "steps": [
+          "Say the honest choice.",
+          "Thank the helper.",
+          "Show how you wait."
+        ],
+        "safety": "Observe one by one in a quiet corner. Never compare children aloud and use pretend scenes only."
+      },
+      "differentiation": {
+        "support": "Offer a puppet and a helper.",
+        "extension": "Ask the child to explain which habit they are proudest of."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: shows honesty; shows gratitude; shows respect for elders; waits with patience; names a habit they are growing.",
+        "questions": [
+          {
+            "question": "Which habit are you proud of?",
+            "expected": "A habit they chose."
+          },
+          {
+            "question": "Why is it good?",
+            "expected": "It helps others."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a good habits record",
+        "Shows Term 2 habits"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family a good habit.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child showing honesty, gratitude, respect and patience\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children showing habits"
+        ]
+      },
+      "activities": [
+        "Habits check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
