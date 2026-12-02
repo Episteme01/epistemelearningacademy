@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N2-SCI-T1-W09",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 1,
+  "week": 9,
+  "title": "Thinking like scientists",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Sorting and grouping",
+    "Making a fair test plan",
+    "Talking like scientists"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will sort things into groups and say why.",
+    "Children will plan a simple fair test and talk about it like scientists."
+  ],
+  "vocabulary": [
+    "sort",
+    "group",
+    "plan",
+    "prediction",
+    "scientist",
+    "evidence"
+  ],
+  "content": "Sorting and grouping, making a fair test plan, and talking like scientists.",
+  "teachingActivities": "Consolidate the scientist's habits through sorting, planning and talking; use a Venn-style sorting ring and a planning board with the words question, prediction, test, same, change and result; model science talk (I think, I noticed, I found out, because); let children plan and run a very simple test, such as which toy car goes furthest down a ramp; keep tests safe and small; celebrate good questions, not only correct answers.",
+  "learnerActivities": "Sort and group, plan a simple fair test and talk about it like scientists.",
+  "resources": [
+    "Sorting rings or hoops",
+    "Mixed objects",
+    "A planning board with picture prompts",
+    "Toy cars and a ramp",
+    "A tape measure strip",
+    "A sentence stem chart"
+  ],
+  "assessment": "Observe whether each child sorts and explains groups, plans a fair test and uses science talk.",
+  "expectedOutcomes": [
+    "Sorts and explains the groups.",
+    "Plans a fair test with support."
+  ],
+  "crossCurricular": [
+    "Numeracy: measuring and comparing",
+    "Literacy: science sentences",
+    "Social Habits: working as a team"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T1-W09-D01",
+      "title": "Sorting and grouping",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sorting and grouping",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will sort objects in more than one way and say the rule for each sort."
+      ],
+      "successCriteria": [
+        "Sorts objects by a rule",
+        "Says the rule"
+      ],
+      "previousKnowledge": "Children have predicted, tested, recorded and shared what they found this term.",
+      "vocabulary": [
+        "sort",
+        "group",
+        "plan",
+        "prediction",
+        "scientist",
+        "evidence"
+      ],
+      "resources": [
+        "A mixed set of objects",
+        "Two hoops",
+        "Rule cards: hard or soft, big or small, float or sink",
+        "A puppet"
+      ],
+      "starter": "Say \"I can sort these toys by colour. Can you find another way to sort them?\"",
+      "teacherActivities": [
+        "Sort the objects by colour and ask children to say the rule.",
+        "Show a new rule card and ask children to sort the objects again.",
+        "Let pairs choose a rule card and sort their own set.",
+        "Ask pairs to share their rule and check each other's sorting."
+      ],
+      "learnerActivities": [
+        "Children say the rule.",
+        "Children sort the objects by the new rule.",
+        "Pair sorts by a chosen rule.",
+        "Child says the rule and checks a friend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Sort the objects by colour and ask children to say the rule. Children: Children say the rule.",
+        "Step 2. Teacher: Show a new rule card and ask children to sort the objects again. Children: Children sort the objects by the new rule.",
+        "Step 3. Teacher: Let pairs choose a rule card and sort their own set. Children: Pair sorts by a chosen rule.",
+        "Step 4. Teacher: Ask pairs to share their rule and check each other's sorting. Children: Child says the rule and checks a friend."
+      ],
+      "practical": {
+        "title": "Sort by a rule",
+        "steps": [
+          "Choose a rule card.",
+          "Sort the objects.",
+          "Say your rule."
+        ],
+        "safety": "Use only large, smooth objects and count them in and out. Keep small items away from mouths and the floor clear."
+      },
+      "differentiation": {
+        "support": "Sort by colour only with a helper.",
+        "extension": "Ask the child to sort by two rules at once."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your rule?",
+            "expected": "The way they sorted."
+          },
+          {
+            "question": "Can we sort another way?",
+            "expected": "Yes, with a different rule."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts in more than one way",
+        "States a sorting rule"
+      ],
+      "conclusion": "Tidy the objects and say goodbye.",
+      "homeConnection": "Sort the spoons or socks at home in two different ways.",
+      "teacherReflection": [
+        "Which children could show \"sort objects in more than one way and say the rule for each sort\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SORT",
+          "RULE"
+        ],
+        "pictures": [
+          "Objects in sorting hoops"
+        ]
+      },
+      "activities": [
+        "Sort by a rule"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W09-D02",
+      "title": "Planning a fair test",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making a fair test plan",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will plan a fair test using a question, a prediction, one change and what stays the same."
+      ],
+      "successCriteria": [
+        "Plans a test",
+        "Says what is changed and kept the same"
+      ],
+      "previousKnowledge": "Children have predicted, tested, recorded and shared what they found this term.",
+      "vocabulary": [
+        "sort",
+        "group",
+        "plan",
+        "prediction",
+        "scientist",
+        "evidence"
+      ],
+      "resources": [
+        "A planning board with picture prompts",
+        "Toy cars",
+        "A ramp",
+        "A marker for the finish line"
+      ],
+      "starter": "Say \"Which toy car will go furthest down a ramp? Let us plan how to test it.\"",
+      "teacherActivities": [
+        "Write the question on the board: Which car goes furthest?",
+        "Ask for predictions and place them on the board.",
+        "Decide what must stay the same: the ramp, the start place and the push.",
+        "Decide what changes: the car."
+      ],
+      "learnerActivities": [
+        "Children listen to the question.",
+        "Child says I think and a reason.",
+        "Children say what must stay the same.",
+        "Child says the car changes."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Write the question on the board: Which car goes furthest? Children: Children listen to the question.",
+        "Step 2. Teacher: Ask for predictions and place them on the board. Children: Child says I think and a reason.",
+        "Step 3. Teacher: Decide what must stay the same: the ramp, the start place and the push. Children: Children say what must stay the same.",
+        "Step 4. Teacher: Decide what changes: the car. Children: Child says the car changes."
+      ],
+      "practical": {
+        "title": "Fill the plan",
+        "steps": [
+          "Say the question.",
+          "Say your prediction.",
+          "Say what stays the same."
+        ],
+        "safety": "Set the ramp on a clear floor with a cushion at the end and keep other children behind a line. Do not run near the ramp."
+      },
+      "differentiation": {
+        "support": "Choose between two questions with a helper.",
+        "extension": "Ask the child to add a second thing to keep the same."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What are we testing?",
+            "expected": "Which car goes furthest."
+          },
+          {
+            "question": "What do we keep the same?",
+            "expected": "The ramp and the start."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plans a fair test",
+        "Says what changes and stays the same"
+      ],
+      "conclusion": "Pack the ramp away and say goodbye.",
+      "homeConnection": "Think of a fair test to try with two toys at home.",
+      "teacherReflection": [
+        "Which children could show \"plan a fair test using a question, a prediction, one change and what stays the same\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLAN",
+          "SAME",
+          "CHANGE"
+        ],
+        "pictures": [
+          "A planning board"
+        ]
+      },
+      "activities": [
+        "Fill the plan"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W09-D03",
+      "title": "Running our plan",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making a fair test plan",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will run the planned test and measure how far each car goes."
+      ],
+      "successCriteria": [
+        "Runs the test fairly",
+        "Measures how far each car went"
+      ],
+      "previousKnowledge": "Children have predicted, tested, recorded and shared what they found this term.",
+      "vocabulary": [
+        "sort",
+        "group",
+        "plan",
+        "prediction",
+        "scientist",
+        "evidence"
+      ],
+      "resources": [
+        "Toy cars",
+        "A ramp",
+        "A paper strip for measuring",
+        "A recording chart"
+      ],
+      "starter": "Say \"We have a plan. Now we run the test and measure.\"",
+      "teacherActivities": [
+        "Check that the ramp and the start place are the same for every car.",
+        "Release each car from the top and mark where it stops.",
+        "Measure each distance with the paper strip or by counting cubes.",
+        "Record the results on the chart."
+      ],
+      "learnerActivities": [
+        "Children check the ramp and start.",
+        "Child releases a car and marks where it stops.",
+        "Child measures the distance.",
+        "Child records a result."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Check that the ramp and the start place are the same for every car. Children: Children check the ramp and start.",
+        "Step 2. Teacher: Release each car from the top and mark where it stops. Children: Child releases a car and marks where it stops.",
+        "Step 3. Teacher: Measure each distance with the paper strip or by counting cubes. Children: Child measures the distance.",
+        "Step 4. Teacher: Record the results on the chart. Children: Child records a result."
+      ],
+      "practical": {
+        "title": "Run the test",
+        "steps": [
+          "Release the car.",
+          "Mark where it stops.",
+          "Measure and record."
+        ],
+        "safety": "Keep the ramp low with a cushion at the end and other children behind a line. Pick up cars at once to prevent trips."
+      },
+      "differentiation": {
+        "support": "Release a car and mark the spot with a helper.",
+        "extension": "Ask the child to repeat the test to check the result."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which car went furthest?",
+            "expected": "The one that stopped furthest away."
+          },
+          {
+            "question": "Was it a fair test?",
+            "expected": "Yes, same ramp and start."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Runs and measures a fair test",
+        "Records results"
+      ],
+      "conclusion": "Tidy the cars and say goodbye.",
+      "homeConnection": "Roll two toys down a slope at home and see which goes furthest.",
+      "teacherReflection": [
+        "Which children could show \"run the planned test and measure how far each car goes\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MEASURE"
+        ],
+        "pictures": [
+          "Cars on a ramp"
+        ]
+      },
+      "activities": [
+        "Run the test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W09-D04",
+      "title": "Talking like scientists",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Talking like scientists",
+      "dayType": "apply",
+      "objectives": [
+        "Children will explain their test using the sentence stems I think, I noticed and I found out because."
+      ],
+      "successCriteria": [
+        "Uses science sentences",
+        "Explains the result"
+      ],
+      "previousKnowledge": "Children have predicted, tested, recorded and shared what they found this term.",
+      "vocabulary": [
+        "sort",
+        "group",
+        "plan",
+        "prediction",
+        "scientist",
+        "evidence"
+      ],
+      "resources": [
+        "The test chart",
+        "A sentence stem chart: I think, I noticed, I found out",
+        "A toy microphone"
+      ],
+      "starter": "Say \"Scientists use special sentences. Let us practise them.\"",
+      "teacherActivities": [
+        "Model three sentences about the car test using I think, I noticed and I found out.",
+        "Let children use the stems to explain their own results.",
+        "Ask other children to ask a question about the result.",
+        "Say what we would change to test a new question."
+      ],
+      "learnerActivities": [
+        "Children repeat each sentence.",
+        "Child says I found out because and a reason.",
+        "Child asks a question about a result.",
+        "Child suggests a new test."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model three sentences about the car test using I think, I noticed and I found out. Children: Children repeat each sentence.",
+        "Step 2. Teacher: Let children use the stems to explain their own results. Children: Child says I found out because and a reason.",
+        "Step 3. Teacher: Ask other children to ask a question about the result. Children: Child asks a question about a result.",
+        "Step 4. Teacher: Say what we would change to test a new question. Children: Child suggests a new test."
+      ],
+      "practical": {
+        "title": "Science talk",
+        "steps": [
+          "Look at the chart.",
+          "Use a sentence stem.",
+          "Explain your result."
+        ],
+        "safety": "Sit in a circle with space between children and take turns with the toy microphone. Listen kindly to each idea."
+      },
+      "differentiation": {
+        "support": "Say I found out with a helper.",
+        "extension": "Ask the child to explain two results and compare them."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you find out?",
+            "expected": "The test result."
+          },
+          {
+            "question": "Why do you think that happened?",
+            "expected": "A reason."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses science sentences",
+        "Explains results"
+      ],
+      "conclusion": "Clap for the scientists and say goodbye.",
+      "homeConnection": "Tell your family what you found out in our test.",
+      "teacherReflection": [
+        "Which children could show \"explain their test using the sentence stems I think, I noticed and I found out because\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "I THINK",
+          "BECAUSE"
+        ],
+        "pictures": [
+          "A sentence stem chart"
+        ]
+      },
+      "activities": [
+        "Science talk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W09-D05",
+      "title": "Scientist skills check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sorting and grouping",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child sorting, planning and explaining like a scientist."
+      ],
+      "successCriteria": [
+        "Sorts and says the rule",
+        "Plans and explains a test"
+      ],
+      "previousKnowledge": "Children have predicted, tested, recorded and shared what they found this term.",
+      "vocabulary": [
+        "sort",
+        "group",
+        "plan",
+        "prediction",
+        "scientist",
+        "evidence"
+      ],
+      "resources": [
+        "Mixed objects",
+        "A planning board",
+        "A ramp and cars",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how a scientist thinks.\"",
+      "teacherActivities": [
+        "Give the child objects and ask them to sort and say their rule.",
+        "Ask the child to say what they would change and keep the same in a test.",
+        "Ask the child to explain a result using I found out."
+      ],
+      "learnerActivities": [
+        "Child sorts and says the rule.",
+        "Child says what changes and stays the same.",
+        "Child says I found out and the result."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child objects and ask them to sort and say their rule. Children: Child sorts and says the rule.",
+        "Step 2. Teacher: Ask the child to say what they would change and keep the same in a test. Children: Child says what changes and stays the same.",
+        "Step 3. Teacher: Ask the child to explain a result using I found out. Children: Child says I found out and the result."
+      ],
+      "practical": {
+        "title": "Scientist check",
+        "steps": [
+          "Sort the objects.",
+          "Plan a test.",
+          "Explain a result."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep cars and ramps in a clear space."
+      },
+      "differentiation": {
+        "support": "Offer a rule card and a helper.",
+        "extension": "Ask the child to plan a test for a new question."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: sorts by a rule; plans a fair test; runs and measures a test; uses science sentences.",
+        "questions": [
+          {
+            "question": "What is your sorting rule?",
+            "expected": "The rule they used."
+          },
+          {
+            "question": "What did you find out?",
+            "expected": "The test result."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a scientist skills record",
+        "Sorts, plans and explains"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family how you sort things.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child sorting, planning and explaining like a scientist\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A planning board"
+        ]
+      },
+      "activities": [
+        "Scientist check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

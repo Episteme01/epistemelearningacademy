@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N2-SCI-T1-W05",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 1,
+  "week": 5,
+  "title": "Fair testing",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Asking a question",
+    "Testing fairly",
+    "Telling what we found"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will ask a question that can be tested.",
+    "Children will change one thing, watch what happens and tell what they found."
+  ],
+  "vocabulary": [
+    "question",
+    "test",
+    "fair",
+    "change",
+    "result",
+    "found out"
+  ],
+  "content": "Asking a question, testing fairly, and telling what we found.",
+  "teachingActivities": "Consolidate scientific method through one familiar investigation: Which paper towel soaks up the most water? Teach the three steps: ask a question, change one thing and keep the rest the same, tell what you found; use the words question, test, fair and result; write the question on a chart in children's own words; keep every test small and safe; praise careful looking more than right answers.",
+  "learnerActivities": "Ask a testable question, run a fair test and tell what was found.",
+  "resources": [
+    "Three types of paper towel",
+    "Cups and a dropper or spoon",
+    "Water in a jug",
+    "A tray",
+    "A recording chart",
+    "Stickers for results"
+  ],
+  "assessment": "Observe whether each child asks a question, helps with a fair test and says what they found.",
+  "expectedOutcomes": [
+    "Asks a testable question with support.",
+    "Tells what happened in a simple fair test."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting drops and comparing",
+    "Literacy: question words",
+    "Social Habits: working as a team"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T1-W05-D01",
+      "title": "Asking a question",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Asking a question",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will ask a question that they can find out by testing."
+      ],
+      "successCriteria": [
+        "Asks a question",
+        "Says how to test it"
+      ],
+      "previousKnowledge": "Children have made predictions and tested materials with one change at a time.",
+      "vocabulary": [
+        "question",
+        "test",
+        "fair",
+        "change",
+        "result",
+        "found out"
+      ],
+      "resources": [
+        "Three paper towels",
+        "A tray of water",
+        "A question chart",
+        "A puppet"
+      ],
+      "starter": "Say \"Which paper towel will soak up the most water? How could we find out?\"",
+      "teacherActivities": [
+        "Show the three towels and ask which one children think will soak up the most.",
+        "Write the question on the chart: Which towel soaks up the most water?",
+        "Ask how we could test it and write ideas on the chart.",
+        "Decide together on one test to try."
+      ],
+      "learnerActivities": [
+        "Children make a prediction.",
+        "Children read or listen to the question.",
+        "Child suggests how to test.",
+        "Children agree on a test."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the three towels and ask which one children think will soak up the most. Children: Children make a prediction.",
+        "Step 2. Teacher: Write the question on the chart: Which towel soaks up the most water? Children: Children read or listen to the question.",
+        "Step 3. Teacher: Ask how we could test it and write ideas on the chart. Children: Child suggests how to test.",
+        "Step 4. Teacher: Decide together on one test to try. Children: Children agree on a test."
+      ],
+      "practical": {
+        "title": "Choose a question",
+        "steps": [
+          "Look at the towels.",
+          "Ask a question.",
+          "Say how to test it."
+        ],
+        "safety": "Place the tray on a table with a cloth underneath and mop spills at once. Keep water away from the floor and do not drink it."
+      },
+      "differentiation": {
+        "support": "Choose between two questions with a helper.",
+        "extension": "Ask the child to think of a different question to test."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is our question?",
+            "expected": "Which towel soaks up the most water?"
+          },
+          {
+            "question": "How could we test it?",
+            "expected": "Pour the same water on each."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Asks a testable question",
+        "Suggests a test"
+      ],
+      "conclusion": "Dry the table and say goodbye.",
+      "homeConnection": "Think of a question about the things at home that we could test.",
+      "teacherReflection": [
+        "Which children could show \"ask a question that they can find out by testing\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "QUESTION",
+          "TEST"
+        ],
+        "pictures": [
+          "Three paper towels"
+        ]
+      },
+      "activities": [
+        "Choose a question"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W05-D02",
+      "title": "Making it fair",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Testing fairly",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will say what must stay the same in a fair test and what changes."
+      ],
+      "successCriteria": [
+        "Says what changes",
+        "Says what stays the same"
+      ],
+      "previousKnowledge": "Children have made predictions and tested materials with one change at a time.",
+      "vocabulary": [
+        "question",
+        "test",
+        "fair",
+        "change",
+        "result",
+        "found out"
+      ],
+      "resources": [
+        "Three paper towels",
+        "Cups",
+        "A jug of water",
+        "A tray",
+        "A fair test chart"
+      ],
+      "starter": "Say \"If we pour more water on one towel, is that fair?\"",
+      "teacherActivities": [
+        "Pour a big splash on one towel and a small drop on another and ask if that is fair.",
+        "Say that to be fair we pour the same amount of water on each towel.",
+        "Fill the chart with: change the towel; keep the water the same.",
+        "Practise measuring the same amount with a cup."
+      ],
+      "learnerActivities": [
+        "Children say it is not fair.",
+        "Children repeat the same amount.",
+        "Children say what changes and what stays.",
+        "Child measures the same cup of water."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Pour a big splash on one towel and a small drop on another and ask if that is fair. Children: Children say it is not fair.",
+        "Step 2. Teacher: Say that to be fair we pour the same amount of water on each towel. Children: Children repeat the same amount.",
+        "Step 3. Teacher: Fill the chart with: change the towel; keep the water the same. Children: Children say what changes and what stays.",
+        "Step 4. Teacher: Practise measuring the same amount with a cup. Children: Child measures the same cup of water."
+      ],
+      "practical": {
+        "title": "Plan a fair test",
+        "steps": [
+          "Say what changes.",
+          "Say what stays the same.",
+          "Measure the same water."
+        ],
+        "safety": "Use shallow trays and keep spills mopped. Use small cups and let children pour carefully over the tray."
+      },
+      "differentiation": {
+        "support": "Pour the same cup with a helper.",
+        "extension": "Ask the child to explain why the test must be fair."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What changes in our test?",
+            "expected": "The type of towel."
+          },
+          {
+            "question": "What stays the same?",
+            "expected": "The amount of water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Understands a fair test",
+        "Plans with one change"
+      ],
+      "conclusion": "Wipe the table and say goodbye.",
+      "homeConnection": "Pour the same amount of water in two cups at home to make it fair.",
+      "teacherReflection": [
+        "Which children could show \"say what must stay the same in a fair test and what changes\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAIR",
+          "SAME"
+        ],
+        "pictures": [
+          "A fair test chart"
+        ]
+      },
+      "activities": [
+        "Plan a fair test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W05-D03",
+      "title": "Doing the test",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Testing fairly",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will carry out a fair test and record the result."
+      ],
+      "successCriteria": [
+        "Carries out a fair test",
+        "Records the result"
+      ],
+      "previousKnowledge": "Children have made predictions and tested materials with one change at a time.",
+      "vocabulary": [
+        "question",
+        "test",
+        "fair",
+        "change",
+        "result",
+        "found out"
+      ],
+      "resources": [
+        "Three paper towels",
+        "Cups of water",
+        "A tray",
+        "A recording chart",
+        "Stickers"
+      ],
+      "starter": "Say \"We have a question and a plan. Now we test.\"",
+      "teacherActivities": [
+        "Check that the same amount of water goes on each towel.",
+        "Pour the water and watch which towel soaks it up fastest.",
+        "Record the result with a sticker for the best towel.",
+        "Repeat the test to check the result."
+      ],
+      "learnerActivities": [
+        "Children check the cups are the same.",
+        "Children watch the water soak in.",
+        "Child places a sticker on the chart.",
+        "Child repeats the pour and watches."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Check that the same amount of water goes on each towel. Children: Children check the cups are the same.",
+        "Step 2. Teacher: Pour the water and watch which towel soaks it up fastest. Children: Children watch the water soak in.",
+        "Step 3. Teacher: Record the result with a sticker for the best towel. Children: Child places a sticker on the chart.",
+        "Step 4. Teacher: Repeat the test to check the result. Children: Child repeats the pour and watches."
+      ],
+      "practical": {
+        "title": "Run the test",
+        "steps": [
+          "Pour the same water.",
+          "Watch the towels.",
+          "Record the result."
+        ],
+        "safety": "Work on a tray and mop spills immediately to prevent slips. Do not drink the water and wash hands after."
+      },
+      "differentiation": {
+        "support": "Pour and watch with a helper.",
+        "extension": "Ask the child to time the soaking by counting."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which towel soaked up most?",
+            "expected": "The one the child saw."
+          },
+          {
+            "question": "Did we keep it fair?",
+            "expected": "Yes, same water on each."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Runs a fair test",
+        "Records the result"
+      ],
+      "conclusion": "Tidy the towels and say goodbye.",
+      "homeConnection": "Test two kitchen cloths with the same water at home.",
+      "teacherReflection": [
+        "Which children could show \"carry out a fair test and record the result\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RESULT"
+        ],
+        "pictures": [
+          "Towels soaking up water"
+        ]
+      },
+      "activities": [
+        "Run the test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W05-D04",
+      "title": "Telling what we found",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Telling what we found",
+      "dayType": "apply",
+      "objectives": [
+        "Children will tell what they found in a sentence and say what they would test next."
+      ],
+      "successCriteria": [
+        "Says I found out",
+        "Suggests the next test"
+      ],
+      "previousKnowledge": "Children have made predictions and tested materials with one change at a time.",
+      "vocabulary": [
+        "question",
+        "test",
+        "fair",
+        "change",
+        "result",
+        "found out"
+      ],
+      "resources": [
+        "The test chart",
+        "Stickers",
+        "A puppet scientist",
+        "A microphone toy"
+      ],
+      "starter": "Say \"A scientist always shares what they found out. Be a scientist and tell us.\"",
+      "teacherActivities": [
+        "Model a sentence: I found out that towel B soaked up the most water.",
+        "Let each child tell what they found using I found out.",
+        "Ask whether our prediction was right and why.",
+        "Ask what we could test next and write the ideas down."
+      ],
+      "learnerActivities": [
+        "Children repeat the sentence.",
+        "Child says I found out and the result.",
+        "Child says if the prediction was right.",
+        "Child suggests a new question."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model a sentence: I found out that towel B soaked up the most water. Children: Children repeat the sentence.",
+        "Step 2. Teacher: Let each child tell what they found using I found out. Children: Child says I found out and the result.",
+        "Step 3. Teacher: Ask whether our prediction was right and why. Children: Child says if the prediction was right.",
+        "Step 4. Teacher: Ask what we could test next and write the ideas down. Children: Child suggests a new question."
+      ],
+      "practical": {
+        "title": "Tell what we found",
+        "steps": [
+          "Look at the chart.",
+          "Say I found out.",
+          "Say what to test next."
+        ],
+        "safety": "Sit in a circle with space between children and take turns to speak with the toy microphone. Listen kindly to each idea."
+      },
+      "differentiation": {
+        "support": "Point to the result with a helper.",
+        "extension": "Ask the child to explain why the results might change with another towel."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you find out?",
+            "expected": "The result of the test."
+          },
+          {
+            "question": "What would you test next?",
+            "expected": "A new question."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reports a finding",
+        "Suggests the next test"
+      ],
+      "conclusion": "Clap for the scientists and say goodbye.",
+      "homeConnection": "Tell your family what we found out about paper towels.",
+      "teacherReflection": [
+        "Which children could show \"tell what they found in a sentence and say what they would test next\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "I FOUND OUT"
+        ],
+        "pictures": [
+          "A finished test chart"
+        ]
+      },
+      "activities": [
+        "Tell what we found"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W05-D05",
+      "title": "Fair test check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Testing fairly",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child asking a question, helping with a fair test and telling what they found."
+      ],
+      "successCriteria": [
+        "Asks a question",
+        "Tells what they found"
+      ],
+      "previousKnowledge": "Children have made predictions and tested materials with one change at a time.",
+      "vocabulary": [
+        "question",
+        "test",
+        "fair",
+        "change",
+        "result",
+        "found out"
+      ],
+      "resources": [
+        "Two cloths",
+        "Cups of water",
+        "A tray",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you test like a scientist.\"",
+      "teacherActivities": [
+        "Ask the child to say a question about the cloths.",
+        "Ask the child to show how to make the test fair.",
+        "Ask the child to say what they found."
+      ],
+      "learnerActivities": [
+        "Child says a question.",
+        "Child shows the same amount of water.",
+        "Child says I found out and the result."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say a question about the cloths. Children: Child says a question.",
+        "Step 2. Teacher: Ask the child to show how to make the test fair. Children: Child shows the same amount of water.",
+        "Step 3. Teacher: Ask the child to say what they found. Children: Child says I found out and the result."
+      ],
+      "practical": {
+        "title": "Fair test check",
+        "steps": [
+          "Ask a question.",
+          "Do the test fairly.",
+          "Say the result."
+        ],
+        "safety": "Observe one by one at a table with a tray for water and mop spills at once. Never compare children aloud."
+      },
+      "differentiation": {
+        "support": "Offer one question and a helper.",
+        "extension": "Ask the child to explain how they would make a different test fair."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: asks a question; says what changes and what stays the same; carries out a test; tells what they found.",
+        "questions": [
+          {
+            "question": "What is a fair test?",
+            "expected": "Changing only one thing."
+          },
+          {
+            "question": "What did you find out?",
+            "expected": "The test result."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a fair testing record",
+        "Tests and reports fairly"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family how to make a test fair.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child asking a question, helping with a fair test and telling what they found\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A fair test"
+        ]
+      },
+      "activities": [
+        "Fair test check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

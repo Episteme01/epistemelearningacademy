@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N2-SCI-T1-W08",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 1,
+  "week": 8,
+  "title": "Weather watching",
+  "topic": "Weather",
+  "subtopics": [
+    "Measuring rain with a rain gauge",
+    "Wind and the wind vane",
+    "Our weather diary"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will measure rain with a simple gauge and watch the wind with a vane.",
+    "Children will record the weather each day in a diary."
+  ],
+  "vocabulary": [
+    "rain gauge",
+    "wind",
+    "wind vane",
+    "weather",
+    "diary",
+    "measure"
+  ],
+  "content": "Measuring rain with a rain gauge, wind and the wind vane, and our weather diary.",
+  "teachingActivities": "Make simple instruments: a rain gauge from a clear plastic bottle with the top cut off by the teacher, marked in equal bands, and a wind vane or windsock from a stick and ribbon; teach reading by looking at the marks; observe wind by watching a ribbon or leaves (calm, breeze, strong wind); keep a daily weather diary with pictures; in the dry season use harmattan dust and dry air for the diary; stay inside during lightning and heavy storms and never go out to measure in dangerous weather.",
+  "learnerActivities": "Measure rain, watch the wind and keep a weather diary.",
+  "resources": [
+    "A clear plastic bottle rain gauge",
+    "A marker",
+    "A stick and ribbons",
+    "A pocket windsock",
+    "Weather symbol cards",
+    "A weather diary sheet",
+    "A small tray"
+  ],
+  "assessment": "Observe whether each child reads a simple rain gauge and records the weather in a diary.",
+  "expectedOutcomes": [
+    "Reads a simple rain gauge.",
+    "Records the weather in a diary."
+  ],
+  "crossCurricular": [
+    "Numeracy: measuring and counting",
+    "Literacy: weather words",
+    "Social Habits: safe outdoor habits"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T1-W08-D01",
+      "title": "Making a rain gauge",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Weather",
+      "subtopic": "Measuring rain with a rain gauge",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will help to make and read a simple rain gauge."
+      ],
+      "successCriteria": [
+        "Helps make a gauge",
+        "Reads the level of water"
+      ],
+      "previousKnowledge": "Children know the rainy season and dry season and have made a weather chart in Nursery 1.",
+      "vocabulary": [
+        "rain gauge",
+        "wind",
+        "wind vane",
+        "weather",
+        "diary",
+        "measure"
+      ],
+      "resources": [
+        "A clear plastic bottle cut by the teacher",
+        "A marker",
+        "A ruler",
+        "A jug of water",
+        "Pebbles"
+      ],
+      "starter": "Say \"How can we find out how much rain falls? We can catch it in a gauge.\"",
+      "teacherActivities": [
+        "Show the cut bottle with equal marks on the side and put pebbles in the base so it stands.",
+        "Pour in water a little at a time and read the marks together.",
+        "Let children pour measured cups and read the level themselves.",
+        "Decide where to place the gauge outside, in an open place away from roofs."
+      ],
+      "learnerActivities": [
+        "Children look at the marks.",
+        "Children read the level aloud.",
+        "Child pours and reads the level.",
+        "Child suggests a good place."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the cut bottle with equal marks on the side and put pebbles in the base so it stands. Children: Children look at the marks.",
+        "Step 2. Teacher: Pour in water a little at a time and read the marks together. Children: Children read the level aloud.",
+        "Step 3. Teacher: Let children pour measured cups and read the level themselves. Children: Child pours and reads the level.",
+        "Step 4. Teacher: Decide where to place the gauge outside, in an open place away from roofs. Children: Child suggests a good place."
+      ],
+      "practical": {
+        "title": "Read the gauge",
+        "steps": [
+          "Pour a little water.",
+          "Look at the mark.",
+          "Say the level."
+        ],
+        "safety": "The teacher cuts the bottle and covers the cut edge with tape. Place the gauge on a tray and mop spills at once."
+      },
+      "differentiation": {
+        "support": "Read the level with a helper pointing.",
+        "extension": "Ask the child to pour water to a level you name."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does the gauge measure?",
+            "expected": "How much rain falls."
+          },
+          {
+            "question": "Where should we put it?",
+            "expected": "In an open place outside."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes and reads a rain gauge",
+        "Understands why it is placed outside"
+      ],
+      "conclusion": "Put the gauge in place and say goodbye.",
+      "homeConnection": "Look at the sky and say if rain will fall today.",
+      "teacherReflection": [
+        "Which children could show \"help to make and read a simple rain gauge\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RAIN GAUGE"
+        ],
+        "pictures": [
+          "A bottle rain gauge"
+        ]
+      },
+      "activities": [
+        "Read the gauge"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W08-D02",
+      "title": "Watching the wind",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Weather",
+      "subtopic": "Wind and the wind vane",
+      "dayType": "explore",
+      "objectives": [
+        "Children will observe the wind with a ribbon and say if it is calm, a breeze or strong."
+      ],
+      "successCriteria": [
+        "Uses a ribbon to watch the wind",
+        "Describes the wind"
+      ],
+      "previousKnowledge": "Children know the rainy season and dry season and have made a weather chart in Nursery 1.",
+      "vocabulary": [
+        "rain gauge",
+        "wind",
+        "wind vane",
+        "weather",
+        "diary",
+        "measure"
+      ],
+      "resources": [
+        "A stick with a ribbon",
+        "A windsock",
+        "A paper fan",
+        "Pictures of calm, breeze and strong wind"
+      ],
+      "starter": "Say \"We cannot see the wind but we can see what it does. How can we find out if it is windy?\"",
+      "teacherActivities": [
+        "Hold up a ribbon on a stick and watch how it moves in the air.",
+        "Compare calm air, a breeze and a strong wind with pictures and with the fan.",
+        "Take the ribbon outside and use it to decide how windy it is.",
+        "Notice which way the ribbon points and say the wind blows that way."
+      ],
+      "learnerActivities": [
+        "Children watch the ribbon move.",
+        "Children say calm, breeze or strong.",
+        "Child holds the ribbon and says how windy it is.",
+        "Child points the way the wind blows."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Hold up a ribbon on a stick and watch how it moves in the air. Children: Children watch the ribbon move.",
+        "Step 2. Teacher: Compare calm air, a breeze and a strong wind with pictures and with the fan. Children: Children say calm, breeze or strong.",
+        "Step 3. Teacher: Take the ribbon outside and use it to decide how windy it is. Children: Child holds the ribbon and says how windy it is.",
+        "Step 4. Teacher: Notice which way the ribbon points and say the wind blows that way. Children: Child points the way the wind blows."
+      ],
+      "practical": {
+        "title": "Watch the ribbon",
+        "steps": [
+          "Hold the ribbon up.",
+          "Watch how it moves.",
+          "Say calm, breeze or strong."
+        ],
+        "safety": "Go outside in good weather only and stay in view of the adult. Keep sticks pointed down and away from faces."
+      },
+      "differentiation": {
+        "support": "Hold the ribbon with a helper and say windy or calm.",
+        "extension": "Ask the child to guess what would happen to the ribbon in a storm."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How can we see the wind?",
+            "expected": "We watch a ribbon move."
+          },
+          {
+            "question": "Which way is the wind blowing?",
+            "expected": "The way the ribbon points."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Observes the wind",
+        "Describes calm, breeze and strong wind"
+      ],
+      "conclusion": "Wave the ribbons and say goodbye.",
+      "homeConnection": "Watch the leaves or washing outside and say how windy it is.",
+      "teacherReflection": [
+        "Which children could show \"observe the wind with a ribbon and say if it is calm, a breeze or strong\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WIND",
+          "RIBBON"
+        ],
+        "pictures": [
+          "A ribbon on a stick"
+        ]
+      },
+      "activities": [
+        "Watch the ribbon"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W08-D03",
+      "title": "Our weather diary",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Weather",
+      "subtopic": "Our weather diary",
+      "dayType": "practise",
+      "objectives": [
+        "Children will record the daily weather in a diary with pictures and words."
+      ],
+      "successCriteria": [
+        "Records the weather",
+        "Uses weather symbols"
+      ],
+      "previousKnowledge": "Children know the rainy season and dry season and have made a weather chart in Nursery 1.",
+      "vocabulary": [
+        "rain gauge",
+        "wind",
+        "wind vane",
+        "weather",
+        "diary",
+        "measure"
+      ],
+      "resources": [
+        "A weather diary sheet",
+        "Weather symbol cards",
+        "Crayons",
+        "The rain gauge and ribbon"
+      ],
+      "starter": "Say \"A scientist keeps a record. Let us look outside and fill in our weather diary.\"",
+      "teacherActivities": [
+        "Look outside and say what the sky looks like, whether it is dry or wet and how windy it is.",
+        "Choose the weather symbols and stick them in the diary.",
+        "Read the rain gauge and the ribbon and record them.",
+        "Compare today with yesterday and say what changed."
+      ],
+      "learnerActivities": [
+        "Children say what they see.",
+        "Child places a weather symbol.",
+        "Child records the rain and wind.",
+        "Child says what changed."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Look outside and say what the sky looks like, whether it is dry or wet and how windy it is. Children: Children say what they see.",
+        "Step 2. Teacher: Choose the weather symbols and stick them in the diary. Children: Child places a weather symbol.",
+        "Step 3. Teacher: Read the rain gauge and the ribbon and record them. Children: Child records the rain and wind.",
+        "Step 4. Teacher: Compare today with yesterday and say what changed. Children: Child says what changed."
+      ],
+      "practical": {
+        "title": "Fill in the diary",
+        "steps": [
+          "Look outside.",
+          "Choose symbols.",
+          "Record the rain and wind."
+        ],
+        "safety": "Look from a safe doorway and never go out in storms or lightning. Keep crayons in a tray and paper off the floor."
+      },
+      "differentiation": {
+        "support": "Choose one symbol with a helper.",
+        "extension": "Ask the child to make a prediction for tomorrow."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the weather today?",
+            "expected": "The weather they see."
+          },
+          {
+            "question": "Was it different yesterday?",
+            "expected": "Yes or no with detail."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Records the weather",
+        "Compares days"
+      ],
+      "conclusion": "Close the diary and say goodbye.",
+      "homeConnection": "Tell your family what the weather was today.",
+      "teacherReflection": [
+        "Which children could show \"record the daily weather in a diary with pictures and words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DIARY",
+          "WEATHER"
+        ],
+        "pictures": [
+          "A weather diary page"
+        ]
+      },
+      "activities": [
+        "Fill in the diary"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W08-D04",
+      "title": "Weather week",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Weather",
+      "subtopic": "Our weather diary",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use the diary over several days to find a pattern in the weather."
+      ],
+      "successCriteria": [
+        "Reads the diary",
+        "Finds the most common weather"
+      ],
+      "previousKnowledge": "Children know the rainy season and dry season and have made a weather chart in Nursery 1.",
+      "vocabulary": [
+        "rain gauge",
+        "wind",
+        "wind vane",
+        "weather",
+        "diary",
+        "measure"
+      ],
+      "resources": [
+        "The weather diary for the week",
+        "Stickers",
+        "A tally chart",
+        "A graph sheet"
+      ],
+      "starter": "Say \"We have filled in our diary all week. What was the weather most often?\"",
+      "teacherActivities": [
+        "Look through the diary and count the number of days of each kind of weather.",
+        "Put a tally mark for each day on the chart.",
+        "Make a simple picture graph from the tallies.",
+        "Say which weather happened most and what clothes we should wear."
+      ],
+      "learnerActivities": [
+        "Children count each kind of weather.",
+        "Child makes a tally mark.",
+        "Child places pictures on the graph.",
+        "Child says the most common weather."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Look through the diary and count the number of days of each kind of weather. Children: Children count each kind of weather.",
+        "Step 2. Teacher: Put a tally mark for each day on the chart. Children: Child makes a tally mark.",
+        "Step 3. Teacher: Make a simple picture graph from the tallies. Children: Child places pictures on the graph.",
+        "Step 4. Teacher: Say which weather happened most and what clothes we should wear. Children: Child says the most common weather."
+      ],
+      "practical": {
+        "title": "Weather graph",
+        "steps": [
+          "Count the days.",
+          "Make tallies.",
+          "Say the pattern."
+        ],
+        "safety": "Use large paper at a table and keep stickers counted. Keep paper off the floor and tidy tools away."
+      },
+      "differentiation": {
+        "support": "Count one kind of weather with a helper.",
+        "extension": "Ask the child to predict next week's weather."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which weather was most common?",
+            "expected": "The one with the most days."
+          },
+          {
+            "question": "What should we wear?",
+            "expected": "Clothes for that weather."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds a weather pattern",
+        "Uses tally and graph"
+      ],
+      "conclusion": "Display the graph and say goodbye.",
+      "homeConnection": "Tell your family what the weather has been this week.",
+      "teacherReflection": [
+        "Which children could show \"use the diary over several days to find a pattern in the weather\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PATTERN"
+        ],
+        "pictures": [
+          "A weather graph"
+        ]
+      },
+      "activities": [
+        "Weather graph"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W08-D05",
+      "title": "Weather check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Weather",
+      "subtopic": "Measuring rain with a rain gauge",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child reading a rain gauge, describing the wind and recording the weather."
+      ],
+      "successCriteria": [
+        "Reads a simple rain gauge",
+        "Records the weather"
+      ],
+      "previousKnowledge": "Children know the rainy season and dry season and have made a weather chart in Nursery 1.",
+      "vocabulary": [
+        "rain gauge",
+        "wind",
+        "wind vane",
+        "weather",
+        "diary",
+        "measure"
+      ],
+      "resources": [
+        "A rain gauge",
+        "A ribbon",
+        "A diary sheet",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you measure and record the weather.\"",
+      "teacherActivities": [
+        "Show a rain gauge with water in it and ask the child to read the level.",
+        "Show the ribbon moving and ask the child to describe the wind.",
+        "Ask the child to fill in the diary for today."
+      ],
+      "learnerActivities": [
+        "Child reads the level.",
+        "Child says calm, breeze or strong.",
+        "Child records the weather."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a rain gauge with water in it and ask the child to read the level. Children: Child reads the level.",
+        "Step 2. Teacher: Show the ribbon moving and ask the child to describe the wind. Children: Child says calm, breeze or strong.",
+        "Step 3. Teacher: Ask the child to fill in the diary for today. Children: Child records the weather."
+      ],
+      "practical": {
+        "title": "Weather check",
+        "steps": [
+          "Read the gauge.",
+          "Describe the wind.",
+          "Fill in the diary."
+        ],
+        "safety": "Observe one by one at a table or doorway. Never compare children aloud and stay inside during storms."
+      },
+      "differentiation": {
+        "support": "Offer one task and a helper.",
+        "extension": "Ask the child to explain how the gauge works."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: reads the rain gauge; describes the wind; records the weather; finds a pattern.",
+        "questions": [
+          {
+            "question": "What does a rain gauge measure?",
+            "expected": "How much rain falls."
+          },
+          {
+            "question": "How is the wind today?",
+            "expected": "Calm, a breeze or strong."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a weather record",
+        "Measures and records weather"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how windy it is today.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child reading a rain gauge, describing the wind and recording the weather\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A rain gauge and ribbon"
+        ]
+      },
+      "activities": [
+        "Weather check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

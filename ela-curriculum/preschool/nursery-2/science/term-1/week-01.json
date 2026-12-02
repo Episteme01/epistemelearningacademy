@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N2-SCI-T1-W01",
+  "class": "Nursery 2",
+  "subject": "Science",
+  "term": 1,
+  "week": 1,
+  "title": "Investigating with our senses",
+  "topic": "Senses and investigation",
+  "subtopics": [
+    "Using senses to find out",
+    "Describing what we notice",
+    "Making a prediction"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will use their senses safely to find out about things.",
+    "Children will describe what they notice and make a simple prediction."
+  ],
+  "vocabulary": [
+    "sense",
+    "notice",
+    "describe",
+    "predict",
+    "find out",
+    "observe"
+  ],
+  "content": "Using senses to find out, describing what we notice, and making a prediction.",
+  "teachingActivities": "Show that scientists use their senses to find out, and teach three habits: look closely, say what you notice, and say what you think will happen before you try; never let children taste or smell anything unknown or strong; check allergies before any tasting and use only familiar foods offered by the teacher; accept every observation and ask \"How do you know?\"; write predictions on a chart as \"I think...\" and revisit them after the test.",
+  "learnerActivities": "Use the senses safely to find out, describe what we notice and make a prediction.",
+  "resources": [
+    "A feely bag",
+    "A bell, keys and a shaker",
+    "Fragrant leaves such as mint or lemon grass",
+    "A mystery box",
+    "A prediction chart",
+    "A puppet scientist",
+    "Magnifiers"
+  ],
+  "assessment": "Observe whether each child describes an object using two senses and makes a simple prediction.",
+  "expectedOutcomes": [
+    "Describes an object using two senses.",
+    "Makes a simple prediction with support."
+  ],
+  "crossCurricular": [
+    "Literacy: describing words",
+    "Numeracy: counting what we notice",
+    "Social Habits: listening to friends"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SCI-T1-W01-D01",
+      "title": "Scientists use their senses",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Senses and investigation",
+      "subtopic": "Using senses to find out",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will use their senses safely to find out about an unknown object."
+      ],
+      "successCriteria": [
+        "Uses two senses to find out",
+        "Says what they found"
+      ],
+      "previousKnowledge": "Children know the five senses and have explored objects with them in Nursery 1.",
+      "vocabulary": [
+        "sense",
+        "notice",
+        "describe",
+        "predict",
+        "find out",
+        "observe"
+      ],
+      "resources": [
+        "A mystery box with a bell, a shell and a sponge",
+        "A scarf",
+        "A puppet scientist"
+      ],
+      "starter": "Show the puppet scientist and say \"Scientists find out about the world. How can we find out what is in the box?\"",
+      "teacherActivities": [
+        "Shake the mystery box and ask what the sound tells us about what is inside.",
+        "Let one child feel an object through a hole without looking and describe it.",
+        "Show each object and ask what we can see about it.",
+        "Say that scientists use many senses together to find out more."
+      ],
+      "learnerActivities": [
+        "Children listen and say what they hear.",
+        "Child feels the object and describes it.",
+        "Children say what they see.",
+        "Children name two senses they used."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Shake the mystery box and ask what the sound tells us about what is inside. Children: Children listen and say what they hear.",
+        "Step 2. Teacher: Let one child feel an object through a hole without looking and describe it. Children: Child feels the object and describes it.",
+        "Step 3. Teacher: Show each object and ask what we can see about it. Children: Children say what they see.",
+        "Step 4. Teacher: Say that scientists use many senses together to find out more. Children: Children name two senses they used."
+      ],
+      "practical": {
+        "title": "Mystery box",
+        "steps": [
+          "Listen to the box.",
+          "Feel one object.",
+          "Say what you found out."
+        ],
+        "safety": "Use only clean, safe and large objects with no sharp edges. Never put things in mouths or noses and wash hands after the lesson."
+      },
+      "differentiation": {
+        "support": "Feel an object and say one word to describe it.",
+        "extension": "Ask the child to guess the object and say which senses helped."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which sense told you it was soft?",
+            "expected": "The sense of touch."
+          },
+          {
+            "question": "How do scientists find out?",
+            "expected": "They use their senses."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses senses to find out",
+        "Names the senses used"
+      ],
+      "conclusion": "Wave goodbye like a scientist.",
+      "homeConnection": "Find something at home with your eyes and hands and tell someone about it.",
+      "teacherReflection": [
+        "Which children could show \"use their senses safely to find out about an unknown object\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SENSES",
+          "FIND OUT"
+        ],
+        "pictures": [
+          "A mystery box"
+        ]
+      },
+      "activities": [
+        "Mystery box"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W01-D02",
+      "title": "What do you notice",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Senses and investigation",
+      "subtopic": "Describing what we notice",
+      "dayType": "explore",
+      "objectives": [
+        "Children will describe an object using the words colour, shape, size and texture."
+      ],
+      "successCriteria": [
+        "Describes an object with two words",
+        "Uses a magnifier to look closely"
+      ],
+      "previousKnowledge": "Children know the five senses and have explored objects with them in Nursery 1.",
+      "vocabulary": [
+        "sense",
+        "notice",
+        "describe",
+        "predict",
+        "find out",
+        "observe"
+      ],
+      "resources": [
+        "A leaf, a stone, a feather and a shell on a tray",
+        "Magnifiers",
+        "Word cards: colour, shape, size, feel",
+        "Crayons"
+      ],
+      "starter": "Say \"A scientist notices little things. Look at this leaf. What do you notice?\"",
+      "teacherActivities": [
+        "Show a leaf and ask for its colour, shape, size and how it feels.",
+        "Give each pair an object and a magnifier to look more closely.",
+        "Ask pairs to tell two things they noticed using the word cards.",
+        "Let children draw their object and label one thing they noticed."
+      ],
+      "learnerActivities": [
+        "Children say what they notice about the leaf.",
+        "Pairs look closely with a magnifier.",
+        "Pair says two things they noticed.",
+        "Child draws and says a label."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a leaf and ask for its colour, shape, size and how it feels. Children: Children say what they notice about the leaf.",
+        "Step 2. Teacher: Give each pair an object and a magnifier to look more closely. Children: Pairs look closely with a magnifier.",
+        "Step 3. Teacher: Ask pairs to tell two things they noticed using the word cards. Children: Pair says two things they noticed.",
+        "Step 4. Teacher: Let children draw their object and label one thing they noticed. Children: Child draws and says a label."
+      ],
+      "practical": {
+        "title": "Look closely",
+        "steps": [
+          "Hold the magnifier.",
+          "Look at your object.",
+          "Say two things you notice."
+        ],
+        "safety": "Hold magnifiers low and never look at the Sun with them. Use only clean natural objects and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Name one colour and one feel with a helper.",
+        "extension": "Ask the child to find a difference between two objects."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What colour is your object?",
+            "expected": "The colour of the object."
+          },
+          {
+            "question": "What do you notice about its shape?",
+            "expected": "A shape word."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes objects with senses",
+        "Uses a magnifier"
+      ],
+      "conclusion": "Put the objects away and say goodbye.",
+      "homeConnection": "Look closely at a leaf or a fruit at home and tell us two things you notice.",
+      "teacherReflection": [
+        "Which children could show \"describe an object using the words colour, shape, size and texture\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "NOTICE",
+          "LOOK CLOSELY"
+        ],
+        "pictures": [
+          "A leaf under a magnifier"
+        ]
+      },
+      "activities": [
+        "Look closely"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W01-D03",
+      "title": "I think...",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Senses and investigation",
+      "subtopic": "Making a prediction",
+      "dayType": "practise",
+      "objectives": [
+        "Children will make a prediction before trying something out."
+      ],
+      "successCriteria": [
+        "Says I think before a test",
+        "Checks the prediction after"
+      ],
+      "previousKnowledge": "Children know the five senses and have explored objects with them in Nursery 1.",
+      "vocabulary": [
+        "sense",
+        "notice",
+        "describe",
+        "predict",
+        "find out",
+        "observe"
+      ],
+      "resources": [
+        "A bowl of water",
+        "Objects: a stone, a cork, a leaf, a coin",
+        "A prediction chart",
+        "A puppet"
+      ],
+      "starter": "Say \"A prediction is a clever guess. I think the cork will float. What do you think?\"",
+      "teacherActivities": [
+        "Show an object and say \"I think it will float\" or \"I think it will sink\" and explain why.",
+        "Ask children to make their own predictions and record them on the chart with a tick.",
+        "Test each object in the water one at a time.",
+        "Check the predictions and say which were right and which were different."
+      ],
+      "learnerActivities": [
+        "Children listen to the reason.",
+        "Child says I think and places a tick.",
+        "Children watch the test closely.",
+        "Child says if their prediction was right."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show an object and say \"I think it will float\" or \"I think it will sink\" and explain why. Children: Children listen to the reason.",
+        "Step 2. Teacher: Ask children to make their own predictions and record them on the chart with a tick. Children: Child says I think and places a tick.",
+        "Step 3. Teacher: Test each object in the water one at a time. Children: Children watch the test closely.",
+        "Step 4. Teacher: Check the predictions and say which were right and which were different. Children: Child says if their prediction was right."
+      ],
+      "practical": {
+        "title": "Predict and test",
+        "steps": [
+          "Say your prediction.",
+          "Drop the object in.",
+          "Check what happened."
+        ],
+        "safety": "Use a shallow tray under the bowl and wipe spills at once to prevent slips. Never drink the water and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Make a prediction for one object with a helper.",
+        "extension": "Ask the child to give a reason for each prediction."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a prediction?",
+            "expected": "A clever guess before a test."
+          },
+          {
+            "question": "Was your prediction right?",
+            "expected": "Yes or no with a reason."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes predictions",
+        "Checks them after a test"
+      ],
+      "conclusion": "Dry hands and say goodbye with a prediction.",
+      "homeConnection": "Predict whether an object will float in a bowl at home and test it.",
+      "teacherReflection": [
+        "Which children could show \"make a prediction before trying something out\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "I THINK",
+          "PREDICT"
+        ],
+        "pictures": [
+          "A prediction chart"
+        ]
+      },
+      "activities": [
+        "Predict and test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W01-D04",
+      "title": "Smell and taste with care",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Senses and investigation",
+      "subtopic": "Using senses to find out",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use smell and touch safely to sort objects and predict what they are."
+      ],
+      "successCriteria": [
+        "Smells gently from a distance",
+        "Predicts what a smell is"
+      ],
+      "previousKnowledge": "Children know the five senses and have explored objects with them in Nursery 1.",
+      "vocabulary": [
+        "sense",
+        "notice",
+        "describe",
+        "predict",
+        "find out",
+        "observe"
+      ],
+      "resources": [
+        "Covered pots with mint, lemon grass, orange peel and soap",
+        "Pictures of the objects",
+        "A prediction chart"
+      ],
+      "starter": "Say \"Some things have a smell. Noses can find out what they are, but we sniff gently.\"",
+      "teacherActivities": [
+        "Show how to waft a smell towards the nose with a hand and never push it close.",
+        "Pass each covered pot and ask children to predict what is inside.",
+        "Uncover each pot and show the real object and check predictions.",
+        "Say that we never taste or smell unknown things without the teacher."
+      ],
+      "learnerActivities": [
+        "Children practise the waft.",
+        "Child predicts what is in the pot.",
+        "Child says if the prediction was right.",
+        "Children repeat the safety rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to waft a smell towards the nose with a hand and never push it close. Children: Children practise the waft.",
+        "Step 2. Teacher: Pass each covered pot and ask children to predict what is inside. Children: Child predicts what is in the pot.",
+        "Step 3. Teacher: Uncover each pot and show the real object and check predictions. Children: Child says if the prediction was right.",
+        "Step 4. Teacher: Say that we never taste or smell unknown things without the teacher. Children: Children repeat the safety rule."
+      ],
+      "practical": {
+        "title": "Smell and guess",
+        "steps": [
+          "Waft the smell gently.",
+          "Say your prediction.",
+          "Check with the picture."
+        ],
+        "safety": "Check for allergies and asthma before any smell activity and use only mild, familiar scents. Never let children put their nose in a pot."
+      },
+      "differentiation": {
+        "support": "Smell one pot and choose from two pictures.",
+        "extension": "Ask the child to describe the smell with a word."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we smell safely?",
+            "expected": "Waft it gently."
+          },
+          {
+            "question": "What did you predict?",
+            "expected": "The object they guessed."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses smell safely",
+        "Predicts and checks"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Ask an adult to help you smell a spice safely at home.",
+      "teacherReflection": [
+        "Which children could show \"use smell and touch safely to sort objects and predict what they are\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SMELL",
+          "SAFE"
+        ],
+        "pictures": [
+          "Covered pots"
+        ]
+      },
+      "activities": [
+        "Smell and guess"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SCI-T1-W01-D05",
+      "title": "Senses check",
+      "class": "Nursery 2",
+      "subject": "Science",
+      "term": 1,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Senses and investigation",
+      "subtopic": "Making a prediction",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child using senses, describing what they notice and making a prediction."
+      ],
+      "successCriteria": [
+        "Describes an object with two senses",
+        "Makes a prediction"
+      ],
+      "previousKnowledge": "Children know the five senses and have explored objects with them in Nursery 1.",
+      "vocabulary": [
+        "sense",
+        "notice",
+        "describe",
+        "predict",
+        "find out",
+        "observe"
+      ],
+      "resources": [
+        "A mystery box",
+        "A tray of objects",
+        "A prediction chart",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you find out like a scientist.\"",
+      "teacherActivities": [
+        "Give the child an object and ask them to describe it with two senses.",
+        "Ask the child to say what they think will happen when the object is dropped in water.",
+        "Test it and ask what they found out."
+      ],
+      "learnerActivities": [
+        "Child describes the object.",
+        "Child says I think and gives a prediction.",
+        "Child says what they found."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child an object and ask them to describe it with two senses. Children: Child describes the object.",
+        "Step 2. Teacher: Ask the child to say what they think will happen when the object is dropped in water. Children: Child says I think and gives a prediction.",
+        "Step 3. Teacher: Test it and ask what they found out. Children: Child says what they found."
+      ],
+      "practical": {
+        "title": "Senses check",
+        "steps": [
+          "Describe the object.",
+          "Make a prediction.",
+          "Test and say."
+        ],
+        "safety": "Observe one by one at a table with a shallow tray for water. Never compare children aloud and wipe spills at once."
+      },
+      "differentiation": {
+        "support": "Offer one sense and a helper.",
+        "extension": "Ask the child to explain how they made their prediction."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: uses senses safely; describes with two senses; makes a prediction; says what they found out.",
+        "questions": [
+          {
+            "question": "What do you notice about it?",
+            "expected": "A property they observed."
+          },
+          {
+            "question": "What did you find out?",
+            "expected": "The result of the test."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a first investigation record",
+        "Describes and predicts"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family one thing you noticed today.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child using senses, describing what they notice and making a prediction\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A scientist with a magnifier"
+        ]
+      },
+      "activities": [
+        "Senses check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
