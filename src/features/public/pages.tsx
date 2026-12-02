@@ -144,6 +144,26 @@ export function HomePage() {
         </div>
       </Section>
 
+      {/* MEET THE FOUNDER */}
+      <Section>
+        <div className="ela-founder-panel grid items-center gap-8 overflow-hidden rounded-[2rem] border border-white/70 p-5 shadow-pop md:grid-cols-[.85fr_1.15fr] md:gap-12 md:p-10">
+          <div className="relative">
+            <div className="absolute -inset-3 rounded-[1.7rem] border border-gold-300/60" />
+            <img src={IMAGES.founder} alt="Salman Abdullateef O., founder of Episteme Learning Academy" className="relative aspect-[4/5] w-full rounded-[1.35rem] object-cover object-center shadow-xl" loading="lazy" />
+          </div>
+          <div className="relative py-3 md:py-6">
+            <Eyebrow>Leadership & vision</Eyebrow>
+            <h2 className="text-3xl font-semibold md:text-4xl">Meet the founder.</h2>
+            <p className="mt-2 font-heading text-lg font-medium text-gold-600">Salman Abdullateef O.</p>
+            <p className="mt-5 leading-8 text-muted">Episteme Learning Academy was founded by Salman Abdullateef Olanrewaju, an educator, web developer, programmer and educational entrepreneur. He is a graduate of the University of Ilorin, where he studied Plant Biology, and Markazi Nabiyyi Arabic and Islamic Learning Center. His work brings together a commitment to teaching, purposeful technology and the development of meaningful learning opportunities.</p>
+            <p className="mt-4 leading-8 text-muted">He believes education should do more than prepare learners for examinations. It should nurture sound knowledge, strengthen character, develop practical abilities and empower people to make valuable contributions to their families and society. This conviction shapes ELA’s philosophy: Knowledge, Skills, Character and Contribution.</p>
+            <p className="mt-4 leading-8 text-muted">Alongside educational leadership and teaching, he has designed and developed ELA’s digital learning ecosystem, including its public website, Learning Management System (LMS), Education Management System (EMS), Computer-Based Testing (CBT) platform and ELA Live Classroom. These tools reflect his interest in making learning more accessible, organised, interactive and responsive to the needs of learners, families and educators.</p>
+            <p className="mt-4 leading-8 text-muted">Through Episteme Learning Academy and ELA Ignite, he continues to champion an approach to education that connects academic learning with technology, practical skills, moral development and lifelong growth.</p>
+            <Link to="/about" className="mt-6 inline-flex items-center gap-2 font-semibold text-forest-700 underline decoration-gold-400 underline-offset-4">Read about our story <ArrowRight className="h-4 w-4" /></Link>
+          </div>
+        </div>
+      </Section>
+
       {/* PROGRAMMES */}
       <Section tone="cream">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
