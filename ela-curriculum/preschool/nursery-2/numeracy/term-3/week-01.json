@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-N2-NUM-T3-W01",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 3,
+  "week": 1,
+  "title": "Days and time",
+  "topic": "Time",
+  "subtopics": [
+    "Days of the week",
+    "Morning, afternoon and night",
+    "Telling the time to the hour"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say the days of the week in order.",
+    "Children will read o’clock times on a simple clock."
+  ],
+  "vocabulary": [
+    "Monday",
+    "day",
+    "week",
+    "morning",
+    "clock",
+    "o’clock"
+  ],
+  "content": "Days of the week, morning, afternoon and night, and telling the time to the hour.",
+  "teachingActivities": "Use the class routine and a large weekly chart to teach the seven days in order; link parts of the day to real events such as breakfast, lunch and bedtime; use a big clock with movable hands and teach only o'clock; say the short hand points to the hour and the long hand points to 12; never expect minutes; keep the clock safe and cut-out hands blunt.",
+  "learnerActivities": "Say the days of the week in order, name parts of the day, and read o'clock times on a clock.",
+  "resources": [
+    "A large weekly chart",
+    "A teaching clock with movable hands",
+    "Day and night pictures",
+    "Paper plate clocks",
+    "Routine picture cards",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child says the days in order, sorts events into parts of the day and reads o'clock times.",
+  "expectedOutcomes": [
+    "Says the days in order.",
+    "Reads an o’clock time with support."
+  ],
+  "crossCurricular": [
+    "Literacy: sequencing words",
+    "Social Habits: our daily routine",
+    "Science: day and night"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T3-W01-D01",
+      "title": "Days of the week",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Time",
+      "subtopic": "Days of the week",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say the seven days of the week in order and name today."
+      ],
+      "successCriteria": [
+        "Says the days in order",
+        "Names today"
+      ],
+      "previousKnowledge": "Children can count, add, take away, measure and compare, and know the order of their own day.",
+      "vocabulary": [
+        "Monday",
+        "day",
+        "week",
+        "morning",
+        "clock",
+        "o’clock"
+      ],
+      "resources": [
+        "A weekly chart",
+        "Seven day cards",
+        "A puppet",
+        "A pointer"
+      ],
+      "starter": "Point to the weekly chart and say \"There are seven days in a week. Can anyone tell me what day it is today?\"",
+      "teacherActivities": [
+        "Point to each day on the chart and say its name slowly.",
+        "Sing the days of the week song while pointing to each day.",
+        "Ask which days we come to school and which days we stay at home.",
+        "Jumble the day cards and ask children to put them back in order."
+      ],
+      "learnerActivities": [
+        "Children repeat each day after the teacher.",
+        "Children sing and point along with the song.",
+        "Child points to the school days on the chart.",
+        "Children place the day cards in the right order."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Point to each day on the chart and say its name slowly. Children: Children repeat each day after the teacher.",
+        "Step 2. Teacher: Sing the days of the week song while pointing to each day. Children: Children sing and point along with the song.",
+        "Step 3. Teacher: Ask which days we come to school and which days we stay at home. Children: Child points to the school days on the chart.",
+        "Step 4. Teacher: Jumble the day cards and ask children to put them back in order. Children: Children place the day cards in the right order."
+      ],
+      "practical": {
+        "title": "Order the days",
+        "steps": [
+          "Take one day card each.",
+          "Stand in a line in day order.",
+          "Say your day aloud."
+        ],
+        "safety": "Walk to the line and do not push. Keep the cards flat on the floor so nobody trips on them."
+      },
+      "differentiation": {
+        "support": "Say only Monday to Friday with a helper pointing.",
+        "extension": "Ask the child to say which day comes before Thursday and which comes after."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many days are in a week?",
+            "expected": "Seven."
+          },
+          {
+            "question": "What day comes after Monday?",
+            "expected": "Tuesday."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says the seven days in order",
+        "Names the day today"
+      ],
+      "conclusion": "Sing the days song once more and say goodbye.",
+      "homeConnection": "Sing the days of the week song with your family at home.",
+      "teacherReflection": [
+        "Which children could show \"say the seven days of the week in order and name today\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MONDAY",
+          "SUNDAY"
+        ],
+        "pictures": [
+          "A weekly chart with seven days"
+        ]
+      },
+      "activities": [
+        "Order the days"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W01-D02",
+      "title": "What day comes next",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Time",
+      "subtopic": "Days of the week",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find the day before and the day after any given day."
+      ],
+      "successCriteria": [
+        "Says the day after",
+        "Says the day before"
+      ],
+      "previousKnowledge": "Children can count, add, take away, measure and compare, and know the order of their own day.",
+      "vocabulary": [
+        "Monday",
+        "day",
+        "week",
+        "morning",
+        "clock",
+        "o’clock"
+      ],
+      "resources": [
+        "A weekly chart",
+        "Day cards",
+        "A spinner",
+        "A puppet"
+      ],
+      "starter": "Say \"Today is Wednesday. Let us find out which day comes next and which day was before.\"",
+      "teacherActivities": [
+        "Put a marker on Wednesday and show that Thursday comes next.",
+        "Show that Tuesday comes before Wednesday by looking left on the chart.",
+        "Spin the spinner to choose a day and ask for the day before and after.",
+        "Play a game where the teacher stops the song and children say the next day."
+      ],
+      "learnerActivities": [
+        "Children say Thursday comes after Wednesday.",
+        "Children say Tuesday comes before Wednesday.",
+        "Child answers with the day before or after.",
+        "Children say the next day when the song stops."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put a marker on Wednesday and show that Thursday comes next. Children: Children say Thursday comes after Wednesday.",
+        "Step 2. Teacher: Show that Tuesday comes before Wednesday by looking left on the chart. Children: Children say Tuesday comes before Wednesday.",
+        "Step 3. Teacher: Spin the spinner to choose a day and ask for the day before and after. Children: Child answers with the day before or after.",
+        "Step 4. Teacher: Play a game where the teacher stops the song and children say the next day. Children: Children say the next day when the song stops."
+      ],
+      "practical": {
+        "title": "Next day game",
+        "steps": [
+          "Spin the spinner.",
+          "Find the day on the chart.",
+          "Say the day after it."
+        ],
+        "safety": "Take turns with the spinner and sit in a circle. Keep the spinner on the floor and in view of everyone."
+      },
+      "differentiation": {
+        "support": "Find the next day with the chart and a helper.",
+        "extension": "Ask the child to say the day two days after Monday."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What day comes after Friday?",
+            "expected": "Saturday."
+          },
+          {
+            "question": "What day comes before Sunday?",
+            "expected": "Saturday."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds the day before and after",
+        "Uses the chart to check"
+      ],
+      "conclusion": "Say the days in a whisper and then in a loud voice.",
+      "homeConnection": "Ask someone at home what day comes after today.",
+      "teacherReflection": [
+        "Which children could show \"find the day before and the day after any given day\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BEFORE",
+          "AFTER"
+        ],
+        "pictures": [
+          "A weekly chart with a marker"
+        ]
+      },
+      "activities": [
+        "Next day game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W01-D03",
+      "title": "Parts of the day",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Time",
+      "subtopic": "Morning, afternoon and night",
+      "dayType": "practise",
+      "objectives": [
+        "Children will sort daily events into morning, afternoon and night."
+      ],
+      "successCriteria": [
+        "Names a part of the day",
+        "Sorts an event correctly"
+      ],
+      "previousKnowledge": "Children can count, add, take away, measure and compare, and know the order of their own day.",
+      "vocabulary": [
+        "Monday",
+        "day",
+        "week",
+        "morning",
+        "clock",
+        "o’clock"
+      ],
+      "resources": [
+        "Three large day pictures: sun rising, bright sun and moon",
+        "Routine picture cards",
+        "A puppet"
+      ],
+      "starter": "Show a picture of the sun rising and say \"When do we eat breakfast? What part of the day is it?\"",
+      "teacherActivities": [
+        "Show the morning, afternoon and night pictures and say each name.",
+        "Show a routine card such as brushing teeth and ask when it happens.",
+        "Let children place each routine card under the right day picture.",
+        "Check the sorted cards together and talk about any that could go in two places."
+      ],
+      "learnerActivities": [
+        "Children say morning, afternoon and night.",
+        "Child says which part of the day it is.",
+        "Child places a card under the correct picture.",
+        "Child explains why a card goes where it does."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the morning, afternoon and night pictures and say each name. Children: Children say morning, afternoon and night.",
+        "Step 2. Teacher: Show a routine card such as brushing teeth and ask when it happens. Children: Child says which part of the day it is.",
+        "Step 3. Teacher: Let children place each routine card under the right day picture. Children: Child places a card under the correct picture.",
+        "Step 4. Teacher: Check the sorted cards together and talk about any that could go in two places. Children: Child explains why a card goes where it does."
+      ],
+      "practical": {
+        "title": "Sort the day",
+        "steps": [
+          "Take a routine card.",
+          "Decide which part of the day.",
+          "Place it under the picture."
+        ],
+        "safety": "Sit in a circle and pass cards gently. Keep the floor clear and tidy all cards away after sorting."
+      },
+      "differentiation": {
+        "support": "Sort only three cards with a helper.",
+        "extension": "Ask the child to put four routine cards in order through the whole day."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "When do we go to bed?",
+            "expected": "At night."
+          },
+          {
+            "question": "When do we eat breakfast?",
+            "expected": "In the morning."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts events by part of the day",
+        "Uses morning, afternoon and night"
+      ],
+      "conclusion": "Wave to the sun and the moon and say goodbye.",
+      "homeConnection": "Tell your family what you do in the morning, afternoon and night.",
+      "teacherReflection": [
+        "Which children could show \"sort daily events into morning, afternoon and night\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MORNING",
+          "NIGHT"
+        ],
+        "pictures": [
+          "Sun rising, bright sun and moon"
+        ]
+      },
+      "activities": [
+        "Sort the day"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W01-D04",
+      "title": "The o'clock",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Time",
+      "subtopic": "Telling the time to the hour",
+      "dayType": "apply",
+      "objectives": [
+        "Children will read and set o'clock times from 1 to 12 on a clock."
+      ],
+      "successCriteria": [
+        "Reads an o'clock time",
+        "Sets the hands to the hour"
+      ],
+      "previousKnowledge": "Children can count, add, take away, measure and compare, and know the order of their own day.",
+      "vocabulary": [
+        "Monday",
+        "day",
+        "week",
+        "morning",
+        "clock",
+        "o’clock"
+      ],
+      "resources": [
+        "A teaching clock",
+        "Paper plate clocks with moving hands",
+        "Time cards 1 to 12 o'clock"
+      ],
+      "starter": "Show the clock and say \"The hands tell us the time. The short hand shows the hour.\"",
+      "teacherActivities": [
+        "Show that at 3 o'clock the long hand points to 12 and the short hand to 3.",
+        "Set several o'clock times on the clock and ask children to read them.",
+        "Give each pair a paper plate clock and a time card to set.",
+        "Ask which times in the school day match the clock, such as lunch at 12."
+      ],
+      "learnerActivities": [
+        "Children say three o'clock together.",
+        "Child reads the time on the clock.",
+        "Pairs set the hands to the time on the card.",
+        "Child names a school event at an o'clock time."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show that at 3 o'clock the long hand points to 12 and the short hand to 3. Children: Children say three o'clock together.",
+        "Step 2. Teacher: Set several o'clock times on the clock and ask children to read them. Children: Child reads the time on the clock.",
+        "Step 3. Teacher: Give each pair a paper plate clock and a time card to set. Children: Pairs set the hands to the time on the card.",
+        "Step 4. Teacher: Ask which times in the school day match the clock, such as lunch at 12. Children: Child names a school event at an o'clock time."
+      ],
+      "practical": {
+        "title": "Set the clock",
+        "steps": [
+          "Take a time card.",
+          "Set the long hand on 12.",
+          "Set the short hand on the hour."
+        ],
+        "safety": "Use blunt paper hands joined with a soft fastener and keep them away from faces. Collect the clocks at the end."
+      },
+      "differentiation": {
+        "support": "Set only 12, 3 and 6 o'clock with a helper.",
+        "extension": "Ask the child to say what they do at 7 o'clock and 1 o'clock."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where does the long hand point at o'clock?",
+            "expected": "To twelve."
+          },
+          {
+            "question": "What time is it when the short hand is on 5?",
+            "expected": "Five o'clock."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads o'clock times",
+        "Sets the hands to the hour"
+      ],
+      "conclusion": "Put the clocks away and say goodbye at a set o'clock.",
+      "homeConnection": "Look at a clock at home and say the o'clock time at lunch.",
+      "teacherReflection": [
+        "Which children could show \"read and set o'clock times from 1 to 12 on a clock\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CLOCK",
+          "Letter O'CLOCK"
+        ],
+        "pictures": [
+          "A clock showing three o'clock"
+        ]
+      },
+      "activities": [
+        "Set the clock"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W01-D05",
+      "title": "Days and time check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Time",
+      "subtopic": "Telling the time to the hour",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child saying the days, sorting parts of the day and reading o'clock times."
+      ],
+      "successCriteria": [
+        "Says the days in order",
+        "Reads an o'clock time"
+      ],
+      "previousKnowledge": "Children can count, add, take away, measure and compare, and know the order of their own day.",
+      "vocabulary": [
+        "Monday",
+        "day",
+        "week",
+        "morning",
+        "clock",
+        "o’clock"
+      ],
+      "resources": [
+        "A weekly chart",
+        "A teaching clock",
+        "Routine cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about days and time today.\"",
+      "teacherActivities": [
+        "Ask the child to say the days of the week in order.",
+        "Show a routine card and ask which part of the day it belongs to.",
+        "Show the clock at an o'clock time and ask the child to read it."
+      ],
+      "learnerActivities": [
+        "Child says the days of the week in order.",
+        "Child names the part of the day.",
+        "Child reads the o'clock time."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say the days of the week in order. Children: Child says the days of the week in order.",
+        "Step 2. Teacher: Show a routine card and ask which part of the day it belongs to. Children: Child names the part of the day.",
+        "Step 3. Teacher: Show the clock at an o'clock time and ask the child to read it. Children: Child reads the o'clock time."
+      ],
+      "practical": {
+        "title": "Days and time check",
+        "steps": [
+          "Say the days.",
+          "Sort a routine card.",
+          "Read the clock."
+        ],
+        "safety": "Observe quietly with the child at a table and keep the clock steady. Never compare children aloud."
+      },
+      "differentiation": {
+        "support": "Offer the chart and only three days.",
+        "extension": "Ask the child to set a time and say what happens then."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: days in order; part of the day; reads o'clock times; sets the clock hands.",
+        "questions": [
+          {
+            "question": "What day is after Wednesday?",
+            "expected": "Thursday."
+          },
+          {
+            "question": "What time is it when both hands point up?",
+            "expected": "Twelve o'clock."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a days and time record",
+        "Shows days and o'clock skills"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family the day and the o'clock time.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child saying the days, sorting parts of the day and reading o'clock times\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A clock and a weekly chart"
+        ]
+      },
+      "activities": [
+        "Days and time check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

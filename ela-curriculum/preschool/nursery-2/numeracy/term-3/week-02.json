@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-N2-NUM-T3-W02",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 3,
+  "week": 2,
+  "title": "Today, yesterday and tomorrow",
+  "topic": "Time",
+  "subtopics": [
+    "Today, yesterday and tomorrow",
+    "Months and birthdays",
+    "Dry season and rainy season"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will use today, yesterday and tomorrow correctly.",
+    "Children will talk about months and seasons."
+  ],
+  "vocabulary": [
+    "today",
+    "yesterday",
+    "tomorrow",
+    "month",
+    "season",
+    "birthday"
+  ],
+  "content": "Today, yesterday and tomorrow, months and birthdays, and the dry season and rainy season.",
+  "teachingActivities": "Use the weekly chart and a class calendar; ask real questions about what happened yesterday and what will happen tomorrow; introduce months by saying them in order and marking birthdays; link seasons to Nigerian weather such as harmattan dust and heavy rain; do not expect children to say all months perfectly.",
+  "learnerActivities": "Use today, yesterday and tomorrow, find a birthday month and describe the dry and rainy seasons.",
+  "resources": [
+    "A class calendar",
+    "The weekly chart",
+    "Birthday cards",
+    "Season pictures",
+    "A puppet",
+    "Sticky notes"
+  ],
+  "assessment": "Observe whether each child uses today, yesterday and tomorrow correctly and names their birthday month.",
+  "expectedOutcomes": [
+    "Uses today, yesterday and tomorrow.",
+    "Names a season."
+  ],
+  "crossCurricular": [
+    "Social Habits: celebrating each other",
+    "Science: weather and seasons",
+    "Literacy: talking about events"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T3-W02-D01",
+      "title": "Today, yesterday, tomorrow",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Time",
+      "subtopic": "Today, yesterday and tomorrow",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will use the words today, yesterday and tomorrow correctly about the week."
+      ],
+      "successCriteria": [
+        "Uses today correctly",
+        "Uses yesterday and tomorrow correctly"
+      ],
+      "previousKnowledge": "Children know the days of the week, parts of the day and o'clock times.",
+      "vocabulary": [
+        "today",
+        "yesterday",
+        "tomorrow",
+        "month",
+        "season",
+        "birthday"
+      ],
+      "resources": [
+        "The weekly chart",
+        "Three labels: yesterday, today, tomorrow",
+        "A puppet"
+      ],
+      "starter": "Hold the puppet and say \"He forgot what day it is. Can you help him find today?\"",
+      "teacherActivities": [
+        "Put the today label on the day and say that today is the day we are in.",
+        "Put yesterday on the day before and tomorrow on the day after.",
+        "Ask what we did yesterday and what we will do tomorrow.",
+        "Move the labels to a new day and ask the same questions."
+      ],
+      "learnerActivities": [
+        "Children say today is the day we are in.",
+        "Children say yesterday came before and tomorrow comes after.",
+        "Child tells one thing about yesterday or tomorrow.",
+        "Child places the labels on the right days."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put the today label on the day and say that today is the day we are in. Children: Children say today is the day we are in.",
+        "Step 2. Teacher: Put yesterday on the day before and tomorrow on the day after. Children: Children say yesterday came before and tomorrow comes after.",
+        "Step 3. Teacher: Ask what we did yesterday and what we will do tomorrow. Children: Child tells one thing about yesterday or tomorrow.",
+        "Step 4. Teacher: Move the labels to a new day and ask the same questions. Children: Child places the labels on the right days."
+      ],
+      "practical": {
+        "title": "Place the labels",
+        "steps": [
+          "Take a label.",
+          "Find the right day.",
+          "Place it on the chart."
+        ],
+        "safety": "Take turns and keep the chart low on the wall. Walk slowly to the chart and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Place today and tomorrow only with a helper.",
+        "extension": "Ask the child to say the day after tomorrow and the day before yesterday."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What day is today?",
+            "expected": "The day of the lesson."
+          },
+          {
+            "question": "What day was yesterday?",
+            "expected": "The day before today."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses today, yesterday and tomorrow",
+        "Places the labels on the chart"
+      ],
+      "conclusion": "Say goodbye until tomorrow.",
+      "homeConnection": "Tell your family what you did yesterday and what you will do tomorrow.",
+      "teacherReflection": [
+        "Which children could show \"use the words today, yesterday and tomorrow correctly about the week\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TODAY",
+          "TOMORROW"
+        ],
+        "pictures": [
+          "A chart with yesterday, today, tomorrow"
+        ]
+      },
+      "activities": [
+        "Place the labels"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W02-D02",
+      "title": "Tell me about yesterday",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Time",
+      "subtopic": "Today, yesterday and tomorrow",
+      "dayType": "explore",
+      "objectives": [
+        "Children will tell what happened yesterday and what will happen tomorrow using time words."
+      ],
+      "successCriteria": [
+        "Tells about yesterday",
+        "Tells about tomorrow"
+      ],
+      "previousKnowledge": "Children know the days of the week, parts of the day and o'clock times.",
+      "vocabulary": [
+        "today",
+        "yesterday",
+        "tomorrow",
+        "month",
+        "season",
+        "birthday"
+      ],
+      "resources": [
+        "The weekly chart",
+        "Picture cards of school events",
+        "A puppet"
+      ],
+      "starter": "Say \"Yesterday I washed my clothes. What did you do yesterday?\"",
+      "teacherActivities": [
+        "Model a sentence: Yesterday we played outside. Tomorrow we will paint.",
+        "Show an event card and ask if it happened yesterday or will happen tomorrow.",
+        "Let partners tell each other one thing about yesterday and one about tomorrow.",
+        "Share a few ideas with the whole class."
+      ],
+      "learnerActivities": [
+        "Children listen and repeat the sentence.",
+        "Child says yesterday or tomorrow.",
+        "Partners tell each other their events.",
+        "Child shares an idea with the class."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model a sentence: Yesterday we played outside. Tomorrow we will paint. Children: Children listen and repeat the sentence.",
+        "Step 2. Teacher: Show an event card and ask if it happened yesterday or will happen tomorrow. Children: Child says yesterday or tomorrow.",
+        "Step 3. Teacher: Let partners tell each other one thing about yesterday and one about tomorrow. Children: Partners tell each other their events.",
+        "Step 4. Teacher: Share a few ideas with the whole class. Children: Child shares an idea with the class."
+      ],
+      "practical": {
+        "title": "Tell your partner",
+        "steps": [
+          "Turn to a partner.",
+          "Say what you did yesterday.",
+          "Say what you will do tomorrow."
+        ],
+        "safety": "Sit side by side on the floor with a clear space. Listen carefully and be kind to each other."
+      },
+      "differentiation": {
+        "support": "Say one sentence about yesterday with a helper.",
+        "extension": "Ask the child to tell three things in the right order."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you do yesterday?",
+            "expected": "Any real event from yesterday."
+          },
+          {
+            "question": "What will you do tomorrow?",
+            "expected": "Any plan for tomorrow."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Talks about yesterday and tomorrow",
+        "Uses time words in sentences"
+      ],
+      "conclusion": "Say goodbye and see you tomorrow.",
+      "homeConnection": "Plan with your family one thing you will do tomorrow.",
+      "teacherReflection": [
+        "Which children could show \"tell what happened yesterday and what will happen tomorrow using time words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "YESTERDAY"
+        ],
+        "pictures": [
+          "School event picture cards"
+        ]
+      },
+      "activities": [
+        "Tell your partner"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W02-D03",
+      "title": "Months and birthdays",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Time",
+      "subtopic": "Months and birthdays",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say the months in order and find their birthday month on a calendar."
+      ],
+      "successCriteria": [
+        "Says some months in order",
+        "Finds their birthday month"
+      ],
+      "previousKnowledge": "Children know the days of the week, parts of the day and o'clock times.",
+      "vocabulary": [
+        "today",
+        "yesterday",
+        "tomorrow",
+        "month",
+        "season",
+        "birthday"
+      ],
+      "resources": [
+        "A year calendar",
+        "Birthday cards for each month",
+        "Name cards",
+        "A puppet"
+      ],
+      "starter": "Say \"A year has twelve months. Let us say them together and find our birthdays.\"",
+      "teacherActivities": [
+        "Point to each month on the calendar and say its name.",
+        "Say a month and ask which children have a birthday in it.",
+        "Help each child find their month and stick their name card on it.",
+        "Count how many birthdays are in each month together."
+      ],
+      "learnerActivities": [
+        "Children repeat each month name.",
+        "Children stand up if their birthday is that month.",
+        "Child sticks the name card on their month.",
+        "Children count birthdays in a month with the teacher."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Point to each month on the calendar and say its name. Children: Children repeat each month name.",
+        "Step 2. Teacher: Say a month and ask which children have a birthday in it. Children: Children stand up if their birthday is that month.",
+        "Step 3. Teacher: Help each child find their month and stick their name card on it. Children: Child sticks the name card on their month.",
+        "Step 4. Teacher: Count how many birthdays are in each month together. Children: Children count birthdays in a month with the teacher."
+      ],
+      "practical": {
+        "title": "Find my month",
+        "steps": [
+          "Take your name card.",
+          "Find your birthday month.",
+          "Stick it on the calendar."
+        ],
+        "safety": "Use low sticky tape or sticky putty and keep the calendar at child height. Take turns and keep the area clear."
+      },
+      "differentiation": {
+        "support": "Find the month with a helper pointing.",
+        "extension": "Ask the child to find the month before and after their birthday."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many months are in a year?",
+            "expected": "Twelve."
+          },
+          {
+            "question": "Which month is your birthday?",
+            "expected": "The child names their month."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says months in order",
+        "Finds a birthday month"
+      ],
+      "conclusion": "Sing happy birthday for every child and say goodbye.",
+      "homeConnection": "Ask your family what month their birthdays are in.",
+      "teacherReflection": [
+        "Which children could show \"say the months in order and find their birthday month on a calendar\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MONTH",
+          "BIRTHDAY"
+        ],
+        "pictures": [
+          "A year calendar with birthday cards"
+        ]
+      },
+      "activities": [
+        "Find my month"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W02-D04",
+      "title": "Dry and rainy seasons",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Time",
+      "subtopic": "Dry season and rainy season",
+      "dayType": "apply",
+      "objectives": [
+        "Children will describe the dry season and rainy season in Nigeria and sort pictures by season."
+      ],
+      "successCriteria": [
+        "Names two seasons",
+        "Sorts pictures by season"
+      ],
+      "previousKnowledge": "Children know the days of the week, parts of the day and o'clock times.",
+      "vocabulary": [
+        "today",
+        "yesterday",
+        "tomorrow",
+        "month",
+        "season",
+        "birthday"
+      ],
+      "resources": [
+        "Season pictures: harmattan, dusty roads, rain, umbrellas, puddles",
+        "Two large sheets labelled dry and rainy",
+        "A puppet"
+      ],
+      "starter": "Say \"In Ilorin some months are dry and dusty and other months have lots of rain.\"",
+      "teacherActivities": [
+        "Show pictures of the dry season with dust and the rainy season with rain.",
+        "Ask which clothes and activities suit each season.",
+        "Let children sort the season pictures onto the dry or rainy sheet.",
+        "Tell which months are usually dry and which are usually rainy in our area."
+      ],
+      "learnerActivities": [
+        "Children describe what they see in each picture.",
+        "Child says what to wear in each season.",
+        "Child places a picture on the right sheet.",
+        "Children listen and repeat the season words."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of the dry season with dust and the rainy season with rain. Children: Children describe what they see in each picture.",
+        "Step 2. Teacher: Ask which clothes and activities suit each season. Children: Child says what to wear in each season.",
+        "Step 3. Teacher: Let children sort the season pictures onto the dry or rainy sheet. Children: Child places a picture on the right sheet.",
+        "Step 4. Teacher: Tell which months are usually dry and which are usually rainy in our area. Children: Children listen and repeat the season words."
+      ],
+      "practical": {
+        "title": "Sort the seasons",
+        "steps": [
+          "Pick a picture.",
+          "Decide dry or rainy.",
+          "Place it on the sheet."
+        ],
+        "safety": "Walk slowly with the pictures and sit in a circle. Keep paper off the floor after use so nobody slips."
+      },
+      "differentiation": {
+        "support": "Sort three clear pictures with a helper.",
+        "extension": "Ask the child to say which season they like and why."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we see in the rainy season?",
+            "expected": "Rain and puddles."
+          },
+          {
+            "question": "What dusty wind comes in the dry season?",
+            "expected": "Harmattan."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names the dry and rainy seasons",
+        "Sorts weather pictures by season"
+      ],
+      "conclusion": "Pretend to shiver and splash and say goodbye.",
+      "homeConnection": "Talk with your family about what the weather is like today.",
+      "teacherReflection": [
+        "Which children could show \"describe the dry season and rainy season in Nigeria and sort pictures by season\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DRY",
+          "RAINY"
+        ],
+        "pictures": [
+          "Harmattan and rainy season pictures"
+        ]
+      },
+      "activities": [
+        "Sort the seasons"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W02-D05",
+      "title": "Calendar time check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Time",
+      "subtopic": "Months and birthdays",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child using time words, naming a birthday month and describing the seasons."
+      ],
+      "successCriteria": [
+        "Uses today, yesterday and tomorrow",
+        "Names their birthday month"
+      ],
+      "previousKnowledge": "Children know the days of the week, parts of the day and o'clock times.",
+      "vocabulary": [
+        "today",
+        "yesterday",
+        "tomorrow",
+        "month",
+        "season",
+        "birthday"
+      ],
+      "resources": [
+        "The weekly chart",
+        "A year calendar",
+        "Season pictures",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about days, months and seasons.\"",
+      "teacherActivities": [
+        "Ask the child what day today is and what day it was yesterday.",
+        "Ask the child to find their birthday month on the calendar.",
+        "Show a season picture and ask whether it is dry or rainy."
+      ],
+      "learnerActivities": [
+        "Child says today and yesterday correctly.",
+        "Child points to their birthday month.",
+        "Child names the season in the picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child what day today is and what day it was yesterday. Children: Child says today and yesterday correctly.",
+        "Step 2. Teacher: Ask the child to find their birthday month on the calendar. Children: Child points to their birthday month.",
+        "Step 3. Teacher: Show a season picture and ask whether it is dry or rainy. Children: Child names the season in the picture."
+      ],
+      "practical": {
+        "title": "Calendar check",
+        "steps": [
+          "Say today and yesterday.",
+          "Find your month.",
+          "Name a season."
+        ],
+        "safety": "Observe quietly with the child at a table and keep the calendar at their level. Never compare children aloud."
+      },
+      "differentiation": {
+        "support": "Offer the calendar and only one question at a time.",
+        "extension": "Ask the child to say what month it is now and what comes next."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: today, yesterday and tomorrow; month names; own birthday month; dry and rainy seasons.",
+        "questions": [
+          {
+            "question": "What day is tomorrow?",
+            "expected": "The day after today."
+          },
+          {
+            "question": "What season has lots of rain?",
+            "expected": "The rainy season."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a calendar time record",
+        "Shows time word skills"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family your birthday month on a calendar.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child using time words, naming a birthday month and describing the seasons\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A calendar and season pictures"
+        ]
+      },
+      "activities": [
+        "Calendar check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

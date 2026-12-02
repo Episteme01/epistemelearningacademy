@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N2-NUM-T3-W06",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 3,
+  "week": 6,
+  "title": "Our class graph",
+  "topic": "Data",
+  "subtopics": [
+    "Collecting information",
+    "Making a picture graph",
+    "Reading the graph"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will collect information by asking questions.",
+    "Children will make and read a picture graph."
+  ],
+  "vocabulary": [
+    "graph",
+    "question",
+    "vote",
+    "most",
+    "fewest",
+    "column"
+  ],
+  "content": "Collecting information, making a picture graph, and reading the graph.",
+  "teachingActivities": "Ask a real question the children care about (favourite fruit, how we come to school); collect answers by showing hands or placing a cube; build a picture graph with one picture or square for each child on a floor or wall chart; read the graph by asking which has most, least and the same; never use graphs that single out a child.",
+  "learnerActivities": "Collect information, make a picture graph and say which has most, least and the same.",
+  "resources": [
+    "Large graph paper or a floor mat grid",
+    "Cubes or sticky pictures",
+    "Fruit pictures",
+    "Clipboards",
+    "Crayons",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child places items on a graph correctly and answers most, least and how many.",
+  "expectedOutcomes": [
+    "Makes a simple picture graph.",
+    "Says which has most and fewest."
+  ],
+  "crossCurricular": [
+    "Literacy: question words",
+    "Social Habits: listening to each other",
+    "Art: drawing our graph pictures"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T3-W06-D01",
+      "title": "Asking a question",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Data",
+      "subtopic": "Collecting information",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will ask and answer a simple question and collect the answers."
+      ],
+      "successCriteria": [
+        "Answers a class question",
+        "Helps to collect answers"
+      ],
+      "previousKnowledge": "Children can count, sort, tally and compare numbers to 20.",
+      "vocabulary": [
+        "graph",
+        "question",
+        "vote",
+        "most",
+        "fewest",
+        "column"
+      ],
+      "resources": [
+        "Fruit pictures: mango, orange, banana",
+        "A tally sheet",
+        "A puppet"
+      ],
+      "starter": "Say \"I want to know our favourite fruit. How can we find out?\"",
+      "teacherActivities": [
+        "Show three fruit pictures and ask which one each child likes best.",
+        "Ask children to put up a hand for mango, then orange, then banana.",
+        "Make a tally mark for each hand and count the marks.",
+        "Say which fruit most children chose and which fewest chose."
+      ],
+      "learnerActivities": [
+        "Children think about their favourite fruit.",
+        "Children raise a hand for their fruit.",
+        "Children count the tally marks together.",
+        "Child says which fruit has most."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show three fruit pictures and ask which one each child likes best. Children: Children think about their favourite fruit.",
+        "Step 2. Teacher: Ask children to put up a hand for mango, then orange, then banana. Children: Children raise a hand for their fruit.",
+        "Step 3. Teacher: Make a tally mark for each hand and count the marks. Children: Children count the tally marks together.",
+        "Step 4. Teacher: Say which fruit most children chose and which fewest chose. Children: Child says which fruit has most."
+      ],
+      "practical": {
+        "title": "Ask and count",
+        "steps": [
+          "Choose a question.",
+          "Ask three friends.",
+          "Make a tally for each answer."
+        ],
+        "safety": "Sit in a circle and speak gently to each other. Keep pencils and crayons in a tray and walk slowly."
+      },
+      "differentiation": {
+        "support": "Ask only one friend with a helper.",
+        "extension": "Ask the child to think of their own question for the class."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which fruit did most children like?",
+            "expected": "The fruit with the most hands."
+          },
+          {
+            "question": "How did we find out?",
+            "expected": "We asked and counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Asks a simple question",
+        "Collects answers by counting"
+      ],
+      "conclusion": "Thank everyone for sharing and say goodbye.",
+      "homeConnection": "Ask your family which fruit they like best.",
+      "teacherReflection": [
+        "Which children could show \"ask and answer a simple question and collect the answers\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ASK",
+          "COUNT"
+        ],
+        "pictures": [
+          "Fruit pictures and a tally"
+        ]
+      },
+      "activities": [
+        "Ask and count"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W06-D02",
+      "title": "Making a picture graph",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Data",
+      "subtopic": "Making a picture graph",
+      "dayType": "explore",
+      "objectives": [
+        "Children will build a picture graph with one picture for each child's answer."
+      ],
+      "successCriteria": [
+        "Places one picture for each answer",
+        "Lines up pictures in rows"
+      ],
+      "previousKnowledge": "Children can count, sort, tally and compare numbers to 20.",
+      "vocabulary": [
+        "graph",
+        "question",
+        "vote",
+        "most",
+        "fewest",
+        "column"
+      ],
+      "resources": [
+        "A large graph mat with three columns",
+        "Fruit picture cards for every child",
+        "Sticky putty"
+      ],
+      "starter": "Show the empty graph and say \"We will put one picture for each friend. Let us build our class graph.\"",
+      "teacherActivities": [
+        "Show how each child places one picture in the column for their fruit.",
+        "Call children in turn to place their fruit picture on the graph.",
+        "Check that the pictures are lined up with no gaps.",
+        "Add a title and labels to the graph together."
+      ],
+      "learnerActivities": [
+        "Children watch one child place a picture.",
+        "Child places a picture in the right column.",
+        "Child helps to straighten a column.",
+        "Children suggest a title for the graph."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how each child places one picture in the column for their fruit. Children: Children watch one child place a picture.",
+        "Step 2. Teacher: Call children in turn to place their fruit picture on the graph. Children: Child places a picture in the right column.",
+        "Step 3. Teacher: Check that the pictures are lined up with no gaps. Children: Child helps to straighten a column.",
+        "Step 4. Teacher: Add a title and labels to the graph together. Children: Children suggest a title for the graph."
+      ],
+      "practical": {
+        "title": "Build the graph",
+        "steps": [
+          "Take your fruit picture.",
+          "Find the right column.",
+          "Place it next in the line."
+        ],
+        "safety": "Take turns and walk slowly to the graph mat. Keep the mat flat on the floor so nobody trips."
+      },
+      "differentiation": {
+        "support": "Place the picture with a helper pointing.",
+        "extension": "Ask the child to make a mini graph at a table."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which column is longest?",
+            "expected": "The one with most pictures."
+          },
+          {
+            "question": "Why do we line them up?",
+            "expected": "So we can compare."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Builds a picture graph",
+        "Lines pictures up to compare"
+      ],
+      "conclusion": "Look at the graph together and say goodbye.",
+      "homeConnection": "Draw a picture graph of your family's favourite colours.",
+      "teacherReflection": [
+        "Which children could show \"build a picture graph with one picture for each child's answer\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GRAPH"
+        ],
+        "pictures": [
+          "A graph with fruit pictures"
+        ]
+      },
+      "activities": [
+        "Build the graph"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W06-D03",
+      "title": "Reading the graph",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Data",
+      "subtopic": "Reading the graph",
+      "dayType": "practise",
+      "objectives": [
+        "Children will answer questions about a graph such as which has most, least and how many."
+      ],
+      "successCriteria": [
+        "Says which has most",
+        "Says how many in a column"
+      ],
+      "previousKnowledge": "Children can count, sort, tally and compare numbers to 20.",
+      "vocabulary": [
+        "graph",
+        "question",
+        "vote",
+        "most",
+        "fewest",
+        "column"
+      ],
+      "resources": [
+        "The class fruit graph",
+        "Question cards",
+        "A pointer"
+      ],
+      "starter": "Point to the graph and say \"What can we tell from our graph? Let us ask it questions.\"",
+      "teacherActivities": [
+        "Ask which column has the most and run a finger along each one.",
+        "Ask which column has the least and how many are in it.",
+        "Ask if any two columns have the same and how we know.",
+        "Count the whole graph to find how many children in total."
+      ],
+      "learnerActivities": [
+        "Child points to the column with most.",
+        "Child says which has least and counts.",
+        "Child finds two columns that are the same.",
+        "Children count all pictures together."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask which column has the most and run a finger along each one. Children: Child points to the column with most.",
+        "Step 2. Teacher: Ask which column has the least and how many are in it. Children: Child says which has least and counts.",
+        "Step 3. Teacher: Ask if any two columns have the same and how we know. Children: Child finds two columns that are the same.",
+        "Step 4. Teacher: Count the whole graph to find how many children in total. Children: Children count all pictures together."
+      ],
+      "practical": {
+        "title": "Read the graph",
+        "steps": [
+          "Read a question card.",
+          "Look at the graph.",
+          "Say your answer."
+        ],
+        "safety": "Stand behind a line and take turns pointing. Keep the graph at child height and the floor clear."
+      },
+      "differentiation": {
+        "support": "Answer most or least only with a helper.",
+        "extension": "Ask the child how many more chose mango than banana."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many children chose banana?",
+            "expected": "The number in the banana column."
+          },
+          {
+            "question": "Which has the least?",
+            "expected": "The shortest column."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads a picture graph",
+        "Answers most, least and how many"
+      ],
+      "conclusion": "Take a photo of the graph and say goodbye.",
+      "homeConnection": "Tell your family what our class graph showed.",
+      "teacherReflection": [
+        "Which children could show \"answer questions about a graph such as which has most, least and how many\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MOST",
+          "LEAST"
+        ],
+        "pictures": [
+          "A graph with a pointer"
+        ]
+      },
+      "activities": [
+        "Read the graph"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W06-D04",
+      "title": "How we come to school",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Data",
+      "subtopic": "Collecting information",
+      "dayType": "apply",
+      "objectives": [
+        "Children will collect and graph how they come to school and talk about what it shows."
+      ],
+      "successCriteria": [
+        "Collects information",
+        "Graphs and describes it"
+      ],
+      "previousKnowledge": "Children can count, sort, tally and compare numbers to 20.",
+      "vocabulary": [
+        "graph",
+        "question",
+        "vote",
+        "most",
+        "fewest",
+        "column"
+      ],
+      "resources": [
+        "Pictures: walking, car, bus, bicycle",
+        "A graph mat",
+        "Clipboards",
+        "A puppet"
+      ],
+      "starter": "Say \"How did you come to school today? Let us find out how our class travels.\"",
+      "teacherActivities": [
+        "Ask each child how they came and show them the four pictures.",
+        "Place each child's picture on the graph under the right heading.",
+        "Count each column and decide which way is most common.",
+        "Talk about why many children travel the same way."
+      ],
+      "learnerActivities": [
+        "Child chooses a travel picture.",
+        "Child places a picture on the graph.",
+        "Children count each column together.",
+        "Child gives a reason for the result."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask each child how they came and show them the four pictures. Children: Child chooses a travel picture.",
+        "Step 2. Teacher: Place each child's picture on the graph under the right heading. Children: Child places a picture on the graph.",
+        "Step 3. Teacher: Count each column and decide which way is most common. Children: Children count each column together.",
+        "Step 4. Teacher: Talk about why many children travel the same way. Children: Child gives a reason for the result."
+      ],
+      "practical": {
+        "title": "Our school journey graph",
+        "steps": [
+          "Pick your travel picture.",
+          "Place it on the graph.",
+          "Count a column."
+        ],
+        "safety": "Walk to the graph one at a time and keep the floor clear. Speak kindly and do not tease about how anyone travels."
+      },
+      "differentiation": {
+        "support": "Place the picture and count one column with a helper.",
+        "extension": "Ask the child to write a sentence about the graph."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do most children come to school?",
+            "expected": "The way with the longest column."
+          },
+          {
+            "question": "How many came by car?",
+            "expected": "The number in the car column."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Collects and graphs information",
+        "Describes the results"
+      ],
+      "conclusion": "Thank everyone and say goodbye.",
+      "homeConnection": "Tell your family how our class comes to school.",
+      "teacherReflection": [
+        "Which children could show \"collect and graph how they come to school and talk about what it shows\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SCHOOL"
+        ],
+        "pictures": [
+          "A travel graph"
+        ]
+      },
+      "activities": [
+        "Our school journey graph"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T3-W06-D05",
+      "title": "Graph check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Data",
+      "subtopic": "Reading the graph",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child placing items on a graph and reading it."
+      ],
+      "successCriteria": [
+        "Places an item on a graph",
+        "Answers most, least and how many"
+      ],
+      "previousKnowledge": "Children can count, sort, tally and compare numbers to 20.",
+      "vocabulary": [
+        "graph",
+        "question",
+        "vote",
+        "most",
+        "fewest",
+        "column"
+      ],
+      "resources": [
+        "A small graph",
+        "Picture cards",
+        "Question cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about collecting information and graphs.\"",
+      "teacherActivities": [
+        "Give the child picture cards and ask them to place them on a simple graph.",
+        "Ask which column has the most and which has the least.",
+        "Ask how many are in one column and how they know."
+      ],
+      "learnerActivities": [
+        "Child places picture cards on the graph.",
+        "Child answers most and least.",
+        "Child counts and says how many."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child picture cards and ask them to place them on a simple graph. Children: Child places picture cards on the graph.",
+        "Step 2. Teacher: Ask which column has the most and which has the least. Children: Child answers most and least.",
+        "Step 3. Teacher: Ask how many are in one column and how they know. Children: Child counts and says how many."
+      ],
+      "practical": {
+        "title": "Graph check",
+        "steps": [
+          "Place the pictures.",
+          "Say most and least.",
+          "Count a column."
+        ],
+        "safety": "Observe quietly at a table and keep picture cards counted. Never compare children aloud."
+      },
+      "differentiation": {
+        "support": "Offer two columns and a helper.",
+        "extension": "Ask the child to ask a question that the graph can answer."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: collects answers; builds a picture graph; says most and least; counts in a column.",
+        "questions": [
+          {
+            "question": "Which column has most?",
+            "expected": "The longest column."
+          },
+          {
+            "question": "How many in this column?",
+            "expected": "The number counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a graphs record",
+        "Reads and builds simple graphs"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family a graph you made.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child placing items on a graph and reading it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A small graph"
+        ]
+      },
+      "activities": [
+        "Graph check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
