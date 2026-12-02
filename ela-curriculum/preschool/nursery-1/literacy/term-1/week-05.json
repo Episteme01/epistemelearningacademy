@@ -1,0 +1,596 @@
+{
+  "id": "ELA-PS-N1-LIT-T1-W05",
+  "class": "Nursery 1",
+  "subject": "Literacy",
+  "term": 1,
+  "week": 5,
+  "title": "Sound games with s a t p i n",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Sound hunt",
+    "Sound bingo",
+    "Sound snap"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will play games that practise the sounds s a t p i n.",
+    "Children will say the sound for each letter they see."
+  ],
+  "vocabulary": [
+    "hunt",
+    "bingo",
+    "snap",
+    "letter",
+    "sound",
+    "match"
+  ],
+  "content": "Sound hunt, sound bingo and sound snap with the six sounds s a t p i n.",
+  "teachingActivities": "No new sounds this week; play games that revise all six sounds; keep games short and joyful; watch for sounds that are not yet secure and record them; praise effort not speed.",
+  "learnerActivities": "Say the six sounds with confidence and match sounds and letters in games.",
+  "resources": [
+    "Letter cards s a t p i n, several sets",
+    "Bingo boards with six letters",
+    "Snap cards",
+    "Counters",
+    "Baskets",
+    "Picture cards"
+  ],
+  "assessment": "Observe which of the six sounds each child knows securely and record those that need more practice.",
+  "expectedOutcomes": [
+    "Says the sounds s a t p i n with confidence.",
+    "Matches sounds and letters in games."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting counters",
+    "Social Habits: taking turns",
+    "Physical Development: moving and hunting"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-LIT-T1-W05-D01",
+      "title": "Sound hunt",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sound hunt",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will find letters and objects that start with the six sounds."
+      ],
+      "successCriteria": [
+        "Finds a letter and says its sound",
+        "Finds an object that starts with a sound"
+      ],
+      "previousKnowledge": "Children have been taught the six Set 1 sounds s a t p i n.",
+      "vocabulary": [
+        "hunt",
+        "bingo",
+        "snap",
+        "letter",
+        "sound",
+        "match"
+      ],
+      "resources": [
+        "Large letter cards hidden around the room",
+        "Objects: sock, tap, pin, net, insect, pan",
+        "Baskets"
+      ],
+      "starter": "Say \"We are on a sound hunt. Find a letter and say its sound.\"",
+      "teacherActivities": [
+        "Remind children of the six sounds with letter cards.",
+        "Let children hunt for hidden letters.",
+        "Let children match objects to letters.",
+        "Check the baskets together."
+      ],
+      "learnerActivities": [
+        "Children say each sound.",
+        "Child finds a letter and says its sound.",
+        "Child puts an object by its starting letter.",
+        "Children say each word and its first sound."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Remind children of the six sounds with letter cards. Children: Children say each sound.",
+        "Step 2. Teacher: Let children hunt for hidden letters. Children: Child finds a letter and says its sound.",
+        "Step 3. Teacher: Let children match objects to letters. Children: Child puts an object by its starting letter.",
+        "Step 4. Teacher: Check the baskets together. Children: Children say each word and its first sound."
+      ],
+      "practical": {
+        "title": "Letter hunt",
+        "steps": [
+          "Look around the room.",
+          "Find a letter card.",
+          "Say the sound and bring it back."
+        ],
+        "safety": "Keep cards at child height and remove tripping hazards. Supervise movement and keep children walking."
+      },
+      "differentiation": {
+        "support": "Hunt with a partner and find two letters.",
+        "extension": "Ask the child to find three objects for one letter."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What sound is your letter?",
+            "expected": "The sound of the letter found."
+          },
+          {
+            "question": "What starts with it?",
+            "expected": "An object name."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds letters and says sounds",
+        "Matches objects to first sounds"
+      ],
+      "conclusion": "Count the letters found and say well done.",
+      "homeConnection": "Hunt for the letters s a t p i n around your home.",
+      "teacherReflection": [
+        "Which children could show \"find letters and objects that start with the six sounds\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HUNT",
+          "s a t p i n"
+        ],
+        "pictures": [
+          "A hidden letter hunt"
+        ]
+      },
+      "activities": [
+        "Letter hunt"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T1-W05-D02",
+      "title": "Sound bingo",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sound bingo",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will listen for a sound and find the letter on their bingo board."
+      ],
+      "successCriteria": [
+        "Finds the right letter on the board",
+        "Waits for turns"
+      ],
+      "previousKnowledge": "Children have been taught the six Set 1 sounds s a t p i n.",
+      "vocabulary": [
+        "hunt",
+        "bingo",
+        "snap",
+        "letter",
+        "sound",
+        "match"
+      ],
+      "resources": [
+        "Bingo boards with six letters",
+        "Counters",
+        "A bag of letter cards"
+      ],
+      "starter": "Show a bingo board and say \"I say a sound, you cover the letter.\"",
+      "teacherActivities": [
+        "Hand out the boards and counters.",
+        "Say a sound and ask children to find the letter.",
+        "Continue until a child covers all of the letters.",
+        "Play again with a child calling the sounds."
+      ],
+      "learnerActivities": [
+        "Children take a board and counters.",
+        "Child covers the letter with a counter.",
+        "Child says the sounds and calls bingo.",
+        "Child draws a card and says the sound."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Hand out the boards and counters. Children: Children take a board and counters.",
+        "Step 2. Teacher: Say a sound and ask children to find the letter. Children: Child covers the letter with a counter.",
+        "Step 3. Teacher: Continue until a child covers all of the letters. Children: Child says the sounds and calls bingo.",
+        "Step 4. Teacher: Play again with a child calling the sounds. Children: Child draws a card and says the sound."
+      ],
+      "practical": {
+        "title": "Sound bingo",
+        "steps": [
+          "Listen to the sound.",
+          "Find the letter.",
+          "Cover it with a counter."
+        ],
+        "safety": "Use large counters that cannot be swallowed and supervise closely. Keep counters away from mouths."
+      },
+      "differentiation": {
+        "support": "Use boards with three letters and play with a partner.",
+        "extension": "Ask the child to call the sounds for the group."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which letter did you cover?",
+            "expected": "The letter for the sound."
+          },
+          {
+            "question": "What is the sound?",
+            "expected": "The sound said."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Matches sounds to letters in bingo",
+        "Takes turns"
+      ],
+      "conclusion": "Count the counters and tidy.",
+      "homeConnection": "Make a bingo board with six letters at home.",
+      "teacherReflection": [
+        "Which children could show \"listen for a sound and find the letter on their bingo board\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BINGO"
+        ],
+        "pictures": [
+          "A bingo board"
+        ]
+      },
+      "activities": [
+        "Sound bingo"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T1-W05-D03",
+      "title": "Sound snap",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sound snap",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will play snap by matching letters and pictures with the same sound."
+      ],
+      "successCriteria": [
+        "Matches a letter to a picture",
+        "Says the sound"
+      ],
+      "previousKnowledge": "Children have been taught the six Set 1 sounds s a t p i n.",
+      "vocabulary": [
+        "hunt",
+        "bingo",
+        "snap",
+        "letter",
+        "sound",
+        "match"
+      ],
+      "resources": [
+        "Snap cards: letters and pictures",
+        "A table",
+        "A puppet"
+      ],
+      "starter": "Say \"Snap! When two cards match, we shout snap.\"",
+      "teacherActivities": [
+        "Show how to match a letter card to a picture with the same first sound.",
+        "Deal cards to pairs and let them turn cards one by one.",
+        "When a match appears, shout snap.",
+        "Check matches with the whole class."
+      ],
+      "learnerActivities": [
+        "Children watch the demonstration.",
+        "Pairs turn cards and say the sound.",
+        "Child shouts snap and says the sound.",
+        "Children say the sound and the word."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to match a letter card to a picture with the same first sound. Children: Children watch the demonstration.",
+        "Step 2. Teacher: Deal cards to pairs and let them turn cards one by one. Children: Pairs turn cards and say the sound.",
+        "Step 3. Teacher: When a match appears, shout snap. Children: Child shouts snap and says the sound.",
+        "Step 4. Teacher: Check matches with the whole class. Children: Children say the sound and the word."
+      ],
+      "practical": {
+        "title": "Sound snap",
+        "steps": [
+          "Turn over a card.",
+          "Say its sound.",
+          "Shout snap when two match."
+        ],
+        "safety": "Seat children at a table with enough space and take turns calmly. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Play with fewer cards and an adult partner.",
+        "extension": "Ask the child to make a new snap pair."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What sound is on your card?",
+            "expected": "The sound shown."
+          },
+          {
+            "question": "Do they match?",
+            "expected": "Yes or no."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Matches letters to pictures",
+        "Says sounds in a game"
+      ],
+      "conclusion": "Put the cards away and say well done.",
+      "homeConnection": "Make snap cards with letters and pictures at home.",
+      "teacherReflection": [
+        "Which children could show \"play snap by matching letters and pictures with the same sound\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SNAP"
+        ],
+        "pictures": [
+          "Snap cards"
+        ]
+      },
+      "activities": [
+        "Sound snap"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T1-W05-D04",
+      "title": "Mystery bag sounds",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sound hunt",
+      "dayType": "apply",
+      "objectives": [
+        "Children will pull an object from a bag and say its first sound."
+      ],
+      "successCriteria": [
+        "Says the first sound of an object",
+        "Points to the letter"
+      ],
+      "previousKnowledge": "Children have been taught the six Set 1 sounds s a t p i n.",
+      "vocabulary": [
+        "hunt",
+        "bingo",
+        "snap",
+        "letter",
+        "sound",
+        "match"
+      ],
+      "resources": [
+        "A cloth bag",
+        "Objects: sock, tap, pin, net, insect, pan",
+        "Letter cards"
+      ],
+      "starter": "Say \"What is in the bag? Pull out an object and tell me the first sound.\"",
+      "teacherActivities": [
+        "Show how to pull an object and say its first sound.",
+        "Let each child pull an object and say the word.",
+        "Ask the child to find the matching letter.",
+        "Put the object back and let a friend choose."
+      ],
+      "learnerActivities": [
+        "Children watch and listen.",
+        "Child says the word and its first sound.",
+        "Child points to the letter card.",
+        "Friend takes a turn."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to pull an object and say its first sound. Children: Children watch and listen.",
+        "Step 2. Teacher: Let each child pull an object and say the word. Children: Child says the word and its first sound.",
+        "Step 3. Teacher: Ask the child to find the matching letter. Children: Child points to the letter card.",
+        "Step 4. Teacher: Put the object back and let a friend choose. Children: Friend takes a turn."
+      ],
+      "practical": {
+        "title": "Mystery bag",
+        "steps": [
+          "Put your hand in the bag.",
+          "Pull out an object.",
+          "Say the first sound and find the letter."
+        ],
+        "safety": "Use large, clean objects with no sharp edges and no small parts. Supervise handling and keep pins as toy or picture items only."
+      },
+      "differentiation": {
+        "support": "Choose between two letters with a picture clue.",
+        "extension": "Ask the child to say another word that starts with the sound."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is it?",
+            "expected": "The object name."
+          },
+          {
+            "question": "What is the first sound?",
+            "expected": "The sound at the start."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says first sounds of objects",
+        "Matches the sound to a letter"
+      ],
+      "conclusion": "Put the objects away and say well done.",
+      "homeConnection": "Play mystery bag at home with safe household items.",
+      "teacherReflection": [
+        "Which children could show \"pull an object from a bag and say its first sound\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BAG",
+          "FIRST SOUND"
+        ],
+        "pictures": [
+          "A mystery bag"
+        ]
+      },
+      "activities": [
+        "Mystery bag"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-LIT-T1-W05-D05",
+      "title": "Week 5 sound games check",
+      "class": "Nursery 1",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sound snap",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe which of the six sounds each child knows securely."
+      ],
+      "successCriteria": [
+        "Says the six sounds",
+        "Points to the six letters"
+      ],
+      "previousKnowledge": "Children have been taught the six Set 1 sounds s a t p i n.",
+      "vocabulary": [
+        "hunt",
+        "bingo",
+        "snap",
+        "letter",
+        "sound",
+        "match"
+      ],
+      "resources": [
+        "Letter cards",
+        "Games",
+        "Class record sheet"
+      ],
+      "starter": "Sing the sound song and show three game stations.",
+      "teacherActivities": [
+        "Set up three stations: bingo, snap and mystery bag.",
+        "At each station watch and record which sounds each child knows.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child plays and says sounds.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: bingo, snap and mystery bag. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station watch and record which sounds each child knows. Children: Child plays and says sounds.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Game stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use large counters. Keep floors clear and cards out of mouths."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use fewer letters.",
+        "extension": "Ask a confident child to run a game for friends."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says the six sounds; matches sounds to letters; gives a first sound; takes turns.",
+        "questions": [
+          {
+            "question": "What sound is this letter?",
+            "expected": "The sound of the letter shown."
+          },
+          {
+            "question": "What is the first sound of net?",
+            "expected": "The sound n."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 5",
+        "Says and recognises the six sounds with support"
+      ],
+      "conclusion": "Sing the sound song and wave goodbye.",
+      "homeConnection": "Keep playing sound games at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe which of the six sounds each child knows securely\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Sounds"
+        ],
+        "pictures": [
+          "Photos of game stations"
+        ]
+      },
+      "activities": [
+        "Game stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
