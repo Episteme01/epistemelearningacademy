@@ -1,0 +1,595 @@
+{
+  "id": "ELA-PS-N1-SOC-T1-W07",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 7,
+  "title": "Being a good friend",
+  "topic": "Friendship",
+  "subtopics": [
+    "Playing together",
+    "Kind words and kind hands",
+    "Helping a friend who is sad"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will play together and use kind words and kind hands.",
+    "Children will say how to help a friend who is sad."
+  ],
+  "vocabulary": [
+    "friend",
+    "kind",
+    "play",
+    "help",
+    "gentle",
+    "include"
+  ],
+  "content": "Playing together, kind words and kind hands, and helping a friend who is sad.",
+  "teachingActivities": "Friendship is practised through play: build together, invite a lonely child in, use kind words, notice when a friend is sad and offer help; use puppets for hard situations; praise inclusion; never force friendship but teach that everyone is kind to everyone.",
+  "learnerActivities": "Play with a friend kindly, use kind words and say how to help a friend who is sad.",
+  "resources": [
+    "A puppet",
+    "Dolls and blocks",
+    "A story about two friends",
+    "Kind-words cards",
+    "Paper hearts and crayons"
+  ],
+  "assessment": "Observe whether each child plays with others and uses kind words or actions.",
+  "expectedOutcomes": [
+    "Plays beside or with a friend kindly.",
+    "Says one way to help a sad friend."
+  ],
+  "crossCurricular": [
+    "Literacy: kind words",
+    "Art: friendship cards",
+    "Music: friendship song"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T1-W07-D01",
+      "title": "Playing together",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Friendship",
+      "subtopic": "Playing together",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will play a simple game with a friend and say what makes a good friend."
+      ],
+      "successCriteria": [
+        "Plays with a friend",
+        "Names one thing a good friend does"
+      ],
+      "previousKnowledge": "Children can share and take turns and are ready to think about being a good friend.",
+      "vocabulary": [
+        "friend",
+        "kind",
+        "play",
+        "help",
+        "gentle",
+        "include"
+      ],
+      "resources": [
+        "Blocks",
+        "Dolls",
+        "A story about two friends"
+      ],
+      "starter": "Say \"Friends play together. Today we are going to build something with a friend.\"",
+      "teacherActivities": [
+        "Tell a short story of two friends who build a tower together.",
+        "Ask what the friends did that was kind.",
+        "Pair children and give them blocks to build one tower together.",
+        "Ask each pair to tell what they built."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Child says shared or helped.",
+        "Pairs build a tower.",
+        "Child says what they built."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Tell a short story of two friends who build a tower together. Children: Children listen.",
+        "Step 2. Teacher: Ask what the friends did that was kind. Children: Child says shared or helped.",
+        "Step 3. Teacher: Pair children and give them blocks to build one tower together. Children: Pairs build a tower.",
+        "Step 4. Teacher: Ask each pair to tell what they built. Children: Child says what they built."
+      ],
+      "practical": {
+        "title": "Build together",
+        "steps": [
+          "Sit with a friend.",
+          "Take turns to add a block.",
+          "Say what you built."
+        ],
+        "safety": "Use blocks that are large and light and keep towers low. Pair shy children with a kind friend."
+      },
+      "differentiation": {
+        "support": "Build beside a friend with the teacher.",
+        "extension": "Ask the child to include a third friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did the friends do?",
+            "expected": "Built a tower together."
+          },
+          {
+            "question": "What does a good friend do?",
+            "expected": "Shares and is kind."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays together",
+        "Names friendly actions"
+      ],
+      "conclusion": "Wave goodbye to your friend.",
+      "homeConnection": "Play with a friend or sibling and tell us what you did.",
+      "teacherReflection": [
+        "Which children could show \"play a simple game with a friend and say what makes a good friend\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FRIEND",
+          "PLAY"
+        ],
+        "pictures": [
+          "Two children building"
+        ]
+      },
+      "activities": [
+        "Build together"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W07-D02",
+      "title": "Kind words, kind hands",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Friendship",
+      "subtopic": "Kind words and kind hands",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say kind words and use kind hands to a friend."
+      ],
+      "successCriteria": [
+        "Says one kind word",
+        "Shows one kind action"
+      ],
+      "previousKnowledge": "Children can share and take turns and are ready to think about being a good friend.",
+      "vocabulary": [
+        "friend",
+        "kind",
+        "play",
+        "help",
+        "gentle",
+        "include"
+      ],
+      "resources": [
+        "Kind-words cards",
+        "A puppet",
+        "Paper hearts"
+      ],
+      "starter": "Say \"The puppet is sad. What kind words can we say?\"",
+      "teacherActivities": [
+        "Show kind-words cards such as you are nice, well done and can I help.",
+        "Model saying a kind word to the puppet.",
+        "Pass paper hearts and say a kind word as you give one.",
+        "Talk about how kind words feel to hear."
+      ],
+      "learnerActivities": [
+        "Children repeat each card.",
+        "Children say a kind word to the puppet.",
+        "Child gives a heart and says a kind word.",
+        "Child says it feels good."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show kind-words cards such as you are nice, well done and can I help. Children: Children repeat each card.",
+        "Step 2. Teacher: Model saying a kind word to the puppet. Children: Children say a kind word to the puppet.",
+        "Step 3. Teacher: Pass paper hearts and say a kind word as you give one. Children: Child gives a heart and says a kind word.",
+        "Step 4. Teacher: Talk about how kind words feel to hear. Children: Child says it feels good."
+      ],
+      "practical": {
+        "title": "Kind word hearts",
+        "steps": [
+          "Take a heart.",
+          "Say a kind word.",
+          "Give it to a friend."
+        ],
+        "safety": "Use paper hearts with no sharp edges and have extras for everyone. Make sure each child receives a heart."
+      },
+      "differentiation": {
+        "support": "Say a kind word with the teacher.",
+        "extension": "Ask the child to think of a new kind word."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a kind word?",
+            "expected": "Well done or thank you."
+          },
+          {
+            "question": "How do you feel when you hear one?",
+            "expected": "Happy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says kind words",
+        "Shows kind actions"
+      ],
+      "conclusion": "Wave with kind hands and say goodbye.",
+      "homeConnection": "Say three kind words to your family today.",
+      "teacherReflection": [
+        "Which children could show \"say kind words and use kind hands to a friend\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "KIND"
+        ],
+        "pictures": [
+          "Paper hearts"
+        ]
+      },
+      "activities": [
+        "Kind word hearts"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W07-D03",
+      "title": "Helping a sad friend",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Friendship",
+      "subtopic": "Helping a friend who is sad",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say what to do when a friend is sad."
+      ],
+      "successCriteria": [
+        "Names a way to help a sad friend",
+        "Practises it with a puppet"
+      ],
+      "previousKnowledge": "Children can share and take turns and are ready to think about being a good friend.",
+      "vocabulary": [
+        "friend",
+        "kind",
+        "play",
+        "help",
+        "gentle",
+        "include"
+      ],
+      "resources": [
+        "A puppet",
+        "A feelings face",
+        "A tissue"
+      ],
+      "starter": "Show the puppet crying and say \"Oh no. What can we do?\"",
+      "teacherActivities": [
+        "Ask children how they can tell the puppet is sad.",
+        "Suggest kind ways: ask are you okay, sit beside him, get a teacher.",
+        "Let children try one way with the puppet.",
+        "Say that it is good to tell a teacher if a friend is very sad."
+      ],
+      "learnerActivities": [
+        "Children say crying or a sad face.",
+        "Children repeat each way.",
+        "Child comforts the puppet.",
+        "Children say tell a teacher."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children how they can tell the puppet is sad. Children: Children say crying or a sad face.",
+        "Step 2. Teacher: Suggest kind ways: ask are you okay, sit beside him, get a teacher. Children: Children repeat each way.",
+        "Step 3. Teacher: Let children try one way with the puppet. Children: Child comforts the puppet.",
+        "Step 4. Teacher: Say that it is good to tell a teacher if a friend is very sad. Children: Children say tell a teacher."
+      ],
+      "practical": {
+        "title": "Help the puppet",
+        "steps": [
+          "Look at the puppet’s face.",
+          "Say are you okay.",
+          "Sit beside him."
+        ],
+        "safety": "Offer choice and never force hugs or touch. Tell a teacher if a child is really upset."
+      },
+      "differentiation": {
+        "support": "Say are you okay with the teacher.",
+        "extension": "Ask the child to think of two ways to help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What can you say to a sad friend?",
+            "expected": "Are you okay?"
+          },
+          {
+            "question": "Who can you tell?",
+            "expected": "A teacher."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names ways to help",
+        "Shows care"
+      ],
+      "conclusion": "Sing a kind song and wave goodbye.",
+      "homeConnection": "Ask someone at home if they are okay when they are quiet.",
+      "teacherReflection": [
+        "Which children could show \"say what to do when a friend is sad\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HELP"
+        ],
+        "pictures": [
+          "A sad puppet"
+        ]
+      },
+      "activities": [
+        "Help the puppet"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W07-D04",
+      "title": "Friendship cards",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Friendship",
+      "subtopic": "Kind words and kind hands",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a friendship card and give it with a kind word."
+      ],
+      "successCriteria": [
+        "Makes a card",
+        "Gives it with a kind word"
+      ],
+      "previousKnowledge": "Children can share and take turns and are ready to think about being a good friend.",
+      "vocabulary": [
+        "friend",
+        "kind",
+        "play",
+        "help",
+        "gentle",
+        "include"
+      ],
+      "resources": [
+        "Card",
+        "Crayons",
+        "Stickers",
+        "A basket"
+      ],
+      "starter": "Say \"Today you will make a card for a friend. Who will you choose?\"",
+      "teacherActivities": [
+        "Show a sample card and name the kind words on it.",
+        "Help each child draw a picture on a card for a friend.",
+        "Check that every child will receive a card.",
+        "Let children give cards and say a kind word."
+      ],
+      "learnerActivities": [
+        "Children look carefully.",
+        "Child draws a card.",
+        "Children wait their turn.",
+        "Child gives the card and says a kind word."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sample card and name the kind words on it. Children: Children look carefully.",
+        "Step 2. Teacher: Help each child draw a picture on a card for a friend. Children: Child draws a card.",
+        "Step 3. Teacher: Check that every child will receive a card. Children: Children wait their turn.",
+        "Step 4. Teacher: Let children give cards and say a kind word. Children: Child gives the card and says a kind word."
+      ],
+      "practical": {
+        "title": "Card for a friend",
+        "steps": [
+          "Draw a picture.",
+          "Choose a friend.",
+          "Give it with a kind word."
+        ],
+        "safety": "Use non-toxic crayons and make sure nobody is left out by giving cards to a partner first. Keep scissors for adults only."
+      },
+      "differentiation": {
+        "support": "Draw one picture with an adult.",
+        "extension": "Ask the child to write or say a message for the card."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who did you give a card?",
+            "expected": "A friend."
+          },
+          {
+            "question": "What did you say?",
+            "expected": "Thank you or you are my friend."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a card",
+        "Gives with a kind word"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Make a card for someone at home.",
+      "teacherReflection": [
+        "Which children could show \"make a friendship card and give it with a kind word\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CARD"
+        ],
+        "pictures": [
+          "A friendship card"
+        ]
+      },
+      "activities": [
+        "Card for a friend"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W07-D05",
+      "title": "Friendship check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Friendship",
+      "subtopic": "Playing together",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child playing with others and using kind words."
+      ],
+      "successCriteria": [
+        "Plays with a friend",
+        "Uses a kind word or action"
+      ],
+      "previousKnowledge": "Children can share and take turns and are ready to think about being a good friend.",
+      "vocabulary": [
+        "friend",
+        "kind",
+        "play",
+        "help",
+        "gentle",
+        "include"
+      ],
+      "resources": [
+        "Free play areas",
+        "A puppet",
+        "Record sheet"
+      ],
+      "starter": "Children play freely in pairs and the teacher observes.",
+      "teacherActivities": [
+        "Set up free play areas with blocks, dolls and a shop.",
+        "Observe how children join in and speak kindly.",
+        "Ask a child what a good friend does."
+      ],
+      "learnerActivities": [
+        "Children play together.",
+        "Children play and talk.",
+        "Child answers in words."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up free play areas with blocks, dolls and a shop. Children: Children play together.",
+        "Step 2. Teacher: Observe how children join in and speak kindly. Children: Children play and talk.",
+        "Step 3. Teacher: Ask a child what a good friend does. Children: Child answers in words."
+      ],
+      "practical": {
+        "title": "Free play check",
+        "steps": [
+          "Play with a friend.",
+          "Use kind words.",
+          "Tell what you did."
+        ],
+        "safety": "A second adult supervises play. Keep areas safe and tidy and never compare children."
+      },
+      "differentiation": {
+        "support": "Play beside a helper.",
+        "extension": "Ask the child to invite someone alone to join."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: plays with a friend; uses kind words; shows kind hands; says how to help a sad friend.",
+        "questions": [
+          {
+            "question": "What does a good friend do?",
+            "expected": "Shares and is kind."
+          },
+          {
+            "question": "What do you do if a friend is sad?",
+            "expected": "Ask if they are okay."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a friendship record",
+        "Plays with others"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about a friend you like.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child playing with others and using kind words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children playing"
+        ]
+      },
+      "activities": [
+        "Free play check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

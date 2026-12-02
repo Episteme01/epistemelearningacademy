@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-N1-SOC-T1-W05",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 5,
+  "title": "Practising good manners",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Practising greetings",
+    "Practising polite words",
+    "Practising rules"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will practise greetings, polite words and class rules in role-play and real routines.",
+    "Children will notice and praise good manners in others."
+  ],
+  "vocabulary": [
+    "practise",
+    "manners",
+    "polite",
+    "rule",
+    "proud",
+    "kind"
+  ],
+  "content": "Practising greetings, practising polite words, and practising rules.",
+  "teachingActivities": "Consolidate through play: a manners cafe, a greeting walk, a rules game; adults model and praise specific manners (\"I liked how you said thank you\"); let children be the helpers who notice good manners; keep every activity gentle, with no losers and no stars taken away.",
+  "learnerActivities": "Use greetings, polite words and rules in play and notice them in friends.",
+  "resources": [
+    "A role-play cafe",
+    "Play food and cups",
+    "Name cards",
+    "Puppets",
+    "A kindness chart",
+    "Stickers"
+  ],
+  "assessment": "Observe whether children use manners without reminders in play.",
+  "expectedOutcomes": [
+    "Uses greetings and polite words in play.",
+    "Notices a friend using good manners."
+  ],
+  "crossCurricular": [
+    "Literacy: speaking and listening",
+    "Numeracy: counting kind acts",
+    "Art: manners poster"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T1-W05-D01",
+      "title": "Greeting walk",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Practising greetings",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will practise greeting different people on a walk around the school."
+      ],
+      "successCriteria": [
+        "Greets people they meet",
+        "Uses the right greeting for the time of day"
+      ],
+      "previousKnowledge": "Children have learnt greetings, polite words, feelings and class rules and are ready to practise them together.",
+      "vocabulary": [
+        "practise",
+        "manners",
+        "polite",
+        "rule",
+        "proud",
+        "kind"
+      ],
+      "resources": [
+        "A walking rope",
+        "Adults who are expecting the class",
+        "A name list"
+      ],
+      "starter": "Say \"Today we visit people in our school and greet them politely.\"",
+      "teacherActivities": [
+        "Remind children of good morning and good afternoon and smile.",
+        "Walk with the rope to visit the head, the cook and the cleaner.",
+        "At each stop let children greet the adult and say thank you.",
+        "Walk back and talk about how the adults felt."
+      ],
+      "learnerActivities": [
+        "Children say the greetings.",
+        "Children walk calmly.",
+        "Child greets and thanks.",
+        "Child says they were happy."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Remind children of good morning and good afternoon and smile. Children: Children say the greetings.",
+        "Step 2. Teacher: Walk with the rope to visit the head, the cook and the cleaner. Children: Children walk calmly.",
+        "Step 3. Teacher: At each stop let children greet the adult and say thank you. Children: Child greets and thanks.",
+        "Step 4. Teacher: Walk back and talk about how the adults felt. Children: Child says they were happy."
+      ],
+      "practical": {
+        "title": "Greeting visits",
+        "steps": [
+          "Hold the rope.",
+          "Greet the adult.",
+          "Say thank you."
+        ],
+        "safety": "Hold the rope and walk, never run. Have adults agree beforehand and keep to safe, supervised paths."
+      },
+      "differentiation": {
+        "support": "Greet the adult with the teacher.",
+        "extension": "Ask the child to say the adult’s job."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who did we greet?",
+            "expected": "The head, cook or cleaner."
+          },
+          {
+            "question": "What did we say?",
+            "expected": "Good morning and thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Greets people politely",
+        "Thanks school workers"
+      ],
+      "conclusion": "Wave goodbye to the school helpers.",
+      "homeConnection": "Greet a neighbour politely tomorrow.",
+      "teacherReflection": [
+        "Which children could show \"practise greeting different people on a walk around the school\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GREET"
+        ],
+        "pictures": [
+          "Children visiting helpers"
+        ]
+      },
+      "activities": [
+        "Greeting visits"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W05-D02",
+      "title": "Manners cafe",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Practising polite words",
+      "dayType": "explore",
+      "objectives": [
+        "Children will use please, thank you and excuse me in a role-play cafe."
+      ],
+      "successCriteria": [
+        "Uses please and thank you without a reminder",
+        "Says excuse me politely"
+      ],
+      "previousKnowledge": "Children have learnt greetings, polite words, feelings and class rules and are ready to practise them together.",
+      "vocabulary": [
+        "practise",
+        "manners",
+        "polite",
+        "rule",
+        "proud",
+        "kind"
+      ],
+      "resources": [
+        "Play food and cups",
+        "Aprons",
+        "A bell",
+        "A menu with pictures"
+      ],
+      "starter": "Ring the bell and say \"Our cafe is open. Who would like to order?\"",
+      "teacherActivities": [
+        "Show the menu and model ordering politely.",
+        "Let pairs take turns as customer and waiter.",
+        "Model saying excuse me to get a waiter’s attention.",
+        "Share what we liked about the manners we saw."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Children play the roles.",
+        "Child says excuse me.",
+        "Child names a manner."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the menu and model ordering politely. Children: Children listen.",
+        "Step 2. Teacher: Let pairs take turns as customer and waiter. Children: Children play the roles.",
+        "Step 3. Teacher: Model saying excuse me to get a waiter’s attention. Children: Child says excuse me.",
+        "Step 4. Teacher: Share what we liked about the manners we saw. Children: Child names a manner."
+      ],
+      "practical": {
+        "title": "Manners cafe",
+        "steps": [
+          "Order with please.",
+          "Thank the waiter.",
+          "Swap roles."
+        ],
+        "safety": "Use only play food and unbreakable cups and keep the floor clear. Check that no real food is shared without allergy checks."
+      },
+      "differentiation": {
+        "support": "Be the customer with the teacher as waiter.",
+        "extension": "Ask the child to be the head waiter who notices manners."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you say to order?",
+            "expected": "Please."
+          },
+          {
+            "question": "What did you say when you got food?",
+            "expected": "Thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses polite words in play",
+        "Notices manners in others"
+      ],
+      "conclusion": "Close the cafe and say well done.",
+      "homeConnection": "Play cafe at home with polite words.",
+      "teacherReflection": [
+        "Which children could show \"use please, thank you and excuse me in a role-play cafe\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CAFE"
+        ],
+        "pictures": [
+          "A manners cafe"
+        ]
+      },
+      "activities": [
+        "Manners cafe"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W05-D03",
+      "title": "Rules and manners game",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Practising rules",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will use rules and manners in a simple team game."
+      ],
+      "successCriteria": [
+        "Follows rules in a game",
+        "Uses polite words with teammates"
+      ],
+      "previousKnowledge": "Children have learnt greetings, polite words, feelings and class rules and are ready to practise them together.",
+      "vocabulary": [
+        "practise",
+        "manners",
+        "polite",
+        "rule",
+        "proud",
+        "kind"
+      ],
+      "resources": [
+        "Soft balls",
+        "Hoops",
+        "Rule cards",
+        "A whistle"
+      ],
+      "starter": "Say \"Today we play a team game. First, what are our rules?\"",
+      "teacherActivities": [
+        "Recall the rules: listen, kind hands, take turns.",
+        "Teach a simple game: pass the ball and say the name of the friend.",
+        "Play the game in small groups and praise rules and manners.",
+        "Ask children to say what manners they saw."
+      ],
+      "learnerActivities": [
+        "Children say the rules.",
+        "Children listen.",
+        "Children play and pass the ball.",
+        "Child names a manner."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Recall the rules: listen, kind hands, take turns. Children: Children say the rules.",
+        "Step 2. Teacher: Teach a simple game: pass the ball and say the name of the friend. Children: Children listen.",
+        "Step 3. Teacher: Play the game in small groups and praise rules and manners. Children: Children play and pass the ball.",
+        "Step 4. Teacher: Ask children to say what manners they saw. Children: Child names a manner."
+      ],
+      "practical": {
+        "title": "Pass and name",
+        "steps": [
+          "Hold the ball gently.",
+          "Say the friend’s name.",
+          "Pass it kindly."
+        ],
+        "safety": "Use soft balls only and pass gently. Keep groups small and the floor clear."
+      },
+      "differentiation": {
+        "support": "Pass the ball with the teacher.",
+        "extension": "Ask the child to make up a new rule for the game."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What rule did we follow?",
+            "expected": "Kind hands or take turns."
+          },
+          {
+            "question": "What did you say to a friend?",
+            "expected": "Their name and thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Follows rules in play",
+        "Uses manners with friends"
+      ],
+      "conclusion": "Clap for the team and say goodbye.",
+      "homeConnection": "Play pass the ball with family and say names.",
+      "teacherReflection": [
+        "Which children could show \"use rules and manners in a simple team game\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEAM"
+        ],
+        "pictures": [
+          "A passing game"
+        ]
+      },
+      "activities": [
+        "Pass and name"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W05-D04",
+      "title": "Manners helpers",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Practising polite words",
+      "dayType": "apply",
+      "objectives": [
+        "Children will notice good manners in others and make a manners poster."
+      ],
+      "successCriteria": [
+        "Notices good manners",
+        "Helps make a poster"
+      ],
+      "previousKnowledge": "Children have learnt greetings, polite words, feelings and class rules and are ready to practise them together.",
+      "vocabulary": [
+        "practise",
+        "manners",
+        "polite",
+        "rule",
+        "proud",
+        "kind"
+      ],
+      "resources": [
+        "A large sheet",
+        "Crayons",
+        "Pictures of polite words",
+        "Glue"
+      ],
+      "starter": "Say \"Today you are manners detectives. Look for kind words and kind hands.\"",
+      "teacherActivities": [
+        "Explain that a detective notices kind things.",
+        "Let children look for manners in the room for two minutes.",
+        "Draw or stick pictures of manners on the poster.",
+        "Read the poster together."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Children look and point.",
+        "Child adds a picture.",
+        "Children say the words with the teacher."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain that a detective notices kind things. Children: Children listen.",
+        "Step 2. Teacher: Let children look for manners in the room for two minutes. Children: Children look and point.",
+        "Step 3. Teacher: Draw or stick pictures of manners on the poster. Children: Child adds a picture.",
+        "Step 4. Teacher: Read the poster together. Children: Children say the words with the teacher."
+      ],
+      "practical": {
+        "title": "Manners detectives",
+        "steps": [
+          "Look for kind words.",
+          "Point to a friend.",
+          "Add to the poster."
+        ],
+        "safety": "Use non-toxic glue and blunt tools. Praise only kind things and no tattling."
+      },
+      "differentiation": {
+        "support": "Look for manners with a helper.",
+        "extension": "Ask the child to write or say a manners caption for the poster."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you see?",
+            "expected": "A friend saying thank you."
+          },
+          {
+            "question": "What is on our poster?",
+            "expected": "Please, thank you and sorry."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Notices manners",
+        "Contributes to a poster"
+      ],
+      "conclusion": "Hang the poster and say well done.",
+      "homeConnection": "Spot good manners at home and say thank you.",
+      "teacherReflection": [
+        "Which children could show \"notice good manners in others and make a manners poster\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MANNERS"
+        ],
+        "pictures": [
+          "A manners poster"
+        ]
+      },
+      "activities": [
+        "Manners detectives"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W05-D05",
+      "title": "Manners and rules review",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Practising greetings",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child using greetings, polite words and rules in play."
+      ],
+      "successCriteria": [
+        "Greets and uses polite words",
+        "Follows rules in play"
+      ],
+      "previousKnowledge": "Children have learnt greetings, polite words, feelings and class rules and are ready to practise them together.",
+      "vocabulary": [
+        "practise",
+        "manners",
+        "polite",
+        "rule",
+        "proud",
+        "kind"
+      ],
+      "resources": [
+        "Role-play corner",
+        "Rule cards",
+        "Record sheet"
+      ],
+      "starter": "Children play freely in the role-play corner while the teacher observes.",
+      "teacherActivities": [
+        "Set out a play area with a shop or cafe.",
+        "Observe greetings, polite words and rules and record.",
+        "Ask a child to say what manners they used."
+      ],
+      "learnerActivities": [
+        "Children play freely.",
+        "Children play and speak.",
+        "Child names a manner."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set out a play area with a shop or cafe. Children: Children play freely.",
+        "Step 2. Teacher: Observe greetings, polite words and rules and record. Children: Children play and speak.",
+        "Step 3. Teacher: Ask a child to say what manners they used. Children: Child names a manner."
+      ],
+      "practical": {
+        "title": "Free play observation",
+        "steps": [
+          "Play in the corner.",
+          "Greet and thank.",
+          "Follow the rules."
+        ],
+        "safety": "A second adult should supervise play. Keep the area safe and tidy."
+      },
+      "differentiation": {
+        "support": "Play beside a helper.",
+        "extension": "Ask the child to say a rule and a manner."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: greets politely; uses please and thank you; says excuse me or sorry; follows class rules.",
+        "questions": [
+          {
+            "question": "What manners did you use?",
+            "expected": "Please and thank you."
+          },
+          {
+            "question": "What rule do we follow?",
+            "expected": "Listen or kind hands."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a manners and rules record",
+        "Uses manners in play"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family your good manners.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child using greetings, polite words and rules in play\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children playing politely"
+        ]
+      },
+      "activities": [
+        "Free play observation"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

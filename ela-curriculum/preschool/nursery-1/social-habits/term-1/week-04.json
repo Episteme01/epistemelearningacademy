@@ -1,0 +1,596 @@
+{
+  "id": "ELA-PS-N1-SOC-T1-W04",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 4,
+  "title": "Our class rules",
+  "topic": "Rules",
+  "subtopics": [
+    "Why we have rules",
+    "Rules for listening and hands",
+    "Following rules together"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say why a class needs rules.",
+    "Children will follow rules for listening and for keeping hands and feet to themselves."
+  ],
+  "vocabulary": [
+    "rule",
+    "listen",
+    "safe",
+    "hands",
+    "fair",
+    "together"
+  ],
+  "content": "Why we have rules, rules for listening and hands, and following rules together.",
+  "teachingActivities": "Keep rules few, positive and visual: listen with ears and eyes, kind hands and feet, walk inside, tidy up, ask for help; explain why each rule helps everyone feel safe; role-play both following and not following and talk about what happens; praise rule-keeping often and treat reminders as teaching, not punishment.",
+  "learnerActivities": "Say why we have rules and follow the rules for listening and for kind hands.",
+  "resources": [
+    "Rule picture cards",
+    "A puppet who forgets the rules",
+    "A rule chart",
+    "A stop sign and a go sign",
+    "Stickers"
+  ],
+  "assessment": "Observe whether each child says a rule and follows it with few reminders.",
+  "expectedOutcomes": [
+    "Says one class rule.",
+    "Follows a rule with a reminder."
+  ],
+  "crossCurricular": [
+    "Literacy: rule words",
+    "PE: stop and go games",
+    "Numeracy: counting rules"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T1-W04-D01",
+      "title": "Why we have rules",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Rules",
+      "subtopic": "Why we have rules",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that rules keep us safe and fair."
+      ],
+      "successCriteria": [
+        "Says one reason for rules",
+        "Names one rule"
+      ],
+      "previousKnowledge": "Children have named feelings and made a class promise and are ready to learn simple class rules.",
+      "vocabulary": [
+        "rule",
+        "listen",
+        "safe",
+        "hands",
+        "fair",
+        "together"
+      ],
+      "resources": [
+        "A puppet",
+        "Rule picture cards",
+        "A stop sign and go sign"
+      ],
+      "starter": "Say \"The puppet runs and shouts in class. What happens?\"",
+      "teacherActivities": [
+        "Act the puppet running and bumping and ask what is wrong.",
+        "Show a rule card: walk inside and explain why.",
+        "Show the other rule cards and name each.",
+        "Play stop and go with the signs."
+      ],
+      "learnerActivities": [
+        "Children say someone could get hurt.",
+        "Children repeat walk inside.",
+        "Children repeat each rule.",
+        "Children stop and go on the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Act the puppet running and bumping and ask what is wrong. Children: Children say someone could get hurt.",
+        "Step 2. Teacher: Show a rule card: walk inside and explain why. Children: Children repeat walk inside.",
+        "Step 3. Teacher: Show the other rule cards and name each. Children: Children repeat each rule.",
+        "Step 4. Teacher: Play stop and go with the signs. Children: Children stop and go on the signal."
+      ],
+      "practical": {
+        "title": "Stop and go",
+        "steps": [
+          "Walk when you see go.",
+          "Stop when you see stop.",
+          "Listen for the signal."
+        ],
+        "safety": "Clear the floor and use walking only. Keep the space free of toys and watch that children do not bump."
+      },
+      "differentiation": {
+        "support": "Walk with the teacher.",
+        "extension": "Ask the child to say what could happen without a rule."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do we have rules?",
+            "expected": "To keep us safe and fair."
+          },
+          {
+            "question": "What is one rule?",
+            "expected": "Walk inside."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says why we have rules",
+        "Names a rule"
+      ],
+      "conclusion": "Show a stop sign and a go sign and say goodbye.",
+      "homeConnection": "Tell family one rule from school and why it matters.",
+      "teacherReflection": [
+        "Which children could show \"say that rules keep us safe and fair\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RULE",
+          "SAFE"
+        ],
+        "pictures": [
+          "Rule picture cards"
+        ]
+      },
+      "activities": [
+        "Stop and go"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W04-D02",
+      "title": "Listening ears and eyes",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Rules",
+      "subtopic": "Rules for listening and hands",
+      "dayType": "explore",
+      "objectives": [
+        "Children will show good listening with ears, eyes and quiet bodies."
+      ],
+      "successCriteria": [
+        "Shows listening body",
+        "Follows a two-part instruction"
+      ],
+      "previousKnowledge": "Children have named feelings and made a class promise and are ready to learn simple class rules.",
+      "vocabulary": [
+        "rule",
+        "listen",
+        "safe",
+        "hands",
+        "fair",
+        "together"
+      ],
+      "resources": [
+        "A puppet",
+        "A bell",
+        "Listening picture cards"
+      ],
+      "starter": "Ring the bell and say \"Who can hear the bell? Show me listening ears.\"",
+      "teacherActivities": [
+        "Show a picture of a child listening and name the parts: ears, eyes, quiet.",
+        "Give a one-part instruction and ask children to do it.",
+        "Give a two-part instruction such as stand up and clap.",
+        "Play a game where the puppet does not listen and children help."
+      ],
+      "learnerActivities": [
+        "Children point to their ears and eyes.",
+        "Children follow the instruction.",
+        "Children do two things.",
+        "Children say listen to the teacher."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture of a child listening and name the parts: ears, eyes, quiet. Children: Children point to their ears and eyes.",
+        "Step 2. Teacher: Give a one-part instruction and ask children to do it. Children: Children follow the instruction.",
+        "Step 3. Teacher: Give a two-part instruction such as stand up and clap. Children: Children do two things.",
+        "Step 4. Teacher: Play a game where the puppet does not listen and children help. Children: Children say listen to the teacher."
+      ],
+      "practical": {
+        "title": "Listening game",
+        "steps": [
+          "Look at the teacher.",
+          "Listen to the instruction.",
+          "Do what is asked."
+        ],
+        "safety": "Keep instructions safe and simple and keep the floor clear. Do not shout; use a calm voice."
+      },
+      "differentiation": {
+        "support": "Follow a one-part instruction.",
+        "extension": "Ask the child to give an instruction to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we listen with?",
+            "expected": "Our ears."
+          },
+          {
+            "question": "What do our eyes do?",
+            "expected": "Look at the speaker."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows a listening body",
+        "Follows two-part instructions"
+      ],
+      "conclusion": "Show listening ears and wave goodbye.",
+      "homeConnection": "Give your family a listening game with two instructions.",
+      "teacherReflection": [
+        "Which children could show \"show good listening with ears, eyes and quiet bodies\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LISTEN",
+          "EARS"
+        ],
+        "pictures": [
+          "A child listening"
+        ]
+      },
+      "activities": [
+        "Listening game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W04-D03",
+      "title": "Kind hands and feet",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Rules",
+      "subtopic": "Rules for listening and hands",
+      "dayType": "practise",
+      "objectives": [
+        "Children will show kind hands and feet in play and say what unkind hands do."
+      ],
+      "successCriteria": [
+        "Shows a gentle touch",
+        "Says what kind hands do"
+      ],
+      "previousKnowledge": "Children have named feelings and made a class promise and are ready to learn simple class rules.",
+      "vocabulary": [
+        "rule",
+        "listen",
+        "safe",
+        "hands",
+        "fair",
+        "together"
+      ],
+      "resources": [
+        "A soft toy",
+        "A puppet",
+        "Rule picture: kind hands"
+      ],
+      "starter": "Say \"Show me your kind hands. What can kind hands do?\"",
+      "teacherActivities": [
+        "Show kind hands: pat, hold, wave and help.",
+        "Show unkind hands: hit or grab and explain they hurt.",
+        "Practise gentle touch on a soft toy.",
+        "Say what to do instead of hitting: use words or tell a teacher."
+      ],
+      "learnerActivities": [
+        "Children copy each action.",
+        "Children say no, that hurts.",
+        "Child strokes the toy gently.",
+        "Children say tell the teacher."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show kind hands: pat, hold, wave and help. Children: Children copy each action.",
+        "Step 2. Teacher: Show unkind hands: hit or grab and explain they hurt. Children: Children say no, that hurts.",
+        "Step 3. Teacher: Practise gentle touch on a soft toy. Children: Child strokes the toy gently.",
+        "Step 4. Teacher: Say what to do instead of hitting: use words or tell a teacher. Children: Children say tell the teacher."
+      ],
+      "practical": {
+        "title": "Kind hands",
+        "steps": [
+          "Show a kind hand.",
+          "Pat the toy gently.",
+          "Tell a teacher if someone hurts you."
+        ],
+        "safety": "Use soft toys only and never ask a child to touch another child. Keep the calm corner ready."
+      },
+      "differentiation": {
+        "support": "Pat the toy with the teacher’s hand.",
+        "extension": "Ask the child to say what they do if someone grabs a toy."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do kind hands do?",
+            "expected": "Help, pat and hold."
+          },
+          {
+            "question": "What do you do if someone hurts you?",
+            "expected": "Tell a teacher."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows kind hands",
+        "Says to tell a teacher"
+      ],
+      "conclusion": "Clap with kind hands and say goodbye.",
+      "homeConnection": "Show your family your kind hands.",
+      "teacherReflection": [
+        "Which children could show \"show kind hands and feet in play and say what unkind hands do\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "KIND",
+          "HANDS"
+        ],
+        "pictures": [
+          "Kind hands"
+        ]
+      },
+      "activities": [
+        "Kind hands"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W04-D04",
+      "title": "Following rules together",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Rules",
+      "subtopic": "Following rules together",
+      "dayType": "apply",
+      "objectives": [
+        "Children will follow rules in a group game and say when someone follows a rule."
+      ],
+      "successCriteria": [
+        "Follows a rule in a game",
+        "Notices a friend following a rule"
+      ],
+      "previousKnowledge": "Children have named feelings and made a class promise and are ready to learn simple class rules.",
+      "vocabulary": [
+        "rule",
+        "listen",
+        "safe",
+        "hands",
+        "fair",
+        "together"
+      ],
+      "resources": [
+        "Rule cards",
+        "A bell",
+        "Sticker chart"
+      ],
+      "starter": "Say \"Today we play Follow the Rule. Listen for the card.\"",
+      "teacherActivities": [
+        "Show a rule card and say it aloud.",
+        "Play a game where children act the rule.",
+        "Praise children who follow the rule and name what they did.",
+        "Ask children to point out a friend who followed a rule."
+      ],
+      "learnerActivities": [
+        "Children repeat the rule.",
+        "Children act the rule.",
+        "Child receives praise.",
+        "Child names a friend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a rule card and say it aloud. Children: Children repeat the rule.",
+        "Step 2. Teacher: Play a game where children act the rule. Children: Children act the rule.",
+        "Step 3. Teacher: Praise children who follow the rule and name what they did. Children: Child receives praise.",
+        "Step 4. Teacher: Ask children to point out a friend who followed a rule. Children: Child names a friend."
+      ],
+      "practical": {
+        "title": "Rule game",
+        "steps": [
+          "Listen to the card.",
+          "Act the rule.",
+          "Praise a friend."
+        ],
+        "safety": "Keep the game calm and avoid competition. Use stickers that are non-toxic and check for allergies."
+      },
+      "differentiation": {
+        "support": "Act the rule with the teacher.",
+        "extension": "Ask the child to choose a rule card and lead the game."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What rule did we play?",
+            "expected": "Walk inside, listen or kind hands."
+          },
+          {
+            "question": "Who followed a rule?",
+            "expected": "A friend."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Follows rules in a game",
+        "Notices others following rules"
+      ],
+      "conclusion": "Clap for everyone who followed the rules.",
+      "homeConnection": "Make up a family rule game.",
+      "teacherReflection": [
+        "Which children could show \"follow rules in a group game and say when someone follows a rule\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RULES"
+        ],
+        "pictures": [
+          "Children playing a rule game"
+        ]
+      },
+      "activities": [
+        "Rule game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W04-D05",
+      "title": "Rules check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Rules",
+      "subtopic": "Why we have rules",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child following rules and saying why we have them."
+      ],
+      "successCriteria": [
+        "Says a rule",
+        "Follows a rule with a reminder"
+      ],
+      "previousKnowledge": "Children have named feelings and made a class promise and are ready to learn simple class rules.",
+      "vocabulary": [
+        "rule",
+        "listen",
+        "safe",
+        "hands",
+        "fair",
+        "together"
+      ],
+      "resources": [
+        "Rule cards",
+        "A puppet",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me our class rules and tell me why they matter.\"",
+      "teacherActivities": [
+        "Ask the child to point to a rule and say it.",
+        "Ask the child why we have rules.",
+        "Observe the child following rules in a short game."
+      ],
+      "learnerActivities": [
+        "Child says a rule.",
+        "Child says to be safe.",
+        "Child plays and follows rules."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to point to a rule and say it. Children: Child says a rule.",
+        "Step 2. Teacher: Ask the child why we have rules. Children: Child says to be safe.",
+        "Step 3. Teacher: Observe the child following rules in a short game. Children: Child plays and follows rules."
+      ],
+      "practical": {
+        "title": "Rules check",
+        "steps": [
+          "Say a rule.",
+          "Say why we have rules.",
+          "Play and follow the rules."
+        ],
+        "safety": "Observe calmly and never shame a child. Offer a quiet space if needed."
+      },
+      "differentiation": {
+        "support": "Point to a rule card.",
+        "extension": "Ask the child to teach the puppet a rule."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says a rule; says why we have rules; listens and follows an instruction; shows kind hands and feet.",
+        "questions": [
+          {
+            "question": "What is a rule?",
+            "expected": "Something that keeps us safe."
+          },
+          {
+            "question": "What is one rule?",
+            "expected": "Walk inside or listen."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a rules record",
+        "Follows rules with few reminders"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell family our class rules.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child following rules and saying why we have them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A rule chart"
+        ]
+      },
+      "activities": [
+        "Rules check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

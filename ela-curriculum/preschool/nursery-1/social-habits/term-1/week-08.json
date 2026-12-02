@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N1-SOC-T1-W08",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 8,
+  "title": "Healthy habits",
+  "topic": "Health habits",
+  "subtopics": [
+    "Washing hands",
+    "Toilet habits and cleanliness",
+    "Healthy eating habits"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will wash hands with the correct steps and say when to wash them.",
+    "Children will follow toilet and eating habits that keep the body clean and healthy."
+  ],
+  "vocabulary": [
+    "wash",
+    "soap",
+    "toilet",
+    "clean",
+    "healthy",
+    "eat"
+  ],
+  "content": "Washing hands, toilet habits and cleanliness, and healthy eating habits.",
+  "teachingActivities": "Teach the hand-washing steps with a song and real soap and water, toilet habits with calm, private routines and no shame, and healthy eating with real local foods (checked for allergies); model each habit and practise it at the real times of day; be matter-of-fact and kind about accidents.",
+  "learnerActivities": "Wash hands with the correct steps, use the toilet and keep clean, and name healthy foods.",
+  "resources": [
+    "A basin, soap and clean water",
+    "A hand-washing song",
+    "Pictures of the steps",
+    "Pictures of local foods",
+    "A picture timetable",
+    "A towel"
+  ],
+  "assessment": "Observe whether each child washes hands correctly and names healthy foods.",
+  "expectedOutcomes": [
+    "Washes hands with the steps.",
+    "Says when to wash hands."
+  ],
+  "crossCurricular": [
+    "Science: keeping healthy",
+    "Literacy: sequence words first, then, last",
+    "Numeracy: counting to twenty while washing"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T1-W08-D01",
+      "title": "Washing hands",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Health habits",
+      "subtopic": "Washing hands",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will wash hands with the correct steps and say when to wash them."
+      ],
+      "successCriteria": [
+        "Follows the hand-washing steps",
+        "Says when to wash hands"
+      ],
+      "previousKnowledge": "Children know how to be kind and are ready to learn habits that keep the body clean and healthy.",
+      "vocabulary": [
+        "wash",
+        "soap",
+        "toilet",
+        "clean",
+        "healthy",
+        "eat"
+      ],
+      "resources": [
+        "A basin and clean water",
+        "Soap",
+        "A towel",
+        "Step pictures"
+      ],
+      "starter": "Show your hands and say \"Germs are too small to see. How can we get them off?\"",
+      "teacherActivities": [
+        "Show the steps: wet, soap, rub, rinse, dry.",
+        "Sing the hand-washing song while rubbing hands in the air.",
+        "Let each child wash with soap and water with a helper.",
+        "Say when to wash: before eating and after the toilet and after play."
+      ],
+      "learnerActivities": [
+        "Children repeat the steps with actions.",
+        "Children sing and rub.",
+        "Child washes hands.",
+        "Child says one time."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the steps: wet, soap, rub, rinse, dry. Children: Children repeat the steps with actions.",
+        "Step 2. Teacher: Sing the hand-washing song while rubbing hands in the air. Children: Children sing and rub.",
+        "Step 3. Teacher: Let each child wash with soap and water with a helper. Children: Child washes hands.",
+        "Step 4. Teacher: Say when to wash: before eating and after the toilet and after play. Children: Child says one time."
+      ],
+      "practical": {
+        "title": "Wash and dry",
+        "steps": [
+          "Wet your hands.",
+          "Rub with soap while we sing.",
+          "Rinse and dry."
+        ],
+        "safety": "Use clean water and mild soap, supervise at the basin and mop spills at once to prevent slips. Check for skin sensitivity."
+      },
+      "differentiation": {
+        "support": "Wash hands with the teacher guiding.",
+        "extension": "Ask the child to remind a friend of the steps."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "When do we wash our hands?",
+            "expected": "Before eating and after the toilet."
+          },
+          {
+            "question": "What do we use to get germs off?",
+            "expected": "Soap and water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Washes hands properly",
+        "Says when to wash"
+      ],
+      "conclusion": "Show clean hands and wave goodbye.",
+      "homeConnection": "Wash your hands with soap before every meal at home.",
+      "teacherReflection": [
+        "Which children could show \"wash hands with the correct steps and say when to wash them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WASH",
+          "SOAP"
+        ],
+        "pictures": [
+          "Hand-washing steps"
+        ]
+      },
+      "activities": [
+        "Wash and dry"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W08-D02",
+      "title": "Toilet habits",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Health habits",
+      "subtopic": "Toilet habits and cleanliness",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say how to use the toilet calmly and keep themselves clean."
+      ],
+      "successCriteria": [
+        "Says to tell a teacher when needed",
+        "Follows the flush and wash steps"
+      ],
+      "previousKnowledge": "Children know how to be kind and are ready to learn habits that keep the body clean and healthy.",
+      "vocabulary": [
+        "wash",
+        "soap",
+        "toilet",
+        "clean",
+        "healthy",
+        "eat"
+      ],
+      "resources": [
+        "Picture cards: go, flush, wash",
+        "A puppet",
+        "A toilet visit timetable"
+      ],
+      "starter": "Say \"When our body needs the toilet, we go. How do we tell our teacher?\"",
+      "teacherActivities": [
+        "Show picture cards and name each step.",
+        "Say the words children can use to ask in English and at home.",
+        "Practise with the puppet: tell the teacher, go, flush and wash.",
+        "Explain that accidents happen and we simply tell the teacher."
+      ],
+      "learnerActivities": [
+        "Children repeat each step.",
+        "Children say the words.",
+        "Children direct the puppet.",
+        "Children say tell the teacher."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show picture cards and name each step. Children: Children repeat each step.",
+        "Step 2. Teacher: Say the words children can use to ask in English and at home. Children: Children say the words.",
+        "Step 3. Teacher: Practise with the puppet: tell the teacher, go, flush and wash. Children: Children direct the puppet.",
+        "Step 4. Teacher: Explain that accidents happen and we simply tell the teacher. Children: Children say tell the teacher."
+      ],
+      "practical": {
+        "title": "Toilet steps",
+        "steps": [
+          "Tell the teacher.",
+          "Follow the steps on the cards.",
+          "Wash your hands."
+        ],
+        "safety": "Follow the school’s toilet supervision policy and keep routines private and kind. Never shame a child for an accident."
+      },
+      "differentiation": {
+        "support": "Use the picture cards with a helper.",
+        "extension": "Ask the child to tell the steps in order."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you do after the toilet?",
+            "expected": "Flush and wash your hands."
+          },
+          {
+            "question": "What do you do if you have an accident?",
+            "expected": "Tell the teacher."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows toilet steps",
+        "Tells the teacher"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Remind your family to wash hands after the toilet.",
+      "teacherReflection": [
+        "Which children could show \"say how to use the toilet calmly and keep themselves clean\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TOILET"
+        ],
+        "pictures": [
+          "Toilet step cards"
+        ]
+      },
+      "activities": [
+        "Toilet steps"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W08-D03",
+      "title": "Healthy foods",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Health habits",
+      "subtopic": "Healthy eating habits",
+      "dayType": "practise",
+      "objectives": [
+        "Children will name healthy foods and say that water helps the body."
+      ],
+      "successCriteria": [
+        "Names two healthy foods",
+        "Says water is good for us"
+      ],
+      "previousKnowledge": "Children know how to be kind and are ready to learn habits that keep the body clean and healthy.",
+      "vocabulary": [
+        "wash",
+        "soap",
+        "toilet",
+        "clean",
+        "healthy",
+        "eat"
+      ],
+      "resources": [
+        "Pictures or real examples: orange, banana, beans, rice, water",
+        "Two hoops: grow foods and treat foods",
+        "A puppet"
+      ],
+      "starter": "Show a picture of an orange and ask \"What do we eat to grow strong?\"",
+      "teacherActivities": [
+        "Show the foods and name each.",
+        "Say that fruit, vegetables, beans and water help the body grow.",
+        "Sort pictures into grow foods and sometimes foods.",
+        "Say that we eat slowly and drink water."
+      ],
+      "learnerActivities": [
+        "Children name the foods.",
+        "Children repeat healthy foods.",
+        "Child sorts a picture.",
+        "Children say eat slowly."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the foods and name each. Children: Children name the foods.",
+        "Step 2. Teacher: Say that fruit, vegetables, beans and water help the body grow. Children: Children repeat healthy foods.",
+        "Step 3. Teacher: Sort pictures into grow foods and sometimes foods. Children: Child sorts a picture.",
+        "Step 4. Teacher: Say that we eat slowly and drink water. Children: Children say eat slowly."
+      ],
+      "practical": {
+        "title": "Sort the foods",
+        "steps": [
+          "Pick a picture.",
+          "Say its name.",
+          "Place it in a hoop."
+        ],
+        "safety": "Check allergies before any tasting and use only pictures if in doubt. Keep real food clean and wash hands first."
+      },
+      "differentiation": {
+        "support": "Sort one picture with a helper.",
+        "extension": "Ask the child to say a healthy meal."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a healthy food?",
+            "expected": "A fruit or beans."
+          },
+          {
+            "question": "What drink is good for us?",
+            "expected": "Water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names healthy foods",
+        "Says water is good"
+      ],
+      "conclusion": "Say we eat well and wave goodbye.",
+      "homeConnection": "Help choose a healthy food at home.",
+      "teacherReflection": [
+        "Which children could show \"name healthy foods and say that water helps the body\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FOOD",
+          "WATER"
+        ],
+        "pictures": [
+          "Healthy foods"
+        ]
+      },
+      "activities": [
+        "Sort the foods"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W08-D04",
+      "title": "Clean and healthy",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Health habits",
+      "subtopic": "Toilet habits and cleanliness",
+      "dayType": "apply",
+      "objectives": [
+        "Children will practise washing hands, using a tissue and keeping clean in a role-play."
+      ],
+      "successCriteria": [
+        "Uses a tissue for the nose",
+        "Washes hands after play"
+      ],
+      "previousKnowledge": "Children know how to be kind and are ready to learn habits that keep the body clean and healthy.",
+      "vocabulary": [
+        "wash",
+        "soap",
+        "toilet",
+        "clean",
+        "healthy",
+        "eat"
+      ],
+      "resources": [
+        "Tissues",
+        "A bin",
+        "A basin and soap",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet has a runny nose. What should he do?\"",
+      "teacherActivities": [
+        "Show how to wipe the nose with a tissue and put it in the bin.",
+        "Let each child practise with a clean tissue.",
+        "Practise coughing into the elbow and washing hands.",
+        "Wash hands after play outdoors."
+      ],
+      "learnerActivities": [
+        "Children watch.",
+        "Child uses a tissue.",
+        "Child coughs into the elbow.",
+        "Child washes hands."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to wipe the nose with a tissue and put it in the bin. Children: Children watch.",
+        "Step 2. Teacher: Let each child practise with a clean tissue. Children: Child uses a tissue.",
+        "Step 3. Teacher: Practise coughing into the elbow and washing hands. Children: Child coughs into the elbow.",
+        "Step 4. Teacher: Wash hands after play outdoors. Children: Child washes hands."
+      ],
+      "practical": {
+        "title": "Clean habits",
+        "steps": [
+          "Wipe your nose.",
+          "Put the tissue in the bin.",
+          "Wash your hands."
+        ],
+        "safety": "Use clean tissues and a bin with a lid and wash hands after each use. Do not share tissues."
+      },
+      "differentiation": {
+        "support": "Use a tissue with help.",
+        "extension": "Ask the child to teach the puppet the steps."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you do when you sneeze?",
+            "expected": "Cover with the elbow."
+          },
+          {
+            "question": "Where does the tissue go?",
+            "expected": "In the bin."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses tissues and elbows",
+        "Washes hands after play"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Show your family how to cough into your elbow.",
+      "teacherReflection": [
+        "Which children could show \"practise washing hands, using a tissue and keeping clean in a role-play\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CLEAN"
+        ],
+        "pictures": [
+          "A child using a tissue"
+        ]
+      },
+      "activities": [
+        "Clean habits"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W08-D05",
+      "title": "Healthy habits check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Health habits",
+      "subtopic": "Washing hands",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child washing hands and talking about healthy habits."
+      ],
+      "successCriteria": [
+        "Washes hands with steps",
+        "Names a healthy food"
+      ],
+      "previousKnowledge": "Children know how to be kind and are ready to learn habits that keep the body clean and healthy.",
+      "vocabulary": [
+        "wash",
+        "soap",
+        "toilet",
+        "clean",
+        "healthy",
+        "eat"
+      ],
+      "resources": [
+        "A basin and soap",
+        "Food pictures",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how to wash your hands and tell me a healthy food.\"",
+      "teacherActivities": [
+        "Ask the child to wash hands and watch the steps.",
+        "Ask the child to name a healthy food.",
+        "Ask when we wash our hands."
+      ],
+      "learnerActivities": [
+        "Child washes hands.",
+        "Child names a food.",
+        "Child says when."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to wash hands and watch the steps. Children: Child washes hands.",
+        "Step 2. Teacher: Ask the child to name a healthy food. Children: Child names a food.",
+        "Step 3. Teacher: Ask when we wash our hands. Children: Child says when."
+      ],
+      "practical": {
+        "title": "Wash and tell",
+        "steps": [
+          "Wash your hands.",
+          "Name a food.",
+          "Say when to wash."
+        ],
+        "safety": "Supervise at the basin and mop spills at once. Observe kindly and offer help."
+      },
+      "differentiation": {
+        "support": "Wash hands with a helper.",
+        "extension": "Ask the child to explain why we wash hands."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: washes hands with the steps; says when to wash; names a healthy food; follows toilet and tissue habits.",
+        "questions": [
+          {
+            "question": "Why do we wash our hands?",
+            "expected": "To get germs off."
+          },
+          {
+            "question": "What is a healthy food?",
+            "expected": "A fruit or beans."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a health-habits record",
+        "Washes hands properly"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Teach your family the hand-washing song.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child washing hands and talking about healthy habits\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children washing hands"
+        ]
+      },
+      "activities": [
+        "Wash and tell"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

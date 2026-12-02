@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-N1-SOC-T1-W09",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 9,
+  "title": "Staying safe at school",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Staying with my group",
+    "Safe playing",
+    "Telling a teacher when hurt"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will follow safe rules for staying with the group and playing.",
+    "Children will tell a teacher when they are hurt or worried."
+  ],
+  "vocabulary": [
+    "safe",
+    "group",
+    "hurt",
+    "tell",
+    "teacher",
+    "careful"
+  ],
+  "content": "Staying with my group, safe playing, and telling a teacher when hurt.",
+  "teachingActivities": "Teach safety through short drills and role-play with no fear: stay with the group and hold a hand on walks, play safely on the equipment, tell a teacher when hurt or worried; practise the fire or assembly signal calmly; reassure children that grown-ups are there to help; follow the school safety and first-aid policies.",
+  "learnerActivities": "Stay with the group, play safely and tell a teacher when hurt or worried.",
+  "resources": [
+    "A walking rope",
+    "Playground equipment",
+    "A puppet",
+    "A first-aid box (adult use only)",
+    "Pictures of safe and unsafe play",
+    "A bell"
+  ],
+  "assessment": "Observe whether each child stays with the group and says to tell a teacher when hurt.",
+  "expectedOutcomes": [
+    "Stays with the group.",
+    "Tells a teacher when hurt or worried."
+  ],
+  "crossCurricular": [
+    "PE: safe play",
+    "Literacy: safety words",
+    "Numeracy: counting the group"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T1-W09-D01",
+      "title": "Stay with my group",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Staying with my group",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will stay with their group on a walk and respond to the stop signal."
+      ],
+      "successCriteria": [
+        "Stays with the group",
+        "Stops at the signal"
+      ],
+      "previousKnowledge": "Children have learnt rules, manners, health habits and kindness and are ready to practise staying safe at school.",
+      "vocabulary": [
+        "safe",
+        "group",
+        "hurt",
+        "tell",
+        "teacher",
+        "careful"
+      ],
+      "resources": [
+        "A walking rope",
+        "A bell",
+        "A puppet"
+      ],
+      "starter": "Say \"When we go out, we stay together. What happens if a friend gets lost?\"",
+      "teacherActivities": [
+        "Explain that the group stays close and holds the rope or a hand.",
+        "Practise the stop signal: ring the bell and everyone freezes.",
+        "Walk a short route and count children at each stop.",
+        "Ask what to do if you cannot see the teacher."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Children freeze at the bell.",
+        "Children walk with the group.",
+        "Child says stand still and call."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain that the group stays close and holds the rope or a hand. Children: Children listen.",
+        "Step 2. Teacher: Practise the stop signal: ring the bell and everyone freezes. Children: Children freeze at the bell.",
+        "Step 3. Teacher: Walk a short route and count children at each stop. Children: Children walk with the group.",
+        "Step 4. Teacher: Ask what to do if you cannot see the teacher. Children: Child says stand still and call."
+      ],
+      "practical": {
+        "title": "Walking together",
+        "steps": [
+          "Hold the rope.",
+          "Stop at the bell.",
+          "Walk with the group."
+        ],
+        "safety": "Count children before and after each walk and keep inside the safe school area. Reassure children and avoid frightening stories."
+      },
+      "differentiation": {
+        "support": "Hold the teacher’s hand.",
+        "extension": "Ask the child to be a rope leader."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we do at the bell?",
+            "expected": "Stop and listen."
+          },
+          {
+            "question": "What do you do if you cannot see the teacher?",
+            "expected": "Stand still and call."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Stays with the group",
+        "Responds to the signal"
+      ],
+      "conclusion": "Count everyone back and say well done.",
+      "homeConnection": "Hold a grown-up’s hand when you go out.",
+      "teacherReflection": [
+        "Which children could show \"stay with their group on a walk and respond to the stop signal\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STAY",
+          "STOP"
+        ],
+        "pictures": [
+          "Children on a rope walk"
+        ]
+      },
+      "activities": [
+        "Walking together"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W09-D02",
+      "title": "Safe playing",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Safe playing",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say and show safe ways to play on the playground."
+      ],
+      "successCriteria": [
+        "Names a safe play rule",
+        "Plays safely on equipment"
+      ],
+      "previousKnowledge": "Children have learnt rules, manners, health habits and kindness and are ready to practise staying safe at school.",
+      "vocabulary": [
+        "safe",
+        "group",
+        "hurt",
+        "tell",
+        "teacher",
+        "careful"
+      ],
+      "resources": [
+        "Playground equipment",
+        "Pictures of safe and unsafe play",
+        "A puppet"
+      ],
+      "starter": "Show two pictures and say \"Which child is playing safely?\"",
+      "teacherActivities": [
+        "Show safe and unsafe play pictures and ask children to choose.",
+        "Teach rules: go down the slide feet first, wait your turn, no pushing.",
+        "Go to the playground and let children use equipment with supervision.",
+        "Ask what they did to stay safe."
+      ],
+      "learnerActivities": [
+        "Children point to the safe picture.",
+        "Children repeat the rules.",
+        "Children play safely.",
+        "Child says waited or held on."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show safe and unsafe play pictures and ask children to choose. Children: Children point to the safe picture.",
+        "Step 2. Teacher: Teach rules: go down the slide feet first, wait your turn, no pushing. Children: Children repeat the rules.",
+        "Step 3. Teacher: Go to the playground and let children use equipment with supervision. Children: Children play safely.",
+        "Step 4. Teacher: Ask what they did to stay safe. Children: Child says waited or held on."
+      ],
+      "practical": {
+        "title": "Playground rules",
+        "steps": [
+          "Wait for your turn.",
+          "Use the equipment the right way.",
+          "Tell a teacher if you are hurt."
+        ],
+        "safety": "Inspect the playground first and keep adults close to equipment. Use only equipment suited to the age group."
+      },
+      "differentiation": {
+        "support": "Play with an adult beside you.",
+        "extension": "Ask the child to remind a friend of a safety rule."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we go down the slide?",
+            "expected": "Feet first."
+          },
+          {
+            "question": "What do we not do?",
+            "expected": "Push or run on equipment."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows safe play rules",
+        "Plays safely"
+      ],
+      "conclusion": "Walk back calmly and wash hands.",
+      "homeConnection": "Show your family how you play safely.",
+      "teacherReflection": [
+        "Which children could show \"say and show safe ways to play on the playground\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SAFE",
+          "PLAY"
+        ],
+        "pictures": [
+          "A safe playground"
+        ]
+      },
+      "activities": [
+        "Playground rules"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W09-D03",
+      "title": "Tell a teacher",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Telling a teacher when hurt",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will say when and how to tell a teacher about a hurt or a worry."
+      ],
+      "successCriteria": [
+        "Says to tell a teacher when hurt",
+        "Practises telling in words"
+      ],
+      "previousKnowledge": "Children have learnt rules, manners, health habits and kindness and are ready to practise staying safe at school.",
+      "vocabulary": [
+        "safe",
+        "group",
+        "hurt",
+        "tell",
+        "teacher",
+        "careful"
+      ],
+      "resources": [
+        "A puppet with a plaster",
+        "A first-aid box (adult use)",
+        "Picture cards of hurt and worry"
+      ],
+      "starter": "Show the puppet with a hurt knee and say \"What should he do?\"",
+      "teacherActivities": [
+        "Ask what to do when we fall and get hurt.",
+        "Say the words: I am hurt. I need help.",
+        "Practise role-play: the puppet tells the teacher and the teacher helps.",
+        "Talk about how to tell the teacher when we are worried or sad too."
+      ],
+      "learnerActivities": [
+        "Children say tell a teacher.",
+        "Children repeat the words.",
+        "Child plays the puppet.",
+        "Child says tell my teacher."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask what to do when we fall and get hurt. Children: Children say tell a teacher.",
+        "Step 2. Teacher: Say the words: I am hurt. I need help. Children: Children repeat the words.",
+        "Step 3. Teacher: Practise role-play: the puppet tells the teacher and the teacher helps. Children: Child plays the puppet.",
+        "Step 4. Teacher: Talk about how to tell the teacher when we are worried or sad too. Children: Child says tell my teacher."
+      ],
+      "practical": {
+        "title": "Tell the teacher",
+        "steps": [
+          "Say I am hurt.",
+          "Show where.",
+          "Let the teacher help."
+        ],
+        "safety": "Only adults handle the first-aid box and plasters. Reassure children that telling is always right."
+      },
+      "differentiation": {
+        "support": "Say I need help with the teacher.",
+        "extension": "Ask the child to tell what to do if a friend is hurt."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who do we tell when we are hurt?",
+            "expected": "A teacher."
+          },
+          {
+            "question": "What do we say?",
+            "expected": "I am hurt. I need help."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells a teacher",
+        "Uses words for hurt"
+      ],
+      "conclusion": "Clap for the brave tellers and wave goodbye.",
+      "homeConnection": "Tell a grown-up at home when you are hurt or worried.",
+      "teacherReflection": [
+        "Which children could show \"say when and how to tell a teacher about a hurt or a worry\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HURT",
+          "HELP"
+        ],
+        "pictures": [
+          "A puppet with a plaster"
+        ]
+      },
+      "activities": [
+        "Tell the teacher"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W09-D04",
+      "title": "Safe at school drill",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Staying with my group",
+      "dayType": "apply",
+      "objectives": [
+        "Children will practise a calm assembly drill and safe walk to the meeting point."
+      ],
+      "successCriteria": [
+        "Walks calmly to the meeting point",
+        "Listens to the teacher"
+      ],
+      "previousKnowledge": "Children have learnt rules, manners, health habits and kindness and are ready to practise staying safe at school.",
+      "vocabulary": [
+        "safe",
+        "group",
+        "hurt",
+        "tell",
+        "teacher",
+        "careful"
+      ],
+      "resources": [
+        "A bell",
+        "A meeting-point sign",
+        "A class list"
+      ],
+      "starter": "Say \"Today we practise a safe walk. It is a game, and it helps us stay safe.\"",
+      "teacherActivities": [
+        "Explain that when the bell rings loudly we line up quietly and follow the teacher.",
+        "Ring the bell and let children line up and walk to the meeting point.",
+        "Count children at the meeting point.",
+        "Talk about how it felt and praise the calm walking."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Children line up and walk.",
+        "Children stand quietly.",
+        "Child says it felt okay."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain that when the bell rings loudly we line up quietly and follow the teacher. Children: Children listen.",
+        "Step 2. Teacher: Ring the bell and let children line up and walk to the meeting point. Children: Children line up and walk.",
+        "Step 3. Teacher: Count children at the meeting point. Children: Children stand quietly.",
+        "Step 4. Teacher: Talk about how it felt and praise the calm walking. Children: Child says it felt okay."
+      ],
+      "practical": {
+        "title": "Calm walk",
+        "steps": [
+          "Hear the bell.",
+          "Line up quietly.",
+          "Walk to the point."
+        ],
+        "safety": "Follow the school’s official drill plan and explain it gently so no child is frightened. Do not use loud alarms or surprise children."
+      },
+      "differentiation": {
+        "support": "Walk with a helper holding your hand.",
+        "extension": "Ask the child to be the line leader."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we do when the bell rings?",
+            "expected": "Line up and listen."
+          },
+          {
+            "question": "Where do we go?",
+            "expected": "To the meeting point."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Follows a safe-walk routine",
+        "Stays calm"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about our safe-walk game.",
+      "teacherReflection": [
+        "Which children could show \"practise a calm assembly drill and safe walk to the meeting point\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LINE UP"
+        ],
+        "pictures": [
+          "Children in a line"
+        ]
+      },
+      "activities": [
+        "Calm walk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W09-D05",
+      "title": "Safety check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Telling a teacher when hurt",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child staying with the group and saying how to get help."
+      ],
+      "successCriteria": [
+        "Stays with the group",
+        "Says to tell a teacher"
+      ],
+      "previousKnowledge": "Children have learnt rules, manners, health habits and kindness and are ready to practise staying safe at school.",
+      "vocabulary": [
+        "safe",
+        "group",
+        "hurt",
+        "tell",
+        "teacher",
+        "careful"
+      ],
+      "resources": [
+        "A puppet",
+        "Picture cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how to stay safe at school.\"",
+      "teacherActivities": [
+        "Ask the child what to do on a walk.",
+        "Ask the child what to do if hurt.",
+        "Observe the child in the playground and record."
+      ],
+      "learnerActivities": [
+        "Child says stay with the group.",
+        "Child says tell a teacher.",
+        "Child plays safely."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child what to do on a walk. Children: Child says stay with the group.",
+        "Step 2. Teacher: Ask the child what to do if hurt. Children: Child says tell a teacher.",
+        "Step 3. Teacher: Observe the child in the playground and record. Children: Child plays safely."
+      ],
+      "practical": {
+        "title": "Safety check",
+        "steps": [
+          "Say what to do on a walk.",
+          "Say what to do if hurt.",
+          "Play safely."
+        ],
+        "safety": "A second adult watches the playground. Never frighten children and keep every question gentle."
+      },
+      "differentiation": {
+        "support": "Point to the safe picture.",
+        "extension": "Ask the child to explain a safety rule to a friend."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: stays with the group; stops at the signal; plays safely; says to tell a teacher when hurt.",
+        "questions": [
+          {
+            "question": "What do you do if you are hurt?",
+            "expected": "Tell a teacher."
+          },
+          {
+            "question": "What do you do on a walk?",
+            "expected": "Stay with the group."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a safety record",
+        "Knows who to tell"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family one way to stay safe.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child staying with the group and saying how to get help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children staying safe"
+        ]
+      },
+      "activities": [
+        "Safety check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

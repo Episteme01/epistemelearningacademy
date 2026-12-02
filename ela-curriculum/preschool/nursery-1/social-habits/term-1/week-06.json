@@ -1,0 +1,596 @@
+{
+  "id": "ELA-PS-N1-SOC-T1-W06",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 6,
+  "title": "Sharing and taking turns",
+  "topic": "Sharing",
+  "subtopics": [
+    "Sharing things",
+    "Waiting for my turn",
+    "Taking turns in games"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will share equipment and say how it feels to share.",
+    "Children will wait for a turn in a simple game."
+  ],
+  "vocabulary": [
+    "share",
+    "turn",
+    "wait",
+    "fair",
+    "together",
+    "next"
+  ],
+  "content": "Sharing things, waiting for my turn, and taking turns in games.",
+  "teachingActivities": "Sharing is taught through real moments: one set of bricks between two children, a ball passed in a circle; use a visual timer or a turn card so waiting is fair and clear; name the feeling of waiting and of being given a turn; never force a child to give up a toy they are using but teach asking, waiting and trading.",
+  "learnerActivities": "Share things with a friend, wait for a turn and say how it feels to share.",
+  "resources": [
+    "Building bricks (one set for two)",
+    "A sand timer",
+    "Turn cards",
+    "A soft ball",
+    "A puppet",
+    "Pictures of children sharing"
+  ],
+  "assessment": "Observe whether each child shares a material and waits for a turn with few reminders.",
+  "expectedOutcomes": [
+    "Shares a toy or material.",
+    "Waits for a turn with a reminder."
+  ],
+  "crossCurricular": [
+    "Numeracy: first, next, last and sharing equally",
+    "Literacy: sharing story",
+    "PE: ball games"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T1-W06-D01",
+      "title": "Sharing is caring",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Sharing",
+      "subtopic": "Sharing things",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say what sharing is and share a material with a friend."
+      ],
+      "successCriteria": [
+        "Says what sharing means",
+        "Shares bricks with a friend"
+      ],
+      "previousKnowledge": "Children have practised manners and class rules and are ready to share and wait for a turn.",
+      "vocabulary": [
+        "share",
+        "turn",
+        "wait",
+        "fair",
+        "together",
+        "next"
+      ],
+      "resources": [
+        "One set of bricks per pair",
+        "A puppet",
+        "A picture of children sharing"
+      ],
+      "starter": "Show the puppet holding all the bricks and say \"He has them all. Is that fair? What can he do?\"",
+      "teacherActivities": [
+        "Tell a story where one child keeps all the toys and the other is sad.",
+        "Explain that sharing means giving a friend some or a turn.",
+        "Give each pair one set of bricks and ask them to build together.",
+        "Ask how it felt to share."
+      ],
+      "learnerActivities": [
+        "Children listen and say how the sad child feels.",
+        "Children repeat sharing means giving some.",
+        "Pairs share the bricks.",
+        "Child says happy or good."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Tell a story where one child keeps all the toys and the other is sad. Children: Children listen and say how the sad child feels.",
+        "Step 2. Teacher: Explain that sharing means giving a friend some or a turn. Children: Children repeat sharing means giving some.",
+        "Step 3. Teacher: Give each pair one set of bricks and ask them to build together. Children: Pairs share the bricks.",
+        "Step 4. Teacher: Ask how it felt to share. Children: Child says happy or good."
+      ],
+      "practical": {
+        "title": "Share the bricks",
+        "steps": [
+          "Sit with a partner.",
+          "Share the bricks fairly.",
+          "Build something together."
+        ],
+        "safety": "Use large bricks that cannot be swallowed and keep them off the floor edges. Praise sharing and never shame a child who finds it hard."
+      },
+      "differentiation": {
+        "support": "Share a few bricks with the teacher.",
+        "extension": "Ask the child to say how to share when there is only one toy."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is sharing?",
+            "expected": "Giving a friend some or a turn."
+          },
+          {
+            "question": "How does sharing feel?",
+            "expected": "Good or happy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says what sharing is",
+        "Shares materials"
+      ],
+      "conclusion": "Pack away together and say well done sharers.",
+      "homeConnection": "Share a snack or a toy with someone at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"say what sharing is and share a material with a friend\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHARE"
+        ],
+        "pictures": [
+          "Children sharing bricks"
+        ]
+      },
+      "activities": [
+        "Share the bricks"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W06-D02",
+      "title": "Waiting for my turn",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Sharing",
+      "subtopic": "Waiting for my turn",
+      "dayType": "explore",
+      "objectives": [
+        "Children will wait for a turn using a timer and a turn card."
+      ],
+      "successCriteria": [
+        "Waits for a turn",
+        "Says first, next or last"
+      ],
+      "previousKnowledge": "Children have practised manners and class rules and are ready to share and wait for a turn.",
+      "vocabulary": [
+        "share",
+        "turn",
+        "wait",
+        "fair",
+        "together",
+        "next"
+      ],
+      "resources": [
+        "A sand timer",
+        "Turn cards numbered first, next and last",
+        "A slide or a toy to take turns with"
+      ],
+      "starter": "Say \"Only one child can use the toy at a time. How can we make it fair?\"",
+      "teacherActivities": [
+        "Show the sand timer and say when the sand finishes, it is the next child’s turn.",
+        "Give out turn cards first, next and last.",
+        "Run turns with the timer and encourage waiting.",
+        "Talk about how waiting felt and what helped."
+      ],
+      "learnerActivities": [
+        "Children watch the sand.",
+        "Child holds a card.",
+        "Child waits and takes a turn.",
+        "Child says counting or watching helped."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the sand timer and say when the sand finishes, it is the next child’s turn. Children: Children watch the sand.",
+        "Step 2. Teacher: Give out turn cards first, next and last. Children: Child holds a card.",
+        "Step 3. Teacher: Run turns with the timer and encourage waiting. Children: Child waits and takes a turn.",
+        "Step 4. Teacher: Talk about how waiting felt and what helped. Children: Child says counting or watching helped."
+      ],
+      "practical": {
+        "title": "Timer turns",
+        "steps": [
+          "Wait with your card.",
+          "Take your turn when the sand ends.",
+          "Pass to the next friend."
+        ],
+        "safety": "Keep a safe, clear space around the toy and watch the group. Give a calm corner to anyone who finds waiting hard."
+      },
+      "differentiation": {
+        "support": "Wait beside the teacher and count.",
+        "extension": "Ask the child to be the timer keeper."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you do when you wait?",
+            "expected": "Watch, count and be patient."
+          },
+          {
+            "question": "Who goes after first?",
+            "expected": "Next."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Waits for a turn",
+        "Uses first, next and last"
+      ],
+      "conclusion": "Say thank you for waiting.",
+      "homeConnection": "Practise waiting for a turn at the water tap at home.",
+      "teacherReflection": [
+        "Which children could show \"wait for a turn using a timer and a turn card\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WAIT",
+          "TURN"
+        ],
+        "pictures": [
+          "A sand timer"
+        ]
+      },
+      "activities": [
+        "Timer turns"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W06-D03",
+      "title": "Turn-taking games",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Sharing",
+      "subtopic": "Taking turns in games",
+      "dayType": "practise",
+      "objectives": [
+        "Children will take turns in a simple game and say whose turn it is."
+      ],
+      "successCriteria": [
+        "Takes a turn in a game",
+        "Says whose turn it is"
+      ],
+      "previousKnowledge": "Children have practised manners and class rules and are ready to share and wait for a turn.",
+      "vocabulary": [
+        "share",
+        "turn",
+        "wait",
+        "fair",
+        "together",
+        "next"
+      ],
+      "resources": [
+        "A soft ball",
+        "A simple board or picture game",
+        "A bell"
+      ],
+      "starter": "Roll the soft ball to a child and say \"Your turn. Now roll to a friend.\"",
+      "teacherActivities": [
+        "Sit in a circle and roll the ball to each child in turn.",
+        "Say the name of the friend before you roll.",
+        "Play a picture matching game in pairs and take turns.",
+        "Say \"Whose turn is it?\" and let children answer."
+      ],
+      "learnerActivities": [
+        "Child rolls the ball to a friend.",
+        "Child says the friend’s name.",
+        "Pairs take turns.",
+        "Child answers in words."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Sit in a circle and roll the ball to each child in turn. Children: Child rolls the ball to a friend.",
+        "Step 2. Teacher: Say the name of the friend before you roll. Children: Child says the friend’s name.",
+        "Step 3. Teacher: Play a picture matching game in pairs and take turns. Children: Pairs take turns.",
+        "Step 4. Teacher: Say \"Whose turn is it?\" and let children answer. Children: Child answers in words."
+      ],
+      "practical": {
+        "title": "Circle ball",
+        "steps": [
+          "Say your friend’s name.",
+          "Roll the ball.",
+          "Wait for it to come back."
+        ],
+        "safety": "Use a soft ball and roll gently on a clear floor. Keep the circle small and watch for children moving too early."
+      },
+      "differentiation": {
+        "support": "Roll with the teacher’s hand.",
+        "extension": "Ask the child to remember who has had a turn."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Whose turn is it?",
+            "expected": "My friend’s name."
+          },
+          {
+            "question": "What do you say when you roll?",
+            "expected": "Your turn."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Takes turns",
+        "Says whose turn it is"
+      ],
+      "conclusion": "Clap for good turn-taking and say goodbye.",
+      "homeConnection": "Play a turn-taking game with family.",
+      "teacherReflection": [
+        "Which children could show \"take turns in a simple game and say whose turn it is\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TURN"
+        ],
+        "pictures": [
+          "Children rolling a ball"
+        ]
+      },
+      "activities": [
+        "Circle ball"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W06-D04",
+      "title": "Fair play",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Sharing",
+      "subtopic": "Sharing things",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use sharing and turn-taking in free play and solve a small problem kindly."
+      ],
+      "successCriteria": [
+        "Shares and waits during free play",
+        "Asks for a toy politely"
+      ],
+      "previousKnowledge": "Children have practised manners and class rules and are ready to share and wait for a turn.",
+      "vocabulary": [
+        "share",
+        "turn",
+        "wait",
+        "fair",
+        "together",
+        "next"
+      ],
+      "resources": [
+        "Play areas with limited equipment",
+        "A puppet",
+        "Turn cards"
+      ],
+      "starter": "Say \"In free play, there is one toy and two friends who want it. What can they do?\"",
+      "teacherActivities": [
+        "Set up three play areas with one popular toy each.",
+        "Model asking politely: can I have a turn please?",
+        "Let children play and watch how they share and wait.",
+        "Gather and praise sharing and ask what worked."
+      ],
+      "learnerActivities": [
+        "Children look carefully.",
+        "Children repeat.",
+        "Children play and ask for turns.",
+        "Child says what worked."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three play areas with one popular toy each. Children: Children look carefully.",
+        "Step 2. Teacher: Model asking politely: can I have a turn please? Children: Children repeat.",
+        "Step 3. Teacher: Let children play and watch how they share and wait. Children: Children play and ask for turns.",
+        "Step 4. Teacher: Gather and praise sharing and ask what worked. Children: Child says what worked."
+      ],
+      "practical": {
+        "title": "Free play sharing",
+        "steps": [
+          "Ask politely.",
+          "Wait or share.",
+          "Say thank you."
+        ],
+        "safety": "Keep an adult near each area and step in calmly when needed. Use toys too large to swallow."
+      },
+      "differentiation": {
+        "support": "Play with an adult helper.",
+        "extension": "Ask the child to help a friend who is waiting."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do you ask for a toy?",
+            "expected": "Can I have a turn please?"
+          },
+          {
+            "question": "What can you do while you wait?",
+            "expected": "Do something else or watch."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shares and waits in play",
+        "Asks politely"
+      ],
+      "conclusion": "Tidy toys together and say well done.",
+      "homeConnection": "Share toys with a sibling or friend today.",
+      "teacherReflection": [
+        "Which children could show \"use sharing and turn-taking in free play and solve a small problem kindly\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ASK",
+          "SHARE"
+        ],
+        "pictures": [
+          "Children in free play"
+        ]
+      },
+      "activities": [
+        "Free play sharing"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W06-D05",
+      "title": "Sharing and turns check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Sharing",
+      "subtopic": "Waiting for my turn",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child sharing and waiting for a turn."
+      ],
+      "successCriteria": [
+        "Shares a material",
+        "Waits for a turn"
+      ],
+      "previousKnowledge": "Children have practised manners and class rules and are ready to share and wait for a turn.",
+      "vocabulary": [
+        "share",
+        "turn",
+        "wait",
+        "fair",
+        "together",
+        "next"
+      ],
+      "resources": [
+        "Bricks",
+        "A sand timer",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how we share and wait in our class.\"",
+      "teacherActivities": [
+        "Place a small set of bricks between two children and watch.",
+        "Use the timer and a toy and watch children wait.",
+        "Ask each child what sharing means."
+      ],
+      "learnerActivities": [
+        "Pair shares the bricks.",
+        "Child waits for a turn.",
+        "Child answers in words."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Place a small set of bricks between two children and watch. Children: Pair shares the bricks.",
+        "Step 2. Teacher: Use the timer and a toy and watch children wait. Children: Child waits for a turn.",
+        "Step 3. Teacher: Ask each child what sharing means. Children: Child answers in words."
+      ],
+      "practical": {
+        "title": "Sharing check",
+        "steps": [
+          "Share the bricks.",
+          "Wait for the timer.",
+          "Say what sharing is."
+        ],
+        "safety": "Observe quietly and never compare children. Provide a calm space for children who are upset."
+      },
+      "differentiation": {
+        "support": "Share with a helper.",
+        "extension": "Ask the child to explain why we take turns."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: shares a material; waits for a turn; says whose turn it is; asks politely for something.",
+        "questions": [
+          {
+            "question": "What is sharing?",
+            "expected": "Giving some to a friend."
+          },
+          {
+            "question": "Why do we take turns?",
+            "expected": "To be fair."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a sharing record",
+        "Shares and waits"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family how you share.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child sharing and waiting for a turn\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children sharing"
+        ]
+      },
+      "activities": [
+        "Sharing check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

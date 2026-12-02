@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N1-SOC-T1-W02",
+  "class": "Nursery 1",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 2,
+  "title": "Greetings and polite words",
+  "topic": "Good manners",
+  "subtopics": [
+    "Greeting people at different times",
+    "Please and thank you",
+    "Excuse me and sorry"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will greet people correctly at different times of day.",
+    "Children will use please, thank you, excuse me and sorry."
+  ],
+  "vocabulary": [
+    "good morning",
+    "please",
+    "thank you",
+    "excuse me",
+    "sorry",
+    "polite"
+  ],
+  "content": "Greeting people at different times, please and thank you, and excuse me and sorry.",
+  "teachingActivities": "Model each phrase clearly and use it naturally all day: good morning, good afternoon, please, thank you, excuse me, sorry; teach greetings in English and in the home languages families use; practise through puppets, role-play and real routines such as snack time, and thank children when they use manners.",
+  "learnerActivities": "Greet people politely and use please, thank you, excuse me and sorry.",
+  "resources": [
+    "A puppet",
+    "Pictures of morning, afternoon and evening",
+    "A tray with cups",
+    "A role-play shop",
+    "Stickers"
+  ],
+  "assessment": "Observe whether each child greets and uses polite words in play and routine.",
+  "expectedOutcomes": [
+    "Greets a teacher and a friend.",
+    "Uses please and thank you without a reminder."
+  ],
+  "crossCurricular": [
+    "Literacy: polite phrases",
+    "Numeracy: times of day",
+    "Music: greeting songs"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SOC-T1-W02-D01",
+      "title": "Good morning, good afternoon",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Good manners",
+      "subtopic": "Greeting people at different times",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will greet people with good morning, good afternoon and goodbye."
+      ],
+      "successCriteria": [
+        "Says good morning",
+        "Waves goodbye politely"
+      ],
+      "previousKnowledge": "Children know each other’s names and have made a class promise to be kind.",
+      "vocabulary": [
+        "good morning",
+        "please",
+        "thank you",
+        "excuse me",
+        "sorry",
+        "polite"
+      ],
+      "resources": [
+        "A puppet",
+        "Pictures of morning, afternoon and evening",
+        "A greeting song"
+      ],
+      "starter": "Wave and say \"Good morning!\" as the puppet arrives and ask \"What shall we say back?\"",
+      "teacherActivities": [
+        "Show a morning picture and say good morning.",
+        "Show an afternoon picture and say good afternoon.",
+        "Sing a greeting song and add home-language greetings that children offer.",
+        "Practise with a partner using eye contact and a smile."
+      ],
+      "learnerActivities": [
+        "Children say good morning.",
+        "Children say good afternoon.",
+        "Children sing and greet.",
+        "Child greets a partner."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a morning picture and say good morning. Children: Children say good morning.",
+        "Step 2. Teacher: Show an afternoon picture and say good afternoon. Children: Children say good afternoon.",
+        "Step 3. Teacher: Sing a greeting song and add home-language greetings that children offer. Children: Children sing and greet.",
+        "Step 4. Teacher: Practise with a partner using eye contact and a smile. Children: Child greets a partner."
+      ],
+      "practical": {
+        "title": "Greet a friend",
+        "steps": [
+          "Face your partner.",
+          "Smile and say hello.",
+          "Wave goodbye."
+        ],
+        "safety": "Remember that some families greet in different ways and accept all kind greetings. Do not force touch or hugs."
+      },
+      "differentiation": {
+        "support": "Wave and say hello with the teacher.",
+        "extension": "Ask the child to greet an adult by name."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say in the morning?",
+            "expected": "Good morning."
+          },
+          {
+            "question": "What do we do when we leave?",
+            "expected": "Say goodbye and wave."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Greets at different times",
+        "Says goodbye"
+      ],
+      "conclusion": "Wave goodbye with the greeting song.",
+      "homeConnection": "Greet everyone in your family politely tomorrow morning.",
+      "teacherReflection": [
+        "Which children could show \"greet people with good morning, good afternoon and goodbye\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GOOD MORNING",
+          "HELLO"
+        ],
+        "pictures": [
+          "A morning scene"
+        ]
+      },
+      "activities": [
+        "Greet a friend"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W02-D02",
+      "title": "Please and thank you",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Good manners",
+      "subtopic": "Please and thank you",
+      "dayType": "explore",
+      "objectives": [
+        "Children will use please when they ask and thank you when they receive something."
+      ],
+      "successCriteria": [
+        "Says please when asking",
+        "Says thank you when given something"
+      ],
+      "previousKnowledge": "Children know each other’s names and have made a class promise to be kind.",
+      "vocabulary": [
+        "good morning",
+        "please",
+        "thank you",
+        "excuse me",
+        "sorry",
+        "polite"
+      ],
+      "resources": [
+        "A tray with cups",
+        "A puppet",
+        "Snacks (checked for allergies)",
+        "A bell"
+      ],
+      "starter": "Hold a cup and say \"I want some water\" then ask \"What magic words should I add?\"",
+      "teacherActivities": [
+        "Show the puppet asking rudely and then politely and ask which is nicer.",
+        "Teach the magic words please and thank you with a hand movement.",
+        "Pass a tray of cups and model asking with please.",
+        "Say thank you when each child gives something back."
+      ],
+      "learnerActivities": [
+        "Children choose the polite way.",
+        "Children say and move.",
+        "Child says please and takes a cup.",
+        "Child says thank you."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the puppet asking rudely and then politely and ask which is nicer. Children: Children choose the polite way.",
+        "Step 2. Teacher: Teach the magic words please and thank you with a hand movement. Children: Children say and move.",
+        "Step 3. Teacher: Pass a tray of cups and model asking with please. Children: Child says please and takes a cup.",
+        "Step 4. Teacher: Say thank you when each child gives something back. Children: Child says thank you."
+      ],
+      "practical": {
+        "title": "Magic words at snack",
+        "steps": [
+          "Ask with please.",
+          "Take your cup.",
+          "Say thank you."
+        ],
+        "safety": "Check allergies before food and drink and wash hands first. Use unbreakable cups and pour small amounts."
+      },
+      "differentiation": {
+        "support": "Say please with the teacher.",
+        "extension": "Ask the child to remind a friend to say please."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say when we ask?",
+            "expected": "Please."
+          },
+          {
+            "question": "What do we say when we get something?",
+            "expected": "Thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses please and thank you",
+        "Hears the difference between polite and rude"
+      ],
+      "conclusion": "Say thank you to everyone and wave goodbye.",
+      "homeConnection": "Use please and thank you at home all day.",
+      "teacherReflection": [
+        "Which children could show \"use please when they ask and thank you when they receive something\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLEASE",
+          "THANK YOU"
+        ],
+        "pictures": [
+          "A child receiving a cup"
+        ]
+      },
+      "activities": [
+        "Magic words at snack"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W02-D03",
+      "title": "Excuse me and sorry",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Good manners",
+      "subtopic": "Excuse me and sorry",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say excuse me to get past or get attention and sorry after a bump."
+      ],
+      "successCriteria": [
+        "Says excuse me",
+        "Says sorry after a small bump"
+      ],
+      "previousKnowledge": "Children know each other’s names and have made a class promise to be kind.",
+      "vocabulary": [
+        "good morning",
+        "please",
+        "thank you",
+        "excuse me",
+        "sorry",
+        "polite"
+      ],
+      "resources": [
+        "A puppet",
+        "Soft cushions as obstacles",
+        "Chalk lines"
+      ],
+      "starter": "Walk by and gently bump the puppet and say \"Oh! What should I say?\"",
+      "teacherActivities": [
+        "Show the puppet standing in a doorway and ask what we say to pass.",
+        "Show a gentle bump and model saying sorry.",
+        "Set a path with cushions and let children walk it saying excuse me.",
+        "Talk about how it feels when someone says sorry."
+      ],
+      "learnerActivities": [
+        "Children say excuse me.",
+        "Children say sorry.",
+        "Child says excuse me and walks past.",
+        "Child says it feels nice."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the puppet standing in a doorway and ask what we say to pass. Children: Children say excuse me.",
+        "Step 2. Teacher: Show a gentle bump and model saying sorry. Children: Children say sorry.",
+        "Step 3. Teacher: Set a path with cushions and let children walk it saying excuse me. Children: Child says excuse me and walks past.",
+        "Step 4. Teacher: Talk about how it feels when someone says sorry. Children: Child says it feels nice."
+      ],
+      "practical": {
+        "title": "Excuse me path",
+        "steps": [
+          "Walk along the path.",
+          "Say excuse me.",
+          "Say sorry for a pretend bump."
+        ],
+        "safety": "Use soft cushions only and walk slowly. Do not allow real bumping and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Walk the path with the teacher’s hand.",
+        "extension": "Ask the child to say when we say excuse me and when we say sorry."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say to get past?",
+            "expected": "Excuse me."
+          },
+          {
+            "question": "What do we say after a bump?",
+            "expected": "Sorry."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses excuse me and sorry",
+        "Says how sorry feels"
+      ],
+      "conclusion": "Say sorry and excuse me with a smile and wave.",
+      "homeConnection": "Say excuse me when you need to pass someone at home.",
+      "teacherReflection": [
+        "Which children could show \"say excuse me to get past or get attention and sorry after a bump\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "EXCUSE ME",
+          "SORRY"
+        ],
+        "pictures": [
+          "A puppet in a doorway"
+        ]
+      },
+      "activities": [
+        "Excuse me path"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W02-D04",
+      "title": "Polite shop",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Good manners",
+      "subtopic": "Please and thank you",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use polite words in a role-play shop."
+      ],
+      "successCriteria": [
+        "Uses please and thank you in play",
+        "Greets the shopkeeper"
+      ],
+      "previousKnowledge": "Children know each other’s names and have made a class promise to be kind.",
+      "vocabulary": [
+        "good morning",
+        "please",
+        "thank you",
+        "excuse me",
+        "sorry",
+        "polite"
+      ],
+      "resources": [
+        "A role-play shop with play food",
+        "Play money",
+        "Bags",
+        "A bell"
+      ],
+      "starter": "Ring the shop bell and say \"Welcome to our shop. How will we ask?\"",
+      "teacherActivities": [
+        "Set up the shop and explain customer and shopkeeper roles.",
+        "Model the customer saying good morning, please and thank you.",
+        "Let pairs play for four minutes and swap roles.",
+        "Praise polite words and say what you heard."
+      ],
+      "learnerActivities": [
+        "Children choose roles.",
+        "Children listen and repeat.",
+        "Children play with polite words.",
+        "Children say what manners they used."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up the shop and explain customer and shopkeeper roles. Children: Children choose roles.",
+        "Step 2. Teacher: Model the customer saying good morning, please and thank you. Children: Children listen and repeat.",
+        "Step 3. Teacher: Let pairs play for four minutes and swap roles. Children: Children play with polite words.",
+        "Step 4. Teacher: Praise polite words and say what you heard. Children: Children say what manners they used."
+      ],
+      "practical": {
+        "title": "Polite shop",
+        "steps": [
+          "Greet the shopkeeper.",
+          "Ask with please.",
+          "Say thank you."
+        ],
+        "safety": "Use only play food and money and keep the shop space tidy. Watch that children take turns in each role."
+      },
+      "differentiation": {
+        "support": "Be the customer with the teacher as shopkeeper.",
+        "extension": "Ask the child to be a shopkeeper who reminds customers."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you say in the shop?",
+            "expected": "Please and thank you."
+          },
+          {
+            "question": "How did the shopkeeper feel?",
+            "expected": "Happy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses manners in role-play",
+        "Takes turns in roles"
+      ],
+      "conclusion": "Close the shop and say goodbye.",
+      "homeConnection": "Play shop at home using polite words.",
+      "teacherReflection": [
+        "Which children could show \"use polite words in a role-play shop\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHOP"
+        ],
+        "pictures": [
+          "A role-play shop"
+        ]
+      },
+      "activities": [
+        "Polite shop"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SOC-T1-W02-D05",
+      "title": "Polite words check",
+      "class": "Nursery 1",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Good manners",
+      "subtopic": "Please and thank you",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child using greetings and polite words."
+      ],
+      "successCriteria": [
+        "Greets politely",
+        "Uses please and thank you"
+      ],
+      "previousKnowledge": "Children know each other’s names and have made a class promise to be kind.",
+      "vocabulary": [
+        "good morning",
+        "please",
+        "thank you",
+        "excuse me",
+        "sorry",
+        "polite"
+      ],
+      "resources": [
+        "A puppet",
+        "A tray of cups",
+        "Record sheet"
+      ],
+      "starter": "Say \"The puppet wants a drink. Show him how to ask.\"",
+      "teacherActivities": [
+        "Ask the child to greet the puppet.",
+        "Ask the child to ask for a cup with please and say thank you.",
+        "Ask the child what to say after a bump."
+      ],
+      "learnerActivities": [
+        "Child greets the puppet.",
+        "Child asks and thanks.",
+        "Child says sorry or excuse me."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to greet the puppet. Children: Child greets the puppet.",
+        "Step 2. Teacher: Ask the child to ask for a cup with please and say thank you. Children: Child asks and thanks.",
+        "Step 3. Teacher: Ask the child what to say after a bump. Children: Child says sorry or excuse me."
+      ],
+      "practical": {
+        "title": "Polite puppet",
+        "steps": [
+          "Greet the puppet.",
+          "Ask with please.",
+          "Say sorry or thank you."
+        ],
+        "safety": "Observe quietly and never correct a child in front of others. Check allergies for any drink."
+      },
+      "differentiation": {
+        "support": "Say the polite word with the teacher.",
+        "extension": "Ask the child to teach a friend a polite word."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: greets politely; says please; says thank you; says sorry or excuse me appropriately.",
+        "questions": [
+          {
+            "question": "What is the magic word to ask?",
+            "expected": "Please."
+          },
+          {
+            "question": "What do you say when you get something?",
+            "expected": "Thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a manners record",
+        "Uses polite words"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family your best manners.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child using greetings and polite words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A puppet with a cup"
+        ]
+      },
+      "activities": [
+        "Polite puppet"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
