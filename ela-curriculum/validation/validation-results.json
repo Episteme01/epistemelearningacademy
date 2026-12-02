@@ -9,12 +9,12 @@
     "lessons": 2400
   },
   "found": {
-    "programmesComplete": 7,
-    "weeks": 210,
-    "lessons": 1050
+    "programmesComplete": 11,
+    "weeks": 330,
+    "lessons": 1650
   },
   "errorCount": 0,
-  "warningCount": 406,
+  "warningCount": 529,
   "errors": [],
   "warnings": [
     {
@@ -928,61 +928,61 @@
       "id": "ELA-PS-N1-SOC",
       "class": "Nursery 1",
       "subject": "Social Habits",
-      "status": "not-started",
-      "frameworkJson": false,
+      "status": "complete",
+      "frameworkJson": true,
       "termWeeks": [
-        0,
-        0,
-        0
+        10,
+        10,
+        10
       ],
-      "weeks": 0,
-      "lessons": 0,
-      "missingWeeks": 30
+      "weeks": 30,
+      "lessons": 150,
+      "missingWeeks": 0
     },
     {
       "id": "ELA-PS-N2-NUM",
       "class": "Nursery 2",
       "subject": "Numeracy",
-      "status": "not-started",
-      "frameworkJson": false,
+      "status": "complete",
+      "frameworkJson": true,
       "termWeeks": [
-        0,
-        0,
-        0
+        10,
+        10,
+        10
       ],
-      "weeks": 0,
-      "lessons": 0,
-      "missingWeeks": 30
+      "weeks": 30,
+      "lessons": 150,
+      "missingWeeks": 0
     },
     {
       "id": "ELA-PS-N2-LIT",
       "class": "Nursery 2",
       "subject": "Literacy",
-      "status": "not-started",
-      "frameworkJson": false,
+      "status": "complete",
+      "frameworkJson": true,
       "termWeeks": [
-        0,
-        0,
-        0
+        10,
+        10,
+        10
       ],
-      "weeks": 0,
-      "lessons": 0,
-      "missingWeeks": 30
+      "weeks": 30,
+      "lessons": 150,
+      "missingWeeks": 0
     },
     {
       "id": "ELA-PS-N2-SCI",
       "class": "Nursery 2",
       "subject": "Science",
-      "status": "not-started",
-      "frameworkJson": false,
+      "status": "complete",
+      "frameworkJson": true,
       "termWeeks": [
-        0,
-        0,
-        0
+        10,
+        10,
+        10
       ],
-      "weeks": 0,
-      "lessons": 0,
-      "missingWeeks": 30
+      "weeks": 30,
+      "lessons": 150,
+      "missingWeeks": 0
     },
     {
       "id": "ELA-PS-N2-SOC",
