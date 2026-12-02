@@ -66,7 +66,7 @@ export const DEFAULT_PROGRAMMES = [
 
 { slug: 'ict', title: 'ICT & Graphics Design', summary: 'Develop essential digital literacy, computer skills and creative abilities through practical ICT training and introductory graphic design.', image: IMAGES.graphics, link: '/ict-digital-skills' },
 
-{ slug: 'skills', title: 'Skills & Capacity Development', summary: 'Build practical communication and academic skills through IELTS preparation, English proficiency and Nelson handwriting training.', image: IMAGES.skills, link: '/ela-ignite' },
+{ slug: 'skills', title: 'ELA IGNITE (Skills & Capacity Development)', summary: 'Build practical communication and academic skills through IELTS preparation, English proficiency and Nelson handwriting training.', image: IMAGES.skills, link: '/ela-ignite' },
 
 { slug: 'mentorship', title: 'Mentorship & Counselling', summary: 'Guidance for learners aged 7–15, focusing on confidence, motivation, study habits, personal responsibility and positive character development.', image: IMAGES.mentorship, link: '/ela-ignite' },
 
