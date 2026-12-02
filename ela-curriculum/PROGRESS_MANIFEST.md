@@ -6,10 +6,10 @@ Updated at the end of every batch. Counts come from `tools/validate.mjs`; see `v
 
 | Item | Done | Target |
 | --- | --- | --- |
-| Programmes complete | 5 (Toddler Numeracy, Literacy, Science, Social Habits; Nursery 1 Numeracy; all draft) | 16 |
-| Programme frameworks written | 5 (all Toddler subjects and Nursery 1 Numeracy; each with 30-week scope and sequence) | 16 |
-| Weekly plans | 150 | 480 |
-| Daily lessons | 750 | 2,400 |
+| Programmes complete | 7 (all four Toddler subjects; Nursery 1 Numeracy, Literacy and Science; all draft) | 16 |
+| Programme frameworks written | 7 (all Toddler subjects and Nursery 1 Numeracy, Literacy and Science; each with 30-week scope and sequence) | 16 |
+| Weekly plans | 210 | 480 |
+| Daily lessons | 1,050 | 2,400 |
 
 ## Batch log
 
@@ -24,16 +24,18 @@ Updated at the end of every batch. Counts come from `tools/validate.mjs`; see `v
 | 5 | Toddler Science complete: framework, 30-week scope, Terms 1 to 3 (150 lessons) and term schemes of work | Passes validator (0 errors); 105 warnings across three programmes, mostly short Day 5 presentations | Status draft. Untested with children; science activities need a safety read-through by the school |
 | 6 | Toddler Social Habits complete: framework, 30-week scope, Terms 1 to 3 (150 lessons) and term schemes of work. The Toddler class is now complete (600 lessons) | Passes validator (0 errors); 205 warnings across four programmes, mostly short Day 5 presentations | Status draft. Week 6 of Term 3 (body safety) must be checked against the school safeguarding policy and shared with parents before use; untested with children |
 | 7 | Nursery 1 Numeracy complete: framework, 30-week scope, Terms 1 to 3 (150 lessons) and term schemes of work | Passes validator (0 errors); 324 warnings across five programmes, mostly short Day 5 presentations | Status draft. Money week uses play money only; untested with children |
+| 8 | Nursery 1 Literacy complete: framework, 30-week scope following the ELA phonics sequence (Set 1 in Term 1, Set 2 in Term 2, Set 3 in Term 3), Terms 1 to 3 (150 lessons) and term schemes of work | Passes validator (0 errors); 364 warnings across six programmes, mostly short Day 5 presentations | Status draft. Pure-sound pronunciation and the decodable word lists need a phonics-trained teacher's check; the sample stories (The Hen and the Seed, Dog Looks for His Drum) are ELA originals; untested with children |
+| 9 | Nursery 1 Science complete: framework, 30-week scope, Terms 1 to 3 (150 lessons) and term schemes of work | Passes validator (0 errors); 406 warnings across seven programmes, mostly short Day 5 presentations | Status draft. Untested with children. Water, seeds, magnets, sun, soil, litter and tasting activities need a school safety read-through (large magnets only; no looking at the sun; gloves and hand-washing) |
 
 ## Remaining for Toddler Numeracy and Literacy
 
 - Enrich Term 1 Weeks 3 to 5 and the Day 5 lessons flagged by the validator
-- Enrich short Day 5 and review lessons in Toddler Literacy, Science and Social Habits and Nursery 1 Numeracy (same validator warning)
+- Enrich short Day 5 and review lessons in Toddler Literacy, Science and Social Habits and Nursery 1 Numeracy, Literacy and Science (same validator warning)
 - Check the phonics sequence and the pure-sound pronunciation guidance with a phonics-trained teacher
 
 ## Remaining programmes (not started)
 
-Nursery 1 Literacy, Science and Social Habits; Nursery 2 and Reception (all four subjects each). Each needs a framework, scope and 150 lessons.
+Nursery 1 Social Habits; Nursery 2 and Reception (all four subjects each). Each needs a framework, scope and 150 lessons.
 
 ## Status of everything written
 
