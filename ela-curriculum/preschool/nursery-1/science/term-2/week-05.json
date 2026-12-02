@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-N1-SCI-T2-W05",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 2,
+  "week": 5,
+  "title": "Animal hunt",
+  "topic": "Consolidation",
+  "subtopics": [
+    "A nature walk",
+    "Recording what we saw",
+    "Animal riddles"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will look for animals around the school and record what they see.",
+    "Children will describe an animal for others to guess."
+  ],
+  "vocabulary": [
+    "hunt",
+    "look",
+    "record",
+    "riddle",
+    "habitat",
+    "find"
+  ],
+  "content": "A nature walk, recording what we saw, and animal riddles.",
+  "teachingActivities": "This week children apply what they know on a short, well-supervised walk around the school grounds; set rules first (look, do not touch, stay together); count children before, during and after the walk; stay away from bushes, holes, water and any area with snakes or stinging insects; record sightings with tally marks or pictures.",
+  "learnerActivities": "Find and name animals outdoors, record what they see and describe an animal for others to guess.",
+  "resources": [
+    "A clipboard with a recording sheet for each pair",
+    "A magnifier",
+    "Pictures of animals likely to be seen",
+    "A bag for riddle cards",
+    "Crayons",
+    "A first aid kit carried by an adult"
+  ],
+  "assessment": "Observe whether each child finds and names animals outdoors and describes an animal.",
+  "expectedOutcomes": [
+    "Finds and names animals outdoors.",
+    "Describes an animal for others to guess."
+  ],
+  "crossCurricular": [
+    "Numeracy: tallying and counting",
+    "Literacy: riddles and descriptions",
+    "Social Habits: staying together and quiet looking"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T2-W05-D01",
+      "title": "Planning our animal walk",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "A nature walk",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will plan a walk, say the safety rules and predict which animals they will see."
+      ],
+      "successCriteria": [
+        "Says one walking rule",
+        "Predicts an animal they will see"
+      ],
+      "previousKnowledge": "Children can name and describe animals, homes, babies and minibeasts.",
+      "vocabulary": [
+        "hunt",
+        "look",
+        "record",
+        "riddle",
+        "habitat",
+        "find"
+      ],
+      "resources": [
+        "A recording sheet",
+        "Pictures of animals likely to be seen",
+        "A puppet"
+      ],
+      "starter": "Say \"We are going on an animal hunt. What animals do you think we will see?\"",
+      "teacherActivities": [
+        "Show a recording sheet with animal pictures and a tally box for each.",
+        "Ask children to predict which animal they will see most.",
+        "Practise the rules: stay together, look, do not touch.",
+        "Practise walking quietly in a line."
+      ],
+      "learnerActivities": [
+        "Children look and name each animal.",
+        "Child points to a prediction.",
+        "Children say the rules.",
+        "Children walk quietly in a line."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a recording sheet with animal pictures and a tally box for each. Children: Children look and name each animal.",
+        "Step 2. Teacher: Ask children to predict which animal they will see most. Children: Child points to a prediction.",
+        "Step 3. Teacher: Practise the rules: stay together, look, do not touch. Children: Children say the rules.",
+        "Step 4. Teacher: Practise walking quietly in a line. Children: Children walk quietly in a line."
+      ],
+      "practical": {
+        "title": "Walk plan",
+        "steps": [
+          "Look at the sheet.",
+          "Say the rules.",
+          "Practise walking in a line."
+        ],
+        "safety": "Set clear rules and use a partner system with an adult at the front and back. Count children before and after each move."
+      },
+      "differentiation": {
+        "support": "Practise with a partner and an adult.",
+        "extension": "Ask the child to say why we stay together."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a walking rule?",
+            "expected": "Stay together."
+          },
+          {
+            "question": "What will you see?",
+            "expected": "A bird or an ant."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says the walking rules",
+        "Predicts which animals they will see"
+      ],
+      "conclusion": "Put away the sheets and say well done.",
+      "homeConnection": "Tell a grown-up the rules of our animal walk.",
+      "teacherReflection": [
+        "Which children could show \"plan a walk, say the safety rules and predict which animals they will see\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLAN",
+          "RULES"
+        ],
+        "pictures": [
+          "A recording sheet"
+        ]
+      },
+      "activities": [
+        "Walk plan"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W05-D02",
+      "title": "The animal hunt",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "A nature walk",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will go on a short walk and look for animals and their signs."
+      ],
+      "successCriteria": [
+        "Finds an animal or sign of one",
+        "Records it on the sheet"
+      ],
+      "previousKnowledge": "Children can name and describe animals, homes, babies and minibeasts.",
+      "vocabulary": [
+        "hunt",
+        "look",
+        "record",
+        "riddle",
+        "habitat",
+        "find"
+      ],
+      "resources": [
+        "Recording sheets",
+        "Magnifiers",
+        "A clipboard",
+        "An adult helper at the front and back"
+      ],
+      "starter": "Say \"Put on your looking eyes. Quiet feet. Let us go.\"",
+      "teacherActivities": [
+        "Walk slowly around the school grounds and stop at three places.",
+        "At each place ask \"What can you see?\" and help children look.",
+        "Let children tick or tally each animal on their sheet.",
+        "Return to class and wash hands."
+      ],
+      "learnerActivities": [
+        "Children walk quietly and stop at each place.",
+        "Child names an animal or sign.",
+        "Child records an animal.",
+        "Children wash their hands."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Walk slowly around the school grounds and stop at three places. Children: Children walk quietly and stop at each place.",
+        "Step 2. Teacher: At each place ask \"What can you see?\" and help children look. Children: Child names an animal or sign.",
+        "Step 3. Teacher: Let children tick or tally each animal on their sheet. Children: Child records an animal.",
+        "Step 4. Teacher: Return to class and wash hands. Children: Children wash their hands."
+      ],
+      "practical": {
+        "title": "Animal hunt",
+        "steps": [
+          "Walk quietly.",
+          "Look carefully.",
+          "Record what you see."
+        ],
+        "safety": "Stay in safe, supervised areas, away from bushes, holes and water. Do not touch any animal, nest or insect, count children often and wash hands after."
+      },
+      "differentiation": {
+        "support": "Walk with an adult and point to what you see.",
+        "extension": "Ask the child to find three different animals."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you see?",
+            "expected": "An animal or sign."
+          },
+          {
+            "question": "Where was it?",
+            "expected": "On a wall, tree or ground."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds animals outdoors",
+        "Records what they see"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Go on a safe animal hunt in your compound with a grown-up.",
+      "teacherReflection": [
+        "Which children could show \"go on a short walk and look for animals and their signs\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HUNT",
+          "SEE"
+        ],
+        "pictures": [
+          "Children on a nature walk"
+        ]
+      },
+      "activities": [
+        "Animal hunt"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W05-D03",
+      "title": "Our hunt results",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Recording what we saw",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will add up what the class saw and make a simple graph."
+      ],
+      "successCriteria": [
+        "Counts animals seen",
+        "Says which was seen most"
+      ],
+      "previousKnowledge": "Children can name and describe animals, homes, babies and minibeasts.",
+      "vocabulary": [
+        "hunt",
+        "look",
+        "record",
+        "riddle",
+        "habitat",
+        "find"
+      ],
+      "resources": [
+        "Recording sheets",
+        "A large picture graph",
+        "Stickers or pictures"
+      ],
+      "starter": "Say \"Let us see what we found. Which animal did we see most?\"",
+      "teacherActivities": [
+        "Ask each pair to say what they saw and add a sticker to the graph.",
+        "Count each column together.",
+        "Ask \"Which animal did we see most? Which least?\"",
+        "Compare with the predictions."
+      ],
+      "learnerActivities": [
+        "Pairs add stickers to the graph.",
+        "Children count each column.",
+        "Child says most and least.",
+        "Children say whether they were right."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask each pair to say what they saw and add a sticker to the graph. Children: Pairs add stickers to the graph.",
+        "Step 2. Teacher: Count each column together. Children: Children count each column.",
+        "Step 3. Teacher: Ask \"Which animal did we see most? Which least?\" Children: Child says most and least.",
+        "Step 4. Teacher: Compare with the predictions. Children: Children say whether they were right."
+      ],
+      "practical": {
+        "title": "Hunt graph",
+        "steps": [
+          "Add a sticker.",
+          "Count the column.",
+          "Say most and least."
+        ],
+        "safety": "Use non-toxic stickers and keep them away from mouths. Keep the graph at child height."
+      },
+      "differentiation": {
+        "support": "Add one sticker and count one column.",
+        "extension": "Ask the child to say how many more ants than birds."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which did we see most?",
+            "expected": "The tallest column."
+          },
+          {
+            "question": "How many ants?",
+            "expected": "The number counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts and records animals",
+        "Says most and least"
+      ],
+      "conclusion": "Look at the graph and say well done.",
+      "homeConnection": "Count animals you see at home and tell your family.",
+      "teacherReflection": [
+        "Which children could show \"add up what the class saw and make a simple graph\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MOST",
+          "LEAST"
+        ],
+        "pictures": [
+          "A graph of animals seen"
+        ]
+      },
+      "activities": [
+        "Hunt graph"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W05-D04",
+      "title": "Animal riddles",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Animal riddles",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will describe an animal for others to guess and solve riddles."
+      ],
+      "successCriteria": [
+        "Gives a clue about an animal",
+        "Guesses a riddle"
+      ],
+      "previousKnowledge": "Children can name and describe animals, homes, babies and minibeasts.",
+      "vocabulary": [
+        "hunt",
+        "look",
+        "record",
+        "riddle",
+        "habitat",
+        "find"
+      ],
+      "resources": [
+        "Animal pictures in a bag",
+        "Riddle cards",
+        "A puppet"
+      ],
+      "starter": "Say \"I have four legs. I say woof. I live in a kennel. What am I?\"",
+      "teacherActivities": [
+        "Say a riddle and ask children to guess.",
+        "Show the picture to check.",
+        "Help children make a riddle about an animal.",
+        "Play several rounds."
+      ],
+      "learnerActivities": [
+        "Children guess the animal.",
+        "Children say whether they were right.",
+        "Child gives a clue.",
+        "Children give and guess riddles."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say a riddle and ask children to guess. Children: Children guess the animal.",
+        "Step 2. Teacher: Show the picture to check. Children: Children say whether they were right.",
+        "Step 3. Teacher: Help children make a riddle about an animal. Children: Child gives a clue.",
+        "Step 4. Teacher: Play several rounds. Children: Children give and guess riddles."
+      ],
+      "practical": {
+        "title": "Animal riddles",
+        "steps": [
+          "Pick a picture secretly.",
+          "Give a clue.",
+          "Let friends guess."
+        ],
+        "safety": "Use large cards with rounded corners and sit in a circle. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Give one clue and show the picture.",
+        "extension": "Ask the child to give three clues in a row."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What am I?",
+            "expected": "The animal."
+          },
+          {
+            "question": "What clue helped?",
+            "expected": "A fact such as feathers."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Gives clues about an animal",
+        "Solves animal riddles"
+      ],
+      "conclusion": "Put the cards away and say well done.",
+      "homeConnection": "Make up an animal riddle for your family.",
+      "teacherReflection": [
+        "Which children could show \"describe an animal for others to guess and solve riddles\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RIDDLE",
+          "CLUE"
+        ],
+        "pictures": [
+          "A riddle card"
+        ]
+      },
+      "activities": [
+        "Animal riddles"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W05-D05",
+      "title": "Week 5 animal hunt check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Animal riddles",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child finds, names and describes animals."
+      ],
+      "successCriteria": [
+        "Names animals",
+        "Describes an animal"
+      ],
+      "previousKnowledge": "Children can name and describe animals, homes, babies and minibeasts.",
+      "vocabulary": [
+        "hunt",
+        "look",
+        "record",
+        "riddle",
+        "habitat",
+        "find"
+      ],
+      "resources": [
+        "Recording sheets",
+        "Animal pictures",
+        "Class record sheet"
+      ],
+      "starter": "Sing an animal song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: name and sort, riddles and tally.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: name and sort, riddles and tally. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Animal stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use large cards. Keep floors clear and cards out of mouths."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two animals.",
+        "extension": "Ask a confident child to explain how to find an animal."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: finds animals outdoors; records what they see; counts and says most and least; describes an animal.",
+        "questions": [
+          {
+            "question": "What animal did you find?",
+            "expected": "The animal seen."
+          },
+          {
+            "question": "Describe an animal.",
+            "expected": "A clue such as four legs."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 5",
+        "Finds and describes animals with support"
+      ],
+      "conclusion": "Sing the animal song and wave goodbye.",
+      "homeConnection": "Keep looking for animals at home safely.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child finds, names and describes animals\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Hunt"
+        ],
+        "pictures": [
+          "Photos of animal stations"
+        ]
+      },
+      "activities": [
+        "Animal stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

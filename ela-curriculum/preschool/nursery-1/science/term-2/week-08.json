@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-N1-SCI-T2-W08",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 2,
+  "week": 8,
+  "title": "What plants need",
+  "topic": "Plants",
+  "subtopics": [
+    "Plants need water",
+    "Plants need light",
+    "A fair test with two plants"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say that plants need water and light to grow.",
+    "Children will compare plants that have and do not have water."
+  ],
+  "vocabulary": [
+    "water",
+    "light",
+    "sun",
+    "grow",
+    "dry",
+    "healthy"
+  ],
+  "content": "Plants need water, plants need light, and a fair test with two plants.",
+  "teachingActivities": "The key idea is that plants need water and light; use two identical plants or seedlings and change only one thing (water or light); introduce \"fair test\" as \"we change one thing and keep everything else the same\"; predict first and record with drawings each day; do not let any plant die without discussion and then care for a replacement; accept children’s ideas and let the plants answer; wash hands after handling plants.",
+  "learnerActivities": "Say that plants need water and light and compare two plants in a fair test.",
+  "resources": [
+    "Four identical seedlings or cuttings in cups",
+    "Water jug",
+    "A dark cupboard and a bright windowsill",
+    "Pictures of healthy and unhealthy plants",
+    "A recording chart",
+    "A hand lens"
+  ],
+  "assessment": "Observe whether each child says that plants need water and light and compares two plants.",
+  "expectedOutcomes": [
+    "Says that plants need water and light.",
+    "Compares two plants and says which is healthier."
+  ],
+  "crossCurricular": [
+    "Numeracy: measuring and comparing",
+    "Literacy: because words",
+    "Social Habits: responsibility"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T2-W08-D01",
+      "title": "Plants need water",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Plants need water",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will predict what happens to a plant that has no water and compare two plants."
+      ],
+      "successCriteria": [
+        "Predicts what happens without water",
+        "Says plants need water"
+      ],
+      "previousKnowledge": "Children have planted seeds and watched them grow.",
+      "vocabulary": [
+        "water",
+        "light",
+        "sun",
+        "grow",
+        "dry",
+        "healthy"
+      ],
+      "resources": [
+        "Two identical seedlings",
+        "A water jug",
+        "A recording chart",
+        "Pictures of healthy and wilted plants"
+      ],
+      "starter": "Show two plants and ask \"What if we give one water and not the other?\"",
+      "teacherActivities": [
+        "Ask children to predict what will happen to the plant with no water.",
+        "Water one plant and not the other and label them.",
+        "Show pictures of healthy and wilted plants.",
+        "Record the start of the test on the chart."
+      ],
+      "learnerActivities": [
+        "Child points to a prediction.",
+        "Children help water and label.",
+        "Children say healthy or wilted.",
+        "Child draws the two plants."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to predict what will happen to the plant with no water. Children: Child points to a prediction.",
+        "Step 2. Teacher: Water one plant and not the other and label them. Children: Children help water and label.",
+        "Step 3. Teacher: Show pictures of healthy and wilted plants. Children: Children say healthy or wilted.",
+        "Step 4. Teacher: Record the start of the test on the chart. Children: Child draws the two plants."
+      ],
+      "practical": {
+        "title": "Water test",
+        "steps": [
+          "Water one plant.",
+          "Do not water the other.",
+          "Draw them both."
+        ],
+        "safety": "Use identical seedlings, wash hands after touching soil and mop spills at once. Plan to water the dry plant afterwards so that it recovers."
+      },
+      "differentiation": {
+        "support": "Water one plant with an adult.",
+        "extension": "Ask the child to say why the test is fair."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you think will happen?",
+            "expected": "The dry plant will droop."
+          },
+          {
+            "question": "What do plants need?",
+            "expected": "Water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Predicts what happens without water",
+        "Says plants need water"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Water a plant at home and watch it for a week.",
+      "teacherReflection": [
+        "Which children could show \"predict what happens to a plant that has no water and compare two plants\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WATER",
+          "PLANT"
+        ],
+        "pictures": [
+          "A healthy plant",
+          "A wilted plant"
+        ]
+      },
+      "activities": [
+        "Water test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W08-D02",
+      "title": "Plants need light",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Plants need light",
+      "dayType": "explore",
+      "objectives": [
+        "Children will predict what happens to a plant kept in the dark and compare two plants."
+      ],
+      "successCriteria": [
+        "Predicts what happens without light",
+        "Says plants need light"
+      ],
+      "previousKnowledge": "Children have planted seeds and watched them grow.",
+      "vocabulary": [
+        "water",
+        "light",
+        "sun",
+        "grow",
+        "dry",
+        "healthy"
+      ],
+      "resources": [
+        "Two identical seedlings",
+        "A dark cupboard and a bright windowsill",
+        "A recording chart",
+        "A torch"
+      ],
+      "starter": "Say \"Plants live outside in the sun. What if a plant lives in the dark?\"",
+      "teacherActivities": [
+        "Ask children to predict what will happen to a plant in the dark.",
+        "Put one plant on the windowsill and one in the cupboard, both watered the same.",
+        "Explain that we will look again in a few days.",
+        "Record the start on the chart."
+      ],
+      "learnerActivities": [
+        "Child points to a prediction.",
+        "Children help place the plants.",
+        "Children say when they will look.",
+        "Child draws the two plants."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to predict what will happen to a plant in the dark. Children: Child points to a prediction.",
+        "Step 2. Teacher: Put one plant on the windowsill and one in the cupboard, both watered the same. Children: Children help place the plants.",
+        "Step 3. Teacher: Explain that we will look again in a few days. Children: Children say when they will look.",
+        "Step 4. Teacher: Record the start on the chart. Children: Child draws the two plants."
+      ],
+      "practical": {
+        "title": "Light test",
+        "steps": [
+          "Put one plant in the light.",
+          "Put one in the dark.",
+          "Draw them both."
+        ],
+        "safety": "Use identical seedlings and keep the dark cupboard away from children’s access. Wash hands after plants and soil and mop spills."
+      },
+      "differentiation": {
+        "support": "Place one plant with an adult.",
+        "extension": "Ask the child to say what we kept the same."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which plant will be healthier?",
+            "expected": "The one in the light."
+          },
+          {
+            "question": "What do plants need?",
+            "expected": "Light."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Predicts what happens without light",
+        "Says plants need light"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Put a plant by a window and watch it lean towards the light.",
+      "teacherReflection": [
+        "Which children could show \"predict what happens to a plant kept in the dark and compare two plants\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LIGHT",
+          "DARK"
+        ],
+        "pictures": [
+          "A plant in the light",
+          "A plant in the dark"
+        ]
+      },
+      "activities": [
+        "Light test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W08-D03",
+      "title": "Checking our plants",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "A fair test with two plants",
+      "dayType": "practise",
+      "objectives": [
+        "Children will look at their test plants and say what has changed."
+      ],
+      "successCriteria": [
+        "Compares two plants",
+        "Says which is healthier"
+      ],
+      "previousKnowledge": "Children have planted seeds and watched them grow.",
+      "vocabulary": [
+        "water",
+        "light",
+        "sun",
+        "grow",
+        "dry",
+        "healthy"
+      ],
+      "resources": [
+        "The test plants",
+        "The recording chart",
+        "Crayons",
+        "A hand lens"
+      ],
+      "starter": "Say \"Let us look at our plants. What has changed?\"",
+      "teacherActivities": [
+        "Bring the test plants and ask children to compare them.",
+        "Ask \"Which plant looks healthier? Why?\"",
+        "Draw what they see on the chart.",
+        "Water the dry plant and move the dark plant into the light so that both recover."
+      ],
+      "learnerActivities": [
+        "Children look and compare.",
+        "Child says which and why.",
+        "Child draws the plants.",
+        "Children help care for the plants."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Bring the test plants and ask children to compare them. Children: Children look and compare.",
+        "Step 2. Teacher: Ask \"Which plant looks healthier? Why?\" Children: Child says which and why.",
+        "Step 3. Teacher: Draw what they see on the chart. Children: Child draws the plants.",
+        "Step 4. Teacher: Water the dry plant and move the dark plant into the light so that both recover. Children: Children help care for the plants."
+      ],
+      "practical": {
+        "title": "Compare plants",
+        "steps": [
+          "Look at both plants.",
+          "Say what is different.",
+          "Draw them."
+        ],
+        "safety": "Wash hands after touching plants or soil and mop spills at once. Care for the plants after the test so that they recover."
+      },
+      "differentiation": {
+        "support": "Point to the healthier plant.",
+        "extension": "Ask the child to explain what the plant needs."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which plant is healthier?",
+            "expected": "The watered plant in the light."
+          },
+          {
+            "question": "Why is it healthier?",
+            "expected": "It had water and light."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares two plants",
+        "Says what plants need"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Look after a plant at home and say what it needs.",
+      "teacherReflection": [
+        "Which children could show \"look at their test plants and say what has changed\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HEALTHY",
+          "COMPARE"
+        ],
+        "pictures": [
+          "Two plants side by side"
+        ]
+      },
+      "activities": [
+        "Compare plants"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W08-D04",
+      "title": "A fair test",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "A fair test with two plants",
+      "dayType": "apply",
+      "objectives": [
+        "Children will say what makes a test fair and plan their own simple test."
+      ],
+      "successCriteria": [
+        "Says what changes and what stays the same",
+        "Plans a simple test"
+      ],
+      "previousKnowledge": "Children have planted seeds and watched them grow.",
+      "vocabulary": [
+        "water",
+        "light",
+        "sun",
+        "grow",
+        "dry",
+        "healthy"
+      ],
+      "resources": [
+        "Four identical cups",
+        "Cotton wool and cress or mustard seeds (not eaten)",
+        "A planning sheet",
+        "A jug"
+      ],
+      "starter": "Say \"A fair test changes only one thing. What did we change last time?\"",
+      "teacherActivities": [
+        "Remind children that we changed water or light and kept the rest the same.",
+        "Show cups and ask what we could test, such as how much water.",
+        "Help children plan with a picture sheet: change, keep the same, watch.",
+        "Start the test with seeds in cups."
+      ],
+      "learnerActivities": [
+        "Children say what we changed.",
+        "Child suggests a test.",
+        "Child fills in the picture sheet.",
+        "Child sets up their test."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Remind children that we changed water or light and kept the rest the same. Children: Children say what we changed.",
+        "Step 2. Teacher: Show cups and ask what we could test, such as how much water. Children: Child suggests a test.",
+        "Step 3. Teacher: Help children plan with a picture sheet: change, keep the same, watch. Children: Child fills in the picture sheet.",
+        "Step 4. Teacher: Start the test with seeds in cups. Children: Child sets up their test."
+      ],
+      "practical": {
+        "title": "Plan a fair test",
+        "steps": [
+          "Choose what to change.",
+          "Keep the rest the same.",
+          "Start the test."
+        ],
+        "safety": "Use seeds that are not eaten and supervise closely because seeds are choking hazards. Wash hands after soil and mop spills."
+      },
+      "differentiation": {
+        "support": "Plan with an adult using two choices.",
+        "extension": "Ask the child to predict the results before testing."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What are you changing?",
+            "expected": "The water or light."
+          },
+          {
+            "question": "What stays the same?",
+            "expected": "The cups and seeds."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says what makes a test fair",
+        "Plans a simple test"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Do a simple plant test at home with a grown-up.",
+      "teacherReflection": [
+        "Which children could show \"say what makes a test fair and plan their own simple test\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAIR",
+          "TEST"
+        ],
+        "pictures": [
+          "Cups for a fair test"
+        ]
+      },
+      "activities": [
+        "Plan a fair test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W08-D05",
+      "title": "Week 8 plants need check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "A fair test with two plants",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child talks about what plants need and fair tests."
+      ],
+      "successCriteria": [
+        "Says that plants need water and light",
+        "Compares two plants"
+      ],
+      "previousKnowledge": "Children have planted seeds and watched them grow.",
+      "vocabulary": [
+        "water",
+        "light",
+        "sun",
+        "grow",
+        "dry",
+        "healthy"
+      ],
+      "resources": [
+        "Plants",
+        "Charts",
+        "Class record sheet"
+      ],
+      "starter": "Sing a plant song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: water plants, compare plants and plan a test.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: water plants, compare plants and plan a test. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Plant stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and keep seeds covered and counted. Wash hands after soil and keep floors clear."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two plants.",
+        "extension": "Ask a confident child to explain a fair test."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: predicts before testing; says plants need water; says plants need light; compares two plants and says which is healthier.",
+        "questions": [
+          {
+            "question": "What do plants need?",
+            "expected": "Water and light."
+          },
+          {
+            "question": "Why is it a fair test?",
+            "expected": "We change one thing."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 8",
+        "Talks about plant needs with support"
+      ],
+      "conclusion": "Sing the plant song and wave goodbye.",
+      "homeConnection": "Keep caring for plants at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child talks about what plants need and fair tests\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Plants need"
+        ],
+        "pictures": [
+          "Photos of plant stations"
+        ]
+      },
+      "activities": [
+        "Plant stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

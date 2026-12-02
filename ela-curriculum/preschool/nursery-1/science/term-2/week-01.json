@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N1-SCI-T2-W01",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 2,
+  "week": 1,
+  "title": "Animals and their groups",
+  "topic": "Animals",
+  "subtopics": [
+    "Pets and farm animals",
+    "Wild animals",
+    "Sorting animals into groups"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name pets, farm animals and wild animals.",
+    "Children will sort animals into groups."
+  ],
+  "vocabulary": [
+    "animal",
+    "pet",
+    "farm",
+    "wild",
+    "group",
+    "zoo"
+  ],
+  "content": "Pets and farm animals, wild animals, and sorting animals into groups.",
+  "teachingActivities": "Use pictures, toy animals, animal sounds and children’s own experiences; name animals children see in Ilorin (goat, hen, dog, cat, sheep, cow, lizard, bird, ant); never ask children to handle real animals; teach that some animals are wild and must be left alone; explain that animals are living things; accept home-language animal names; be sensitive to children who fear animals.",
+  "learnerActivities": "Name pets, farm animals and wild animals and sort animals into groups.",
+  "resources": [
+    "Toy animals and animal pictures",
+    "Animal sound recordings or the teacher’s voice",
+    "Hoops for sorting",
+    "A puppet",
+    "A farm picture",
+    "A wild animal picture"
+  ],
+  "assessment": "Observe whether each child names six animals and sorts them into two groups.",
+  "expectedOutcomes": [
+    "Names six animals.",
+    "Sorts animals into two groups."
+  ],
+  "crossCurricular": [
+    "Literacy: animal names and sounds",
+    "Numeracy: sorting and counting animals",
+    "Social Habits: kindness to animals"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T2-W01-D01",
+      "title": "Pets and farm animals",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Pets and farm animals",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name pets and farm animals and say what we get from some of them."
+      ],
+      "successCriteria": [
+        "Names three pets or farm animals",
+        "Says one thing we get from a farm animal"
+      ],
+      "previousKnowledge": "Children can name some animals from Toddler class and have investigated senses, materials, water and weather this year.",
+      "vocabulary": [
+        "animal",
+        "pet",
+        "farm",
+        "wild",
+        "group",
+        "zoo"
+      ],
+      "resources": [
+        "Toy or picture animals: dog, cat, hen, goat, cow, sheep",
+        "A farm picture",
+        "A puppet"
+      ],
+      "starter": "Make an animal sound and say \"Which animal says this? Is it a pet or a farm animal?\"",
+      "teacherActivities": [
+        "Show pictures of a dog and a cat and say \"These are pets. They live with people.\"",
+        "Show a hen, goat, cow and sheep and say \"These are farm animals.\"",
+        "Ask \"What do we get from a hen? From a cow?\"",
+        "Play the animal sound game."
+      ],
+      "learnerActivities": [
+        "Children name the pets.",
+        "Children name the farm animals.",
+        "Child says eggs or milk.",
+        "Children make the sound of each animal shown."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of a dog and a cat and say \"These are pets. They live with people.\" Children: Children name the pets.",
+        "Step 2. Teacher: Show a hen, goat, cow and sheep and say \"These are farm animals.\" Children: Children name the farm animals.",
+        "Step 3. Teacher: Ask \"What do we get from a hen? From a cow?\" Children: Child says eggs or milk.",
+        "Step 4. Teacher: Play the animal sound game. Children: Children make the sound of each animal shown."
+      ],
+      "practical": {
+        "title": "Animal sounds",
+        "steps": [
+          "Choose an animal picture.",
+          "Make its sound.",
+          "Say pet or farm."
+        ],
+        "safety": "Use toy animals and pictures only and never ask children to touch real animals. Wash hands if any child has handled animals at home."
+      },
+      "differentiation": {
+        "support": "Match two animals to their sounds.",
+        "extension": "Ask the child to say what a farmer does for the animals."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is a dog a pet or a farm animal?",
+            "expected": "A pet."
+          },
+          {
+            "question": "What do we get from a hen?",
+            "expected": "Eggs."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names pets and farm animals",
+        "Says what we get from some of them"
+      ],
+      "conclusion": "Put the toys back and say goodbye to the animals.",
+      "homeConnection": "Talk about animals you see near your home.",
+      "teacherReflection": [
+        "Which children could show \"name pets and farm animals and say what we get from some of them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PET",
+          "FARM",
+          "ANIMAL"
+        ],
+        "pictures": [
+          "A dog",
+          "A hen",
+          "A goat"
+        ]
+      },
+      "activities": [
+        "Animal sounds"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W01-D02",
+      "title": "Wild animals",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Wild animals",
+      "dayType": "explore",
+      "objectives": [
+        "Children will name wild animals and say that they live in the wild and must be left alone."
+      ],
+      "successCriteria": [
+        "Names three wild animals",
+        "Says wild animals live in the wild"
+      ],
+      "previousKnowledge": "Children can name some animals from Toddler class and have investigated senses, materials, water and weather this year.",
+      "vocabulary": [
+        "animal",
+        "pet",
+        "farm",
+        "wild",
+        "group",
+        "zoo"
+      ],
+      "resources": [
+        "Pictures of a lion, elephant, monkey, snake and bird",
+        "A jungle picture",
+        "A puppet"
+      ],
+      "starter": "Show a lion picture and say \"This animal does not live with people. It is wild.\"",
+      "teacherActivities": [
+        "Show wild animal pictures and name each.",
+        "Say \"Wild animals live in forests and grasslands. We leave them alone.\"",
+        "Ask why we must not go near wild animals.",
+        "Match each animal to its home picture."
+      ],
+      "learnerActivities": [
+        "Children name or repeat the animal names.",
+        "Children repeat the sentence.",
+        "Child says they can hurt us.",
+        "Child places the animal on a home picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show wild animal pictures and name each. Children: Children name or repeat the animal names.",
+        "Step 2. Teacher: Say \"Wild animals live in forests and grasslands. We leave them alone.\" Children: Children repeat the sentence.",
+        "Step 3. Teacher: Ask why we must not go near wild animals. Children: Child says they can hurt us.",
+        "Step 4. Teacher: Match each animal to its home picture. Children: Child places the animal on a home picture."
+      ],
+      "practical": {
+        "title": "Wild animal match",
+        "steps": [
+          "Look at the picture.",
+          "Name the animal.",
+          "Match it to its home."
+        ],
+        "safety": "Use pictures only and make clear that children must never touch or chase wild animals or snakes. Tell an adult at once if they see one."
+      },
+      "differentiation": {
+        "support": "Name one wild animal and match it with help.",
+        "extension": "Ask the child to say how a wild animal finds food."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a wild animal.",
+            "expected": "A lion or elephant."
+          },
+          {
+            "question": "Where do wild animals live?",
+            "expected": "In the wild."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names wild animals",
+        "Says to leave wild animals alone"
+      ],
+      "conclusion": "Say goodbye to the wild animals and wave.",
+      "homeConnection": "Look for pictures of wild animals in books with your child.",
+      "teacherReflection": [
+        "Which children could show \"name wild animals and say that they live in the wild and must be left alone\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WILD",
+          "LION"
+        ],
+        "pictures": [
+          "A lion",
+          "An elephant"
+        ]
+      },
+      "activities": [
+        "Wild animal match"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W01-D03",
+      "title": "Sorting animals",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Sorting animals into groups",
+      "dayType": "practise",
+      "objectives": [
+        "Children will sort animals into pets, farm animals and wild animals."
+      ],
+      "successCriteria": [
+        "Sorts animals into groups",
+        "Names each group"
+      ],
+      "previousKnowledge": "Children can name some animals from Toddler class and have investigated senses, materials, water and weather this year.",
+      "vocabulary": [
+        "animal",
+        "pet",
+        "farm",
+        "wild",
+        "group",
+        "zoo"
+      ],
+      "resources": [
+        "Toy animals or picture cards",
+        "Three hoops",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet has mixed up all the animals. Can you put them in the right groups?\"",
+      "teacherActivities": [
+        "Lay out the animals and ask children to pick one.",
+        "Ask \"Is it a pet, a farm animal or a wild animal?\"",
+        "Place it in the right hoop.",
+        "Check each hoop and say the animals."
+      ],
+      "learnerActivities": [
+        "Child picks an animal.",
+        "Child says the group.",
+        "Child places the animal.",
+        "Children say the animals in each hoop."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Lay out the animals and ask children to pick one. Children: Child picks an animal.",
+        "Step 2. Teacher: Ask \"Is it a pet, a farm animal or a wild animal?\" Children: Child says the group.",
+        "Step 3. Teacher: Place it in the right hoop. Children: Child places the animal.",
+        "Step 4. Teacher: Check each hoop and say the animals. Children: Children say the animals in each hoop."
+      ],
+      "practical": {
+        "title": "Animal sorting",
+        "steps": [
+          "Pick an animal.",
+          "Say the group.",
+          "Place it in the hoop."
+        ],
+        "safety": "Use large toy animals with no small parts and keep them away from mouths. Supervise sharing."
+      },
+      "differentiation": {
+        "support": "Sort into two groups only.",
+        "extension": "Ask the child to find an animal that could go in two groups."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which group is the lion in?",
+            "expected": "Wild animals."
+          },
+          {
+            "question": "Which group is the goat in?",
+            "expected": "Farm animals."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts animals into groups",
+        "Names the groups"
+      ],
+      "conclusion": "Tidy the animals away and say well done.",
+      "homeConnection": "Sort toy animals into groups at home.",
+      "teacherReflection": [
+        "Which children could show \"sort animals into pets, farm animals and wild animals\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SORT",
+          "GROUPS"
+        ],
+        "pictures": [
+          "Three hoops with animals"
+        ]
+      },
+      "activities": [
+        "Animal sorting"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W01-D04",
+      "title": "Animal sounds and actions",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Pets and farm animals",
+      "dayType": "apply",
+      "objectives": [
+        "Children will act out animals and say what they do and what sound they make."
+      ],
+      "successCriteria": [
+        "Acts like an animal",
+        "Says its sound"
+      ],
+      "previousKnowledge": "Children can name some animals from Toddler class and have investigated senses, materials, water and weather this year.",
+      "vocabulary": [
+        "animal",
+        "pet",
+        "farm",
+        "wild",
+        "group",
+        "zoo"
+      ],
+      "resources": [
+        "Animal pictures",
+        "A drum",
+        "A space"
+      ],
+      "starter": "Say \"Today you are animals. Move and sound like the animal I show.\"",
+      "teacherActivities": [
+        "Show a picture and ask children to act the animal.",
+        "Ask \"How does it move? What does it eat?\"",
+        "Let a child choose a picture and lead the group.",
+        "Settle all the animals to sleep."
+      ],
+      "learnerActivities": [
+        "Children act and make its sound.",
+        "Child says how it moves.",
+        "Child leads the group.",
+        "Children lie down quietly."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture and ask children to act the animal. Children: Children act and make its sound.",
+        "Step 2. Teacher: Ask \"How does it move? What does it eat?\" Children: Child says how it moves.",
+        "Step 3. Teacher: Let a child choose a picture and lead the group. Children: Child leads the group.",
+        "Step 4. Teacher: Settle all the animals to sleep. Children: Children lie down quietly."
+      ],
+      "practical": {
+        "title": "Animal acting",
+        "steps": [
+          "Choose an animal.",
+          "Move like it.",
+          "Make its sound."
+        ],
+        "safety": "Give children space and keep the floor clear. Supervise movement and keep the noise at a gentle level."
+      },
+      "differentiation": {
+        "support": "Move with a friend and make the sound.",
+        "extension": "Ask the child to act two animals and ask friends to guess."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which animal are you?",
+            "expected": "The animal shown."
+          },
+          {
+            "question": "What sound does it make?",
+            "expected": "Its sound."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Acts animals",
+        "Says animal sounds"
+      ],
+      "conclusion": "Put the animals to sleep and say goodnight.",
+      "homeConnection": "Play animal acting games at home with your child.",
+      "teacherReflection": [
+        "Which children could show \"act out animals and say what they do and what sound they make\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ACT",
+          "SOUND"
+        ],
+        "pictures": [
+          "Children acting as animals"
+        ]
+      },
+      "activities": [
+        "Animal acting"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W01-D05",
+      "title": "Week 1 animals check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Sorting animals into groups",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child names and sorts animals."
+      ],
+      "successCriteria": [
+        "Names six animals",
+        "Sorts animals into two groups"
+      ],
+      "previousKnowledge": "Children can name some animals from Toddler class and have investigated senses, materials, water and weather this year.",
+      "vocabulary": [
+        "animal",
+        "pet",
+        "farm",
+        "wild",
+        "group",
+        "zoo"
+      ],
+      "resources": [
+        "Animal toys and pictures",
+        "Hoops",
+        "Class record sheet"
+      ],
+      "starter": "Sing an animal song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: name the animal, sort the animals and animal sounds.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: name the animal, sort the animals and animal sounds. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Animal stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use large toy animals only. Keep floors clear and toys out of mouths."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two groups.",
+        "extension": "Ask a confident child to name ten animals."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names pets and farm animals; names wild animals; sorts animals into groups; makes animal sounds.",
+        "questions": [
+          {
+            "question": "Name a pet.",
+            "expected": "A dog or a cat."
+          },
+          {
+            "question": "Name a wild animal.",
+            "expected": "A lion or monkey."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 1",
+        "Names and sorts animals with support"
+      ],
+      "conclusion": "Sing the animal song and wave goodbye.",
+      "homeConnection": "Keep talking about animals at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child names and sorts animals\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Animals"
+        ],
+        "pictures": [
+          "Photos of animal stations"
+        ]
+      },
+      "activities": [
+        "Animal stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

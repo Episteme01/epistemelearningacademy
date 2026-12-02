@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-N1-SCI-T2-W03",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 2,
+  "week": 3,
+  "title": "Animal homes and babies",
+  "topic": "Animals",
+  "subtopics": [
+    "Where animals live",
+    "Animal babies",
+    "How animals care for their young"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will match animals to their homes.",
+    "Children will match animal babies to their parents."
+  ],
+  "vocabulary": [
+    "home",
+    "nest",
+    "baby",
+    "chick",
+    "puppy",
+    "care"
+  ],
+  "content": "Where animals live, animal babies, and how animals care for their young.",
+  "teachingActivities": "Use pictures and toys; use correct names for animal homes (nest, burrow, hive, kennel, pen, pond, hole) and for babies (chick, puppy, kitten, lamb, kid, calf, tadpole); show that parents care for babies in different ways; be sensitive to children who are separated from parents and keep talk factual and warm; never disturb real nests or animal homes.",
+  "learnerActivities": "Match animals to their homes and babies to their parents and say how parents care for babies.",
+  "resources": [
+    "Pictures of homes: nest, kennel, pond, burrow, pen",
+    "Animal parent and baby pictures",
+    "A toy nest and eggs",
+    "A puppet",
+    "Matching cards"
+  ],
+  "assessment": "Observe whether each child matches three animals to their homes and three babies to parents.",
+  "expectedOutcomes": [
+    "Matches three animals to their homes.",
+    "Matches three babies to parents."
+  ],
+  "crossCurricular": [
+    "Social Habits: families and caring",
+    "Literacy: names of babies",
+    "Numeracy: matching pairs"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T2-W03-D01",
+      "title": "Animal homes",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Where animals live",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will match animals to the places where they live."
+      ],
+      "successCriteria": [
+        "Names three animal homes",
+        "Matches an animal to its home"
+      ],
+      "previousKnowledge": "Children can say what animals eat, how they move and what covers them.",
+      "vocabulary": [
+        "home",
+        "nest",
+        "baby",
+        "chick",
+        "puppy",
+        "care"
+      ],
+      "resources": [
+        "Pictures of a bird and nest, dog and kennel, fish and pond, rabbit and burrow",
+        "Home picture cards",
+        "A puppet"
+      ],
+      "starter": "Say \"Where does a bird live? In a nest. Where does a fish live?\"",
+      "teacherActivities": [
+        "Show a nest and a bird and say \"A bird lives in a nest.\"",
+        "Show a kennel, pond and burrow and name each.",
+        "Show an animal and ask children to find its home.",
+        "Let the puppet put an animal in the wrong home for children to fix."
+      ],
+      "learnerActivities": [
+        "Children say nest.",
+        "Children name each home.",
+        "Child finds the home.",
+        "Child corrects the puppet."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a nest and a bird and say \"A bird lives in a nest.\" Children: Children say nest.",
+        "Step 2. Teacher: Show a kennel, pond and burrow and name each. Children: Children name each home.",
+        "Step 3. Teacher: Show an animal and ask children to find its home. Children: Child finds the home.",
+        "Step 4. Teacher: Let the puppet put an animal in the wrong home for children to fix. Children: Child corrects the puppet."
+      ],
+      "practical": {
+        "title": "Animal homes",
+        "steps": [
+          "Pick an animal card.",
+          "Find its home.",
+          "Put them together."
+        ],
+        "safety": "Use large cards with rounded corners and keep them away from mouths. Never disturb real nests, holes or hives."
+      },
+      "differentiation": {
+        "support": "Match two animals to their homes with help.",
+        "extension": "Ask the child to say why a fish needs a pond."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where does a bird live?",
+            "expected": "In a nest."
+          },
+          {
+            "question": "Where does a fish live?",
+            "expected": "In water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names animal homes",
+        "Matches animals to homes"
+      ],
+      "conclusion": "Put the cards away and say goodbye.",
+      "homeConnection": "Look for birds’ nests or ant hills near your home but do not touch them.",
+      "teacherReflection": [
+        "Which children could show \"match animals to the places where they live\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "NEST",
+          "POND",
+          "HOME"
+        ],
+        "pictures": [
+          "A bird in a nest",
+          "A fish in a pond"
+        ]
+      },
+      "activities": [
+        "Animal homes"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W03-D02",
+      "title": "Animal babies",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Animal babies",
+      "dayType": "explore",
+      "objectives": [
+        "Children will match animal babies to their parents and learn their names."
+      ],
+      "successCriteria": [
+        "Names three animal babies",
+        "Matches babies to parents"
+      ],
+      "previousKnowledge": "Children can say what animals eat, how they move and what covers them.",
+      "vocabulary": [
+        "home",
+        "nest",
+        "baby",
+        "chick",
+        "puppy",
+        "care"
+      ],
+      "resources": [
+        "Picture pairs: hen and chick, dog and puppy, cat and kitten, goat and kid, cow and calf",
+        "A toy hen and chick"
+      ],
+      "starter": "Show a chick and say \"This is a baby hen. It is called a chick.\"",
+      "teacherActivities": [
+        "Show parent and baby pairs and say each baby’s name.",
+        "Mix the pictures and ask children to find the matching pairs.",
+        "Ask how the babies are different from their parents.",
+        "Play a memory pairs game."
+      ],
+      "learnerActivities": [
+        "Children repeat the baby names.",
+        "Children match parents and babies.",
+        "Child says one difference.",
+        "Children find pairs."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show parent and baby pairs and say each baby’s name. Children: Children repeat the baby names.",
+        "Step 2. Teacher: Mix the pictures and ask children to find the matching pairs. Children: Children match parents and babies.",
+        "Step 3. Teacher: Ask how the babies are different from their parents. Children: Child says one difference.",
+        "Step 4. Teacher: Play a memory pairs game. Children: Children find pairs."
+      ],
+      "practical": {
+        "title": "Parent and baby match",
+        "steps": [
+          "Pick a baby.",
+          "Find its parent.",
+          "Say both names."
+        ],
+        "safety": "Use large cards with rounded corners and sit around the mat. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Match two pairs with an adult.",
+        "extension": "Ask the child to say what the baby will grow into."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a baby hen called?",
+            "expected": "A chick."
+          },
+          {
+            "question": "What is a baby dog called?",
+            "expected": "A puppy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names animal babies",
+        "Matches babies to parents"
+      ],
+      "conclusion": "Put the cards away and say well done.",
+      "homeConnection": "Name baby animals you know with your child.",
+      "teacherReflection": [
+        "Which children could show \"match animal babies to their parents and learn their names\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CHICK",
+          "PUPPY",
+          "KITTEN"
+        ],
+        "pictures": [
+          "A hen and chick",
+          "A dog and puppy"
+        ]
+      },
+      "activities": [
+        "Parent and baby match"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W03-D03",
+      "title": "Caring for babies",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "How animals care for their young",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say how animal parents feed, keep warm and protect their babies."
+      ],
+      "successCriteria": [
+        "Says a way animals care for babies",
+        "Compares with how people care for babies"
+      ],
+      "previousKnowledge": "Children can say what animals eat, how they move and what covers them.",
+      "vocabulary": [
+        "home",
+        "nest",
+        "baby",
+        "chick",
+        "puppy",
+        "care"
+      ],
+      "resources": [
+        "Pictures of a hen sitting on eggs, a cat feeding kittens, a bird feeding chicks",
+        "A puppet"
+      ],
+      "starter": "Show a hen on eggs and ask \"What is the hen doing?\"",
+      "teacherActivities": [
+        "Show each picture and say how the parent cares: warm, feed, protect.",
+        "Ask how people care for babies.",
+        "Act out feeding and warming baby animals with toys.",
+        "Say \"All parents care for their babies.\""
+      ],
+      "learnerActivities": [
+        "Children repeat the care words.",
+        "Child says feeding or holding.",
+        "Children act out caring.",
+        "Children repeat the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each picture and say how the parent cares: warm, feed, protect. Children: Children repeat the care words.",
+        "Step 2. Teacher: Ask how people care for babies. Children: Child says feeding or holding.",
+        "Step 3. Teacher: Act out feeding and warming baby animals with toys. Children: Children act out caring.",
+        "Step 4. Teacher: Say \"All parents care for their babies.\" Children: Children repeat the sentence."
+      ],
+      "practical": {
+        "title": "Caring for babies",
+        "steps": [
+          "Look at the picture.",
+          "Say how the parent cares.",
+          "Act it out with a toy."
+        ],
+        "safety": "Use soft toys only and keep play gentle. Be sensitive to children who do not live with both parents."
+      },
+      "differentiation": {
+        "support": "Act out one way of caring.",
+        "extension": "Ask the child to say how they care for a younger child."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How does a hen keep eggs warm?",
+            "expected": "She sits on them."
+          },
+          {
+            "question": "How does a cat feed kittens?",
+            "expected": "With her milk."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says how animals care for babies",
+        "Links it to how people care"
+      ],
+      "conclusion": "Put the babies to sleep and say goodnight.",
+      "homeConnection": "Talk about how you care for babies or pets.",
+      "teacherReflection": [
+        "Which children could show \"say how animal parents feed, keep warm and protect their babies\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CARE",
+          "WARM",
+          "FEED"
+        ],
+        "pictures": [
+          "A hen on eggs",
+          "A cat and kittens"
+        ]
+      },
+      "activities": [
+        "Caring for babies"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W03-D04",
+      "title": "Make a nest",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Where animals live",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a nest for a toy bird using safe materials."
+      ],
+      "successCriteria": [
+        "Makes a nest",
+        "Says why a bird needs a nest"
+      ],
+      "previousKnowledge": "Children can say what animals eat, how they move and what covers them.",
+      "vocabulary": [
+        "home",
+        "nest",
+        "baby",
+        "chick",
+        "puppy",
+        "care"
+      ],
+      "resources": [
+        "Dry grass, cotton wool, paper strips and a bowl",
+        "A toy bird and eggs"
+      ],
+      "starter": "Show a toy bird and say \"This bird needs a nest. What will it need?\"",
+      "teacherActivities": [
+        "Show materials birds use for nests and say what each is for.",
+        "Let children build a nest in a bowl with the materials.",
+        "Place the toy bird and eggs in the nest.",
+        "Say why a nest is a good home."
+      ],
+      "learnerActivities": [
+        "Children look and name the materials.",
+        "Child builds a nest.",
+        "Child places the bird.",
+        "Child says why it is warm and safe."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show materials birds use for nests and say what each is for. Children: Children look and name the materials.",
+        "Step 2. Teacher: Let children build a nest in a bowl with the materials. Children: Child builds a nest.",
+        "Step 3. Teacher: Place the toy bird and eggs in the nest. Children: Child places the bird.",
+        "Step 4. Teacher: Say why a nest is a good home. Children: Child says why it is warm and safe."
+      ],
+      "practical": {
+        "title": "Nest building",
+        "steps": [
+          "Pick materials.",
+          "Build the nest.",
+          "Place the bird inside."
+        ],
+        "safety": "Use only clean, dry materials and wash hands after. Keep small materials away from mouths and noses and supervise closely."
+      },
+      "differentiation": {
+        "support": "Build with an adult and place the bird.",
+        "extension": "Ask the child to design a nest for a different bird."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a nest for?",
+            "expected": "A bird’s home and eggs."
+          },
+          {
+            "question": "What did you use?",
+            "expected": "Grass or cotton wool."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a nest",
+        "Says why a bird needs a nest"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Make a nest from safe materials at home.",
+      "teacherReflection": [
+        "Which children could show \"make a nest for a toy bird using safe materials\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "NEST",
+          "BUILD"
+        ],
+        "pictures": [
+          "A nest in a bowl"
+        ]
+      },
+      "activities": [
+        "Nest building"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W03-D05",
+      "title": "Week 3 homes and babies check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "How animals care for their young",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child talks about animal homes and babies."
+      ],
+      "successCriteria": [
+        "Matches animals to their homes",
+        "Names three animal babies"
+      ],
+      "previousKnowledge": "Children can say what animals eat, how they move and what covers them.",
+      "vocabulary": [
+        "home",
+        "nest",
+        "baby",
+        "chick",
+        "puppy",
+        "care"
+      ],
+      "resources": [
+        "Cards",
+        "Toys",
+        "Class record sheet"
+      ],
+      "starter": "Sing a baby animals song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: animal homes, parent and baby match, and caring.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: animal homes, parent and baby match, and caring. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Home and baby stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use large cards. Keep floors clear and cards out of mouths."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two cards.",
+        "extension": "Ask a confident child to explain how a hen cares for chicks."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: matches animals to homes; names animal babies; matches babies to parents; says how animals care for young.",
+        "questions": [
+          {
+            "question": "Where does a dog live?",
+            "expected": "In a kennel or house."
+          },
+          {
+            "question": "What is a baby cat called?",
+            "expected": "A kitten."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 3",
+        "Matches homes and babies with support"
+      ],
+      "conclusion": "Sing the baby animals song and wave goodbye.",
+      "homeConnection": "Keep talking about baby animals at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child talks about animal homes and babies\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Homes and babies"
+        ],
+        "pictures": [
+          "Photos of animal stations"
+        ]
+      },
+      "activities": [
+        "Home and baby stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

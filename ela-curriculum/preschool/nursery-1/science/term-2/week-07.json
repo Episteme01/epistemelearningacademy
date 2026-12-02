@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N1-SCI-T2-W07",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 2,
+  "week": 7,
+  "title": "Seeds and growing",
+  "topic": "Plants",
+  "subtopics": [
+    "Different seeds",
+    "Planting a bean seed",
+    "Watching our seed grow"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will look at and sort seeds.",
+    "Children will plant a seed and observe it over time."
+  ],
+  "vocabulary": [
+    "seed",
+    "plant",
+    "grow",
+    "shoot",
+    "soil",
+    "bean"
+  ],
+  "content": "Different seeds, planting a bean seed, and watching our seed grow.",
+  "teachingActivities": "Seeds are choking hazards and must never go near mouths or noses; use big seeds such as cowpea or bean, maize and pumpkin; plant two or three seeds per child in a clear cup so roots can be seen; check allergies; keep the cups at child height in a bright place; water a little every day; make a growth chart with a picture each week; wash hands after soil; do not eat seeds that have been planted.",
+  "learnerActivities": "Look at and sort seeds, plant a seed and describe how it grows.",
+  "resources": [
+    "Different large seeds: cowpea, maize, pumpkin, orange pips",
+    "Clear plastic cups with damp cotton wool or soil",
+    "A watering can or jug",
+    "A growth chart",
+    "Pictures of the seed life stages",
+    "Magnifiers"
+  ],
+  "assessment": "Observe whether each child plants a seed correctly and describes how it grows with pictures.",
+  "expectedOutcomes": [
+    "Plants a seed correctly.",
+    "Describes the stages of a growing seed with pictures."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting and measuring growth",
+    "Literacy: growing words",
+    "Social Habits: caring for a plant"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T2-W07-D01",
+      "title": "Looking at seeds",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Different seeds",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will look closely at different seeds and sort them."
+      ],
+      "successCriteria": [
+        "Describes a seed",
+        "Sorts seeds by size or colour"
+      ],
+      "previousKnowledge": "Children can name plant parts and say which parts we eat.",
+      "vocabulary": [
+        "seed",
+        "plant",
+        "grow",
+        "shoot",
+        "soil",
+        "bean"
+      ],
+      "resources": [
+        "Large seeds in separate small trays",
+        "Magnifiers",
+        "Hoops",
+        "Pictures of the plants they grow into"
+      ],
+      "starter": "Show a pumpkin seed and ask \"What is this? What do you think it will become?\"",
+      "teacherActivities": [
+        "Pass the seeds in trays and ask children to describe them.",
+        "Look at the seeds with a magnifier.",
+        "Sort the seeds into big and small groups.",
+        "Match the seeds to pictures of their plants."
+      ],
+      "learnerActivities": [
+        "Children look and describe each seed.",
+        "Child says what they see.",
+        "Child sorts the seeds.",
+        "Child matches a seed to a plant."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Pass the seeds in trays and ask children to describe them. Children: Children look and describe each seed.",
+        "Step 2. Teacher: Look at the seeds with a magnifier. Children: Child says what they see.",
+        "Step 3. Teacher: Sort the seeds into big and small groups. Children: Child sorts the seeds.",
+        "Step 4. Teacher: Match the seeds to pictures of their plants. Children: Child matches a seed to a plant."
+      ],
+      "practical": {
+        "title": "Seed sort",
+        "steps": [
+          "Look at a seed.",
+          "Describe it.",
+          "Sort it into a group."
+        ],
+        "safety": "Seeds are choking hazards: keep them in covered trays, supervise closely and never let children put seeds in mouths or noses. Count seeds before and after."
+      },
+      "differentiation": {
+        "support": "Sort two kinds of seed.",
+        "extension": "Ask the child to guess what plant a seed will grow into."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a seed?",
+            "expected": "The start of a new plant."
+          },
+          {
+            "question": "Which seed is biggest?",
+            "expected": "A pumpkin or bean seed."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes seeds",
+        "Sorts seeds by size or colour"
+      ],
+      "conclusion": "Count the seeds back into the tray and wash hands.",
+      "homeConnection": "Look for seeds in fruits at home with a grown-up and do not eat them.",
+      "teacherReflection": [
+        "Which children could show \"look closely at different seeds and sort them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SEED",
+          "BIG",
+          "SMALL"
+        ],
+        "pictures": [
+          "Different seeds"
+        ]
+      },
+      "activities": [
+        "Seed sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W07-D02",
+      "title": "Planting a bean",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Planting a bean seed",
+      "dayType": "explore",
+      "objectives": [
+        "Children will plant a bean seed in a clear cup and say what it needs."
+      ],
+      "successCriteria": [
+        "Plants a seed",
+        "Says water and light help it grow"
+      ],
+      "previousKnowledge": "Children can name plant parts and say which parts we eat.",
+      "vocabulary": [
+        "seed",
+        "plant",
+        "grow",
+        "shoot",
+        "soil",
+        "bean"
+      ],
+      "resources": [
+        "Clear cups with damp cotton wool or soil",
+        "Cowpea or bean seeds",
+        "A jug of water",
+        "Labels"
+      ],
+      "starter": "Say \"Today we plant a seed. What will it need to grow?\"",
+      "teacherActivities": [
+        "Show how to place a seed between the cup and the cotton wool or in the soil.",
+        "Help each child plant two seeds in their cup.",
+        "Water the seeds a little.",
+        "Write names on labels and put the cups on the windowsill."
+      ],
+      "learnerActivities": [
+        "Children watch the demonstration.",
+        "Child plants a seed.",
+        "Child waters the seeds gently.",
+        "Child places the cup."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to place a seed between the cup and the cotton wool or in the soil. Children: Children watch the demonstration.",
+        "Step 2. Teacher: Help each child plant two seeds in their cup. Children: Child plants a seed.",
+        "Step 3. Teacher: Water the seeds a little. Children: Child waters the seeds gently.",
+        "Step 4. Teacher: Write names on labels and put the cups on the windowsill. Children: Child places the cup."
+      ],
+      "practical": {
+        "title": "Plant a seed",
+        "steps": [
+          "Put a seed in the cup.",
+          "Water it a little.",
+          "Put the cup in the light."
+        ],
+        "safety": "Seeds are choking hazards: supervise closely and keep them away from mouths and noses. Wash hands after handling soil and keep spills mopped."
+      },
+      "differentiation": {
+        "support": "Plant one seed with an adult.",
+        "extension": "Ask the child to predict how many days the seed will take to grow."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you plant?",
+            "expected": "A bean seed."
+          },
+          {
+            "question": "What does it need?",
+            "expected": "Water and light."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plants a seed",
+        "Says what the seed needs"
+      ],
+      "conclusion": "Wash hands and say good luck to the seeds.",
+      "homeConnection": "Plant a seed in a cup at home and water it.",
+      "teacherReflection": [
+        "Which children could show \"plant a bean seed in a clear cup and say what it needs\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLANT",
+          "WATER",
+          "LIGHT"
+        ],
+        "pictures": [
+          "A seed in a cup"
+        ]
+      },
+      "activities": [
+        "Plant a seed"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W07-D03",
+      "title": "Watching our seed grow",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Watching our seed grow",
+      "dayType": "practise",
+      "objectives": [
+        "Children will look at their seeds each day and say what has changed."
+      ],
+      "successCriteria": [
+        "Says what has changed",
+        "Draws what they see"
+      ],
+      "previousKnowledge": "Children can name plant parts and say which parts we eat.",
+      "vocabulary": [
+        "seed",
+        "plant",
+        "grow",
+        "shoot",
+        "soil",
+        "bean"
+      ],
+      "resources": [
+        "Their seed cups",
+        "A growth chart",
+        "Crayons and paper",
+        "A ruler"
+      ],
+      "starter": "Say \"Let us look at our seeds. What do you notice today?\"",
+      "teacherActivities": [
+        "Bring the cups and ask each child to look at their seed closely.",
+        "Ask what has changed since the last time.",
+        "Draw the seed on the growth chart.",
+        "Water the seeds a little."
+      ],
+      "learnerActivities": [
+        "Child looks and says what they see.",
+        "Child says what has changed.",
+        "Child draws it.",
+        "Child waters gently."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Bring the cups and ask each child to look at their seed closely. Children: Child looks and says what they see.",
+        "Step 2. Teacher: Ask what has changed since the last time. Children: Child says what has changed.",
+        "Step 3. Teacher: Draw the seed on the growth chart. Children: Child draws it.",
+        "Step 4. Teacher: Water the seeds a little. Children: Child waters gently."
+      ],
+      "practical": {
+        "title": "Watch and draw",
+        "steps": [
+          "Look at your seed.",
+          "Draw what you see.",
+          "Water it gently."
+        ],
+        "safety": "Use clear cups and keep them upright and away from the edge of tables. Wash hands after touching soil and mop spills."
+      },
+      "differentiation": {
+        "support": "Point to what has changed.",
+        "extension": "Ask the child to measure the shoot with a ruler."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What has changed?",
+            "expected": "A root or shoot has grown."
+          },
+          {
+            "question": "What does the shoot look like?",
+            "expected": "A small green stem."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Observes a growing seed",
+        "Draws what they see"
+      ],
+      "conclusion": "Put the cups back and say well done.",
+      "homeConnection": "Watch a plant grow at home and draw it.",
+      "teacherReflection": [
+        "Which children could show \"look at their seeds each day and say what has changed\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHOOT",
+          "ROOT"
+        ],
+        "pictures": [
+          "A growing bean"
+        ]
+      },
+      "activities": [
+        "Watch and draw"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W07-D04",
+      "title": "The life story of a seed",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Watching our seed grow",
+      "dayType": "apply",
+      "objectives": [
+        "Children will put the stages of a growing seed in order and tell the story."
+      ],
+      "successCriteria": [
+        "Orders the stages",
+        "Retells the story with words like first and next"
+      ],
+      "previousKnowledge": "Children can name plant parts and say which parts we eat.",
+      "vocabulary": [
+        "seed",
+        "plant",
+        "grow",
+        "shoot",
+        "soil",
+        "bean"
+      ],
+      "resources": [
+        "Pictures: seed, root, shoot, leaves, flower, new seed",
+        "A mat",
+        "A puppet"
+      ],
+      "starter": "Say \"A seed has a life story. Can you put it in order?\"",
+      "teacherActivities": [
+        "Show the pictures and tell the story: seed, root, shoot, leaves, flower, new seed.",
+        "Mix the pictures and ask children to put them in order.",
+        "Say first, next, then, last for each.",
+        "Act out the seed growing from small to tall."
+      ],
+      "learnerActivities": [
+        "Children listen and look.",
+        "Child puts them in order.",
+        "Children say the words.",
+        "Children curl up and slowly grow."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the pictures and tell the story: seed, root, shoot, leaves, flower, new seed. Children: Children listen and look.",
+        "Step 2. Teacher: Mix the pictures and ask children to put them in order. Children: Child puts them in order.",
+        "Step 3. Teacher: Say first, next, then, last for each. Children: Children say the words.",
+        "Step 4. Teacher: Act out the seed growing from small to tall. Children: Children curl up and slowly grow."
+      ],
+      "practical": {
+        "title": "Seed story order",
+        "steps": [
+          "Look at the pictures.",
+          "Put them in order.",
+          "Tell the story."
+        ],
+        "safety": "Use large cards with rounded corners and give children space to move. Supervise movement."
+      },
+      "differentiation": {
+        "support": "Order three pictures with an adult.",
+        "extension": "Ask the child to tell the story without the pictures."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes first?",
+            "expected": "The seed."
+          },
+          {
+            "question": "What comes last?",
+            "expected": "A new seed."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Orders the life of a seed",
+        "Retells it in words"
+      ],
+      "conclusion": "Grow tall and wave goodbye.",
+      "homeConnection": "Tell the story of a seed to your family.",
+      "teacherReflection": [
+        "Which children could show \"put the stages of a growing seed in order and tell the story\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SEED",
+          "GROW"
+        ],
+        "pictures": [
+          "A seed growing into a plant"
+        ]
+      },
+      "activities": [
+        "Seed story order"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W07-D05",
+      "title": "Week 7 seeds check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Watching our seed grow",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child plants, observes and describes growing seeds."
+      ],
+      "successCriteria": [
+        "Plants a seed correctly",
+        "Describes how a seed grows"
+      ],
+      "previousKnowledge": "Children can name plant parts and say which parts we eat.",
+      "vocabulary": [
+        "seed",
+        "plant",
+        "grow",
+        "shoot",
+        "soil",
+        "bean"
+      ],
+      "resources": [
+        "Seed cups",
+        "Pictures",
+        "Class record sheet"
+      ],
+      "starter": "Sing a seed song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: look at seeds, watch our seed and order the story.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: look at seeds, watch our seed and order the story. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Seed stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and keep seeds covered and counted. Wash hands after soil and keep floors clear."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two pictures.",
+        "extension": "Ask a confident child to explain how a seed grows."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: describes and sorts seeds; plants a seed correctly; observes and draws a growing seed; orders the stages of growth.",
+        "questions": [
+          {
+            "question": "What does a seed need?",
+            "expected": "Water and light."
+          },
+          {
+            "question": "What grows first?",
+            "expected": "The root."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 7",
+        "Plants and describes seeds with support"
+      ],
+      "conclusion": "Sing the seed song and wave goodbye.",
+      "homeConnection": "Keep watching seeds grow at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child plants, observes and describes growing seeds\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Seeds"
+        ],
+        "pictures": [
+          "Photos of seed stations"
+        ]
+      },
+      "activities": [
+        "Seed stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

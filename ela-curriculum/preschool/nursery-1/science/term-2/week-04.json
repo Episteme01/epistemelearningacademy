@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-N1-SCI-T2-W04",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 2,
+  "week": 4,
+  "title": "Minibeasts",
+  "topic": "Animals",
+  "subtopics": [
+    "Ants, beetles and butterflies",
+    "Looking closely with a magnifier",
+    "Treating small creatures kindly"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will observe small creatures closely and name some.",
+    "Children will treat small creatures kindly and return them to where they were found."
+  ],
+  "vocabulary": [
+    "ant",
+    "butterfly",
+    "beetle",
+    "legs",
+    "wings",
+    "magnifier"
+  ],
+  "content": "Ants, beetles and butterflies, looking closely with a magnifier, and treating small creatures kindly.",
+  "teachingActivities": "Minibeasts are small animals without backbones (insects and others); use pictures, plastic models and observation of creatures in the school grounds from a distance or in a clear pot with air holes; never touch bees, wasps, scorpions, centipedes, safari ants or any unknown creature; return creatures to where they were found; teach that insects have six legs; use a magnifier gently; wash hands after.",
+  "learnerActivities": "Name some minibeasts, look closely and treat small creatures kindly.",
+  "resources": [
+    "Pictures or plastic models of an ant, butterfly, beetle and caterpillar",
+    "A magnifier",
+    "A clear pot with air holes",
+    "A large leaf",
+    "A picture of a butterfly life cycle",
+    "Clipboards"
+  ],
+  "assessment": "Observe whether each child names three minibeasts and looks at one closely.",
+  "expectedOutcomes": [
+    "Names three minibeasts.",
+    "Counts legs or wings on a minibeast picture."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting legs and wings",
+    "Literacy: describing words",
+    "Social Habits: kindness to small creatures"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T2-W04-D01",
+      "title": "Meet the minibeasts",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Ants, beetles and butterflies",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name ants, beetles and butterflies and say that they are small animals."
+      ],
+      "successCriteria": [
+        "Names three minibeasts",
+        "Says that they are animals"
+      ],
+      "previousKnowledge": "Children know pets, farm and wild animals, animal homes and babies.",
+      "vocabulary": [
+        "ant",
+        "butterfly",
+        "beetle",
+        "legs",
+        "wings",
+        "magnifier"
+      ],
+      "resources": [
+        "Pictures or models of an ant, beetle and butterfly",
+        "A magnifier",
+        "A puppet"
+      ],
+      "starter": "Show a picture of an ant and say \"This is a tiny animal. What is its name?\"",
+      "teacherActivities": [
+        "Show each minibeast and name it.",
+        "Count the legs on each picture and say \"Insects have six legs.\"",
+        "Look at the wings on the butterfly.",
+        "Say \"Minibeasts are small animals. We are kind to them.\""
+      ],
+      "learnerActivities": [
+        "Children repeat the names.",
+        "Children count the legs.",
+        "Child says how many wings.",
+        "Children repeat the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each minibeast and name it. Children: Children repeat the names.",
+        "Step 2. Teacher: Count the legs on each picture and say \"Insects have six legs.\" Children: Children count the legs.",
+        "Step 3. Teacher: Look at the wings on the butterfly. Children: Child says how many wings.",
+        "Step 4. Teacher: Say \"Minibeasts are small animals. We are kind to them.\" Children: Children repeat the sentence."
+      ],
+      "practical": {
+        "title": "Count the legs",
+        "steps": [
+          "Look at the picture.",
+          "Touch each leg.",
+          "Count to six."
+        ],
+        "safety": "Use pictures or plastic models only and never touch real insects indoors. Keep models away from mouths."
+      },
+      "differentiation": {
+        "support": "Count three legs and name one minibeast.",
+        "extension": "Ask the child to say how an ant is different from a butterfly."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many legs does an ant have?",
+            "expected": "Six."
+          },
+          {
+            "question": "Name a minibeast.",
+            "expected": "An ant or butterfly."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names minibeasts",
+        "Counts six legs"
+      ],
+      "conclusion": "Put the models away and wave goodbye.",
+      "homeConnection": "Look for small animals in your compound but do not touch them.",
+      "teacherReflection": [
+        "Which children could show \"name ants, beetles and butterflies and say that they are small animals\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ANT",
+          "BUTTERFLY",
+          "LEGS"
+        ],
+        "pictures": [
+          "An ant",
+          "A butterfly",
+          "A beetle"
+        ]
+      },
+      "activities": [
+        "Count the legs"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W04-D02",
+      "title": "Looking closely",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Looking closely with a magnifier",
+      "dayType": "explore",
+      "objectives": [
+        "Children will use a magnifier to look closely at a leaf, a feather and a model minibeast."
+      ],
+      "successCriteria": [
+        "Uses a magnifier",
+        "Says what they see"
+      ],
+      "previousKnowledge": "Children know pets, farm and wild animals, animal homes and babies.",
+      "vocabulary": [
+        "ant",
+        "butterfly",
+        "beetle",
+        "legs",
+        "wings",
+        "magnifier"
+      ],
+      "resources": [
+        "Magnifiers",
+        "A leaf, a feather and a plastic bug",
+        "A clipboard"
+      ],
+      "starter": "Say \"A magnifier makes small things look big. What do you see?\"",
+      "teacherActivities": [
+        "Show how to hold the magnifier close to the object and move your head.",
+        "Let children look at a leaf and say what they see.",
+        "Look at the plastic bug and count its legs.",
+        "Draw something they saw."
+      ],
+      "learnerActivities": [
+        "Children watch and listen.",
+        "Child looks and describes lines or colour.",
+        "Child counts legs.",
+        "Child draws what they saw."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to hold the magnifier close to the object and move your head. Children: Children watch and listen.",
+        "Step 2. Teacher: Let children look at a leaf and say what they see. Children: Child looks and describes lines or colour.",
+        "Step 3. Teacher: Look at the plastic bug and count its legs. Children: Child counts legs.",
+        "Step 4. Teacher: Draw something they saw. Children: Child draws what they saw."
+      ],
+      "practical": {
+        "title": "Magnifier look",
+        "steps": [
+          "Hold the magnifier.",
+          "Look at the object.",
+          "Say what you see."
+        ],
+        "safety": "Never use a magnifier to look at the sun. Use plastic or glass-free magnifiers and keep them away from faces and the ground."
+      },
+      "differentiation": {
+        "support": "Look with an adult and say one word.",
+        "extension": "Ask the child to find three things to magnify and describe each."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you see?",
+            "expected": "Lines or colours on the object."
+          },
+          {
+            "question": "What does a magnifier do?",
+            "expected": "Makes things look bigger."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses a magnifier",
+        "Describes what they see"
+      ],
+      "conclusion": "Put the magnifiers away safely.",
+      "homeConnection": "Look at small things at home with a safe magnifier.",
+      "teacherReflection": [
+        "Which children could show \"use a magnifier to look closely at a leaf, a feather and a model minibeast\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LOOK",
+          "BIG"
+        ],
+        "pictures": [
+          "A magnifier and a leaf"
+        ]
+      },
+      "activities": [
+        "Magnifier look"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W04-D03",
+      "title": "Butterfly life",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Ants, beetles and butterflies",
+      "dayType": "practise",
+      "objectives": [
+        "Children will put the stages of a butterfly’s life in order."
+      ],
+      "successCriteria": [
+        "Names the stages",
+        "Puts them in order"
+      ],
+      "previousKnowledge": "Children know pets, farm and wild animals, animal homes and babies.",
+      "vocabulary": [
+        "ant",
+        "butterfly",
+        "beetle",
+        "legs",
+        "wings",
+        "magnifier"
+      ],
+      "resources": [
+        "Pictures: egg, caterpillar, chrysalis, butterfly",
+        "A mat",
+        "A puppet"
+      ],
+      "starter": "Show a butterfly and ask \"Was it always a butterfly?\"",
+      "teacherActivities": [
+        "Show the four pictures and tell the story: egg, caterpillar, chrysalis, butterfly.",
+        "Mix the pictures and ask children to put them in order.",
+        "Say first, next, then, last for each.",
+        "Act out the life cycle: curl up then fly."
+      ],
+      "learnerActivities": [
+        "Children listen and look.",
+        "Child puts them in order.",
+        "Children say the words.",
+        "Children act out each stage."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the four pictures and tell the story: egg, caterpillar, chrysalis, butterfly. Children: Children listen and look.",
+        "Step 2. Teacher: Mix the pictures and ask children to put them in order. Children: Child puts them in order.",
+        "Step 3. Teacher: Say first, next, then, last for each. Children: Children say the words.",
+        "Step 4. Teacher: Act out the life cycle: curl up then fly. Children: Children act out each stage."
+      ],
+      "practical": {
+        "title": "Butterfly order",
+        "steps": [
+          "Look at the pictures.",
+          "Put them in order.",
+          "Tell the story."
+        ],
+        "safety": "Use large cards with rounded corners and give children space to move. Supervise movement."
+      },
+      "differentiation": {
+        "support": "Order two pictures with an adult.",
+        "extension": "Ask the child to tell the life story without pictures."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes before the butterfly?",
+            "expected": "The chrysalis."
+          },
+          {
+            "question": "What hatches from the egg?",
+            "expected": "A caterpillar."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Orders the butterfly’s life",
+        "Retells it in words"
+      ],
+      "conclusion": "Fly like a butterfly and wave goodbye.",
+      "homeConnection": "Look for caterpillars or butterflies near home and watch from a distance.",
+      "teacherReflection": [
+        "Which children could show \"put the stages of a butterfly’s life in order\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "EGG",
+          "CATERPILLAR",
+          "BUTTERFLY"
+        ],
+        "pictures": [
+          "An egg",
+          "A caterpillar",
+          "A butterfly"
+        ]
+      },
+      "activities": [
+        "Butterfly order"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W04-D04",
+      "title": "Being kind to small creatures",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Treating small creatures kindly",
+      "dayType": "apply",
+      "objectives": [
+        "Children will say how to treat small creatures kindly and carefully."
+      ],
+      "successCriteria": [
+        "Says one way to be kind",
+        "Watches without touching"
+      ],
+      "previousKnowledge": "Children know pets, farm and wild animals, animal homes and babies.",
+      "vocabulary": [
+        "ant",
+        "butterfly",
+        "beetle",
+        "legs",
+        "wings",
+        "magnifier"
+      ],
+      "resources": [
+        "Pictures of kind and unkind actions",
+        "A clear pot with air holes",
+        "A large leaf"
+      ],
+      "starter": "Show a picture of a child stepping on an ant and ask \"Is this kind?\"",
+      "teacherActivities": [
+        "Show kind and unkind actions and ask children to sort them.",
+        "Say \"We look but we do not touch. We put them back.\"",
+        "Watch an ant trail on the ground from a distance.",
+        "Draw a kind picture of a minibeast."
+      ],
+      "learnerActivities": [
+        "Child sorts a picture into kind or unkind.",
+        "Children repeat the sentence.",
+        "Children watch quietly.",
+        "Child draws a minibeast."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show kind and unkind actions and ask children to sort them. Children: Child sorts a picture into kind or unkind.",
+        "Step 2. Teacher: Say \"We look but we do not touch. We put them back.\" Children: Children repeat the sentence.",
+        "Step 3. Teacher: Watch an ant trail on the ground from a distance. Children: Children watch quietly.",
+        "Step 4. Teacher: Draw a kind picture of a minibeast. Children: Child draws a minibeast."
+      ],
+      "practical": {
+        "title": "Look and leave",
+        "steps": [
+          "Watch quietly.",
+          "Do not touch.",
+          "Say how to be kind."
+        ],
+        "safety": "Never let children touch or disturb real insects and keep them away from bees, wasps and safari ants. Wash hands after and tell an adult if stung or bitten."
+      },
+      "differentiation": {
+        "support": "Watch an ant trail with an adult.",
+        "extension": "Ask the child to make a kindness rule for minibeasts."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Should we squash ants?",
+            "expected": "No."
+          },
+          {
+            "question": "What can we do instead?",
+            "expected": "Watch them and leave them."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says how to be kind to small creatures",
+        "Watches without touching"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Watch ants at home from a distance and tell a grown-up what you see.",
+      "teacherReflection": [
+        "Which children could show \"say how to treat small creatures kindly and carefully\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "KIND",
+          "LOOK"
+        ],
+        "pictures": [
+          "A child watching ants"
+        ]
+      },
+      "activities": [
+        "Look and leave"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W04-D05",
+      "title": "Week 4 minibeasts check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Treating small creatures kindly",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child talks about and looks at minibeasts."
+      ],
+      "successCriteria": [
+        "Names three minibeasts",
+        "Looks closely with a magnifier"
+      ],
+      "previousKnowledge": "Children know pets, farm and wild animals, animal homes and babies.",
+      "vocabulary": [
+        "ant",
+        "butterfly",
+        "beetle",
+        "legs",
+        "wings",
+        "magnifier"
+      ],
+      "resources": [
+        "Pictures or models",
+        "Magnifiers",
+        "Class record sheet"
+      ],
+      "starter": "Sing a minibeast song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: name and count legs, magnifier look and butterfly order.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: name and count legs, magnifier look and butterfly order. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Minibeast stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use models and pictures only. Keep magnifiers away from the sun and floors clear."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two minibeasts.",
+        "extension": "Ask a confident child to explain how to treat minibeasts."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names minibeasts; counts legs; uses a magnifier; orders the butterfly’s life; says how to be kind.",
+        "questions": [
+          {
+            "question": "How many legs do insects have?",
+            "expected": "Six."
+          },
+          {
+            "question": "What comes after the caterpillar?",
+            "expected": "The chrysalis."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 4",
+        "Talks about minibeasts with support"
+      ],
+      "conclusion": "Sing the minibeast song and wave goodbye.",
+      "homeConnection": "Keep looking for minibeasts at home safely.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child talks about and looks at minibeasts\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Minibeasts"
+        ],
+        "pictures": [
+          "Photos of minibeast stations"
+        ]
+      },
+      "activities": [
+        "Minibeast stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

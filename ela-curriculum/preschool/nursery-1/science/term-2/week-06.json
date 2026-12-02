@@ -1,0 +1,605 @@
+{
+  "id": "ELA-PS-N1-SCI-T2-W06",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 2,
+  "week": 6,
+  "title": "Parts of a plant",
+  "topic": "Plants",
+  "subtopics": [
+    "Roots, stem, leaves and flowers",
+    "Looking at leaves closely",
+    "Plants we eat"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name the main parts of a plant.",
+    "Children will say which parts of some plants we eat."
+  ],
+  "vocabulary": [
+    "root",
+    "stem",
+    "leaf",
+    "flower",
+    "plant",
+    "fruit"
+  ],
+  "content": "Roots, stem, leaves and flowers, looking at leaves closely, and plants we eat.",
+  "teachingActivities": "Use real, safe plants from the school garden or market (a small pepper plant, a bean seedling, a leaf, a flower such as hibiscus); show roots only in a washed seedling or a picture; name parts and say what each does (roots drink, stem holds up, leaves make food, flowers make seeds); children never taste any plant unless the teacher offers a known food and allergies are checked; wash hands after.",
+  "learnerActivities": "Name the main parts of a plant and say which part of some plants we eat.",
+  "resources": [
+    "A seedling or small potted plant",
+    "Large leaves of different shapes",
+    "A hibiscus or other safe flower",
+    "Pictures of plant parts and plants we eat",
+    "A magnifier",
+    "Paper and crayons"
+  ],
+  "assessment": "Observe whether each child names four parts of a plant and says a plant we eat and the part.",
+  "expectedOutcomes": [
+    "Names four parts of a plant.",
+    "Names a plant we eat and its part."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting leaves and petals",
+    "Art: leaf prints",
+    "Literacy: plant words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T2-W06-D01",
+      "title": "Parts of a plant",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Roots, stem, leaves and flowers",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name the roots, stem, leaves and flower of a plant."
+      ],
+      "successCriteria": [
+        "Names four plant parts",
+        "Points to each part"
+      ],
+      "previousKnowledge": "Children have learnt about animals and minibeasts and know that living things need care.",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf",
+        "flower",
+        "plant",
+        "fruit"
+      ],
+      "resources": [
+        "A seedling or potted plant",
+        "A picture of a plant with labels",
+        "Label cards"
+      ],
+      "starter": "Show the plant and say \"What parts does it have? Let us find out.\"",
+      "teacherActivities": [
+        "Point to the leaves, stem and flower on the plant and name each.",
+        "Show the roots on the picture or on a washed seedling.",
+        "Say what each part does: roots drink, stem holds up, leaves catch light.",
+        "Match label cards to the parts of the picture."
+      ],
+      "learnerActivities": [
+        "Children repeat each name.",
+        "Children name the roots.",
+        "Children repeat what each does.",
+        "Child places a label on a part."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Point to the leaves, stem and flower on the plant and name each. Children: Children repeat each name.",
+        "Step 2. Teacher: Show the roots on the picture or on a washed seedling. Children: Children name the roots.",
+        "Step 3. Teacher: Say what each part does: roots drink, stem holds up, leaves catch light. Children: Children repeat what each does.",
+        "Step 4. Teacher: Match label cards to the parts of the picture. Children: Child places a label on a part."
+      ],
+      "practical": {
+        "title": "Label the plant",
+        "steps": [
+          "Pick a label.",
+          "Find the part.",
+          "Place it on the picture."
+        ],
+        "safety": "Use a washed seedling and wash hands after touching soil or plants. Never let children taste or smell unknown plants."
+      },
+      "differentiation": {
+        "support": "Name two plant parts and match them.",
+        "extension": "Ask the child to say what happens if a plant has no roots."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What part drinks water?",
+            "expected": "The roots."
+          },
+          {
+            "question": "What part holds the plant up?",
+            "expected": "The stem."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names plant parts",
+        "Says what each part does"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Find a plant at home and name its parts.",
+      "teacherReflection": [
+        "Which children could show \"name the roots, stem, leaves and flower of a plant\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ROOT",
+          "STEM",
+          "LEAF",
+          "FLOWER"
+        ],
+        "pictures": [
+          "A plant with labels"
+        ]
+      },
+      "activities": [
+        "Label the plant"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W06-D02",
+      "title": "Looking at leaves",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Looking at leaves closely",
+      "dayType": "explore",
+      "objectives": [
+        "Children will look closely at different leaves and describe their shape, colour and feel."
+      ],
+      "successCriteria": [
+        "Describes a leaf",
+        "Sorts leaves"
+      ],
+      "previousKnowledge": "Children have learnt about animals and minibeasts and know that living things need care.",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf",
+        "flower",
+        "plant",
+        "fruit"
+      ],
+      "resources": [
+        "Leaves of different shapes and sizes",
+        "Magnifiers",
+        "Two hoops",
+        "Paper and crayons"
+      ],
+      "starter": "Hold up a leaf and say \"Tell me about this leaf.\"",
+      "teacherActivities": [
+        "Pass a leaf and ask children to describe its colour and shape.",
+        "Look at the veins with a magnifier.",
+        "Sort leaves into big and small, smooth and rough.",
+        "Make a leaf rubbing with a crayon."
+      ],
+      "learnerActivities": [
+        "Children describe the leaf.",
+        "Child looks and says what they see.",
+        "Child sorts leaves.",
+        "Child makes a rubbing."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Pass a leaf and ask children to describe its colour and shape. Children: Children describe the leaf.",
+        "Step 2. Teacher: Look at the veins with a magnifier. Children: Child looks and says what they see.",
+        "Step 3. Teacher: Sort leaves into big and small, smooth and rough. Children: Child sorts leaves.",
+        "Step 4. Teacher: Make a leaf rubbing with a crayon. Children: Child makes a rubbing."
+      ],
+      "practical": {
+        "title": "Leaf detectives",
+        "steps": [
+          "Hold a leaf.",
+          "Look with the magnifier.",
+          "Make a rubbing."
+        ],
+        "safety": "Use only leaves picked by an adult from safe plants and wash hands after. Never let children touch or smell unknown leaves."
+      },
+      "differentiation": {
+        "support": "Look at one leaf and say one word.",
+        "extension": "Ask the child to find two leaves that are the same shape."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What colour is the leaf?",
+            "expected": "Green or another colour."
+          },
+          {
+            "question": "What do you see with the magnifier?",
+            "expected": "Lines called veins."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes leaves",
+        "Sorts leaves by a property"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Look at leaves in the compound and describe them.",
+      "teacherReflection": [
+        "Which children could show \"look closely at different leaves and describe their shape, colour and feel\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LEAF",
+          "GREEN"
+        ],
+        "pictures": [
+          "A leaf with veins"
+        ]
+      },
+      "activities": [
+        "Leaf detectives"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W06-D03",
+      "title": "Plants we eat",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Plants we eat",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say which part of some plants we eat."
+      ],
+      "successCriteria": [
+        "Names a plant we eat",
+        "Says which part we eat"
+      ],
+      "previousKnowledge": "Children have learnt about animals and minibeasts and know that living things need care.",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf",
+        "flower",
+        "plant",
+        "fruit"
+      ],
+      "resources": [
+        "Pictures or real examples: carrot, spinach, mango, yam, beans, banana",
+        "Hoops: root, leaf, fruit, seed",
+        "A puppet"
+      ],
+      "starter": "Say \"We eat plants every day. What plants do you eat?\"",
+      "teacherActivities": [
+        "Show pictures of foods that come from plants and name each.",
+        "Say which part we eat: carrot root, spinach leaf, mango fruit, beans seed.",
+        "Sort the pictures into root, leaf, fruit and seed hoops.",
+        "Let the puppet put one in the wrong hoop for children to fix."
+      ],
+      "learnerActivities": [
+        "Children name the foods.",
+        "Children repeat each part.",
+        "Child sorts a food.",
+        "Child corrects the puppet."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of foods that come from plants and name each. Children: Children name the foods.",
+        "Step 2. Teacher: Say which part we eat: carrot root, spinach leaf, mango fruit, beans seed. Children: Children repeat each part.",
+        "Step 3. Teacher: Sort the pictures into root, leaf, fruit and seed hoops. Children: Child sorts a food.",
+        "Step 4. Teacher: Let the puppet put one in the wrong hoop for children to fix. Children: Child corrects the puppet."
+      ],
+      "practical": {
+        "title": "Which part do we eat?",
+        "steps": [
+          "Pick a food picture.",
+          "Say the plant part.",
+          "Put it in the hoop."
+        ],
+        "safety": "Use pictures or clean real foods and check allergies before showing any real food. Never taste foods unless the teacher says it is safe."
+      },
+      "differentiation": {
+        "support": "Sort two foods into two hoops.",
+        "extension": "Ask the child to name a plant where we eat two parts."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What part of a carrot do we eat?",
+            "expected": "The root."
+          },
+          {
+            "question": "What part of a mango?",
+            "expected": "The fruit."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names plants we eat",
+        "Says which part we eat"
+      ],
+      "conclusion": "Put the foods away and say thank you to plants.",
+      "homeConnection": "Say which plant part you eat at each meal.",
+      "teacherReflection": [
+        "Which children could show \"say which part of some plants we eat\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ROOT",
+          "FRUIT",
+          "SEED"
+        ],
+        "pictures": [
+          "A carrot",
+          "A mango",
+          "Beans"
+        ]
+      },
+      "activities": [
+        "Which part do we eat?"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W06-D04",
+      "title": "Build a plant",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Roots, stem, leaves and flowers",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a model plant from craft materials and name its parts."
+      ],
+      "successCriteria": [
+        "Makes a plant model",
+        "Names the parts"
+      ],
+      "previousKnowledge": "Children have learnt about animals and minibeasts and know that living things need care.",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf",
+        "flower",
+        "plant",
+        "fruit"
+      ],
+      "resources": [
+        "Paper, green card, straws or sticks, tissue paper and string",
+        "Glue sticks",
+        "A picture of a plant"
+      ],
+      "starter": "Say \"Today we build a plant. What parts must it have?\"",
+      "teacherActivities": [
+        "Show a finished model and name each part.",
+        "Let children make roots from string, a stem from a straw and leaves from card.",
+        "Add a flower from tissue paper.",
+        "Show the model to a friend and name the parts."
+      ],
+      "learnerActivities": [
+        "Children name each part.",
+        "Child makes the parts.",
+        "Child adds a flower.",
+        "Child names the parts."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a finished model and name each part. Children: Children name each part.",
+        "Step 2. Teacher: Let children make roots from string, a stem from a straw and leaves from card. Children: Child makes the parts.",
+        "Step 3. Teacher: Add a flower from tissue paper. Children: Child adds a flower.",
+        "Step 4. Teacher: Show the model to a friend and name the parts. Children: Child names the parts."
+      ],
+      "practical": {
+        "title": "Plant model",
+        "steps": [
+          "Make roots.",
+          "Make a stem and leaves.",
+          "Add a flower."
+        ],
+        "safety": "Use blunt scissors with adult help only and non-toxic glue sticks. Keep small materials away from mouths and supervise closely."
+      },
+      "differentiation": {
+        "support": "Make two parts with an adult.",
+        "extension": "Ask the child to make a plant with two flowers and many leaves."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What parts did you make?",
+            "expected": "Roots, stem, leaves and flower."
+          },
+          {
+            "question": "What does the stem do?",
+            "expected": "Holds the plant up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a model plant",
+        "Names its parts"
+      ],
+      "conclusion": "Display the plants and say well done.",
+      "homeConnection": "Draw a plant and name its parts.",
+      "teacherReflection": [
+        "Which children could show \"make a model plant from craft materials and name its parts\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MODEL",
+          "PLANT"
+        ],
+        "pictures": [
+          "A model plant"
+        ]
+      },
+      "activities": [
+        "Plant model"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W06-D05",
+      "title": "Week 6 plant parts check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Plants we eat",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child names plant parts and plants we eat."
+      ],
+      "successCriteria": [
+        "Names four plant parts",
+        "Says a plant we eat"
+      ],
+      "previousKnowledge": "Children have learnt about animals and minibeasts and know that living things need care.",
+      "vocabulary": [
+        "root",
+        "stem",
+        "leaf",
+        "flower",
+        "plant",
+        "fruit"
+      ],
+      "resources": [
+        "A plant",
+        "Leaves",
+        "Food pictures",
+        "Class record sheet"
+      ],
+      "starter": "Sing a plant song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: label the plant, leaf looking and plants we eat.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: label the plant, leaf looking and plants we eat. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Plant stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use safe plants only. Wash hands after handling plants and keep floors clear."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two plant parts.",
+        "extension": "Ask a confident child to explain what each plant part does."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names roots, stem, leaves and flower; says what each part does; describes a leaf; says which part of a plant we eat.",
+        "questions": [
+          {
+            "question": "What are the parts of a plant?",
+            "expected": "Roots, stem, leaves and flower."
+          },
+          {
+            "question": "Name a plant we eat.",
+            "expected": "Yam, beans or mango."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 6",
+        "Names plant parts with support"
+      ],
+      "conclusion": "Sing the plant song and wave goodbye.",
+      "homeConnection": "Keep looking at plants at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child names plant parts and plants we eat\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Plants"
+        ],
+        "pictures": [
+          "Photos of plant stations"
+        ]
+      },
+      "activities": [
+        "Plant stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

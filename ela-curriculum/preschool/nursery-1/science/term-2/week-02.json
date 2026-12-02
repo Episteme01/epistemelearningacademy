@@ -1,0 +1,605 @@
+{
+  "id": "ELA-PS-N1-SCI-T2-W02",
+  "class": "Nursery 1",
+  "subject": "Science",
+  "term": 2,
+  "week": 2,
+  "title": "What animals eat and how they move",
+  "topic": "Animals",
+  "subtopics": [
+    "What animals eat",
+    "How animals move",
+    "Animal coverings: fur, feathers and scales"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say what some animals eat.",
+    "Children will describe how animals move and what covers their bodies."
+  ],
+  "vocabulary": [
+    "eat",
+    "fly",
+    "swim",
+    "crawl",
+    "fur",
+    "feathers"
+  ],
+  "content": "What animals eat, how animals move, and animal coverings such as fur, feathers and scales.",
+  "teachingActivities": "Use pictures and short video-free observation of animals near school (birds, lizards, ants); teach plant eaters, meat eaters and both without scary detail; link body coverings to feel (soft fur, light feathers, hard scales); do not handle real animals; let children touch only safe materials such as a feather, a fur fabric and a fish-scale pattern picture; wash hands after.",
+  "learnerActivities": "Say what some animals eat, how they move and what covers their bodies.",
+  "resources": [
+    "Pictures of food and animals",
+    "A feather, a piece of fur fabric and a picture of scales",
+    "A drum",
+    "Animal movement cards",
+    "Hoops"
+  ],
+  "assessment": "Observe whether each child says what a named animal eats and how it moves.",
+  "expectedOutcomes": [
+    "Says what a named animal eats.",
+    "Names a way an animal moves."
+  ],
+  "crossCurricular": [
+    "Numeracy: matching and counting",
+    "Physical Development: moving like animals",
+    "Literacy: describing words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N1-SCI-T2-W02-D01",
+      "title": "What animals eat",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "What animals eat",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say what some animals eat and sort them as plant eaters or meat eaters."
+      ],
+      "successCriteria": [
+        "Says what an animal eats",
+        "Matches animals to food"
+      ],
+      "previousKnowledge": "Children can name and sort animals into pets, farm animals and wild animals.",
+      "vocabulary": [
+        "eat",
+        "fly",
+        "swim",
+        "crawl",
+        "fur",
+        "feathers"
+      ],
+      "resources": [
+        "Pictures: goat, lion, hen, cat, grass, meat, grain, fish",
+        "Hoops",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet is hungry. What should a goat eat? Grass or fish?\"",
+      "teacherActivities": [
+        "Show pictures of a goat and grass and say \"Goats eat plants.\"",
+        "Show a lion and meat and say \"Lions eat meat.\"",
+        "Show a hen eating grain and a cat eating fish and ask children what each eats.",
+        "Sort animals into plant eaters and meat eaters."
+      ],
+      "learnerActivities": [
+        "Children say goats eat plants.",
+        "Children say lions eat meat.",
+        "Child matches animal to food.",
+        "Child sorts an animal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of a goat and grass and say \"Goats eat plants.\" Children: Children say goats eat plants.",
+        "Step 2. Teacher: Show a lion and meat and say \"Lions eat meat.\" Children: Children say lions eat meat.",
+        "Step 3. Teacher: Show a hen eating grain and a cat eating fish and ask children what each eats. Children: Child matches animal to food.",
+        "Step 4. Teacher: Sort animals into plant eaters and meat eaters. Children: Child sorts an animal."
+      ],
+      "practical": {
+        "title": "Animal food match",
+        "steps": [
+          "Pick an animal.",
+          "Find its food.",
+          "Say what it eats."
+        ],
+        "safety": "Use pictures only and never offer food to animals unless supervised by an adult. Keep pictures away from mouths."
+      },
+      "differentiation": {
+        "support": "Match two animals to their foods.",
+        "extension": "Ask the child to say what a pet needs to eat every day."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a goat eat?",
+            "expected": "Grass or leaves."
+          },
+          {
+            "question": "What does a lion eat?",
+            "expected": "Meat."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says what animals eat",
+        "Matches animals to food"
+      ],
+      "conclusion": "Put the cards away and say well done.",
+      "homeConnection": "Say what pets you know eat with your child.",
+      "teacherReflection": [
+        "Which children could show \"say what some animals eat and sort them as plant eaters or meat eaters\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "EAT",
+          "FOOD",
+          "GRASS"
+        ],
+        "pictures": [
+          "A goat eating grass",
+          "A cat eating fish"
+        ]
+      },
+      "activities": [
+        "Animal food match"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W02-D02",
+      "title": "How animals move",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "How animals move",
+      "dayType": "explore",
+      "objectives": [
+        "Children will describe how animals walk, run, fly, swim and crawl."
+      ],
+      "successCriteria": [
+        "Names ways animals move",
+        "Moves like an animal"
+      ],
+      "previousKnowledge": "Children can name and sort animals into pets, farm animals and wild animals.",
+      "vocabulary": [
+        "eat",
+        "fly",
+        "swim",
+        "crawl",
+        "fur",
+        "feathers"
+      ],
+      "resources": [
+        "Movement cards: fly, swim, crawl, hop, run",
+        "Pictures of a bird, fish, snake, frog and horse",
+        "A drum"
+      ],
+      "starter": "Hold up a bird picture and ask \"How does a bird move?\"",
+      "teacherActivities": [
+        "Show each animal and name how it moves: fly, swim, crawl, hop and run.",
+        "Ask children to move like each animal.",
+        "Match animals to movement cards.",
+        "Say which parts the animal uses: wings, fins, legs."
+      ],
+      "learnerActivities": [
+        "Children say the movement word.",
+        "Children move like each animal.",
+        "Child matches a card to an animal.",
+        "Child names a body part."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each animal and name how it moves: fly, swim, crawl, hop and run. Children: Children say the movement word.",
+        "Step 2. Teacher: Ask children to move like each animal. Children: Children move like each animal.",
+        "Step 3. Teacher: Match animals to movement cards. Children: Child matches a card to an animal.",
+        "Step 4. Teacher: Say which parts the animal uses: wings, fins, legs. Children: Child names a body part."
+      ],
+      "practical": {
+        "title": "Animal movers",
+        "steps": [
+          "Pick a movement card.",
+          "Move like the animal.",
+          "Say the movement word."
+        ],
+        "safety": "Give children space and keep the floor clear. Supervise movement and avoid pushing."
+      },
+      "differentiation": {
+        "support": "Move with a friend and say one word.",
+        "extension": "Ask the child to think of an animal that moves in two ways."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How does a bird move?",
+            "expected": "Flies."
+          },
+          {
+            "question": "How does a fish move?",
+            "expected": "Swims."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names ways animals move",
+        "Moves like animals"
+      ],
+      "conclusion": "Rest like a sleeping animal and say well done.",
+      "homeConnection": "Move like animals with your child at home.",
+      "teacherReflection": [
+        "Which children could show \"describe how animals walk, run, fly, swim and crawl\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FLY",
+          "SWIM",
+          "CRAWL"
+        ],
+        "pictures": [
+          "A bird",
+          "A fish",
+          "A snake"
+        ]
+      },
+      "activities": [
+        "Animal movers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W02-D03",
+      "title": "Fur, feathers and scales",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Animal coverings: fur, feathers and scales",
+      "dayType": "practise",
+      "objectives": [
+        "Children will feel safe samples of fur, feathers and scales and match them to animals."
+      ],
+      "successCriteria": [
+        "Names fur, feathers and scales",
+        "Matches coverings to animals"
+      ],
+      "previousKnowledge": "Children can name and sort animals into pets, farm animals and wild animals.",
+      "vocabulary": [
+        "eat",
+        "fly",
+        "swim",
+        "crawl",
+        "fur",
+        "feathers"
+      ],
+      "resources": [
+        "Fur fabric, a clean feather, a picture of scales",
+        "Animal pictures: cat, bird, fish, lizard",
+        "A feely bag"
+      ],
+      "starter": "Pass the fur fabric and say \"This feels like a cat’s coat. What do cats have?\"",
+      "teacherActivities": [
+        "Pass the fur fabric and say \"Fur is soft and keeps animals warm.\"",
+        "Pass a clean feather and say \"Feathers are light and help birds fly.\"",
+        "Show the scale picture and say \"Fish and lizards have scales.\"",
+        "Match each covering to an animal picture."
+      ],
+      "learnerActivities": [
+        "Children feel and say soft.",
+        "Children feel and say light.",
+        "Children look and say scales.",
+        "Child matches a covering to an animal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Pass the fur fabric and say \"Fur is soft and keeps animals warm.\" Children: Children feel and say soft.",
+        "Step 2. Teacher: Pass a clean feather and say \"Feathers are light and help birds fly.\" Children: Children feel and say light.",
+        "Step 3. Teacher: Show the scale picture and say \"Fish and lizards have scales.\" Children: Children look and say scales.",
+        "Step 4. Teacher: Match each covering to an animal picture. Children: Child matches a covering to an animal."
+      ],
+      "practical": {
+        "title": "Animal coverings",
+        "steps": [
+          "Feel the fur fabric.",
+          "Feel the feather.",
+          "Match them to animals."
+        ],
+        "safety": "Use only clean, new feathers and fabric and never feathers or fur from the ground. Wash hands after and check for allergies."
+      },
+      "differentiation": {
+        "support": "Match one covering to one animal.",
+        "extension": "Ask the child to say why a bird needs feathers."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What covers a cat?",
+            "expected": "Fur."
+          },
+          {
+            "question": "What covers a bird?",
+            "expected": "Feathers."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names fur, feathers and scales",
+        "Matches coverings to animals"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Look at a pet or a hen and say what covers its body.",
+      "teacherReflection": [
+        "Which children could show \"feel safe samples of fur, feathers and scales and match them to animals\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FUR",
+          "FEATHER",
+          "SCALES"
+        ],
+        "pictures": [
+          "A fur",
+          "A feather",
+          "Scales"
+        ]
+      },
+      "activities": [
+        "Animal coverings"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W02-D04",
+      "title": "Mystery animal",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "How animals move",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use clues about food, movement and covering to guess a mystery animal."
+      ],
+      "successCriteria": [
+        "Uses a clue to guess",
+        "Gives a clue about an animal"
+      ],
+      "previousKnowledge": "Children can name and sort animals into pets, farm animals and wild animals.",
+      "vocabulary": [
+        "eat",
+        "fly",
+        "swim",
+        "crawl",
+        "fur",
+        "feathers"
+      ],
+      "resources": [
+        "Animal pictures in a bag",
+        "Clue cards",
+        "A puppet"
+      ],
+      "starter": "Say \"I am thinking of an animal. It has feathers and it flies. What is it?\"",
+      "teacherActivities": [
+        "Give clues about an animal using food, movement and covering.",
+        "Show the picture to check.",
+        "Let children take a picture from the bag and give clues.",
+        "Play several rounds."
+      ],
+      "learnerActivities": [
+        "Children listen and guess.",
+        "Children say whether they were right.",
+        "Child gives clues.",
+        "Children guess and give clues in turn."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give clues about an animal using food, movement and covering. Children: Children listen and guess.",
+        "Step 2. Teacher: Show the picture to check. Children: Children say whether they were right.",
+        "Step 3. Teacher: Let children take a picture from the bag and give clues. Children: Child gives clues.",
+        "Step 4. Teacher: Play several rounds. Children: Children guess and give clues in turn."
+      ],
+      "practical": {
+        "title": "Mystery animal",
+        "steps": [
+          "Pick a picture in secret.",
+          "Give a clue.",
+          "Let friends guess."
+        ],
+        "safety": "Use large picture cards with rounded corners and sit in a circle. Keep cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Give one clue and show the picture.",
+        "extension": "Ask the child to give three clues in a row."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the animal?",
+            "expected": "The animal guessed."
+          },
+          {
+            "question": "What clue helped?",
+            "expected": "A feature given."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Guesses an animal from clues",
+        "Gives clues about an animal"
+      ],
+      "conclusion": "Put the cards away and say well done.",
+      "homeConnection": "Play mystery animal with your family.",
+      "teacherReflection": [
+        "Which children could show \"use clues about food, movement and covering to guess a mystery animal\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CLUE",
+          "GUESS"
+        ],
+        "pictures": [
+          "A mystery animal bag"
+        ]
+      },
+      "activities": [
+        "Mystery animal"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N1-SCI-T2-W02-D05",
+      "title": "Week 2 animals check",
+      "class": "Nursery 1",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Animal coverings: fur, feathers and scales",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe how each child talks about what animals eat, how they move and what covers them."
+      ],
+      "successCriteria": [
+        "Says what an animal eats",
+        "Says how it moves"
+      ],
+      "previousKnowledge": "Children can name and sort animals into pets, farm animals and wild animals.",
+      "vocabulary": [
+        "eat",
+        "fly",
+        "swim",
+        "crawl",
+        "fur",
+        "feathers"
+      ],
+      "resources": [
+        "Animal pictures",
+        "Coverings samples",
+        "Class record sheet"
+      ],
+      "starter": "Sing an animal song and show three stations.",
+      "teacherActivities": [
+        "Set up three stations: animal food, animal movement and animal coverings.",
+        "At each station ask a question and watch.",
+        "Record each child’s level."
+      ],
+      "learnerActivities": [
+        "Children rotate every six minutes.",
+        "Child answers with words or actions.",
+        "Children tidy at the signal."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three stations: animal food, animal movement and animal coverings. Children: Children rotate every six minutes.",
+        "Step 2. Teacher: At each station ask a question and watch. Children: Child answers with words or actions.",
+        "Step 3. Teacher: Record each child’s level. Children: Children tidy at the signal."
+      ],
+      "practical": {
+        "title": "Animal stations",
+        "steps": [
+          "Set up three stations.",
+          "Children rotate on the signal.",
+          "The teacher observes and records."
+        ],
+        "safety": "Supervise each station and use clean samples only. Keep floors clear and wash hands after."
+      },
+      "differentiation": {
+        "support": "Provide an adult partner and use two animals.",
+        "extension": "Ask a confident child to describe an animal fully."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says what animals eat; names how animals move; names fur, feathers and scales; gives a clue about an animal.",
+        "questions": [
+          {
+            "question": "What do birds have?",
+            "expected": "Feathers and wings."
+          },
+          {
+            "question": "What does a goat eat?",
+            "expected": "Grass."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an observation record for Week 2",
+        "Describes animals with support"
+      ],
+      "conclusion": "Sing the animal song and wave goodbye.",
+      "homeConnection": "Keep describing animals at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe how each child talks about what animals eat, how they move and what covers them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Animals"
+        ],
+        "pictures": [
+          "Photos of animal stations"
+        ]
+      },
+      "activities": [
+        "Animal stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
