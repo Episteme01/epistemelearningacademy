@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-N2-NUM-T1-W06",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 6,
+  "title": "Comparing numbers",
+  "topic": "Comparing",
+  "subtopics": [
+    "More, fewer and the same",
+    "Which is the greater number",
+    "Ordering groups"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will compare two groups and say which has more, fewer or the same.",
+    "Children will order groups from fewest to most."
+  ],
+  "vocabulary": [
+    "more",
+    "fewer",
+    "same",
+    "greater",
+    "smaller",
+    "order"
+  ],
+  "content": "More, fewer and the same, which is the greater number, and ordering groups.",
+  "teachingActivities": "Compare real groups by lining objects up in matching rows so that children can see the extra ones; introduce the words more, fewer, same, greater and smaller; compare numerals by finding their groups; order three or more groups from fewest to most; make sure children use fewer for things we can count; keep small items counted.",
+  "learnerActivities": "Say which group has more, fewer or the same and which numeral is greater or smaller.",
+  "resources": [
+    "Counters in two colours",
+    "Matching mats with rows",
+    "Numeral cards 1 to 20",
+    "Picture cards of groups",
+    "Cups and bottle tops",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child compares two groups and orders three groups.",
+  "expectedOutcomes": [
+    "Compares two groups.",
+    "Orders three groups."
+  ],
+  "crossCurricular": [
+    "Literacy: comparing words",
+    "Science: comparing amounts",
+    "PE: team numbers"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T1-W06-D01",
+      "title": "More, fewer or the same",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Comparing",
+      "subtopic": "More, fewer and the same",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will compare two groups of objects and say which has more, fewer or the same."
+      ],
+      "successCriteria": [
+        "Matches objects one to one",
+        "Says more, fewer or the same"
+      ],
+      "previousKnowledge": "Children can count to 20, read numerals and find one more and one less.",
+      "vocabulary": [
+        "more",
+        "fewer",
+        "same",
+        "greater",
+        "smaller",
+        "order"
+      ],
+      "resources": [
+        "Counters in two colours",
+        "Matching mats",
+        "A puppet"
+      ],
+      "starter": "Show two rows of counters and say \"Which row has more? How can we find out?\"",
+      "teacherActivities": [
+        "Line up counters of two colours side by side with each counter touching a partner.",
+        "Point to the extra counters and say this row has more and that row has fewer.",
+        "Make two groups that match exactly and say they are the same.",
+        "Let pairs make two groups and compare them."
+      ],
+      "learnerActivities": [
+        "Children watch the rows.",
+        "Children repeat more and fewer.",
+        "Children say they are the same.",
+        "Pairs compare and say which has more."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Line up counters of two colours side by side with each counter touching a partner. Children: Children watch the rows.",
+        "Step 2. Teacher: Point to the extra counters and say this row has more and that row has fewer. Children: Children repeat more and fewer.",
+        "Step 3. Teacher: Make two groups that match exactly and say they are the same. Children: Children say they are the same.",
+        "Step 4. Teacher: Let pairs make two groups and compare them. Children: Pairs compare and say which has more."
+      ],
+      "practical": {
+        "title": "Match and compare",
+        "steps": [
+          "Line up the counters in two rows.",
+          "Match each one to a partner.",
+          "Say more, fewer or same."
+        ],
+        "safety": "Use large counters and count them back in. Keep them on the mat and away from mouths."
+      },
+      "differentiation": {
+        "support": "Compare groups of up to 5 with a helper.",
+        "extension": "Ask the child to say how many more or fewer."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which row has more?",
+            "expected": "The row with extra counters."
+          },
+          {
+            "question": "When are two groups the same?",
+            "expected": "When every counter has a partner."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares two groups",
+        "Uses more, fewer and same"
+      ],
+      "conclusion": "Count the counters back and say well done.",
+      "homeConnection": "Compare two groups of stones and say which has more.",
+      "teacherReflection": [
+        "Which children could show \"compare two groups of objects and say which has more, fewer or the same\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MORE",
+          "FEWER",
+          "SAME"
+        ],
+        "pictures": [
+          "Two rows of counters"
+        ]
+      },
+      "activities": [
+        "Match and compare"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W06-D02",
+      "title": "Which number is greater?",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Comparing",
+      "subtopic": "Which is the greater number",
+      "dayType": "explore",
+      "objectives": [
+        "Children will compare two numerals and say which is greater and which is smaller."
+      ],
+      "successCriteria": [
+        "Finds the greater numeral",
+        "Checks with objects"
+      ],
+      "previousKnowledge": "Children can count to 20, read numerals and find one more and one less.",
+      "vocabulary": [
+        "more",
+        "fewer",
+        "same",
+        "greater",
+        "smaller",
+        "order"
+      ],
+      "resources": [
+        "Numeral cards 1 to 20",
+        "Counters",
+        "A number line",
+        "Two hoops"
+      ],
+      "starter": "Show the numerals 7 and 12 and say \"Which number is bigger? How do we know?\"",
+      "teacherActivities": [
+        "Make a group of counters for each numeral and compare them.",
+        "Show how the greater number is further along the number line.",
+        "Let children turn over two cards and decide which is greater.",
+        "Place the greater card in one hoop and the smaller in another."
+      ],
+      "learnerActivities": [
+        "Children say which group is greater.",
+        "Children point further along the line.",
+        "Child says which is greater.",
+        "Child sorts the cards."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Make a group of counters for each numeral and compare them. Children: Children say which group is greater.",
+        "Step 2. Teacher: Show how the greater number is further along the number line. Children: Children point further along the line.",
+        "Step 3. Teacher: Let children turn over two cards and decide which is greater. Children: Child says which is greater.",
+        "Step 4. Teacher: Place the greater card in one hoop and the smaller in another. Children: Child sorts the cards."
+      ],
+      "practical": {
+        "title": "Greater or smaller",
+        "steps": [
+          "Turn over two cards.",
+          "Compare with counters.",
+          "Say which is greater."
+        ],
+        "safety": "Use soft cards and count counters back in. Work in pairs and take turns."
+      },
+      "differentiation": {
+        "support": "Compare numbers to 10 with counters.",
+        "extension": "Ask the child to compare numbers such as 17 and 19 without counters."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which is greater, 9 or 14?",
+            "expected": "Fourteen."
+          },
+          {
+            "question": "How do you know?",
+            "expected": "It is further on the number line."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares numerals",
+        "Says greater and smaller"
+      ],
+      "conclusion": "Show greater with open arms and say goodbye.",
+      "homeConnection": "Look at two numbers on a house or packet and say which is greater.",
+      "teacherReflection": [
+        "Which children could show \"compare two numerals and say which is greater and which is smaller\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GREATER",
+          "SMALLER"
+        ],
+        "pictures": [
+          "Two numeral cards"
+        ]
+      },
+      "activities": [
+        "Greater or smaller"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W06-D03",
+      "title": "Order the groups",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Comparing",
+      "subtopic": "Ordering groups",
+      "dayType": "practise",
+      "objectives": [
+        "Children will order three groups of objects from fewest to most."
+      ],
+      "successCriteria": [
+        "Orders three groups",
+        "Says fewest and most"
+      ],
+      "previousKnowledge": "Children can count to 20, read numerals and find one more and one less.",
+      "vocabulary": [
+        "more",
+        "fewer",
+        "same",
+        "greater",
+        "smaller",
+        "order"
+      ],
+      "resources": [
+        "Cups with different numbers of bottle tops",
+        "Numeral cards",
+        "A line on the floor"
+      ],
+      "starter": "Show three cups with bottle tops and say \"Can you put them in order from fewest to most?\"",
+      "teacherActivities": [
+        "Place three cups of different amounts and ask which has the fewest.",
+        "Place the cups in order from fewest to most along the line.",
+        "Match a numeral card to each cup.",
+        "Try with four cups and ask which has the most."
+      ],
+      "learnerActivities": [
+        "Children say which has the fewest.",
+        "Child orders the cups.",
+        "Child places a numeral card by each cup.",
+        "Child orders four cups."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Place three cups of different amounts and ask which has the fewest. Children: Children say which has the fewest.",
+        "Step 2. Teacher: Place the cups in order from fewest to most along the line. Children: Child orders the cups.",
+        "Step 3. Teacher: Match a numeral card to each cup. Children: Child places a numeral card by each cup.",
+        "Step 4. Teacher: Try with four cups and ask which has the most. Children: Child orders four cups."
+      ],
+      "practical": {
+        "title": "Cup order",
+        "steps": [
+          "Count each cup.",
+          "Order the cups.",
+          "Put the numerals by them."
+        ],
+        "safety": "Count bottle tops in and out and keep them in cups. Do not let children spill them on the floor."
+      },
+      "differentiation": {
+        "support": "Order two cups first.",
+        "extension": "Ask the child to order five cups."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which cup has the fewest?",
+            "expected": "The cup with the smallest number."
+          },
+          {
+            "question": "Which has the most?",
+            "expected": "The cup with the largest number."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Orders groups",
+        "Uses fewest and most"
+      ],
+      "conclusion": "Tidy the cups and say well done.",
+      "homeConnection": "Order three piles of stones from fewest to most.",
+      "teacherReflection": [
+        "Which children could show \"order three groups of objects from fewest to most\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FEWEST",
+          "MOST"
+        ],
+        "pictures": [
+          "Three cups in order"
+        ]
+      },
+      "activities": [
+        "Cup order"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W06-D04",
+      "title": "Comparing game",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Comparing",
+      "subtopic": "More, fewer and the same",
+      "dayType": "apply",
+      "objectives": [
+        "Children will play a card game where the player with the greater number wins the round."
+      ],
+      "successCriteria": [
+        "Compares two numbers in a game",
+        "Says who has more"
+      ],
+      "previousKnowledge": "Children can count to 20, read numerals and find one more and one less.",
+      "vocabulary": [
+        "more",
+        "fewer",
+        "same",
+        "greater",
+        "smaller",
+        "order"
+      ],
+      "resources": [
+        "Numeral cards 1 to 20",
+        "Counters",
+        "A score sheet with pictures"
+      ],
+      "starter": "Say \"In this game, we both turn a card. Who has the greater number?\"",
+      "teacherActivities": [
+        "Show how to turn a card each and say whose is greater.",
+        "Let pairs play and take a counter for each round they win.",
+        "Count the counters at the end and say who has more.",
+        "Talk about what to do if the numbers are the same."
+      ],
+      "learnerActivities": [
+        "Children watch the example.",
+        "Pairs play and collect counters.",
+        "Child says who has more.",
+        "Child says they are the same."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to turn a card each and say whose is greater. Children: Children watch the example.",
+        "Step 2. Teacher: Let pairs play and take a counter for each round they win. Children: Pairs play and collect counters.",
+        "Step 3. Teacher: Count the counters at the end and say who has more. Children: Child says who has more.",
+        "Step 4. Teacher: Talk about what to do if the numbers are the same. Children: Child says they are the same."
+      ],
+      "practical": {
+        "title": "Greater card game",
+        "steps": [
+          "Turn a card each.",
+          "Say which is greater.",
+          "Take a counter."
+        ],
+        "safety": "Keep cards on a table and share them out fairly. Take turns and congratulate each other kindly."
+      },
+      "differentiation": {
+        "support": "Play with cards to 10 and a helper.",
+        "extension": "Ask the child to say how much more the winner’s number is."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Whose number was greater?",
+            "expected": "The child with the bigger numeral."
+          },
+          {
+            "question": "What if both are the same?",
+            "expected": "We say they are the same and turn again."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares numbers in a game",
+        "Plays fairly"
+      ],
+      "conclusion": "Shake hands and say well played.",
+      "homeConnection": "Play a card or paper game comparing numbers at home.",
+      "teacherReflection": [
+        "Which children could show \"play a card game where the player with the greater number wins the round\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GAME"
+        ],
+        "pictures": [
+          "Two numeral cards"
+        ]
+      },
+      "activities": [
+        "Greater card game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W06-D05",
+      "title": "Comparing check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Comparing",
+      "subtopic": "More, fewer and the same",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child comparing groups and numerals."
+      ],
+      "successCriteria": [
+        "Compares two groups",
+        "Orders three groups"
+      ],
+      "previousKnowledge": "Children can count to 20, read numerals and find one more and one less.",
+      "vocabulary": [
+        "more",
+        "fewer",
+        "same",
+        "greater",
+        "smaller",
+        "order"
+      ],
+      "resources": [
+        "Counters",
+        "Cups",
+        "Numeral cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about more, fewer and the same.\"",
+      "teacherActivities": [
+        "Show two groups and ask which has more and which has fewer.",
+        "Show two numerals and ask which is greater.",
+        "Ask the child to order three cups from fewest to most."
+      ],
+      "learnerActivities": [
+        "Child says more and fewer.",
+        "Child says which is greater.",
+        "Child orders three cups."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show two groups and ask which has more and which has fewer. Children: Child says more and fewer.",
+        "Step 2. Teacher: Show two numerals and ask which is greater. Children: Child says which is greater.",
+        "Step 3. Teacher: Ask the child to order three cups from fewest to most. Children: Child orders three cups."
+      ],
+      "practical": {
+        "title": "Compare and order",
+        "steps": [
+          "Compare two groups.",
+          "Compare two numerals.",
+          "Order three cups."
+        ],
+        "safety": "Observe quietly and keep small items counted. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer groups to 5 and a helper.",
+        "extension": "Ask the child to say how many more one group has."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: compares two groups using one-to-one matching; says more, fewer and same; compares numerals; orders three groups.",
+        "questions": [
+          {
+            "question": "Which group has fewer?",
+            "expected": "The smaller group."
+          },
+          {
+            "question": "Which number is greater?",
+            "expected": "The larger numeral."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a comparing record",
+        "Compares and orders"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Compare two groups at home and tell us which has more.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child comparing groups and numerals\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Groups to compare"
+        ]
+      },
+      "activities": [
+        "Compare and order"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

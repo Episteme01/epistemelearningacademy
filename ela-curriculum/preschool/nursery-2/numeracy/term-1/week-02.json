@@ -1,0 +1,607 @@
+{
+  "id": "ELA-PS-N2-NUM-T1-W02",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 2,
+  "title": "Counting to 20",
+  "topic": "Counting",
+  "subtopics": [
+    "Saying numbers 11 to 20",
+    "Counting 11 to 15 objects",
+    "Counting 16 to 20 objects"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say the number names from 11 to 20 in order.",
+    "Children will count up to 20 objects."
+  ],
+  "vocabulary": [
+    "eleven",
+    "twelve",
+    "fifteen",
+    "twenty",
+    "count on",
+    "teen"
+  ],
+  "content": "Saying numbers 11 to 20, counting 11 to 15 objects, and counting 16 to 20 objects.",
+  "teachingActivities": "Say the teen numbers slowly and link each to ten and some more (eleven is ten and one) using ten frames or a group of ten objects in a bag; practise counting on from ten; count real groups by moving each object; use rhymes and a rope number line; count in and out small objects.",
+  "learnerActivities": "Say the numbers from 11 to 20 in order and count up to 20 objects.",
+  "resources": [
+    "A bag of ten bottle tops",
+    "Ten frames",
+    "A rope number line 0 to 20",
+    "Pegs",
+    "Stones and bottle tops",
+    "A teen number rhyme"
+  ],
+  "assessment": "Observe whether each child says numbers to 20 and counts 15 or more objects accurately.",
+  "expectedOutcomes": [
+    "Says numbers to 20 in order.",
+    "Counts up to 15 objects accurately."
+  ],
+  "crossCurricular": [
+    "Music: counting rhymes",
+    "PE: counting steps",
+    "Literacy: teen number words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T1-W02-D01",
+      "title": "Ten and some more",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Saying numbers 11 to 20",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say the numbers from 11 to 20 in order and link them to ten and some more."
+      ],
+      "successCriteria": [
+        "Says 11 to 20 in order",
+        "Says eleven is ten and one"
+      ],
+      "previousKnowledge": "Children are secure with counting objects to ten and writing numerals 1 to 10.",
+      "vocabulary": [
+        "eleven",
+        "twelve",
+        "fifteen",
+        "twenty",
+        "count on",
+        "teen"
+      ],
+      "resources": [
+        "A rope number line",
+        "Pegs with numerals 11 to 20",
+        "A bag of ten bottle tops",
+        "A teen rhyme"
+      ],
+      "starter": "Hold up a bag of ten bottle tops and say \"This is ten. What is ten and one more?\"",
+      "teacherActivities": [
+        "Add one bottle top to the ten and say eleven, ten and one.",
+        "Add one at a time and say each number up to twenty.",
+        "Hang pegs with numerals on the rope number line in order.",
+        "Say the teen rhyme with actions."
+      ],
+      "learnerActivities": [
+        "Children say eleven.",
+        "Children say each teen number with you.",
+        "Child hangs a peg in the right place.",
+        "Children say the rhyme and do the actions."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Add one bottle top to the ten and say eleven, ten and one. Children: Children say eleven.",
+        "Step 2. Teacher: Add one at a time and say each number up to twenty. Children: Children say each teen number with you.",
+        "Step 3. Teacher: Hang pegs with numerals on the rope number line in order. Children: Child hangs a peg in the right place.",
+        "Step 4. Teacher: Say the teen rhyme with actions. Children: Children say the rhyme and do the actions."
+      ],
+      "practical": {
+        "title": "Teens on the line",
+        "steps": [
+          "Pick a numeral peg.",
+          "Say the number.",
+          "Hang it on the rope line."
+        ],
+        "safety": "Fix the rope line at child height and keep pegs counted in and out so that none are lost. Keep pegs away from mouths."
+      },
+      "differentiation": {
+        "support": "Say 11 to 15 with the teacher.",
+        "extension": "Ask the child to say the numbers from 20 back to 10."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes after fifteen?",
+            "expected": "Sixteen."
+          },
+          {
+            "question": "What is ten and three?",
+            "expected": "Thirteen."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says the numbers to 20",
+        "Links teen numbers to ten and ones"
+      ],
+      "conclusion": "Sing the teen rhyme and wave goodbye.",
+      "homeConnection": "Count to twenty while climbing steps or walking with a family member.",
+      "teacherReflection": [
+        "Which children could show \"say the numbers from 11 to 20 in order and link them to ten and some more\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Letter 11",
+          "Letter 12",
+          "Letter 15",
+          "Letter 20"
+        ],
+        "pictures": [
+          "A rope number line"
+        ]
+      },
+      "activities": [
+        "Teens on the line"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W02-D02",
+      "title": "Counting 11 to 15",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting 11 to 15 objects",
+      "dayType": "explore",
+      "objectives": [
+        "Children will count groups of 11 to 15 objects by making a ten and counting on."
+      ],
+      "successCriteria": [
+        "Counts a group to 15",
+        "Makes a ten first"
+      ],
+      "previousKnowledge": "Children are secure with counting objects to ten and writing numerals 1 to 10.",
+      "vocabulary": [
+        "eleven",
+        "twelve",
+        "fifteen",
+        "twenty",
+        "count on",
+        "teen"
+      ],
+      "resources": [
+        "Ten frames",
+        "Bottle tops",
+        "Numeral cards 11 to 15",
+        "Counters"
+      ],
+      "starter": "Show a group of twelve bottle tops and say \"Counting one by one takes time. Can we count it faster?\"",
+      "teacherActivities": [
+        "Fill a ten frame with ten bottle tops and put the rest beside it.",
+        "Count on from ten to say how many in all.",
+        "Give each child a group between 11 and 15 and ask them to make a ten first.",
+        "Match the group to the numeral card."
+      ],
+      "learnerActivities": [
+        "Children watch and say ten and some.",
+        "Children count on from ten.",
+        "Child makes a ten and counts on.",
+        "Child picks a numeral card."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Fill a ten frame with ten bottle tops and put the rest beside it. Children: Children watch and say ten and some.",
+        "Step 2. Teacher: Count on from ten to say how many in all. Children: Children count on from ten.",
+        "Step 3. Teacher: Give each child a group between 11 and 15 and ask them to make a ten first. Children: Child makes a ten and counts on.",
+        "Step 4. Teacher: Match the group to the numeral card. Children: Child picks a numeral card."
+      ],
+      "practical": {
+        "title": "Ten and count on",
+        "steps": [
+          "Fill the ten frame.",
+          "Count on from ten.",
+          "Match the numeral card."
+        ],
+        "safety": "Use large, clean counters and count them back in. Keep counters on the frame tray."
+      },
+      "differentiation": {
+        "support": "Count a group of 11 with the teacher.",
+        "extension": "Ask the child to find a group of 15 without a ten frame."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many are in the ten frame?",
+            "expected": "Ten."
+          },
+          {
+            "question": "How many are there in all?",
+            "expected": "The total the child counted on to."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts groups of 11 to 15",
+        "Counts on from ten"
+      ],
+      "conclusion": "Count the counters back and say well done.",
+      "homeConnection": "Count a group of fifteen pegs or stones with an adult.",
+      "teacherReflection": [
+        "Which children could show \"count groups of 11 to 15 objects by making a ten and counting on\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEN",
+          "Letter 13",
+          "Letter 14"
+        ],
+        "pictures": [
+          "A ten frame with counters"
+        ]
+      },
+      "activities": [
+        "Ten and count on"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W02-D03",
+      "title": "Counting 16 to 20",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting 16 to 20 objects",
+      "dayType": "practise",
+      "objectives": [
+        "Children will count groups of 16 to 20 objects accurately."
+      ],
+      "successCriteria": [
+        "Counts up to 20 objects",
+        "Checks by recounting"
+      ],
+      "previousKnowledge": "Children are secure with counting objects to ten and writing numerals 1 to 10.",
+      "vocabulary": [
+        "eleven",
+        "twelve",
+        "fifteen",
+        "twenty",
+        "count on",
+        "teen"
+      ],
+      "resources": [
+        "Two ten frames",
+        "Bottle tops",
+        "Numeral cards 16 to 20",
+        "Baskets"
+      ],
+      "starter": "Say \"Today we count bigger groups, up to twenty. What will help us count?\"",
+      "teacherActivities": [
+        "Show two ten frames and fill one with ten and part of the other.",
+        "Count on from ten to find the total.",
+        "Give children baskets of objects to count and match to numeral cards.",
+        "Recount a group a different way and compare."
+      ],
+      "learnerActivities": [
+        "Children say ten and some more.",
+        "Children count on to the total.",
+        "Child counts and matches a card.",
+        "Child recounts and says if it is the same."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show two ten frames and fill one with ten and part of the other. Children: Children say ten and some more.",
+        "Step 2. Teacher: Count on from ten to find the total. Children: Children count on to the total.",
+        "Step 3. Teacher: Give children baskets of objects to count and match to numeral cards. Children: Child counts and matches a card.",
+        "Step 4. Teacher: Recount a group a different way and compare. Children: Child recounts and says if it is the same."
+      ],
+      "practical": {
+        "title": "Count to twenty",
+        "steps": [
+          "Make a ten on the frame.",
+          "Count the rest on.",
+          "Check with a friend."
+        ],
+        "safety": "Keep counters in baskets and count them back in. Work at a table so counters do not roll on the floor."
+      },
+      "differentiation": {
+        "support": "Count groups to 16 with a helper.",
+        "extension": "Ask the child to count a group of twenty in twos."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many bottle tops are there?",
+            "expected": "The number the child counted, for example eighteen."
+          },
+          {
+            "question": "How do you check?",
+            "expected": "Count again or use the ten frame."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts to 20 objects",
+        "Checks by recounting"
+      ],
+      "conclusion": "Pack away and say well done counters.",
+      "homeConnection": "Count your steps to the gate and tell us how many.",
+      "teacherReflection": [
+        "Which children could show \"count groups of 16 to 20 objects accurately\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Letter 16",
+          "Letter 18",
+          "Letter 20"
+        ],
+        "pictures": [
+          "Two ten frames"
+        ]
+      },
+      "activities": [
+        "Count to twenty"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W02-D04",
+      "title": "Count on the playground",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Saying numbers 11 to 20",
+      "dayType": "apply",
+      "objectives": [
+        "Children will count steps, jumps and claps up to 20 outdoors."
+      ],
+      "successCriteria": [
+        "Counts jumps to 20",
+        "Counts on from a number"
+      ],
+      "previousKnowledge": "Children are secure with counting objects to ten and writing numerals 1 to 10.",
+      "vocabulary": [
+        "eleven",
+        "twelve",
+        "fifteen",
+        "twenty",
+        "count on",
+        "teen"
+      ],
+      "resources": [
+        "Chalk numeral line 0 to 20",
+        "A hopscotch grid",
+        "A bell"
+      ],
+      "starter": "Take children outside and say \"Let us count with our whole bodies.\"",
+      "teacherActivities": [
+        "Draw a number line 0 to 20 in chalk and walk along it saying each number.",
+        "Play hopscotch to 20 saying the numbers.",
+        "Count claps and jumps to 20 on a signal.",
+        "Ask a child to start from 12 and count on."
+      ],
+      "learnerActivities": [
+        "Children walk and say each number.",
+        "Child hops and says the numbers.",
+        "Children count claps and jumps.",
+        "Child counts on from 12."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Draw a number line 0 to 20 in chalk and walk along it saying each number. Children: Children walk and say each number.",
+        "Step 2. Teacher: Play hopscotch to 20 saying the numbers. Children: Child hops and says the numbers.",
+        "Step 3. Teacher: Count claps and jumps to 20 on a signal. Children: Children count claps and jumps.",
+        "Step 4. Teacher: Ask a child to start from 12 and count on. Children: Child counts on from 12."
+      ],
+      "practical": {
+        "title": "Number line walk",
+        "steps": [
+          "Stand at zero.",
+          "Hop or jump along the line.",
+          "Say each number aloud."
+        ],
+        "safety": "Use a flat, dry, clear area and check for stones or holes. Children hop one at a time with an adult watching."
+      },
+      "differentiation": {
+        "support": "Walk the line with the teacher.",
+        "extension": "Ask the child to count backwards from 20 as they walk."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What number comes after 14?",
+            "expected": "Fifteen."
+          },
+          {
+            "question": "What did you count?",
+            "expected": "Jumps and steps."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts jumps and steps to 20",
+        "Counts on from a number"
+      ],
+      "conclusion": "Walk back to class counting steps.",
+      "homeConnection": "Count to twenty as you walk to the market or school.",
+      "teacherReflection": [
+        "Which children could show \"count steps, jumps and claps up to 20 outdoors\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Letter 0",
+          "Letter 10",
+          "Letter 20"
+        ],
+        "pictures": [
+          "A chalk number line"
+        ]
+      },
+      "activities": [
+        "Number line walk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W02-D05",
+      "title": "Counting to twenty check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting 16 to 20 objects",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child counting numbers and objects to 20."
+      ],
+      "successCriteria": [
+        "Says numbers to 20",
+        "Counts up to 15 or more objects"
+      ],
+      "previousKnowledge": "Children are secure with counting objects to ten and writing numerals 1 to 10.",
+      "vocabulary": [
+        "eleven",
+        "twelve",
+        "fifteen",
+        "twenty",
+        "count on",
+        "teen"
+      ],
+      "resources": [
+        "Counters",
+        "A number line",
+        "Numeral cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how far you can count and what you can count.\"",
+      "teacherActivities": [
+        "Ask the child to say the numbers from one to twenty.",
+        "Give a group of counters and ask how many.",
+        "Ask the child to say the number after and before a number you choose."
+      ],
+      "learnerActivities": [
+        "Child says the numbers.",
+        "Child counts the counters.",
+        "Child answers the number question."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say the numbers from one to twenty. Children: Child says the numbers.",
+        "Step 2. Teacher: Give a group of counters and ask how many. Children: Child counts the counters.",
+        "Step 3. Teacher: Ask the child to say the number after and before a number you choose. Children: Child answers the number question."
+      ],
+      "practical": {
+        "title": "Count to twenty",
+        "steps": [
+          "Say the numbers.",
+          "Count the counters.",
+          "Say the number after."
+        ],
+        "safety": "Observe quietly and keep counters in a tray and count them back in. Never compare children."
+      },
+      "differentiation": {
+        "support": "Count to 15 with a helper.",
+        "extension": "Ask the child to count on from a number such as 13."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says numbers to 20 in order; counts up to 20 objects; counts on from ten; says the number after and before.",
+        "questions": [
+          {
+            "question": "What comes after nineteen?",
+            "expected": "Twenty."
+          },
+          {
+            "question": "How many counters?",
+            "expected": "The number the child counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a counting to 20 record",
+        "Counts accurately"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Count to twenty with someone at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child counting numbers and objects to 20\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A number line to twenty"
+        ]
+      },
+      "activities": [
+        "Count to twenty"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

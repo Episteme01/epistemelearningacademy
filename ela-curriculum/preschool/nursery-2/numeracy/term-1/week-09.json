@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-N2-NUM-T1-W09",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 9,
+  "title": "Sorting and patterns",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Sorting by two features",
+    "AB and ABB patterns",
+    "Making our own patterns"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will sort objects by two features such as colour and size.",
+    "Children will copy, continue and make repeating patterns."
+  ],
+  "vocabulary": [
+    "sort",
+    "pattern",
+    "repeat",
+    "next",
+    "colour",
+    "size"
+  ],
+  "content": "Sorting by two features, AB and ABB patterns, and making our own patterns.",
+  "teachingActivities": "Sort real objects by one then two features such as colour and size; ask children to explain their rule; introduce AB and ABB patterns with movements, sounds and objects; ask what comes next and why; let children create patterns and check each other’s; keep small items counted.",
+  "learnerActivities": "Sort by two features, continue AB and ABB patterns and make my own patterns.",
+  "resources": [
+    "Buttons or bottle tops in colours and sizes",
+    "Sorting hoops",
+    "Beads and string",
+    "Coloured blocks",
+    "Pattern cards",
+    "Drums"
+  ],
+  "assessment": "Observe whether each child sorts by two features and continues a repeating pattern.",
+  "expectedOutcomes": [
+    "Sorts by two features.",
+    "Continues a repeating pattern."
+  ],
+  "crossCurricular": [
+    "Art: pattern prints",
+    "Music: rhythm patterns",
+    "PE: movement patterns"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T1-W09-D01",
+      "title": "Sorting two ways",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sorting by two features",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will sort objects by two features such as colour and size and explain the rule."
+      ],
+      "successCriteria": [
+        "Sorts by two features",
+        "Says the sorting rule"
+      ],
+      "previousKnowledge": "Children have worked with numbers to 20, comparing, bonds and shapes and are ready to sort and make patterns.",
+      "vocabulary": [
+        "sort",
+        "pattern",
+        "repeat",
+        "next",
+        "colour",
+        "size"
+      ],
+      "resources": [
+        "Bottle tops in two colours and two sizes",
+        "A sorting grid",
+        "Hoops"
+      ],
+      "starter": "Show a mix of big and small, red and blue tops and say \"How could we sort these?\"",
+      "teacherActivities": [
+        "Sort the tops by colour into two hoops and say the rule.",
+        "Sort the same tops by size and say the rule.",
+        "Show a grid with colour across and size down and sort into four groups.",
+        "Ask children to explain how they decided."
+      ],
+      "learnerActivities": [
+        "Children say the colour rule.",
+        "Children say the size rule.",
+        "Child places tops in the grid.",
+        "Child explains where a top goes."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Sort the tops by colour into two hoops and say the rule. Children: Children say the colour rule.",
+        "Step 2. Teacher: Sort the same tops by size and say the rule. Children: Children say the size rule.",
+        "Step 3. Teacher: Show a grid with colour across and size down and sort into four groups. Children: Child places tops in the grid.",
+        "Step 4. Teacher: Ask children to explain how they decided. Children: Child explains where a top goes."
+      ],
+      "practical": {
+        "title": "Sort on the grid",
+        "steps": [
+          "Take a top.",
+          "Decide its colour and size.",
+          "Place it on the grid."
+        ],
+        "safety": "Use large, clean bottle tops and count them in and out. Keep them away from mouths."
+      },
+      "differentiation": {
+        "support": "Sort by one feature only.",
+        "extension": "Ask the child to sort by a rule of their own."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How did you sort them?",
+            "expected": "By colour and by size."
+          },
+          {
+            "question": "Where does a big red top go?",
+            "expected": "In the big red group."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts by two features",
+        "Explains the rule"
+      ],
+      "conclusion": "Count the tops back and say well done.",
+      "homeConnection": "Sort the spoons or stones at home in two ways.",
+      "teacherReflection": [
+        "Which children could show \"sort objects by two features such as colour and size and explain the rule\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SORT",
+          "RULE"
+        ],
+        "pictures": [
+          "A sorting grid"
+        ]
+      },
+      "activities": [
+        "Sort on the grid"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W09-D02",
+      "title": "AB and ABB patterns",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "AB and ABB patterns",
+      "dayType": "explore",
+      "objectives": [
+        "Children will copy and continue AB and ABB patterns with objects, sounds and movements."
+      ],
+      "successCriteria": [
+        "Continues an AB pattern",
+        "Continues an ABB pattern"
+      ],
+      "previousKnowledge": "Children have worked with numbers to 20, comparing, bonds and shapes and are ready to sort and make patterns.",
+      "vocabulary": [
+        "sort",
+        "pattern",
+        "repeat",
+        "next",
+        "colour",
+        "size"
+      ],
+      "resources": [
+        "Coloured blocks",
+        "Beads",
+        "A drum",
+        "Pattern cards"
+      ],
+      "starter": "Clap, stamp, clap, stamp and say \"What comes next? This is a pattern.\"",
+      "teacherActivities": [
+        "Show a block pattern red, blue, red, blue and ask what comes next.",
+        "Show an ABB pattern red, blue, blue, red, blue, blue.",
+        "Make the patterns with claps, stamps and drum beats.",
+        "Let children copy and extend pattern cards with blocks."
+      ],
+      "learnerActivities": [
+        "Children say red.",
+        "Children say what comes next.",
+        "Children copy the pattern with sounds.",
+        "Child copies and extends a pattern."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a block pattern red, blue, red, blue and ask what comes next. Children: Children say red.",
+        "Step 2. Teacher: Show an ABB pattern red, blue, blue, red, blue, blue. Children: Children say what comes next.",
+        "Step 3. Teacher: Make the patterns with claps, stamps and drum beats. Children: Children copy the pattern with sounds.",
+        "Step 4. Teacher: Let children copy and extend pattern cards with blocks. Children: Child copies and extends a pattern."
+      ],
+      "practical": {
+        "title": "Continue the pattern",
+        "steps": [
+          "Look at the pattern card.",
+          "Copy it with blocks.",
+          "Add three more."
+        ],
+        "safety": "Use large blocks and keep beads on a tray. Count them in and out and keep them away from mouths."
+      },
+      "differentiation": {
+        "support": "Continue an AB pattern with two colours.",
+        "extension": "Ask the child to make an ABC pattern."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes next in red, blue, red, blue?",
+            "expected": "Red."
+          },
+          {
+            "question": "What is the pattern rule?",
+            "expected": "Red then blue."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Continues AB and ABB patterns",
+        "Says the pattern rule"
+      ],
+      "conclusion": "Clap a pattern and say goodbye.",
+      "homeConnection": "Make a pattern with stones or leaves at home.",
+      "teacherReflection": [
+        "Which children could show \"copy and continue AB and ABB patterns with objects, sounds and movements\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PATTERN"
+        ],
+        "pictures": [
+          "A block pattern"
+        ]
+      },
+      "activities": [
+        "Continue the pattern"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W09-D03",
+      "title": "Pattern necklaces",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making our own patterns",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will thread a repeating pattern on a string and say its rule."
+      ],
+      "successCriteria": [
+        "Threads a pattern",
+        "Says the pattern rule"
+      ],
+      "previousKnowledge": "Children have worked with numbers to 20, comparing, bonds and shapes and are ready to sort and make patterns.",
+      "vocabulary": [
+        "sort",
+        "pattern",
+        "repeat",
+        "next",
+        "colour",
+        "size"
+      ],
+      "resources": [
+        "Large beads",
+        "Laces or string",
+        "Pattern cards",
+        "Trays"
+      ],
+      "starter": "Show a necklace with a pattern and say \"What is the pattern? Can you make your own?\"",
+      "teacherActivities": [
+        "Read the pattern on the sample necklace and say the rule.",
+        "Give each child a string and beads and ask them to make their pattern.",
+        "Ask children to swap and check each other’s pattern.",
+        "Say the rule aloud and tie the ends."
+      ],
+      "learnerActivities": [
+        "Children say the rule.",
+        "Child threads a pattern.",
+        "Partner checks the pattern.",
+        "Child says their pattern rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read the pattern on the sample necklace and say the rule. Children: Children say the rule.",
+        "Step 2. Teacher: Give each child a string and beads and ask them to make their pattern. Children: Child threads a pattern.",
+        "Step 3. Teacher: Ask children to swap and check each other’s pattern. Children: Partner checks the pattern.",
+        "Step 4. Teacher: Say the rule aloud and tie the ends. Children: Child says their pattern rule."
+      ],
+      "practical": {
+        "title": "Thread a pattern",
+        "steps": [
+          "Choose two colours.",
+          "Thread them in a pattern.",
+          "Say the rule."
+        ],
+        "safety": "Use large beads that cannot be swallowed and keep them in trays. Count them in and out and remove necklaces before play."
+      },
+      "differentiation": {
+        "support": "Thread a pattern with two colours and a helper.",
+        "extension": "Ask the child to make an ABB pattern."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your pattern?",
+            "expected": "The colours in order, for example red, blue, red."
+          },
+          {
+            "question": "What comes next?",
+            "expected": "The next colour in the rule."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes repeating patterns",
+        "Says the rule"
+      ],
+      "conclusion": "Show your necklaces and say well done.",
+      "homeConnection": "Make a pattern with leaves or stones at home.",
+      "teacherReflection": [
+        "Which children could show \"thread a repeating pattern on a string and say its rule\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BEADS"
+        ],
+        "pictures": [
+          "A beaded pattern"
+        ]
+      },
+      "activities": [
+        "Thread a pattern"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W09-D04",
+      "title": "Pattern designers",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making our own patterns",
+      "dayType": "apply",
+      "objectives": [
+        "Children will design a pattern with paint or print and explain it."
+      ],
+      "successCriteria": [
+        "Makes a pattern with printing",
+        "Explains the pattern"
+      ],
+      "previousKnowledge": "Children have worked with numbers to 20, comparing, bonds and shapes and are ready to sort and make patterns.",
+      "vocabulary": [
+        "sort",
+        "pattern",
+        "repeat",
+        "next",
+        "colour",
+        "size"
+      ],
+      "resources": [
+        "Potato or sponge shapes",
+        "Washable paint",
+        "Paper strips",
+        "Aprons"
+      ],
+      "starter": "Say \"Today you are pattern designers. You will print a pattern on a strip.\"",
+      "teacherActivities": [
+        "Show how to print a shape with sponge and paint in a repeating pattern.",
+        "Let children print their own pattern on a paper strip.",
+        "Ask children to describe the pattern and say what comes next.",
+        "Display the strips as a class border."
+      ],
+      "learnerActivities": [
+        "Children watch.",
+        "Child prints a pattern.",
+        "Child describes the pattern.",
+        "Children place their strips."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to print a shape with sponge and paint in a repeating pattern. Children: Children watch.",
+        "Step 2. Teacher: Let children print their own pattern on a paper strip. Children: Child prints a pattern.",
+        "Step 3. Teacher: Ask children to describe the pattern and say what comes next. Children: Child describes the pattern.",
+        "Step 4. Teacher: Display the strips as a class border. Children: Children place their strips."
+      ],
+      "practical": {
+        "title": "Print a pattern",
+        "steps": [
+          "Dip the sponge.",
+          "Print along the strip.",
+          "Say your pattern."
+        ],
+        "safety": "Use washable, non-toxic paint and aprons. Wash hands afterwards and mop spills at once."
+      },
+      "differentiation": {
+        "support": "Print an AB pattern.",
+        "extension": "Ask the child to print an ABB pattern and explain it."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your pattern?",
+            "expected": "Circle, square, circle, square."
+          },
+          {
+            "question": "What comes next?",
+            "expected": "A circle."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Prints a repeating pattern",
+        "Explains the pattern"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Tell your family about the pattern you printed.",
+      "teacherReflection": [
+        "Which children could show \"design a pattern with paint or print and explain it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PRINT"
+        ],
+        "pictures": [
+          "A printed pattern"
+        ]
+      },
+      "activities": [
+        "Print a pattern"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T1-W09-D05",
+      "title": "Sorting and patterns check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sorting by two features",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child sorting by two features and continuing patterns."
+      ],
+      "successCriteria": [
+        "Sorts by two features",
+        "Continues a pattern"
+      ],
+      "previousKnowledge": "Children have worked with numbers to 20, comparing, bonds and shapes and are ready to sort and make patterns.",
+      "vocabulary": [
+        "sort",
+        "pattern",
+        "repeat",
+        "next",
+        "colour",
+        "size"
+      ],
+      "resources": [
+        "Bottle tops",
+        "Blocks",
+        "Pattern cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you sort and how you make patterns.\"",
+      "teacherActivities": [
+        "Give the child mixed bottle tops and ask them to sort them.",
+        "Ask the child to say their sorting rule.",
+        "Show a pattern and ask the child to continue it."
+      ],
+      "learnerActivities": [
+        "Child sorts the tops.",
+        "Child says the rule.",
+        "Child continues the pattern."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child mixed bottle tops and ask them to sort them. Children: Child sorts the tops.",
+        "Step 2. Teacher: Ask the child to say their sorting rule. Children: Child says the rule.",
+        "Step 3. Teacher: Show a pattern and ask the child to continue it. Children: Child continues the pattern."
+      ],
+      "practical": {
+        "title": "Sort and pattern",
+        "steps": [
+          "Sort the tops.",
+          "Say your rule.",
+          "Continue the pattern."
+        ],
+        "safety": "Observe quietly and keep small items counted. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer a one-feature sort and an AB pattern.",
+        "extension": "Ask the child to make a new pattern with a different rule."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: sorts by one and two features; says the sorting rule; continues AB and ABB patterns; makes their own pattern.",
+        "questions": [
+          {
+            "question": "How did you sort?",
+            "expected": "By colour and size."
+          },
+          {
+            "question": "What comes next in the pattern?",
+            "expected": "The next item in the rule."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a sorting and patterns record",
+        "Sorts and continues patterns"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show family a pattern you can make.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child sorting by two features and continuing patterns\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Blocks in a pattern"
+        ]
+      },
+      "activities": [
+        "Sort and pattern"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
