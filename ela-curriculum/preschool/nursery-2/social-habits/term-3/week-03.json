@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-N2-SOC-T3-W03",
+  "class": "Nursery 2",
+  "subject": "Social Habits",
+  "term": 3,
+  "week": 3,
+  "title": "Teamwork and leading",
+  "topic": "Relationships",
+  "subtopics": [
+    "Working in a team",
+    "Taking turns to lead",
+    "Listening to the team"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will work in a team to finish a task.",
+    "Children will take a turn to lead and listen to teammates."
+  ],
+  "vocabulary": [
+    "team",
+    "lead",
+    "follow",
+    "listen",
+    "together",
+    "idea"
+  ],
+  "content": "Working in a team, taking turns to lead, and listening to the team.",
+  "teachingActivities": "Teamwork tasks should need more than one pair of hands such as carrying a light long cloth, building a big tower from shared blocks, or sorting a mixed box together; teach roles such as builder, helper, checker and encourager; teach leading as asking, not bossing, and following as listening and doing; give every child a turn to lead and a turn to follow; praise the team and name the teamwork behaviours; keep groups mixed and not always the same friends.",
+  "learnerActivities": "Work in a team, take turns to lead and listen to teammates.",
+  "resources": [
+    "A parachute or large light cloth",
+    "Blocks for a team tower",
+    "Team role cards",
+    "A puzzle with big pieces",
+    "A puppet who bosses",
+    "Stickers"
+  ],
+  "assessment": "Observe whether each child contributes an idea, takes a turn to lead kindly and listens to teammates.",
+  "expectedOutcomes": [
+    "Contributes an idea to a team.",
+    "Takes a turn to lead kindly."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting together",
+    "Physical Development: moving together",
+    "Literacy: giving instructions"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SOC-T3-W03-D01",
+      "title": "Working in a team",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Relationships",
+      "subtopic": "Working in a team",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will work in a team to finish a task that one person cannot do alone."
+      ],
+      "successCriteria": [
+        "Works with a team",
+        "Says why a team helps"
+      ],
+      "previousKnowledge": "Children have learned to solve problems, cheer for others and manage big feelings.",
+      "vocabulary": [
+        "team",
+        "lead",
+        "follow",
+        "listen",
+        "together",
+        "idea"
+      ],
+      "resources": [
+        "A large light cloth",
+        "Light balls",
+        "A puppet who tries alone"
+      ],
+      "starter": "Say \"The puppet is trying to lift a big cloth alone and cannot. How can we help?\"",
+      "teacherActivities": [
+        "Ask why the puppet cannot lift the cloth and how a team could help.",
+        "Let a team hold the cloth edges and lift together to bounce a light ball.",
+        "Talk about what we needed to do to make it work: watch, count and move together.",
+        "Say how a team feels when it succeeds."
+      ],
+      "learnerActivities": [
+        "Children say we can help together.",
+        "Children lift the cloth together.",
+        "Child says what helped.",
+        "Child says how the team felt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask why the puppet cannot lift the cloth and how a team could help. Children: Children say we can help together.",
+        "Step 2. Teacher: Let a team hold the cloth edges and lift together to bounce a light ball. Children: Children lift the cloth together.",
+        "Step 3. Teacher: Talk about what we needed to do to make it work: watch, count and move together. Children: Child says what helped.",
+        "Step 4. Teacher: Say how a team feels when it succeeds. Children: Child says how the team felt."
+      ],
+      "practical": {
+        "title": "Cloth and ball",
+        "steps": [
+          "Hold the cloth edge.",
+          "Count together.",
+          "Lift and bounce the ball."
+        ],
+        "safety": "Use a very light cloth and soft balls in a clear space and keep the group size small. Stop if someone gets entangled."
+      },
+      "differentiation": {
+        "support": "Hold the cloth with an adult beside you.",
+        "extension": "Ask the child to say what the team could do better."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why does a team help?",
+            "expected": "We can do more together."
+          },
+          {
+            "question": "What did we count?",
+            "expected": "One, two, three, lift."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Works in a team",
+        "Says why teamwork helps"
+      ],
+      "conclusion": "Fold the cloth together and say goodbye.",
+      "homeConnection": "Do a job as a team with your family.",
+      "teacherReflection": [
+        "Which children could show \"work in a team to finish a task that one person cannot do alone\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEAM",
+          "TOGETHER"
+        ],
+        "pictures": [
+          "A team lifting a cloth"
+        ]
+      },
+      "activities": [
+        "Cloth and ball"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T3-W03-D02",
+      "title": "Team roles",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Relationships",
+      "subtopic": "Working in a team",
+      "dayType": "explore",
+      "objectives": [
+        "Children will use team roles to build a tall tower together."
+      ],
+      "successCriteria": [
+        "Takes a team role",
+        "Does the role well"
+      ],
+      "previousKnowledge": "Children have learned to solve problems, cheer for others and manage big feelings.",
+      "vocabulary": [
+        "team",
+        "lead",
+        "follow",
+        "listen",
+        "together",
+        "idea"
+      ],
+      "resources": [
+        "Blocks",
+        "Team role cards: builder, helper, checker, encourager",
+        "A measuring string"
+      ],
+      "starter": "Say \"A tower is built by a team. Each person has a role. Which role will you take?\"",
+      "teacherActivities": [
+        "Show the role cards and explain what each person does.",
+        "Give teams their cards and let them plan the tower.",
+        "Let teams build while the checker measures with the string.",
+        "Ask each team how well they worked together."
+      ],
+      "learnerActivities": [
+        "Children say what each role does.",
+        "Team plans the tower.",
+        "Child does their role.",
+        "Child says how the team worked."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the role cards and explain what each person does. Children: Children say what each role does.",
+        "Step 2. Teacher: Give teams their cards and let them plan the tower. Children: Team plans the tower.",
+        "Step 3. Teacher: Let teams build while the checker measures with the string. Children: Child does their role.",
+        "Step 4. Teacher: Ask each team how well they worked together. Children: Child says how the team worked."
+      ],
+      "practical": {
+        "title": "Team tower",
+        "steps": [
+          "Take a role card.",
+          "Do your role.",
+          "Check the tower."
+        ],
+        "safety": "Build only on a flat table or the floor and keep towers low enough to be safe. Keep other children away if blocks fall."
+      },
+      "differentiation": {
+        "support": "Take the encourager role with an adult.",
+        "extension": "Ask the child to suggest how to swap roles fairly."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What was your role?",
+            "expected": "Builder or helper."
+          },
+          {
+            "question": "How did the team work?",
+            "expected": "Well together."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Takes a team role",
+        "Describes how the team worked"
+      ],
+      "conclusion": "Tidy the blocks and say goodbye.",
+      "homeConnection": "Build something at home with your family and share the jobs.",
+      "teacherReflection": [
+        "Which children could show \"use team roles to build a tall tower together\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ROLE",
+          "BUILD"
+        ],
+        "pictures": [
+          "A team tower"
+        ]
+      },
+      "activities": [
+        "Team tower"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T3-W03-D03",
+      "title": "Taking turns to lead",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Relationships",
+      "subtopic": "Taking turns to lead",
+      "dayType": "practise",
+      "objectives": [
+        "Children will lead a short activity kindly and follow when it is a friend's turn."
+      ],
+      "successCriteria": [
+        "Leads kindly",
+        "Follows a friend's lead"
+      ],
+      "previousKnowledge": "Children have learned to solve problems, cheer for others and manage big feelings.",
+      "vocabulary": [
+        "team",
+        "lead",
+        "follow",
+        "listen",
+        "together",
+        "idea"
+      ],
+      "resources": [
+        "A leader badge",
+        "Simon says style game cards",
+        "A puppet who bosses",
+        "A turn chart"
+      ],
+      "starter": "Show the puppet bossing everyone and say \"Is this a good way to lead? How should a leader ask?\"",
+      "teacherActivities": [
+        "Teach leader phrases: let us try this, what do you think, please can you.",
+        "Let one child wear the badge and lead a simple action game.",
+        "Let the other children follow and then pass the badge on.",
+        "Talk about how it felt to lead and to follow."
+      ],
+      "learnerActivities": [
+        "Children say the leader phrases.",
+        "Child leads an action game.",
+        "Child follows and then leads.",
+        "Child says how it felt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Teach leader phrases: let us try this, what do you think, please can you. Children: Children say the leader phrases.",
+        "Step 2. Teacher: Let one child wear the badge and lead a simple action game. Children: Child leads an action game.",
+        "Step 3. Teacher: Let the other children follow and then pass the badge on. Children: Child follows and then leads.",
+        "Step 4. Teacher: Talk about how it felt to lead and to follow. Children: Child says how it felt."
+      ],
+      "practical": {
+        "title": "Lead and follow",
+        "steps": [
+          "Wear the badge.",
+          "Lead with a kind voice.",
+          "Pass the badge."
+        ],
+        "safety": "Keep leading actions safe such as clapping and marching and keep a clear space. Use the turn chart so every child leads once."
+      },
+      "differentiation": {
+        "support": "Lead with an adult beside you.",
+        "extension": "Ask the child to lead a game with two steps."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How does a good leader ask?",
+            "expected": "Please can you."
+          },
+          {
+            "question": "How does a good follower listen?",
+            "expected": "Carefully."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Leads kindly",
+        "Follows the leader"
+      ],
+      "conclusion": "Pass the badge and say goodbye.",
+      "homeConnection": "Lead a game at home with kind words.",
+      "teacherReflection": [
+        "Which children could show \"lead a short activity kindly and follow when it is a friend's turn\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LEAD",
+          "FOLLOW"
+        ],
+        "pictures": [
+          "A leader badge"
+        ]
+      },
+      "activities": [
+        "Lead and follow"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T3-W03-D04",
+      "title": "Team challenge",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Relationships",
+      "subtopic": "Listening to the team",
+      "dayType": "apply",
+      "objectives": [
+        "Children will solve a team puzzle by listening to each other's ideas."
+      ],
+      "successCriteria": [
+        "Shares an idea",
+        "Listens to teammates"
+      ],
+      "previousKnowledge": "Children have learned to solve problems, cheer for others and manage big feelings.",
+      "vocabulary": [
+        "team",
+        "lead",
+        "follow",
+        "listen",
+        "together",
+        "idea"
+      ],
+      "resources": [
+        "Large floor puzzles",
+        "A sand timer",
+        "A talking toy",
+        "Stickers"
+      ],
+      "starter": "Say \"This puzzle is too big for one person. Listen to every idea in your team.\"",
+      "teacherActivities": [
+        "Give each team a large puzzle and explain that everyone must share an idea.",
+        "Let teams use the talking toy to share ideas in turn.",
+        "Let teams complete the puzzle together.",
+        "Ask each team which idea helped most and who listened well."
+      ],
+      "learnerActivities": [
+        "Children listen to the task.",
+        "Child shares an idea with the toy.",
+        "Team completes the puzzle.",
+        "Child says whose idea helped."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give each team a large puzzle and explain that everyone must share an idea. Children: Children listen to the task.",
+        "Step 2. Teacher: Let teams use the talking toy to share ideas in turn. Children: Child shares an idea with the toy.",
+        "Step 3. Teacher: Let teams complete the puzzle together. Children: Team completes the puzzle.",
+        "Step 4. Teacher: Ask each team which idea helped most and who listened well. Children: Child says whose idea helped."
+      ],
+      "practical": {
+        "title": "Team puzzle",
+        "steps": [
+          "Hold the talking toy.",
+          "Share an idea.",
+          "Fit the puzzle together."
+        ],
+        "safety": "Use large puzzle pieces with no small parts and keep the floor clear. Share pieces fairly and take turns."
+      },
+      "differentiation": {
+        "support": "Work with an adult as a teammate.",
+        "extension": "Ask the child to help another team without doing it for them."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Whose idea helped?",
+            "expected": "A friend's idea."
+          },
+          {
+            "question": "How did you listen?",
+            "expected": "I waited and looked."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shares and listens to ideas",
+        "Completes a team task"
+      ],
+      "conclusion": "Give stickers for team work and say goodbye.",
+      "homeConnection": "Do a puzzle with your family and listen to each idea.",
+      "teacherReflection": [
+        "Which children could show \"solve a team puzzle by listening to each other's ideas\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "IDEA"
+        ],
+        "pictures": [
+          "A team puzzle"
+        ]
+      },
+      "activities": [
+        "Team puzzle"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T3-W03-D05",
+      "title": "Teamwork check",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Relationships",
+      "subtopic": "Working in a team",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child working in a team, leading kindly and listening to others."
+      ],
+      "successCriteria": [
+        "Contributes to a team",
+        "Leads and follows kindly"
+      ],
+      "previousKnowledge": "Children have learned to solve problems, cheer for others and manage big feelings.",
+      "vocabulary": [
+        "team",
+        "lead",
+        "follow",
+        "listen",
+        "together",
+        "idea"
+      ],
+      "resources": [
+        "A team task",
+        "A leader badge",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you work in a team.\"",
+      "teacherActivities": [
+        "Give a small team a task such as building a tower and observe.",
+        "Ask the child what role they took and how they helped.",
+        "Ask the child to say how they would lead kindly."
+      ],
+      "learnerActivities": [
+        "Team works on the task.",
+        "Child says their role.",
+        "Child says a kind leader phrase."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give a small team a task such as building a tower and observe. Children: Team works on the task.",
+        "Step 2. Teacher: Ask the child what role they took and how they helped. Children: Child says their role.",
+        "Step 3. Teacher: Ask the child to say how they would lead kindly. Children: Child says a kind leader phrase."
+      ],
+      "practical": {
+        "title": "Teamwork check",
+        "steps": [
+          "Work with the team.",
+          "Say your role.",
+          "Say a leader phrase."
+        ],
+        "safety": "Observe in small groups in a clear space. Never compare children aloud and keep tasks safe."
+      },
+      "differentiation": {
+        "support": "Offer an easier task and a helper.",
+        "extension": "Ask the child to explain how to solve a team disagreement."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: works in a team; takes a role; leads kindly; listens to teammates.",
+        "questions": [
+          {
+            "question": "What did you do for the team?",
+            "expected": "My role."
+          },
+          {
+            "question": "How do you lead kindly?",
+            "expected": "Ask politely."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a teamwork record",
+        "Works in a team and leads kindly"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about our team challenge.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child working in a team, leading kindly and listening to others\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children as a team"
+        ]
+      },
+      "activities": [
+        "Teamwork check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

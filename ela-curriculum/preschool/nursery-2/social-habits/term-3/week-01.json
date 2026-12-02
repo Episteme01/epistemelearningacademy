@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N2-SOC-T3-W01",
+  "class": "Nursery 2",
+  "subject": "Social Habits",
+  "term": 3,
+  "week": 1,
+  "title": "Courage and not giving up",
+  "topic": "Perseverance",
+  "subtopics": [
+    "Trying something hard",
+    "Mistakes help us learn",
+    "Cheering each other on"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will try something hard and say how it feels to keep trying.",
+    "Children will say that mistakes help us learn and cheer on others."
+  ],
+  "vocabulary": [
+    "brave",
+    "try",
+    "hard",
+    "mistake",
+    "learn",
+    "cheer"
+  ],
+  "content": "Trying something hard, mistakes help us learn, and cheering each other on.",
+  "teachingActivities": "Build a growth mindset in words children understand: I cannot do it yet; mistakes help my brain grow; effort is what we praise; choose challenges that are hard but possible, such as balancing on a line, building a tall tower, tying a lace, or a new puzzle; praise the process (you kept trying) and not the talent (you are clever); be careful never to push a child into a task that feels unsafe or too scary and let them watch first; model your own mistakes aloud and how you respond.",
+  "learnerActivities": "Try something hard, say that mistakes help us learn and cheer on friends.",
+  "resources": [
+    "Challenge cards with pictures",
+    "A tower of blocks",
+    "A balance line",
+    "A puppet who says I cannot",
+    "A mistakes help us learn poster",
+    "Pom-poms for cheering"
+  ],
+  "assessment": "Observe whether each child tries a hard task, keeps going after a mistake and cheers a friend.",
+  "expectedOutcomes": [
+    "Keeps trying a hard task.",
+    "Cheers on a friend."
+  ],
+  "crossCurricular": [
+    "Physical Development: balance and building",
+    "Literacy: the word yet",
+    "Numeracy: counting tries"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-SOC-T3-W01-D01",
+      "title": "Trying something hard",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Perseverance",
+      "subtopic": "Trying something hard",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will try a hard task and say how it feels to keep trying."
+      ],
+      "successCriteria": [
+        "Tries a hard task",
+        "Says how it feels to keep trying"
+      ],
+      "previousKnowledge": "Children finished Term 2 with habits of honesty, respect, gratitude, patience and care.",
+      "vocabulary": [
+        "brave",
+        "try",
+        "hard",
+        "mistake",
+        "learn",
+        "cheer"
+      ],
+      "resources": [
+        "Challenge cards with pictures: build a tall tower, walk the balance line, thread large beads",
+        "A puppet who says I cannot",
+        "Blocks"
+      ],
+      "starter": "Say \"The puppet says I cannot, I cannot! What can we say instead? Let us try and see.\"",
+      "teacherActivities": [
+        "Introduce the word yet: I cannot do it yet.",
+        "Show the challenge cards and let each child choose a challenge to try.",
+        "Let children try their challenge for a few minutes with encouragement.",
+        "Ask each child how it felt to try something hard."
+      ],
+      "learnerActivities": [
+        "Children repeat I cannot do it yet.",
+        "Child chooses a challenge.",
+        "Child tries the challenge.",
+        "Child says how it felt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Introduce the word yet: I cannot do it yet. Children: Children repeat I cannot do it yet.",
+        "Step 2. Teacher: Show the challenge cards and let each child choose a challenge to try. Children: Child chooses a challenge.",
+        "Step 3. Teacher: Let children try their challenge for a few minutes with encouragement. Children: Child tries the challenge.",
+        "Step 4. Teacher: Ask each child how it felt to try something hard. Children: Child says how it felt."
+      ],
+      "practical": {
+        "title": "Hard but possible",
+        "steps": [
+          "Choose a challenge.",
+          "Try it again and again.",
+          "Say how it feels."
+        ],
+        "safety": "Keep challenges safe: low balance lines on a soft mat and blocks on a flat table. Never push a child to try something that frightens them and let them watch first."
+      },
+      "differentiation": {
+        "support": "Try an easier version with an adult.",
+        "extension": "Ask the child to try a harder level of the challenge."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say instead of I cannot?",
+            "expected": "I cannot do it yet."
+          },
+          {
+            "question": "How does it feel to keep trying?",
+            "expected": "Proud."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tries a hard task",
+        "Says how it feels to keep trying"
+      ],
+      "conclusion": "Cheer for the class and wave goodbye.",
+      "homeConnection": "Try something hard at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"try a hard task and say how it feels to keep trying\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TRY",
+          "YET"
+        ],
+        "pictures": [
+          "A tall block tower"
+        ]
+      },
+      "activities": [
+        "Hard but possible"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T3-W01-D02",
+      "title": "Mistakes help us learn",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Perseverance",
+      "subtopic": "Mistakes help us learn",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say that mistakes help us learn and try again after a mistake."
+      ],
+      "successCriteria": [
+        "Says mistakes help us learn",
+        "Tries again after a mistake"
+      ],
+      "previousKnowledge": "Children finished Term 2 with habits of honesty, respect, gratitude, patience and care.",
+      "vocabulary": [
+        "brave",
+        "try",
+        "hard",
+        "mistake",
+        "learn",
+        "cheer"
+      ],
+      "resources": [
+        "A mistakes help us learn poster",
+        "A tower that falls",
+        "Paper and crayons",
+        "A puppet"
+      ],
+      "starter": "Build a tower that falls and say \"Oh! It fell. Is that the end? What can I learn?\"",
+      "teacherActivities": [
+        "Ask what went wrong with the tower and what to change.",
+        "Rebuild the tower using the idea and say the mistake helped us learn.",
+        "Let children make a drawing and make a deliberate small mistake, then fix it into something new.",
+        "Say that everyone makes mistakes, even teachers, and we say I will try again."
+      ],
+      "learnerActivities": [
+        "Children say what to change.",
+        "Children cheer the new tower.",
+        "Child fixes a drawing mistake.",
+        "Children say I will try again."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask what went wrong with the tower and what to change. Children: Children say what to change.",
+        "Step 2. Teacher: Rebuild the tower using the idea and say the mistake helped us learn. Children: Children cheer the new tower.",
+        "Step 3. Teacher: Let children make a drawing and make a deliberate small mistake, then fix it into something new. Children: Child fixes a drawing mistake.",
+        "Step 4. Teacher: Say that everyone makes mistakes, even teachers, and we say I will try again. Children: Children say I will try again."
+      ],
+      "practical": {
+        "title": "Fix it into something new",
+        "steps": [
+          "Make a mark.",
+          "Turn the mistake into a picture.",
+          "Say what you learned."
+        ],
+        "safety": "Use blunt crayons at a table and keep blocks low on a flat surface. Keep paper off the floor and never laugh at anyone's mistake."
+      },
+      "differentiation": {
+        "support": "Fix a mark into a picture with an adult.",
+        "extension": "Ask the child to explain a mistake they learned from."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do mistakes help us do?",
+            "expected": "Learn."
+          },
+          {
+            "question": "What do we say after a mistake?",
+            "expected": "I will try again."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Understands mistakes help us learn",
+        "Tries again after a mistake"
+      ],
+      "conclusion": "Say I will try again and wave goodbye.",
+      "homeConnection": "Tell your family a mistake that helped you learn.",
+      "teacherReflection": [
+        "Which children could show \"say that mistakes help us learn and try again after a mistake\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MISTAKE",
+          "LEARN"
+        ],
+        "pictures": [
+          "A fallen tower"
+        ]
+      },
+      "activities": [
+        "Fix it into something new"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T3-W01-D03",
+      "title": "Cheering each other on",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Perseverance",
+      "subtopic": "Cheering each other on",
+      "dayType": "practise",
+      "objectives": [
+        "Children will cheer a friend who is trying and use kind encouraging words."
+      ],
+      "successCriteria": [
+        "Cheers a friend kindly",
+        "Uses encouraging words"
+      ],
+      "previousKnowledge": "Children finished Term 2 with habits of honesty, respect, gratitude, patience and care.",
+      "vocabulary": [
+        "brave",
+        "try",
+        "hard",
+        "mistake",
+        "learn",
+        "cheer"
+      ],
+      "resources": [
+        "Pom-poms",
+        "Encouraging word cards: you can do it, keep going, well tried",
+        "A balance line on a soft mat",
+        "A puppet"
+      ],
+      "starter": "Say \"When a friend is trying something hard, what can we say to help them?\"",
+      "teacherActivities": [
+        "Show the encouraging word cards and say each one.",
+        "Let one child try the balance line while others cheer kindly.",
+        "Swap so every child has a turn and a cheer.",
+        "Talk about how a cheer feels."
+      ],
+      "learnerActivities": [
+        "Children say each phrase.",
+        "Children cheer a friend kindly.",
+        "Child tries and receives a cheer.",
+        "Child says how a cheer feels."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the encouraging word cards and say each one. Children: Children say each phrase.",
+        "Step 2. Teacher: Let one child try the balance line while others cheer kindly. Children: Children cheer a friend kindly.",
+        "Step 3. Teacher: Swap so every child has a turn and a cheer. Children: Child tries and receives a cheer.",
+        "Step 4. Teacher: Talk about how a cheer feels. Children: Child says how a cheer feels."
+      ],
+      "practical": {
+        "title": "Cheer a friend",
+        "steps": [
+          "Pick a pom-pom.",
+          "Say an encouraging word.",
+          "Cheer a friend who tries."
+        ],
+        "safety": "Place the balance line on a soft mat in a clear space and an adult stands near. Keep cheers friendly and not too loud."
+      },
+      "differentiation": {
+        "support": "Cheer with an adult beside you.",
+        "extension": "Ask the child to think of a new encouraging phrase."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What can we say to a friend?",
+            "expected": "You can do it."
+          },
+          {
+            "question": "How does a cheer feel?",
+            "expected": "Good."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Cheers friends kindly",
+        "Uses encouraging words"
+      ],
+      "conclusion": "Wave the pom-poms and say goodbye.",
+      "homeConnection": "Cheer someone at home who is trying something hard.",
+      "teacherReflection": [
+        "Which children could show \"cheer a friend who is trying and use kind encouraging words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CHEER"
+        ],
+        "pictures": [
+          "Children cheering a friend"
+        ]
+      },
+      "activities": [
+        "Cheer a friend"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T3-W01-D04",
+      "title": "Never give up day",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Perseverance",
+      "subtopic": "Trying something hard",
+      "dayType": "apply",
+      "objectives": [
+        "Children will choose a challenge, keep trying and share what they learned."
+      ],
+      "successCriteria": [
+        "Keeps trying a challenge",
+        "Shares what they learned"
+      ],
+      "previousKnowledge": "Children finished Term 2 with habits of honesty, respect, gratitude, patience and care.",
+      "vocabulary": [
+        "brave",
+        "try",
+        "hard",
+        "mistake",
+        "learn",
+        "cheer"
+      ],
+      "resources": [
+        "Challenge stations: build, balance, puzzle, thread",
+        "A tries chart with stickers",
+        "A puppet"
+      ],
+      "starter": "Say \"Today is Never Give Up Day. Pick a challenge and try three times.\"",
+      "teacherActivities": [
+        "Show the stations and let children choose one.",
+        "Let children try three times and mark each try on the chart.",
+        "Encourage any child who feels stuck and offer a different way.",
+        "Share what each child learned and cheer for all."
+      ],
+      "learnerActivities": [
+        "Child chooses a station.",
+        "Child marks each try.",
+        "Child tries a different way.",
+        "Child shares what they learned."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the stations and let children choose one. Children: Child chooses a station.",
+        "Step 2. Teacher: Let children try three times and mark each try on the chart. Children: Child marks each try.",
+        "Step 3. Teacher: Encourage any child who feels stuck and offer a different way. Children: Child tries a different way.",
+        "Step 4. Teacher: Share what each child learned and cheer for all. Children: Child shares what they learned."
+      ],
+      "practical": {
+        "title": "Challenge stations",
+        "steps": [
+          "Choose a station.",
+          "Try three times.",
+          "Share what you learned."
+        ],
+        "safety": "An adult supervises each station and keeps tasks safe and suited to each child. Keep the floor clear and the balance line on a soft mat."
+      },
+      "differentiation": {
+        "support": "Try with an adult beside you.",
+        "extension": "Ask the child to teach a friend how they succeeded."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many times did you try?",
+            "expected": "Three times."
+          },
+          {
+            "question": "What did you learn?",
+            "expected": "A way to do it."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Keeps trying a challenge",
+        "Shares what they learned"
+      ],
+      "conclusion": "Give a sticker for trying and say goodbye.",
+      "homeConnection": "Tell your family about Never Give Up Day.",
+      "teacherReflection": [
+        "Which children could show \"choose a challenge, keep trying and share what they learned\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "KEEP GOING"
+        ],
+        "pictures": [
+          "Challenge stations"
+        ]
+      },
+      "activities": [
+        "Challenge stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-SOC-T3-W01-D05",
+      "title": "Courage check",
+      "class": "Nursery 2",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Perseverance",
+      "subtopic": "Mistakes help us learn",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child trying a hard task, keeping going after a mistake and cheering others."
+      ],
+      "successCriteria": [
+        "Tries and keeps going",
+        "Cheers a friend"
+      ],
+      "previousKnowledge": "Children finished Term 2 with habits of honesty, respect, gratitude, patience and care.",
+      "vocabulary": [
+        "brave",
+        "try",
+        "hard",
+        "mistake",
+        "learn",
+        "cheer"
+      ],
+      "resources": [
+        "A challenge task",
+        "A puppet",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you try, keep going and cheer for a friend.\"",
+      "teacherActivities": [
+        "Give the child a hard but possible task and watch what they do.",
+        "Ask the child what they say when they make a mistake.",
+        "Ask the child to say something encouraging to a friend or puppet."
+      ],
+      "learnerActivities": [
+        "Child tries the task.",
+        "Child says I will try again.",
+        "Child says an encouraging word."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child a hard but possible task and watch what they do. Children: Child tries the task.",
+        "Step 2. Teacher: Ask the child what they say when they make a mistake. Children: Child says I will try again.",
+        "Step 3. Teacher: Ask the child to say something encouraging to a friend or puppet. Children: Child says an encouraging word."
+      ],
+      "practical": {
+        "title": "Courage check",
+        "steps": [
+          "Try the task.",
+          "Say what to do after a mistake.",
+          "Cheer a friend."
+        ],
+        "safety": "Observe one by one in a quiet corner. Never compare children aloud and keep tasks safe."
+      },
+      "differentiation": {
+        "support": "Offer an easier task and a helper.",
+        "extension": "Ask the child to explain how mistakes help."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: tries a hard task; keeps going after a mistake; says mistakes help us learn; cheers and encourages others.",
+        "questions": [
+          {
+            "question": "What do you say after a mistake?",
+            "expected": "I will try again."
+          },
+          {
+            "question": "What do you say to a friend?",
+            "expected": "You can do it."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a courage record",
+        "Tries and encourages"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family how you keep trying.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child trying a hard task, keeping going after a mistake and cheering others\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children trying"
+        ]
+      },
+      "activities": [
+        "Courage check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
