@@ -9,12 +9,12 @@
     "lessons": 2400
   },
   "found": {
-    "programmesComplete": 11,
-    "weeks": 330,
-    "lessons": 1650
+    "programmesComplete": 12,
+    "weeks": 360,
+    "lessons": 1800
   },
   "errorCount": 0,
-  "warningCount": 529,
+  "warningCount": 559,
   "errors": [],
   "warnings": [
     {
@@ -988,16 +988,16 @@
       "id": "ELA-PS-N2-SOC",
       "class": "Nursery 2",
       "subject": "Social Habits",
-      "status": "not-started",
-      "frameworkJson": false,
+      "status": "complete",
+      "frameworkJson": true,
       "termWeeks": [
-        0,
-        0,
-        0
+        10,
+        10,
+        10
       ],
-      "weeks": 0,
-      "lessons": 0,
-      "missingWeeks": 30
+      "weeks": 30,
+      "lessons": 150,
+      "missingWeeks": 0
     },
     {
       "id": "ELA-PS-REC-NUM",
