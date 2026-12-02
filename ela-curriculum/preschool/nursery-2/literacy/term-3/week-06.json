@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-N2-LIT-T3-W06",
+  "class": "Nursery 2",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 6,
+  "title": "Reading words with digraphs",
+  "topic": "Reading",
+  "subtopics": [
+    "Reading words with sh and ch",
+    "Reading words with th and ng",
+    "Reading digraph captions"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will read words with digraphs by sounding and blending.",
+    "Children will read short captions that include digraph words."
+  ],
+  "vocabulary": [
+    "read",
+    "blend",
+    "digraph",
+    "caption",
+    "shop",
+    "ring"
+  ],
+  "content": "Reading words with sh and ch, reading words with th and ng, and reading digraph captions.",
+  "teachingActivities": "Show a digraph as one sound by drawing a line under the two letters; read each word in three steps: touch each sound, slide a finger under the whole word, say the word; use only decodable words and taught tricky words; for captions read word by word first and then smoothly; reread each caption to build fluency; reinforce that ship has three sounds (sh, i, p) even though it has four letters.",
+  "learnerActivities": "Read words with sh, ch, th and ng and short captions that include them.",
+  "resources": [
+    "Word cards with sh, ch, th and ng",
+    "Caption strips",
+    "Picture cards",
+    "A pointer",
+    "A pocket chart",
+    "Whiteboards"
+  ],
+  "assessment": "Observe whether each child reads at least eight digraph words and a short digraph caption with support.",
+  "expectedOutcomes": [
+    "Reads at least eight digraph words with support.",
+    "Reads a short caption with a digraph word."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting sounds in words",
+    "Social Habits: reading to a friend",
+    "Creative Development: drawing a caption"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-LIT-T3-W06-D01",
+      "title": "Reading sh and ch words",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading words with sh and ch",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will read words with sh and ch by sounding and blending."
+      ],
+      "successCriteria": [
+        "Reads sh words",
+        "Reads ch words"
+      ],
+      "previousKnowledge": "Children know the digraphs sh, ch, th and ng and have played games with them.",
+      "vocabulary": [
+        "read",
+        "blend",
+        "digraph",
+        "caption",
+        "shop",
+        "ring"
+      ],
+      "resources": [
+        "Word cards: shop, shed, dish, rush, chip, chop, chin, much",
+        "Picture cards",
+        "A pointer"
+      ],
+      "starter": "Say \"We know sh and ch. Now we can read lots of words that have them.\"",
+      "teacherActivities": [
+        "Show the word shed with a line under sh and touch each sound as you say sh, e, d.",
+        "Show the word chin with a line under ch and read it the same way.",
+        "Mix the word cards and ask children to read the next card.",
+        "Match each word to a picture or an action."
+      ],
+      "learnerActivities": [
+        "Children say the sounds then blend to shed.",
+        "Children say the sounds then blend to chin.",
+        "Child picks a card and reads it.",
+        "Child matches a word to a picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the word shed with a line under sh and touch each sound as you say sh, e, d. Children: Children say the sounds then blend to shed.",
+        "Step 2. Teacher: Show the word chin with a line under ch and read it the same way. Children: Children say the sounds then blend to chin.",
+        "Step 3. Teacher: Mix the word cards and ask children to read the next card. Children: Child picks a card and reads it.",
+        "Step 4. Teacher: Match each word to a picture or an action. Children: Child matches a word to a picture."
+      ],
+      "practical": {
+        "title": "Sound and read",
+        "steps": [
+          "Touch each sound.",
+          "Slide under the word.",
+          "Say the whole word."
+        ],
+        "safety": "Use large cards on a table and count them in and out. Keep the floor clear and cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Read three sh words with a helper.",
+        "extension": "Ask the child to read six words in a row quickly."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What word is sh-e-d?",
+            "expected": "Shed."
+          },
+          {
+            "question": "What word is ch-o-p?",
+            "expected": "Chop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads sh and ch words",
+        "Blends digraph words"
+      ],
+      "conclusion": "Pack the cards away and say goodbye.",
+      "homeConnection": "Read two words with sh or ch from a book at home.",
+      "teacherReflection": [
+        "Which children could show \"read words with sh and ch by sounding and blending\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "shed",
+          "chop"
+        ],
+        "pictures": [
+          "A shed and a chop"
+        ]
+      },
+      "activities": [
+        "Sound and read"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T3-W06-D02",
+      "title": "Reading th and ng words",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading words with th and ng",
+      "dayType": "explore",
+      "objectives": [
+        "Children will read words with th and ng by sounding and blending."
+      ],
+      "successCriteria": [
+        "Reads th words",
+        "Reads ng words"
+      ],
+      "previousKnowledge": "Children know the digraphs sh, ch, th and ng and have played games with them.",
+      "vocabulary": [
+        "read",
+        "blend",
+        "digraph",
+        "caption",
+        "shop",
+        "ring"
+      ],
+      "resources": [
+        "Word cards: thin, thud, moth, path, ring, song, king, long",
+        "Picture cards",
+        "A pointer"
+      ],
+      "starter": "Say \"Th is at the start or end of words and ng is at the end. Let us read them.\"",
+      "teacherActivities": [
+        "Show the word moth with a line under th and touch each sound as you say m, o, th.",
+        "Show the word song with a line under ng and read it the same way.",
+        "Mix the word cards and ask children to read the next card.",
+        "Match each word to a picture or an action."
+      ],
+      "learnerActivities": [
+        "Children say the sounds then blend to moth.",
+        "Children say the sounds then blend to song.",
+        "Child picks a card and reads it.",
+        "Child matches a word to a picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the word moth with a line under th and touch each sound as you say m, o, th. Children: Children say the sounds then blend to moth.",
+        "Step 2. Teacher: Show the word song with a line under ng and read it the same way. Children: Children say the sounds then blend to song.",
+        "Step 3. Teacher: Mix the word cards and ask children to read the next card. Children: Child picks a card and reads it.",
+        "Step 4. Teacher: Match each word to a picture or an action. Children: Child matches a word to a picture."
+      ],
+      "practical": {
+        "title": "Sound and read",
+        "steps": [
+          "Touch each sound.",
+          "Slide under the word.",
+          "Say the whole word."
+        ],
+        "safety": "Use large cards on a table and count them in and out. Keep the floor clear and cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Read three ng words with a helper.",
+        "extension": "Ask the child to read six words in a row and use one in a sentence."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What word is p-a-th?",
+            "expected": "Path."
+          },
+          {
+            "question": "What word is l-o-ng?",
+            "expected": "Long."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads th and ng words",
+        "Blends digraph words"
+      ],
+      "conclusion": "Pack the cards away and say goodbye.",
+      "homeConnection": "Read two words with th or ng from a label at home.",
+      "teacherReflection": [
+        "Which children could show \"read words with th and ng by sounding and blending\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "moth",
+          "song"
+        ],
+        "pictures": [
+          "A moth and a song"
+        ]
+      },
+      "activities": [
+        "Sound and read"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T3-W06-D03",
+      "title": "Mixed digraph reading",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading words with sh and ch",
+      "dayType": "practise",
+      "objectives": [
+        "Children will read a mixed set of words with all four digraphs and sort them."
+      ],
+      "successCriteria": [
+        "Reads mixed digraph words",
+        "Sorts them by digraph"
+      ],
+      "previousKnowledge": "Children know the digraphs sh, ch, th and ng and have played games with them.",
+      "vocabulary": [
+        "read",
+        "blend",
+        "digraph",
+        "caption",
+        "shop",
+        "ring"
+      ],
+      "resources": [
+        "Mixed word cards",
+        "Four hoops labelled sh, ch, th and ng",
+        "Picture cards"
+      ],
+      "starter": "Say \"These words are mixed up. Read each one and find its digraph.\"",
+      "teacherActivities": [
+        "Show a word card and ask a child to read it by sounding out.",
+        "Ask which digraph the word has and where it belongs.",
+        "Let pairs read and sort the cards into the four hoops.",
+        "Check each hoop and read all the words together."
+      ],
+      "learnerActivities": [
+        "Child reads the word card aloud.",
+        "Child names the digraph in the word.",
+        "Pairs read and sort word cards.",
+        "Children read the words in each hoop."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a word card and ask a child to read it by sounding out. Children: Child reads the word card aloud.",
+        "Step 2. Teacher: Ask which digraph the word has and where it belongs. Children: Child names the digraph in the word.",
+        "Step 3. Teacher: Let pairs read and sort the cards into the four hoops. Children: Pairs read and sort word cards.",
+        "Step 4. Teacher: Check each hoop and read all the words together. Children: Children read the words in each hoop."
+      ],
+      "practical": {
+        "title": "Read and sort",
+        "steps": [
+          "Read a word card.",
+          "Find its digraph.",
+          "Put it in the right hoop."
+        ],
+        "safety": "Place the hoops on a clear floor with space around them. Walk slowly and keep cards off the floor after sorting."
+      },
+      "differentiation": {
+        "support": "Sort into two hoops only with a helper.",
+        "extension": "Ask the child to add a new word they can read to each hoop."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which digraph is in fish?",
+            "expected": "The digraph sh."
+          },
+          {
+            "question": "Which digraph is in ring?",
+            "expected": "The digraph ng."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads and sorts digraph words",
+        "Names the digraph in a word"
+      ],
+      "conclusion": "Tidy the hoops and say goodbye.",
+      "homeConnection": "Find a word at home with a digraph and read it.",
+      "teacherReflection": [
+        "Which children could show \"read a mixed set of words with all four digraphs and sort them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "fish",
+          "ring"
+        ],
+        "pictures": [
+          "Mixed word cards in hoops"
+        ]
+      },
+      "activities": [
+        "Read and sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T3-W06-D04",
+      "title": "Reading digraph captions",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading digraph captions",
+      "dayType": "apply",
+      "objectives": [
+        "Children will read short captions that include digraph words and tricky words."
+      ],
+      "successCriteria": [
+        "Reads a caption with a digraph word",
+        "Matches it to a picture"
+      ],
+      "previousKnowledge": "Children know the digraphs sh, ch, th and ng and have played games with them.",
+      "vocabulary": [
+        "read",
+        "blend",
+        "digraph",
+        "caption",
+        "shop",
+        "ring"
+      ],
+      "resources": [
+        "Caption strips: the fish is in the dish; I sing a song; the king has a ring",
+        "Matching pictures",
+        "A pointer"
+      ],
+      "starter": "Say \"Captions can have digraph words in them. Let us read some.\"",
+      "teacherActivities": [
+        "Read the caption the fish is in the dish by pointing to each word.",
+        "Read it again together and sound out fish and dish with the digraph lines.",
+        "Let pairs read other captions and match them to pictures.",
+        "Ask what the picture shows and whether the caption matches."
+      ],
+      "learnerActivities": [
+        "Children follow the pointer and listen.",
+        "Children read the caption together.",
+        "Pairs read a caption and find its picture.",
+        "Child says whether the caption matches the picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read the caption the fish is in the dish by pointing to each word. Children: Children follow the pointer and listen.",
+        "Step 2. Teacher: Read it again together and sound out fish and dish with the digraph lines. Children: Children read the caption together.",
+        "Step 3. Teacher: Let pairs read other captions and match them to pictures. Children: Pairs read a caption and find its picture.",
+        "Step 4. Teacher: Ask what the picture shows and whether the caption matches. Children: Child says whether the caption matches the picture."
+      ],
+      "practical": {
+        "title": "Read the caption",
+        "steps": [
+          "Point to each word.",
+          "Sound out the digraph word.",
+          "Read the whole caption."
+        ],
+        "safety": "Use large strips on a pocket chart at child height. Keep the floor clear and the strips counted."
+      },
+      "differentiation": {
+        "support": "Read a two-word caption with a helper.",
+        "extension": "Ask the child to read a five-word caption smoothly."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does the caption say?",
+            "expected": "The words on the strip."
+          },
+          {
+            "question": "Which word has a digraph?",
+            "expected": "Fish, dish, sing, song, king or ring."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads digraph captions",
+        "Matches captions to pictures"
+      ],
+      "conclusion": "Tidy the strips and say goodbye.",
+      "homeConnection": "Read a short caption at home and point to a digraph.",
+      "teacherReflection": [
+        "Which children could show \"read short captions that include digraph words and tricky words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "the fish is in the dish"
+        ],
+        "pictures": [
+          "A fish in a dish"
+        ]
+      },
+      "activities": [
+        "Read the caption"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-LIT-T3-W06-D05",
+      "title": "Digraph reading check",
+      "class": "Nursery 2",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading digraph captions",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child reading words and captions with digraphs."
+      ],
+      "successCriteria": [
+        "Reads digraph words",
+        "Reads a digraph caption"
+      ],
+      "previousKnowledge": "Children know the digraphs sh, ch, th and ng and have played games with them.",
+      "vocabulary": [
+        "read",
+        "blend",
+        "digraph",
+        "caption",
+        "shop",
+        "ring"
+      ],
+      "resources": [
+        "Word cards",
+        "Caption strips",
+        "Picture cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how well you can read digraph words and captions.\"",
+      "teacherActivities": [
+        "Show the child six word cards with digraphs and ask them to read each.",
+        "Show a caption and ask the child to read it.",
+        "Show two pictures and ask the child to choose the one that matches."
+      ],
+      "learnerActivities": [
+        "Child reads each word card.",
+        "Child reads the caption aloud.",
+        "Child chooses the matching picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the child six word cards with digraphs and ask them to read each. Children: Child reads each word card.",
+        "Step 2. Teacher: Show a caption and ask the child to read it. Children: Child reads the caption aloud.",
+        "Step 3. Teacher: Show two pictures and ask the child to choose the one that matches. Children: Child chooses the matching picture."
+      ],
+      "practical": {
+        "title": "Reading check",
+        "steps": [
+          "Read the words.",
+          "Read a caption.",
+          "Match to a picture."
+        ],
+        "safety": "Observe one by one at a quiet table with cards counted. Never compare children aloud."
+      },
+      "differentiation": {
+        "support": "Offer words with sh or ng only and a helper.",
+        "extension": "Ask the child to read two captions and say which they like."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: reads words with sh and ch; reads words with th and ng; reads a short digraph caption; matches a caption to a picture.",
+        "questions": [
+          {
+            "question": "What word is sh-i-p?",
+            "expected": "Ship."
+          },
+          {
+            "question": "What does the caption say?",
+            "expected": "The words on the strip."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a digraph reading record",
+        "Reads digraph words and captions"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Read a caption to your family.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child reading words and captions with digraphs\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Word cards and captions"
+        ]
+      },
+      "activities": [
+        "Reading check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
