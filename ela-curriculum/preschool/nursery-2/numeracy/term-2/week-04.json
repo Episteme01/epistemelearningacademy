@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-N2-NUM-T2-W04",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 4,
+  "title": "Number bonds to 10",
+  "topic": "Early number",
+  "subtopics": [
+    "Parts of 10",
+    "Bond pairs with beads",
+    "Making 10 games"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will split 10 into two parts in different ways.",
+    "Children will find the missing part of 10 with objects."
+  ],
+  "vocabulary": [
+    "bond",
+    "part",
+    "whole",
+    "ten",
+    "make ten",
+    "pair"
+  ],
+  "content": "Parts of 10, bond pairs with beads, and making 10 games.",
+  "teachingActivities": "Use ten frames, ten beads on a string and ten fingers to show all the ways to split 10; say the whole and parts together; link to hidden-part games; make bonds to 10 into a rhyme and games such as Make Ten bingo; encourage children to notice patterns (one more in one part, one less in the other); count beads in and out.",
+  "learnerActivities": "Split 10 into two parts in different ways and say the pairs that make 10.",
+  "resources": [
+    "Ten frames",
+    "Ten beads on a string",
+    "Counters in two colours",
+    "Bond cards",
+    "A hide-and-find cup",
+    "Bingo cards"
+  ],
+  "assessment": "Observe whether each child splits 10 in different ways and finds a missing part of 10.",
+  "expectedOutcomes": [
+    "Says bonds to 10 with support.",
+    "Finds a missing part of 10 with objects."
+  ],
+  "crossCurricular": [
+    "Music: a bonds to ten rhyme",
+    "Art: bead pictures",
+    "Literacy: part and whole"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T2-W04-D01",
+      "title": "Splitting ten",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Early number",
+      "subtopic": "Parts of 10",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will split ten objects into two parts in different ways and say the parts."
+      ],
+      "successCriteria": [
+        "Splits 10 in two parts",
+        "Says the whole and the parts"
+      ],
+      "previousKnowledge": "Children know bonds to 5 and can add and take away within 10.",
+      "vocabulary": [
+        "bond",
+        "part",
+        "whole",
+        "ten",
+        "make ten",
+        "pair"
+      ],
+      "resources": [
+        "Ten frames",
+        "Counters in two colours",
+        "A puppet"
+      ],
+      "starter": "Fill a ten frame with red counters and say \"Ten is a whole. I can change some counters to blue. Let us see.\"",
+      "teacherActivities": [
+        "Change one counter to blue and say ten is nine and one.",
+        "Change another and say ten is eight and two.",
+        "Let each child make a split on their own frame.",
+        "Write one split as a bond with the whole at the top."
+      ],
+      "learnerActivities": [
+        "Children say ten is nine and one.",
+        "Children say each split.",
+        "Child makes a split on the frame.",
+        "Child reads the bond."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Change one counter to blue and say ten is nine and one. Children: Children say ten is nine and one.",
+        "Step 2. Teacher: Change another and say ten is eight and two. Children: Children say each split.",
+        "Step 3. Teacher: Let each child make a split on their own frame. Children: Child makes a split on the frame.",
+        "Step 4. Teacher: Write one split as a bond with the whole at the top. Children: Child reads the bond."
+      ],
+      "practical": {
+        "title": "Ten frame splits",
+        "steps": [
+          "Fill your frame with red.",
+          "Change some to blue.",
+          "Say the two parts."
+        ],
+        "safety": "Use large counters and count them back in. Keep counters on the frame tray and away from mouths."
+      },
+      "differentiation": {
+        "support": "Split five first and then ten.",
+        "extension": "Ask the child to find all the ways to split ten."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How can you split ten?",
+            "expected": "For example six and four."
+          },
+          {
+            "question": "What do the parts make together?",
+            "expected": "Ten."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Splits 10 in different ways",
+        "Says parts and whole"
+      ],
+      "conclusion": "Count the counters back and say ten.",
+      "homeConnection": "Split ten stones into two piles and say the parts.",
+      "teacherReflection": [
+        "Which children could show \"split ten objects into two parts in different ways and say the parts\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Letter 10",
+          "PARTS"
+        ],
+        "pictures": [
+          "A ten frame with two colours"
+        ]
+      },
+      "activities": [
+        "Ten frame splits"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W04-D02",
+      "title": "Bond pairs with beads",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Early number",
+      "subtopic": "Bond pairs with beads",
+      "dayType": "explore",
+      "objectives": [
+        "Children will use a string of ten beads to find pairs that make ten."
+      ],
+      "successCriteria": [
+        "Slides beads to make a bond",
+        "Says the pair"
+      ],
+      "previousKnowledge": "Children know bonds to 5 and can add and take away within 10.",
+      "vocabulary": [
+        "bond",
+        "part",
+        "whole",
+        "ten",
+        "make ten",
+        "pair"
+      ],
+      "resources": [
+        "Ten beads on a string for each child",
+        "Bond cards",
+        "A puppet"
+      ],
+      "starter": "Slide some beads to one end and say \"How many here? How many there? Together?\"",
+      "teacherActivities": [
+        "Slide three beads to the left and say three and seven make ten.",
+        "Let children slide their own beads to make different pairs.",
+        "Notice that when one part goes up by one the other goes down by one.",
+        "Match bond cards to bead pictures."
+      ],
+      "learnerActivities": [
+        "Children say three and seven.",
+        "Child slides beads and says the pair.",
+        "Children say one goes up and one goes down.",
+        "Child matches a bond card."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Slide three beads to the left and say three and seven make ten. Children: Children say three and seven.",
+        "Step 2. Teacher: Let children slide their own beads to make different pairs. Children: Child slides beads and says the pair.",
+        "Step 3. Teacher: Notice that when one part goes up by one the other goes down by one. Children: Children say one goes up and one goes down.",
+        "Step 4. Teacher: Match bond cards to bead pictures. Children: Child matches a bond card."
+      ],
+      "practical": {
+        "title": "Bead bonds",
+        "steps": [
+          "Hold the string.",
+          "Slide some beads across.",
+          "Say the pair that makes ten."
+        ],
+        "safety": "Use large beads on a closed string that cannot be swallowed or tangled round necks. Count strings in and out."
+      },
+      "differentiation": {
+        "support": "Find pairs to 5 on a half string.",
+        "extension": "Ask the child to say a missing part when one is covered."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What goes with four to make ten?",
+            "expected": "Six."
+          },
+          {
+            "question": "What happens to the other part when one goes up?",
+            "expected": "It goes down."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds bond pairs to 10",
+        "Notices a pattern in bonds"
+      ],
+      "conclusion": "Pack the strings and say well done.",
+      "homeConnection": "Show a family member pairs that make ten on your fingers.",
+      "teacherReflection": [
+        "Which children could show \"use a string of ten beads to find pairs that make ten\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEN",
+          "PAIR"
+        ],
+        "pictures": [
+          "Ten beads on a string"
+        ]
+      },
+      "activities": [
+        "Bead bonds"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W04-D03",
+      "title": "Missing part of ten",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Early number",
+      "subtopic": "Parts of 10",
+      "dayType": "practise",
+      "objectives": [
+        "Children will find the missing part of ten when one part is hidden."
+      ],
+      "successCriteria": [
+        "Finds a missing part",
+        "Says how they know"
+      ],
+      "previousKnowledge": "Children know bonds to 5 and can add and take away within 10.",
+      "vocabulary": [
+        "bond",
+        "part",
+        "whole",
+        "ten",
+        "make ten",
+        "pair"
+      ],
+      "resources": [
+        "Ten counters",
+        "A cup to hide some",
+        "Bond cards",
+        "A ten frame"
+      ],
+      "starter": "Show ten counters, hide some under a cup and say \"How many are hiding?\"",
+      "teacherActivities": [
+        "Hide four counters under the cup and ask how many are hiding.",
+        "Lift the cup to check and say ten is six and four.",
+        "Let pairs play hide and find with ten counters.",
+        "Record one bond on a card."
+      ],
+      "learnerActivities": [
+        "Children say six are hiding.",
+        "Children say the bond.",
+        "Pairs play and say missing parts.",
+        "Child writes a bond."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Hide four counters under the cup and ask how many are hiding. Children: Children say six are hiding.",
+        "Step 2. Teacher: Lift the cup to check and say ten is six and four. Children: Children say the bond.",
+        "Step 3. Teacher: Let pairs play hide and find with ten counters. Children: Pairs play and say missing parts.",
+        "Step 4. Teacher: Record one bond on a card. Children: Child writes a bond."
+      ],
+      "practical": {
+        "title": "Hide and find ten",
+        "steps": [
+          "Show ten counters.",
+          "Hide some under the cup.",
+          "Say how many are hiding."
+        ],
+        "safety": "Use large counters and count them in and out. Take turns hiding and finding."
+      },
+      "differentiation": {
+        "support": "Play with five counters.",
+        "extension": "Ask the child to find the missing part of twelve."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many are hiding if you see seven?",
+            "expected": "Three."
+          },
+          {
+            "question": "How do you know?",
+            "expected": "Seven and three make ten."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds missing parts of 10",
+        "Explains their thinking"
+      ],
+      "conclusion": "Count the counters back and say well done.",
+      "homeConnection": "Play hide the stones with ten stones at home.",
+      "teacherReflection": [
+        "Which children could show \"find the missing part of ten when one part is hidden\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HIDE"
+        ],
+        "pictures": [
+          "A cup hiding counters"
+        ]
+      },
+      "activities": [
+        "Hide and find ten"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W04-D04",
+      "title": "Make ten games",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Early number",
+      "subtopic": "Making 10 games",
+      "dayType": "apply",
+      "objectives": [
+        "Children will play games that need pairs that make ten."
+      ],
+      "successCriteria": [
+        "Plays a make-ten game",
+        "Says the pair"
+      ],
+      "previousKnowledge": "Children know bonds to 5 and can add and take away within 10.",
+      "vocabulary": [
+        "bond",
+        "part",
+        "whole",
+        "ten",
+        "make ten",
+        "pair"
+      ],
+      "resources": [
+        "Numeral cards 1 to 9",
+        "Bingo cards",
+        "Counters",
+        "A ten frame"
+      ],
+      "starter": "Say \"In this game, find two cards that make ten when they are together.\"",
+      "teacherActivities": [
+        "Show two cards that make ten, such as 6 and 4, and say they match.",
+        "Spread cards face up and let pairs find matching pairs.",
+        "Play bingo where children cover numbers that go with a called number to make ten.",
+        "Share the pairs found and check on a ten frame."
+      ],
+      "learnerActivities": [
+        "Children say six and four make ten.",
+        "Pairs find pairs that make ten.",
+        "Child covers a number on the bingo card.",
+        "Child checks a pair on the frame."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show two cards that make ten, such as 6 and 4, and say they match. Children: Children say six and four make ten.",
+        "Step 2. Teacher: Spread cards face up and let pairs find matching pairs. Children: Pairs find pairs that make ten.",
+        "Step 3. Teacher: Play bingo where children cover numbers that go with a called number to make ten. Children: Child covers a number on the bingo card.",
+        "Step 4. Teacher: Share the pairs found and check on a ten frame. Children: Child checks a pair on the frame."
+      ],
+      "practical": {
+        "title": "Make-ten bingo",
+        "steps": [
+          "Listen to the number called.",
+          "Find its partner to make ten.",
+          "Cover it on your card."
+        ],
+        "safety": "Use counters for covering and count them in and out. Keep cards flat and play fairly."
+      },
+      "differentiation": {
+        "support": "Play with pairs that make five.",
+        "extension": "Ask the child to call numbers for a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What goes with 7 to make ten?",
+            "expected": "Three."
+          },
+          {
+            "question": "What goes with 2 to make ten?",
+            "expected": "Eight."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays make-ten games",
+        "Says bond pairs"
+      ],
+      "conclusion": "Tidy the game and say well done.",
+      "homeConnection": "Play a make-ten game with a family member.",
+      "teacherReflection": [
+        "Which children could show \"play games that need pairs that make ten\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BINGO"
+        ],
+        "pictures": [
+          "Make ten cards"
+        ]
+      },
+      "activities": [
+        "Make-ten bingo"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W04-D05",
+      "title": "Bonds to ten check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Early number",
+      "subtopic": "Parts of 10",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child splitting 10 and finding missing parts."
+      ],
+      "successCriteria": [
+        "Splits 10 in different ways",
+        "Finds a missing part"
+      ],
+      "previousKnowledge": "Children know bonds to 5 and can add and take away within 10.",
+      "vocabulary": [
+        "bond",
+        "part",
+        "whole",
+        "ten",
+        "make ten",
+        "pair"
+      ],
+      "resources": [
+        "Counters",
+        "A ten frame",
+        "A cup",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how many ways you can make ten.\"",
+      "teacherActivities": [
+        "Ask the child to split ten counters and say the parts.",
+        "Hide some counters and ask how many are hiding.",
+        "Ask the child to say a pair that makes ten."
+      ],
+      "learnerActivities": [
+        "Child splits and says the parts.",
+        "Child says the missing part.",
+        "Child says a pair."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to split ten counters and say the parts. Children: Child splits and says the parts.",
+        "Step 2. Teacher: Hide some counters and ask how many are hiding. Children: Child says the missing part.",
+        "Step 3. Teacher: Ask the child to say a pair that makes ten. Children: Child says a pair."
+      ],
+      "practical": {
+        "title": "Ten check",
+        "steps": [
+          "Split ten.",
+          "Find the missing part.",
+          "Say a pair."
+        ],
+        "safety": "Observe quietly and keep counters counted. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer a ten frame and a helper.",
+        "extension": "Ask the child to explain the pattern in the pairs."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: splits 10 in different ways; says pairs that make 10; finds a missing part of 10; explains a pattern in bonds.",
+        "questions": [
+          {
+            "question": "What goes with six to make ten?",
+            "expected": "Four."
+          },
+          {
+            "question": "Can you show another pair?",
+            "expected": "Five and five."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a bonds to 10 record",
+        "Splits and finds missing parts"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show family a pair that makes ten.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child splitting 10 and finding missing parts\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A ten frame"
+        ]
+      },
+      "activities": [
+        "Ten check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

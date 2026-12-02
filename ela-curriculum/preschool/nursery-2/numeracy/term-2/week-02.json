@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N2-NUM-T2-W02",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 2,
+  "title": "Addition stories",
+  "topic": "Adding",
+  "subtopics": [
+    "Add stories with objects",
+    "Add sentences with pictures",
+    "Addition games"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will tell and act add stories with objects.",
+    "Children will write add sentences with picture support."
+  ],
+  "vocabulary": [
+    "story",
+    "add",
+    "equals",
+    "sentence",
+    "total",
+    "plus"
+  ],
+  "content": "Add stories with objects, add sentences with pictures, and addition games.",
+  "teachingActivities": "Tell and act short stories with real objects and children (\"two children are playing, three more come\"); say the story in a number sentence; introduce the plus and equals signs as a way to write what happened, using pictures first; avoid long written sums; make games that need adding; keep language simple and local.",
+  "learnerActivities": "Tell an add story, say and write an add sentence with pictures and play games that need adding.",
+  "resources": [
+    "Toy animals and children",
+    "Counters",
+    "Plus and equals cards",
+    "Story mats",
+    "Picture sums cards",
+    "Dice"
+  ],
+  "assessment": "Observe whether each child tells an add story and matches it to an add sentence.",
+  "expectedOutcomes": [
+    "Tells an add story.",
+    "Writes or says an add sentence to 10."
+  ],
+  "crossCurricular": [
+    "Literacy: story language",
+    "Art: picture sums",
+    "Social Habits: cooperating in games"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T2-W02-D01",
+      "title": "Add stories",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Adding",
+      "subtopic": "Add stories with objects",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will act and tell an add story using objects and say how many altogether."
+      ],
+      "successCriteria": [
+        "Acts an add story",
+        "Says how many altogether"
+      ],
+      "previousKnowledge": "Children can join groups and count on to find totals up to 10.",
+      "vocabulary": [
+        "story",
+        "add",
+        "equals",
+        "sentence",
+        "total",
+        "plus"
+      ],
+      "resources": [
+        "Toy animals",
+        "A story mat",
+        "Counters",
+        "A puppet"
+      ],
+      "starter": "Say \"Two goats were eating grass. Then three more came. How many goats are there now?\"",
+      "teacherActivities": [
+        "Act the goat story using toy animals on the story mat.",
+        "Say the story again and add the animals one group at a time.",
+        "Let pairs make up their own story with two groups.",
+        "Share one pair’s story with the class."
+      ],
+      "learnerActivities": [
+        "Children watch and count the goats.",
+        "Children say two and three make five.",
+        "Pairs tell a story and add.",
+        "Child tells their story."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Act the goat story using toy animals on the story mat. Children: Children watch and count the goats.",
+        "Step 2. Teacher: Say the story again and add the animals one group at a time. Children: Children say two and three make five.",
+        "Step 3. Teacher: Let pairs make up their own story with two groups. Children: Pairs tell a story and add.",
+        "Step 4. Teacher: Share one pair’s story with the class. Children: Child tells their story."
+      ],
+      "practical": {
+        "title": "Tell an add story",
+        "steps": [
+          "Take two groups of animals.",
+          "Tell a story.",
+          "Say how many altogether."
+        ],
+        "safety": "Use soft toys and keep them on the mat. Count toys in and out and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Act a story with the teacher.",
+        "extension": "Ask the child to tell a story that makes ten."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many goats were there at the end?",
+            "expected": "Five."
+          },
+          {
+            "question": "What did you do to find out?",
+            "expected": "I joined the two groups and counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Acts and tells add stories",
+        "Says how many altogether"
+      ],
+      "conclusion": "Wave goodbye to the goats and say well done.",
+      "homeConnection": "Tell a family member an add story about animals at home.",
+      "teacherReflection": [
+        "Which children could show \"act and tell an add story using objects and say how many altogether\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STORY",
+          "ADD"
+        ],
+        "pictures": [
+          "Goats on a story mat"
+        ]
+      },
+      "activities": [
+        "Tell an add story"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W02-D02",
+      "title": "Add sentences",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Adding",
+      "subtopic": "Add sentences with pictures",
+      "dayType": "explore",
+      "objectives": [
+        "Children will match an add story to a picture and a number sentence using the plus and equals signs."
+      ],
+      "successCriteria": [
+        "Matches a story to a number sentence",
+        "Reads a plus sentence"
+      ],
+      "previousKnowledge": "Children can join groups and count on to find totals up to 10.",
+      "vocabulary": [
+        "story",
+        "add",
+        "equals",
+        "sentence",
+        "total",
+        "plus"
+      ],
+      "resources": [
+        "Picture sums cards",
+        "Plus and equals cards",
+        "Numeral cards",
+        "Counters"
+      ],
+      "starter": "Show a picture of three birds and two birds and say \"Can we write what happened?\"",
+      "teacherActivities": [
+        "Show a picture of two groups and say the story.",
+        "Place the numeral cards with the plus and equals cards to make 3 + 2 = 5.",
+        "Explain that plus means add and equals means is the same as.",
+        "Let children match picture cards to sentence cards."
+      ],
+      "learnerActivities": [
+        "Children say the story.",
+        "Children read the sentence.",
+        "Children say plus means add.",
+        "Child matches a picture to a sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture of two groups and say the story. Children: Children say the story.",
+        "Step 2. Teacher: Place the numeral cards with the plus and equals cards to make 3 + 2 = 5. Children: Children read the sentence.",
+        "Step 3. Teacher: Explain that plus means add and equals means is the same as. Children: Children say plus means add.",
+        "Step 4. Teacher: Let children match picture cards to sentence cards. Children: Child matches a picture to a sentence."
+      ],
+      "practical": {
+        "title": "Picture sums",
+        "steps": [
+          "Look at the picture.",
+          "Find the sentence card.",
+          "Read it aloud."
+        ],
+        "safety": "Use soft cards and keep them flat on a table. Work in pairs and take turns."
+      },
+      "differentiation": {
+        "support": "Match two picture cards with a helper.",
+        "extension": "Ask the child to write a number sentence for a picture."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does plus mean?",
+            "expected": "Add."
+          },
+          {
+            "question": "What does 3 + 2 = 5 say?",
+            "expected": "Three and two make five."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads add sentences",
+        "Matches pictures to sentences"
+      ],
+      "conclusion": "Hold up the plus sign and say goodbye.",
+      "homeConnection": "Look for plus signs at home or school and say what they mean.",
+      "teacherReflection": [
+        "Which children could show \"match an add story to a picture and a number sentence using the plus and equals signs\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "3+2=5",
+          "Letter +",
+          "Letter ="
+        ],
+        "pictures": [
+          "A picture sum card"
+        ]
+      },
+      "activities": [
+        "Picture sums"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W02-D03",
+      "title": "Make your own add sentence",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Adding",
+      "subtopic": "Add sentences with pictures",
+      "dayType": "practise",
+      "objectives": [
+        "Children will make an add sentence from objects and write it with numerals."
+      ],
+      "successCriteria": [
+        "Makes an add sentence",
+        "Writes the sentence"
+      ],
+      "previousKnowledge": "Children can join groups and count on to find totals up to 10.",
+      "vocabulary": [
+        "story",
+        "add",
+        "equals",
+        "sentence",
+        "total",
+        "plus"
+      ],
+      "resources": [
+        "Counters",
+        "Numeral cards",
+        "Plus and equals cards",
+        "Slates and chalk"
+      ],
+      "starter": "Say \"Take some counters. Tell me a story, then make the sentence.\"",
+      "teacherActivities": [
+        "Model making two groups and the sentence with cards.",
+        "Let each child make a pair of groups and place cards to match.",
+        "Help children write the sentence on a slate.",
+        "Check each other’s sentence by counting the counters."
+      ],
+      "learnerActivities": [
+        "Children watch and repeat.",
+        "Child makes groups and cards.",
+        "Child writes a sentence.",
+        "Partner checks the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model making two groups and the sentence with cards. Children: Children watch and repeat.",
+        "Step 2. Teacher: Let each child make a pair of groups and place cards to match. Children: Child makes groups and cards.",
+        "Step 3. Teacher: Help children write the sentence on a slate. Children: Child writes a sentence.",
+        "Step 4. Teacher: Check each other’s sentence by counting the counters. Children: Partner checks the sentence."
+      ],
+      "practical": {
+        "title": "My add sentence",
+        "steps": [
+          "Make two groups.",
+          "Put the cards in a sentence.",
+          "Write it on your slate."
+        ],
+        "safety": "Use large counters and wipe slates after use. Keep counters on the mat and count them in and out."
+      },
+      "differentiation": {
+        "support": "Make sentences with numbers to 5.",
+        "extension": "Ask the child to make a sentence that equals ten."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What sentence did you make?",
+            "expected": "For example 4 + 3 = 7."
+          },
+          {
+            "question": "How do you know it is right?",
+            "expected": "I counted the counters."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes and writes add sentences",
+        "Checks with objects"
+      ],
+      "conclusion": "Wipe slates and say well done.",
+      "homeConnection": "Write a number sentence on paper for a family member.",
+      "teacherReflection": [
+        "Which children could show \"make an add sentence from objects and write it with numerals\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "4+3=7"
+        ],
+        "pictures": [
+          "A slate with a sentence"
+        ]
+      },
+      "activities": [
+        "My add sentence"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W02-D04",
+      "title": "Addition games",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Adding",
+      "subtopic": "Addition games",
+      "dayType": "apply",
+      "objectives": [
+        "Children will play addition games and say the add sentences they make."
+      ],
+      "successCriteria": [
+        "Plays an adding game",
+        "Says the add sentence"
+      ],
+      "previousKnowledge": "Children can join groups and count on to find totals up to 10.",
+      "vocabulary": [
+        "story",
+        "add",
+        "equals",
+        "sentence",
+        "total",
+        "plus"
+      ],
+      "resources": [
+        "Dice",
+        "Number tracks",
+        "Counters",
+        "Cards 1 to 5",
+        "A bag"
+      ],
+      "starter": "Say \"We have three adding games today. Choose one and show how you add.\"",
+      "teacherActivities": [
+        "Explain the three games: roll two dice, pick two cards, and the bag game.",
+        "Let children choose a game and play in pairs.",
+        "Ask each pair to say one add sentence from their game.",
+        "Swap games after five minutes."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Pairs play an adding game.",
+        "Child says an add sentence.",
+        "Children swap games."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the three games: roll two dice, pick two cards, and the bag game. Children: Children listen.",
+        "Step 2. Teacher: Let children choose a game and play in pairs. Children: Pairs play an adding game.",
+        "Step 3. Teacher: Ask each pair to say one add sentence from their game. Children: Child says an add sentence.",
+        "Step 4. Teacher: Swap games after five minutes. Children: Children swap games."
+      ],
+      "practical": {
+        "title": "Adding games",
+        "steps": [
+          "Choose a game.",
+          "Add the numbers together.",
+          "Say the sentence."
+        ],
+        "safety": "Supervise each game and keep dice on a mat. Count counters in and out and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Play the dice game with one die.",
+        "extension": "Ask the child to add three numbers."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you roll?",
+            "expected": "Two numbers on the dice."
+          },
+          {
+            "question": "How many altogether?",
+            "expected": "Their total."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays adding games",
+        "Says add sentences"
+      ],
+      "conclusion": "Pack away and say well done.",
+      "homeConnection": "Play a dice adding game with family.",
+      "teacherReflection": [
+        "Which children could show \"play addition games and say the add sentences they make\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GAMES"
+        ],
+        "pictures": [
+          "Dice and a number track"
+        ]
+      },
+      "activities": [
+        "Adding games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W02-D05",
+      "title": "Add stories check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Adding",
+      "subtopic": "Add stories with objects",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child telling add stories and reading add sentences."
+      ],
+      "successCriteria": [
+        "Tells an add story",
+        "Reads an add sentence"
+      ],
+      "previousKnowledge": "Children can join groups and count on to find totals up to 10.",
+      "vocabulary": [
+        "story",
+        "add",
+        "equals",
+        "sentence",
+        "total",
+        "plus"
+      ],
+      "resources": [
+        "Toy animals",
+        "Counters",
+        "Sentence cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Tell me a story and show me the sentence.\"",
+      "teacherActivities": [
+        "Ask the child to tell an add story with toys.",
+        "Show a sentence card and ask them to read it.",
+        "Ask the child to make the sentence with counters."
+      ],
+      "learnerActivities": [
+        "Child tells an add story.",
+        "Child reads a sentence card.",
+        "Child makes the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to tell an add story with toys. Children: Child tells an add story.",
+        "Step 2. Teacher: Show a sentence card and ask them to read it. Children: Child reads a sentence card.",
+        "Step 3. Teacher: Ask the child to make the sentence with counters. Children: Child makes the sentence."
+      ],
+      "practical": {
+        "title": "Story and sentence",
+        "steps": [
+          "Tell a story.",
+          "Read the sentence.",
+          "Make it with counters."
+        ],
+        "safety": "Observe quietly and keep small items counted. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer toys and a helper.",
+        "extension": "Ask the child to explain what plus and equals mean."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: tells an add story; reads add sentences; matches pictures to sentences; adds within 10.",
+        "questions": [
+          {
+            "question": "What does 4 + 2 = 6 say?",
+            "expected": "Four and two make six."
+          },
+          {
+            "question": "Can you tell a story for it?",
+            "expected": "A story with four and two."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an add stories record",
+        "Reads and makes add sentences"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell family a short add story.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child telling add stories and reading add sentences\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Toys on a story mat"
+        ]
+      },
+      "activities": [
+        "Story and sentence"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

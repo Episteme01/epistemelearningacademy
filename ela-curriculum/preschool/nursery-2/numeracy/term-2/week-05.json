@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-N2-NUM-T2-W05",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 5,
+  "title": "Adding and taking away games",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Adding and taking away games",
+    "Which sign: add or take away",
+    "Number story problems"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will choose whether to add or take away to solve a story.",
+    "Children will play games that practise both."
+  ],
+  "vocabulary": [
+    "add",
+    "take away",
+    "story",
+    "problem",
+    "choose",
+    "solve"
+  ],
+  "content": "Adding and taking away games, which sign: add or take away, and number story problems.",
+  "teachingActivities": "Consolidate through games and short stories where the child must decide whether the story is about joining or about taking away; ask \"how do you know?\"; link words (altogether, more, left, fewer) to the signs; build a word bank; keep problems small and local; praise explaining more than the answer.",
+  "learnerActivities": "Choose whether to add or take away to solve a story and play games that use both.",
+  "resources": [
+    "Counters",
+    "Play fruit",
+    "Plus and minus cards",
+    "Word cards",
+    "Number tracks",
+    "Dice"
+  ],
+  "assessment": "Observe whether each child chooses add or take away for a story and explains why.",
+  "expectedOutcomes": [
+    "Chooses add or take away for a story.",
+    "Solves a story with objects."
+  ],
+  "crossCurricular": [
+    "Literacy: story problem language",
+    "Social Habits: explaining to a partner",
+    "Art: story pictures"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T2-W05-D01",
+      "title": "Adding and taking away games",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Adding and taking away games",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will play games that practise both adding and taking away."
+      ],
+      "successCriteria": [
+        "Plays add and take-away games",
+        "Says the sentence"
+      ],
+      "previousKnowledge": "Children can add, take away and know bonds to 10 and are ready to choose between operations in games and stories.",
+      "vocabulary": [
+        "add",
+        "take away",
+        "story",
+        "problem",
+        "choose",
+        "solve"
+      ],
+      "resources": [
+        "Counters",
+        "Dice",
+        "A number track",
+        "Plus and minus cards"
+      ],
+      "starter": "Say \"Roll the die. If it is odd we add. If it is even we take away.\"",
+      "teacherActivities": [
+        "Explain the rule and show one add turn and one take-away turn.",
+        "Let pairs play on a track with counters and say the sentence each turn.",
+        "Ask each pair to say what they added and took away.",
+        "Swap partners and play again."
+      ],
+      "learnerActivities": [
+        "Children watch.",
+        "Pairs play and say sentences.",
+        "Child says what they did.",
+        "Children swap and play."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the rule and show one add turn and one take-away turn. Children: Children watch.",
+        "Step 2. Teacher: Let pairs play on a track with counters and say the sentence each turn. Children: Pairs play and say sentences.",
+        "Step 3. Teacher: Ask each pair to say what they added and took away. Children: Child says what they did.",
+        "Step 4. Teacher: Swap partners and play again. Children: Children swap and play."
+      ],
+      "practical": {
+        "title": "Add or take away",
+        "steps": [
+          "Roll the die.",
+          "Add or take away.",
+          "Say the sentence."
+        ],
+        "safety": "Use soft dice and keep counters on the track. Count counters in and out and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Play with a helper and only add.",
+        "extension": "Ask the child to write the sentences."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you do on your turn?",
+            "expected": "Added or took away."
+          },
+          {
+            "question": "What is the sentence?",
+            "expected": "For example five take away two leaves three."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays add and take-away games",
+        "Says sentences"
+      ],
+      "conclusion": "Pack away and say well done.",
+      "homeConnection": "Play an add and take-away game at home.",
+      "teacherReflection": [
+        "Which children could show \"play games that practise both adding and taking away\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ADD",
+          "TAKE AWAY"
+        ],
+        "pictures": [
+          "A die and counters"
+        ]
+      },
+      "activities": [
+        "Add or take away"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W05-D02",
+      "title": "Which sign?",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Which sign: add or take away",
+      "dayType": "explore",
+      "objectives": [
+        "Children will choose the plus or minus sign for a short story and explain why."
+      ],
+      "successCriteria": [
+        "Chooses add or take away",
+        "Explains their choice"
+      ],
+      "previousKnowledge": "Children can add, take away and know bonds to 10 and are ready to choose between operations in games and stories.",
+      "vocabulary": [
+        "add",
+        "take away",
+        "story",
+        "problem",
+        "choose",
+        "solve"
+      ],
+      "resources": [
+        "Story picture cards",
+        "Plus and minus cards",
+        "Word cards: altogether, more, left, fewer"
+      ],
+      "starter": "Read a story: \"Four fish were swimming. Two swam away.\" Then ask \"Add or take away?\"",
+      "teacherActivities": [
+        "Show word cards and sort them into words that mean add and words that mean take away.",
+        "Read short stories and let children hold up the plus or minus card.",
+        "Ask children to explain how they knew.",
+        "Solve the story with counters."
+      ],
+      "learnerActivities": [
+        "Children sort the words.",
+        "Child holds up a sign card.",
+        "Child explains their choice.",
+        "Child solves the story."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show word cards and sort them into words that mean add and words that mean take away. Children: Children sort the words.",
+        "Step 2. Teacher: Read short stories and let children hold up the plus or minus card. Children: Child holds up a sign card.",
+        "Step 3. Teacher: Ask children to explain how they knew. Children: Child explains their choice.",
+        "Step 4. Teacher: Solve the story with counters. Children: Child solves the story."
+      ],
+      "practical": {
+        "title": "Plus or minus",
+        "steps": [
+          "Listen to the story.",
+          "Hold up plus or minus.",
+          "Say why you chose it."
+        ],
+        "safety": "Use soft cards and keep the floor clear. Accept every sensible explanation."
+      },
+      "differentiation": {
+        "support": "Choose between two stories only.",
+        "extension": "Ask the child to make up a story for a sign."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is it add or take away if two swam away?",
+            "expected": "Take away."
+          },
+          {
+            "question": "What word helped?",
+            "expected": "Away."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses add or take away",
+        "Explains their choice"
+      ],
+      "conclusion": "Hold up a sign and say goodbye.",
+      "homeConnection": "Tell a family member a story and ask if it is add or take away.",
+      "teacherReflection": [
+        "Which children could show \"choose the plus or minus sign for a short story and explain why\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Letter +",
+          "Letter -"
+        ],
+        "pictures": [
+          "Plus and minus cards"
+        ]
+      },
+      "activities": [
+        "Plus or minus"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W05-D03",
+      "title": "Story problems",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Number story problems",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will solve simple number story problems with objects and say the answer in a sentence."
+      ],
+      "successCriteria": [
+        "Solves a story problem",
+        "Says the answer in a sentence"
+      ],
+      "previousKnowledge": "Children can add, take away and know bonds to 10 and are ready to choose between operations in games and stories.",
+      "vocabulary": [
+        "add",
+        "take away",
+        "story",
+        "problem",
+        "choose",
+        "solve"
+      ],
+      "resources": [
+        "Counters",
+        "Play fruit",
+        "Story mats",
+        "Problem cards with pictures"
+      ],
+      "starter": "Say \"A girl had five oranges and bought three more. How many does she have now?\"",
+      "teacherActivities": [
+        "Act out the problem with play fruit.",
+        "Ask whether to add or take away and why.",
+        "Give each pair a problem card and let them solve it.",
+        "Ask each pair to tell their answer in a sentence."
+      ],
+      "learnerActivities": [
+        "Children watch and count.",
+        "Child says add because more came.",
+        "Pairs solve a problem.",
+        "Child tells the answer in a sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Act out the problem with play fruit. Children: Children watch and count.",
+        "Step 2. Teacher: Ask whether to add or take away and why. Children: Child says add because more came.",
+        "Step 3. Teacher: Give each pair a problem card and let them solve it. Children: Pairs solve a problem.",
+        "Step 4. Teacher: Ask each pair to tell their answer in a sentence. Children: Child tells the answer in a sentence."
+      ],
+      "practical": {
+        "title": "Solve the problem",
+        "steps": [
+          "Read the problem card.",
+          "Act it with counters.",
+          "Say the answer."
+        ],
+        "safety": "Use only play fruit and counters and count them in and out. Take turns reading and acting."
+      },
+      "differentiation": {
+        "support": "Solve problems up to 5 with a helper.",
+        "extension": "Ask the child to solve a two-step problem."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many oranges does she have now?",
+            "expected": "Eight."
+          },
+          {
+            "question": "How did you know?",
+            "expected": "I added five and three."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Solves story problems",
+        "Explains in a sentence"
+      ],
+      "conclusion": "Say well done problem solvers.",
+      "homeConnection": "Solve a story problem at home with fruit.",
+      "teacherReflection": [
+        "Which children could show \"solve simple number story problems with objects and say the answer in a sentence\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SOLVE"
+        ],
+        "pictures": [
+          "A girl with oranges"
+        ]
+      },
+      "activities": [
+        "Solve the problem"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W05-D04",
+      "title": "Story makers",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Number story problems",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make up their own add and take-away stories and ask a friend to solve them."
+      ],
+      "successCriteria": [
+        "Makes up a number story",
+        "Asks a friend to solve it"
+      ],
+      "previousKnowledge": "Children can add, take away and know bonds to 10 and are ready to choose between operations in games and stories.",
+      "vocabulary": [
+        "add",
+        "take away",
+        "story",
+        "problem",
+        "choose",
+        "solve"
+      ],
+      "resources": [
+        "Toys",
+        "Story mats",
+        "Counters",
+        "Paper and crayons"
+      ],
+      "starter": "Say \"Today you are story makers. Make a number story for your friend to solve.\"",
+      "teacherActivities": [
+        "Model making a story with toys and asking a question at the end.",
+        "Let each child make a story with toys for a partner.",
+        "The partner solves it and says add or take away.",
+        "Share one story with the class."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Child makes a story.",
+        "Partner solves the story.",
+        "Child shares a story."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model making a story with toys and asking a question at the end. Children: Children listen.",
+        "Step 2. Teacher: Let each child make a story with toys for a partner. Children: Child makes a story.",
+        "Step 3. Teacher: The partner solves it and says add or take away. Children: Partner solves the story.",
+        "Step 4. Teacher: Share one story with the class. Children: Child shares a story."
+      ],
+      "practical": {
+        "title": "Story makers",
+        "steps": [
+          "Choose some toys.",
+          "Tell a story and ask a question.",
+          "Check your friend’s answer."
+        ],
+        "safety": "Use soft toys and keep them on mats. Count toys back in and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Make a story with a helper.",
+        "extension": "Ask the child to draw and write their story."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What was your story?",
+            "expected": "A story about toys."
+          },
+          {
+            "question": "What was the answer?",
+            "expected": "The number found."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes up number stories",
+        "Solves a friend’s story"
+      ],
+      "conclusion": "Clap for the story makers and say goodbye.",
+      "homeConnection": "Make a number story for a family member.",
+      "teacherReflection": [
+        "Which children could show \"make up their own add and take-away stories and ask a friend to solve them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STORY"
+        ],
+        "pictures": [
+          "Toys on a story mat"
+        ]
+      },
+      "activities": [
+        "Story makers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W05-D05",
+      "title": "Add and take away check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Which sign: add or take away",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child solving add and take-away stories."
+      ],
+      "successCriteria": [
+        "Chooses add or take away",
+        "Solves a story"
+      ],
+      "previousKnowledge": "Children can add, take away and know bonds to 10 and are ready to choose between operations in games and stories.",
+      "vocabulary": [
+        "add",
+        "take away",
+        "story",
+        "problem",
+        "choose",
+        "solve"
+      ],
+      "resources": [
+        "Story cards",
+        "Counters",
+        "Plus and minus cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Listen to my story and tell me if we add or take away.\"",
+      "teacherActivities": [
+        "Tell an add story and ask the child to choose the sign.",
+        "Tell a take-away story and ask for the sign.",
+        "Ask the child to solve one with counters."
+      ],
+      "learnerActivities": [
+        "Child chooses a sign.",
+        "Child chooses a sign.",
+        "Child solves a story."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Tell an add story and ask the child to choose the sign. Children: Child chooses a sign.",
+        "Step 2. Teacher: Tell a take-away story and ask for the sign. Children: Child chooses a sign.",
+        "Step 3. Teacher: Ask the child to solve one with counters. Children: Child solves a story."
+      ],
+      "practical": {
+        "title": "Story check",
+        "steps": [
+          "Listen to the story.",
+          "Choose the sign.",
+          "Solve with counters."
+        ],
+        "safety": "Observe quietly and keep small items counted. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer short stories with a helper.",
+        "extension": "Ask the child to explain how they decided."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: chooses add or take away; solves stories within 10; explains the choice; makes up a story.",
+        "questions": [
+          {
+            "question": "Is it add or take away if more came?",
+            "expected": "Add."
+          },
+          {
+            "question": "What is six take away two?",
+            "expected": "Four."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an operations record",
+        "Chooses and solves"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell family a story and ask add or take away.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child solving add and take-away stories\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Plus and minus signs"
+        ]
+      },
+      "activities": [
+        "Story check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

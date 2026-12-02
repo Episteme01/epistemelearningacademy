@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-N2-NUM-T2-W09",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 9,
+  "title": "Weight and capacity",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Heavier and lighter",
+    "Holds more and holds less",
+    "Balancing scales"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will compare weights with a balance and capacities with cups.",
+    "Children will use words heavier, lighter, more and less."
+  ],
+  "vocabulary": [
+    "heavy",
+    "light",
+    "balance",
+    "full",
+    "empty",
+    "holds"
+  ],
+  "content": "Heavier and lighter, holds more and holds less, and balancing scales.",
+  "teachingActivities": "Compare weights by holding and then by a simple balance (a ruler on a pencil or a pan balance); compare capacity by filling cups and bottles with water or sand; use the words heavier, lighter, full, empty, holds more and holds less; keep water play on trays with mops ready and discourage drinking from play water.",
+  "learnerActivities": "Compare weights with a balance and capacities with cups and say heavier, lighter, holds more and holds less.",
+  "resources": [
+    "A pan balance",
+    "Objects of different weights",
+    "Sand and water trays",
+    "Cups and bottles",
+    "Funnels",
+    "Towels and a mop"
+  ],
+  "assessment": "Observe whether each child compares two weights and two capacities correctly.",
+  "expectedOutcomes": [
+    "Compares weights with a balance.",
+    "Compares capacities with cups."
+  ],
+  "crossCurricular": [
+    "Science: float and sink",
+    "Social Habits: taking turns",
+    "Literacy: comparing words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T2-W09-D01",
+      "title": "Heavier or lighter",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Heavier and lighter",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will compare the weight of two objects by holding them and say heavier or lighter."
+      ],
+      "successCriteria": [
+        "Compares two objects",
+        "Says heavier or lighter"
+      ],
+      "previousKnowledge": "Children can measure length and compare and are ready to compare weights and capacities.",
+      "vocabulary": [
+        "heavy",
+        "light",
+        "balance",
+        "full",
+        "empty",
+        "holds"
+      ],
+      "resources": [
+        "Objects of different weights such as a stone, a sponge and a book",
+        "Two bags",
+        "A puppet"
+      ],
+      "starter": "Hold a stone in one hand and a sponge in the other and say \"Which feels heavier?\"",
+      "teacherActivities": [
+        "Show that a heavy object pushes your hand down more.",
+        "Let children hold two objects and say which is heavier.",
+        "Predict first and then test with other pairs.",
+        "Order three objects from lightest to heaviest."
+      ],
+      "learnerActivities": [
+        "Children feel the objects.",
+        "Child says which is heavier.",
+        "Child predicts then tests.",
+        "Child orders three objects."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show that a heavy object pushes your hand down more. Children: Children feel the objects.",
+        "Step 2. Teacher: Let children hold two objects and say which is heavier. Children: Child says which is heavier.",
+        "Step 3. Teacher: Predict first and then test with other pairs. Children: Child predicts then tests.",
+        "Step 4. Teacher: Order three objects from lightest to heaviest. Children: Child orders three objects."
+      ],
+      "practical": {
+        "title": "Hold and compare",
+        "steps": [
+          "Hold one object in each hand.",
+          "Feel which pushes down more.",
+          "Say heavier or lighter."
+        ],
+        "safety": "Use only objects that are safe to hold and not too heavy for small hands. Keep stones too big to swallow and the floor clear."
+      },
+      "differentiation": {
+        "support": "Compare a stone and a sponge only.",
+        "extension": "Ask the child to find something heavier than a book."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which is heavier, the stone or the sponge?",
+            "expected": "The stone."
+          },
+          {
+            "question": "How can you tell?",
+            "expected": "It pushes my hand down more."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares weights by hand",
+        "Uses heavier and lighter"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Feel which is heavier at home with two bags.",
+      "teacherReflection": [
+        "Which children could show \"compare the weight of two objects by holding them and say heavier or lighter\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HEAVY",
+          "LIGHT"
+        ],
+        "pictures": [
+          "A stone and a sponge"
+        ]
+      },
+      "activities": [
+        "Hold and compare"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W09-D02",
+      "title": "Balancing scales",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Balancing scales",
+      "dayType": "explore",
+      "objectives": [
+        "Children will use a balance to compare weights and say which side goes down."
+      ],
+      "successCriteria": [
+        "Uses a balance",
+        "Says which is heavier"
+      ],
+      "previousKnowledge": "Children can measure length and compare and are ready to compare weights and capacities.",
+      "vocabulary": [
+        "heavy",
+        "light",
+        "balance",
+        "full",
+        "empty",
+        "holds"
+      ],
+      "resources": [
+        "A pan balance",
+        "Objects to weigh",
+        "Counters as weights",
+        "A recording sheet"
+      ],
+      "starter": "Show the balance and say \"When we put something heavy on one side, what happens?\"",
+      "teacherActivities": [
+        "Put a stone on one side and a sponge on the other and watch the balance.",
+        "Explain that the heavier side goes down and the lighter side goes up.",
+        "Let children test pairs of objects and record the results.",
+        "Find how many counters balance an object."
+      ],
+      "learnerActivities": [
+        "Children say the stone side goes down.",
+        "Children repeat the sentence.",
+        "Child tests and records.",
+        "Child counts the counters."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put a stone on one side and a sponge on the other and watch the balance. Children: Children say the stone side goes down.",
+        "Step 2. Teacher: Explain that the heavier side goes down and the lighter side goes up. Children: Children repeat the sentence.",
+        "Step 3. Teacher: Let children test pairs of objects and record the results. Children: Child tests and records.",
+        "Step 4. Teacher: Find how many counters balance an object. Children: Child counts the counters."
+      ],
+      "practical": {
+        "title": "Use the balance",
+        "steps": [
+          "Put one object on each side.",
+          "Watch which goes down.",
+          "Say which is heavier."
+        ],
+        "safety": "Place the balance on a stable table and keep objects small and light. Count counters in and out and keep them away from mouths."
+      },
+      "differentiation": {
+        "support": "Test two objects with the teacher.",
+        "extension": "Ask the child to balance an object with counters."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which side goes down?",
+            "expected": "The heavier side."
+          },
+          {
+            "question": "How many counters balance the block?",
+            "expected": "The number counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses a balance",
+        "Says heavier goes down"
+      ],
+      "conclusion": "Tidy the balance and say well done.",
+      "homeConnection": "Make a balance with a hanger and bags with an adult.",
+      "teacherReflection": [
+        "Which children could show \"use a balance to compare weights and say which side goes down\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BALANCE"
+        ],
+        "pictures": [
+          "A pan balance"
+        ]
+      },
+      "activities": [
+        "Use the balance"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W09-D03",
+      "title": "Holds more, holds less",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Holds more and holds less",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will compare the capacity of containers by filling them with sand or water."
+      ],
+      "successCriteria": [
+        "Fills containers",
+        "Says holds more or holds less"
+      ],
+      "previousKnowledge": "Children can measure length and compare and are ready to compare weights and capacities.",
+      "vocabulary": [
+        "heavy",
+        "light",
+        "balance",
+        "full",
+        "empty",
+        "holds"
+      ],
+      "resources": [
+        "A sand or water tray",
+        "Cups and bottles of different sizes",
+        "Funnels",
+        "A towel and a mop"
+      ],
+      "starter": "Show two cups of different sizes and say \"Which cup will hold more? Let us find out.\"",
+      "teacherActivities": [
+        "Predict which of two containers holds more.",
+        "Fill the small cup and pour it into the large one and see if it is full.",
+        "Let children fill and compare containers in the sand or water tray.",
+        "Order three containers from holds least to holds most."
+      ],
+      "learnerActivities": [
+        "Children point to a container.",
+        "Children watch the pouring.",
+        "Child fills and compares.",
+        "Child orders three containers."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Predict which of two containers holds more. Children: Children point to a container.",
+        "Step 2. Teacher: Fill the small cup and pour it into the large one and see if it is full. Children: Children watch the pouring.",
+        "Step 3. Teacher: Let children fill and compare containers in the sand or water tray. Children: Child fills and compares.",
+        "Step 4. Teacher: Order three containers from holds least to holds most. Children: Child orders three containers."
+      ],
+      "practical": {
+        "title": "Fill and compare",
+        "steps": [
+          "Fill the small cup.",
+          "Pour it into the big one.",
+          "Say which holds more."
+        ],
+        "safety": "Keep water play on a tray with a mop ready and mop spills at once to prevent slips. Do not drink play water and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Compare two cups with a helper.",
+        "extension": "Ask the child to find how many small cups fill a bottle."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which holds more?",
+            "expected": "The bigger container."
+          },
+          {
+            "question": "How do you know?",
+            "expected": "It needed more cups to fill."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares capacities",
+        "Uses holds more and holds less"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Compare two cups at the tap with an adult.",
+      "teacherReflection": [
+        "Which children could show \"compare the capacity of containers by filling them with sand or water\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FULL",
+          "EMPTY"
+        ],
+        "pictures": [
+          "Cups of different sizes"
+        ]
+      },
+      "activities": [
+        "Fill and compare"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W09-D04",
+      "title": "Heavy and full challenge",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Heavier and lighter",
+      "dayType": "apply",
+      "objectives": [
+        "Children will solve a challenge by choosing the right container or weight for a job."
+      ],
+      "successCriteria": [
+        "Chooses an object for a job",
+        "Explains the choice"
+      ],
+      "previousKnowledge": "Children can measure length and compare and are ready to compare weights and capacities.",
+      "vocabulary": [
+        "heavy",
+        "light",
+        "balance",
+        "full",
+        "empty",
+        "holds"
+      ],
+      "resources": [
+        "A balance",
+        "Cups and bottles",
+        "Sand",
+        "Task cards with pictures"
+      ],
+      "starter": "Say \"Which bag will you carry to the market: the heavy one or the light one?\"",
+      "teacherActivities": [
+        "Show task cards such as carry the lightest or fill the biggest.",
+        "Let pairs choose objects to complete the task and test them.",
+        "Ask pairs to explain how they decided.",
+        "Share one challenge solved and how."
+      ],
+      "learnerActivities": [
+        "Children look at the cards.",
+        "Pairs test objects.",
+        "Child explains their choice.",
+        "Child shares a solution."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show task cards such as carry the lightest or fill the biggest. Children: Children look at the cards.",
+        "Step 2. Teacher: Let pairs choose objects to complete the task and test them. Children: Pairs test objects.",
+        "Step 3. Teacher: Ask pairs to explain how they decided. Children: Child explains their choice.",
+        "Step 4. Teacher: Share one challenge solved and how. Children: Child shares a solution."
+      ],
+      "practical": {
+        "title": "Choose for the job",
+        "steps": [
+          "Read the task card.",
+          "Choose an object.",
+          "Test it and explain."
+        ],
+        "safety": "Supervise sand and water play and keep spills mopped. Use light objects and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Choose between two objects with a helper.",
+        "extension": "Ask the child to make a challenge card for a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you choose?",
+            "expected": "The lightest bag."
+          },
+          {
+            "question": "Why did you choose it?",
+            "expected": "It was easier to carry."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses for a job",
+        "Explains reasoning"
+      ],
+      "conclusion": "Clean up and say well done.",
+      "homeConnection": "Choose the lightest and heaviest things in a bag at home.",
+      "teacherReflection": [
+        "Which children could show \"solve a challenge by choosing the right container or weight for a job\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CHOOSE"
+        ],
+        "pictures": [
+          "Task cards"
+        ]
+      },
+      "activities": [
+        "Choose for the job"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W09-D05",
+      "title": "Weight and capacity check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Heavier and lighter",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child comparing weights and capacities."
+      ],
+      "successCriteria": [
+        "Compares two weights",
+        "Compares two capacities"
+      ],
+      "previousKnowledge": "Children can measure length and compare and are ready to compare weights and capacities.",
+      "vocabulary": [
+        "heavy",
+        "light",
+        "balance",
+        "full",
+        "empty",
+        "holds"
+      ],
+      "resources": [
+        "A balance",
+        "Cups and bottles",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you compare heavy and light, full and empty.\"",
+      "teacherActivities": [
+        "Ask the child to compare two objects on the balance.",
+        "Ask the child to say which container holds more.",
+        "Ask how they know."
+      ],
+      "learnerActivities": [
+        "Child uses the balance.",
+        "Child compares containers.",
+        "Child explains how they know."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to compare two objects on the balance. Children: Child uses the balance.",
+        "Step 2. Teacher: Ask the child to say which container holds more. Children: Child compares containers.",
+        "Step 3. Teacher: Ask how they know. Children: Child explains how they know."
+      ],
+      "practical": {
+        "title": "Weight and capacity",
+        "steps": [
+          "Use the balance.",
+          "Compare two cups.",
+          "Say how you know."
+        ],
+        "safety": "Observe quietly and keep spills mopped. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer two objects and a helper.",
+        "extension": "Ask the child to order four containers by capacity."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: compares weights; uses a balance; compares capacities; uses heavier, lighter, holds more and holds less.",
+        "questions": [
+          {
+            "question": "Which is heavier?",
+            "expected": "The object on the lower side."
+          },
+          {
+            "question": "Which holds more?",
+            "expected": "The bigger container."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a weight and capacity record",
+        "Compares accurately"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show family which is heavier and which holds more.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child comparing weights and capacities\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A balance and cups"
+        ]
+      },
+      "activities": [
+        "Weight and capacity"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

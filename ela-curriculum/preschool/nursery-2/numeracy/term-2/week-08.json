@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-N2-NUM-T2-W08",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 8,
+  "title": "Length and height",
+  "topic": "Measures",
+  "subtopics": [
+    "Measuring with hands and cubes",
+    "Taller and shorter",
+    "Measuring around the room"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will measure length with hands and cubes.",
+    "Children will compare heights and say taller or shorter."
+  ],
+  "vocabulary": [
+    "long",
+    "short",
+    "tall",
+    "measure",
+    "hand",
+    "cube"
+  ],
+  "content": "Measuring with hands and cubes, taller and shorter, and measuring around the room.",
+  "teachingActivities": "Measure real things using non-standard units such as hand spans, cubes and shoes; show that units must be the same size and placed end to end without gaps; compare two lengths directly then measure each with a unit; use words longer, shorter, taller and the same; avoid rulers until Reception; keep cubes counted.",
+  "learnerActivities": "Measure length with hands and cubes and say which thing is longer, shorter or taller.",
+  "resources": [
+    "Interlocking cubes",
+    "String",
+    "Shoes and pencils",
+    "Strips of paper",
+    "Paper footprints",
+    "A height chart"
+  ],
+  "assessment": "Observe whether each child measures with units placed end to end and compares two lengths.",
+  "expectedOutcomes": [
+    "Measures with non-standard units.",
+    "Compares two lengths."
+  ],
+  "crossCurricular": [
+    "Science: comparing",
+    "PE: jumping lengths",
+    "Art: long and short pictures"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T2-W08-D01",
+      "title": "Measure with hands",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Measures",
+      "subtopic": "Measuring with hands and cubes",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will measure an object with hand spans and say how many spans long it is."
+      ],
+      "successCriteria": [
+        "Measures with hand spans",
+        "Says how many spans"
+      ],
+      "previousKnowledge": "Children know long and short, taller and shorter from Nursery 1 and are ready to measure.",
+      "vocabulary": [
+        "long",
+        "short",
+        "tall",
+        "measure",
+        "hand",
+        "cube"
+      ],
+      "resources": [
+        "A table",
+        "A mat",
+        "A book",
+        "A puppet"
+      ],
+      "starter": "Say \"How can we measure the table without a ruler? We have hands.\"",
+      "teacherActivities": [
+        "Place a hand flat at the start of the table and move it along counting spans.",
+        "Say the table is five hand spans long.",
+        "Let children measure a book and a mat in hand spans.",
+        "Compare the results with a partner’s hand and discuss why they differ."
+      ],
+      "learnerActivities": [
+        "Children count the spans.",
+        "Children repeat five hand spans.",
+        "Child measures and counts.",
+        "Child says hands are different sizes."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Place a hand flat at the start of the table and move it along counting spans. Children: Children count the spans.",
+        "Step 2. Teacher: Say the table is five hand spans long. Children: Children repeat five hand spans.",
+        "Step 3. Teacher: Let children measure a book and a mat in hand spans. Children: Child measures and counts.",
+        "Step 4. Teacher: Compare the results with a partner’s hand and discuss why they differ. Children: Child says hands are different sizes."
+      ],
+      "practical": {
+        "title": "Hand spans",
+        "steps": [
+          "Put your hand at the start.",
+          "Move it along carefully.",
+          "Count the spans."
+        ],
+        "safety": "Measure on a table or the floor with a clear space and keep hands away from edges. Wash hands after play."
+      },
+      "differentiation": {
+        "support": "Measure a short book with the teacher.",
+        "extension": "Ask the child to measure the table and say how many more spans than a book."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many hand spans is the mat?",
+            "expected": "The number the child counted."
+          },
+          {
+            "question": "Why did friends get different numbers?",
+            "expected": "Their hands are different sizes."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Measures with hand spans",
+        "Counts the units"
+      ],
+      "conclusion": "Wash hands and say well done.",
+      "homeConnection": "Measure a table or bed with your hand at home.",
+      "teacherReflection": [
+        "Which children could show \"measure an object with hand spans and say how many spans long it is\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MEASURE",
+          "HAND"
+        ],
+        "pictures": [
+          "A hand measuring a table"
+        ]
+      },
+      "activities": [
+        "Hand spans"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W08-D02",
+      "title": "Measure with cubes",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Measures",
+      "subtopic": "Measuring with hands and cubes",
+      "dayType": "explore",
+      "objectives": [
+        "Children will measure objects using cubes placed end to end."
+      ],
+      "successCriteria": [
+        "Places cubes end to end",
+        "Says how many cubes long"
+      ],
+      "previousKnowledge": "Children know long and short, taller and shorter from Nursery 1 and are ready to measure.",
+      "vocabulary": [
+        "long",
+        "short",
+        "tall",
+        "measure",
+        "hand",
+        "cube"
+      ],
+      "resources": [
+        "Interlocking cubes",
+        "Pencils and books",
+        "A recording sheet",
+        "A puppet"
+      ],
+      "starter": "Say \"Cubes are all the same size. Let us use them to measure a pencil.\"",
+      "teacherActivities": [
+        "Show how to lay cubes end to end beside the pencil with no gaps.",
+        "Count the cubes and say the pencil is six cubes long.",
+        "Let children measure other objects and record the number of cubes.",
+        "Order the objects from shortest to longest."
+      ],
+      "learnerActivities": [
+        "Children watch.",
+        "Children count the cubes.",
+        "Child measures and records.",
+        "Child orders the objects."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to lay cubes end to end beside the pencil with no gaps. Children: Children watch.",
+        "Step 2. Teacher: Count the cubes and say the pencil is six cubes long. Children: Children count the cubes.",
+        "Step 3. Teacher: Let children measure other objects and record the number of cubes. Children: Child measures and records.",
+        "Step 4. Teacher: Order the objects from shortest to longest. Children: Child orders the objects."
+      ],
+      "practical": {
+        "title": "Cube measuring",
+        "steps": [
+          "Choose an object.",
+          "Lay cubes end to end.",
+          "Count the cubes."
+        ],
+        "safety": "Count cubes in and out and keep them on a tray. Keep them away from mouths and the floor clear."
+      },
+      "differentiation": {
+        "support": "Measure short objects with 5 or fewer cubes.",
+        "extension": "Ask the child to find an object exactly 10 cubes long."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many cubes long is the pencil?",
+            "expected": "The number counted."
+          },
+          {
+            "question": "Which object is longest?",
+            "expected": "The one with the most cubes."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Measures with cubes",
+        "Orders objects by length"
+      ],
+      "conclusion": "Count the cubes back in and say well done.",
+      "homeConnection": "Measure a spoon with beads or pegs at home.",
+      "teacherReflection": [
+        "Which children could show \"measure objects using cubes placed end to end\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CUBES",
+          "LONG"
+        ],
+        "pictures": [
+          "A pencil beside cubes"
+        ]
+      },
+      "activities": [
+        "Cube measuring"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W08-D03",
+      "title": "Taller and shorter",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Measures",
+      "subtopic": "Taller and shorter",
+      "dayType": "practise",
+      "objectives": [
+        "Children will compare heights of people and objects and say taller or shorter."
+      ],
+      "successCriteria": [
+        "Compares two heights",
+        "Says taller and shorter"
+      ],
+      "previousKnowledge": "Children know long and short, taller and shorter from Nursery 1 and are ready to measure.",
+      "vocabulary": [
+        "long",
+        "short",
+        "tall",
+        "measure",
+        "hand",
+        "cube"
+      ],
+      "resources": [
+        "A height chart",
+        "Toys of different heights",
+        "Strips of paper"
+      ],
+      "starter": "Stand two children back to back and say \"Who is taller? How can we tell?\"",
+      "teacherActivities": [
+        "Compare two children standing back to back and say taller and shorter.",
+        "Compare toys of different heights by standing them side by side on a flat table.",
+        "Measure heights with strips of paper and cut or fold them to match.",
+        "Order three toys from shortest to tallest."
+      ],
+      "learnerActivities": [
+        "Children say taller and shorter.",
+        "Child says which toy is taller.",
+        "Child matches a strip to a toy.",
+        "Child orders three toys."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Compare two children standing back to back and say taller and shorter. Children: Children say taller and shorter.",
+        "Step 2. Teacher: Compare toys of different heights by standing them side by side on a flat table. Children: Child says which toy is taller.",
+        "Step 3. Teacher: Measure heights with strips of paper and cut or fold them to match. Children: Child matches a strip to a toy.",
+        "Step 4. Teacher: Order three toys from shortest to tallest. Children: Child orders three toys."
+      ],
+      "practical": {
+        "title": "Taller or shorter",
+        "steps": [
+          "Stand things side by side.",
+          "Look at the tops.",
+          "Say which is taller."
+        ],
+        "safety": "Stand things on a flat table and keep toys away from the edge. Be kind when comparing children and never say anyone is too short."
+      },
+      "differentiation": {
+        "support": "Compare two toys with a helper.",
+        "extension": "Ask the child to order five objects by height."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which toy is taller?",
+            "expected": "The one that reaches higher."
+          },
+          {
+            "question": "How can you check?",
+            "expected": "Stand them side by side."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares heights",
+        "Orders by height"
+      ],
+      "conclusion": "Stretch tall and curl short and say goodbye.",
+      "homeConnection": "Compare the height of two things at home.",
+      "teacherReflection": [
+        "Which children could show \"compare heights of people and objects and say taller or shorter\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TALLER",
+          "SHORTER"
+        ],
+        "pictures": [
+          "Two toys side by side"
+        ]
+      },
+      "activities": [
+        "Taller or shorter"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W08-D04",
+      "title": "Measuring trail",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Measures",
+      "subtopic": "Measuring around the room",
+      "dayType": "apply",
+      "objectives": [
+        "Children will measure things around the room with cubes and feet and record the results."
+      ],
+      "successCriteria": [
+        "Measures around the room",
+        "Records the results"
+      ],
+      "previousKnowledge": "Children know long and short, taller and shorter from Nursery 1 and are ready to measure.",
+      "vocabulary": [
+        "long",
+        "short",
+        "tall",
+        "measure",
+        "hand",
+        "cube"
+      ],
+      "resources": [
+        "Cubes",
+        "Paper footprints",
+        "Clipboards",
+        "A trail sheet with pictures"
+      ],
+      "starter": "Say \"Measuring detectives! Measure things around our room and write what you find.\"",
+      "teacherActivities": [
+        "Show the trail sheet and what to measure: a book, a door and a mat.",
+        "Send pairs to measure each object with cubes or footprints.",
+        "Record the numbers on the sheet.",
+        "Share and compare what was measured and why numbers differ."
+      ],
+      "learnerActivities": [
+        "Children look at the sheet.",
+        "Pairs measure and count.",
+        "Child records a number.",
+        "Child says what they found."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the trail sheet and what to measure: a book, a door and a mat. Children: Children look at the sheet.",
+        "Step 2. Teacher: Send pairs to measure each object with cubes or footprints. Children: Pairs measure and count.",
+        "Step 3. Teacher: Record the numbers on the sheet. Children: Child records a number.",
+        "Step 4. Teacher: Share and compare what was measured and why numbers differ. Children: Child says what they found."
+      ],
+      "practical": {
+        "title": "Measuring detectives",
+        "steps": [
+          "Choose an object.",
+          "Measure it carefully.",
+          "Record the number."
+        ],
+        "safety": "Walk in pairs and keep paths clear. Count cubes in and out and keep them away from mouths."
+      },
+      "differentiation": {
+        "support": "Measure two objects with an adult.",
+        "extension": "Ask the child to guess before measuring."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you measure?",
+            "expected": "A book or a mat."
+          },
+          {
+            "question": "How many cubes was it?",
+            "expected": "The number counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Measures around the room",
+        "Records results"
+      ],
+      "conclusion": "Gather round and say well done detectives.",
+      "homeConnection": "Measure things at home with pegs or spoons.",
+      "teacherReflection": [
+        "Which children could show \"measure things around the room with cubes and feet and record the results\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TRAIL"
+        ],
+        "pictures": [
+          "Children measuring"
+        ]
+      },
+      "activities": [
+        "Measuring detectives"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W08-D05",
+      "title": "Length check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Measures",
+      "subtopic": "Taller and shorter",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child measuring with units and comparing lengths."
+      ],
+      "successCriteria": [
+        "Measures with units",
+        "Compares two lengths"
+      ],
+      "previousKnowledge": "Children know long and short, taller and shorter from Nursery 1 and are ready to measure.",
+      "vocabulary": [
+        "long",
+        "short",
+        "tall",
+        "measure",
+        "hand",
+        "cube"
+      ],
+      "resources": [
+        "Cubes",
+        "Objects to measure",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you measure and compare.\"",
+      "teacherActivities": [
+        "Ask the child to measure an object with cubes.",
+        "Show two objects and ask which is longer.",
+        "Ask the child to explain how they measured."
+      ],
+      "learnerActivities": [
+        "Child measures and counts.",
+        "Child says which is longer.",
+        "Child explains how they measured."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to measure an object with cubes. Children: Child measures and counts.",
+        "Step 2. Teacher: Show two objects and ask which is longer. Children: Child says which is longer.",
+        "Step 3. Teacher: Ask the child to explain how they measured. Children: Child explains how they measured."
+      ],
+      "practical": {
+        "title": "Length check",
+        "steps": [
+          "Measure an object.",
+          "Compare two objects.",
+          "Say how you measured."
+        ],
+        "safety": "Observe quietly and keep cubes counted. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer short objects and a helper.",
+        "extension": "Ask the child to say how much longer one object is."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: places units end to end; counts units; compares two lengths; uses longer, shorter and taller.",
+        "questions": [
+          {
+            "question": "Which is longer, the pencil or the book?",
+            "expected": "The book."
+          },
+          {
+            "question": "How did you measure?",
+            "expected": "With cubes end to end."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a length record",
+        "Measures and compares"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Measure something with your hand and tell us.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child measuring with units and comparing lengths\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Cubes and a pencil"
+        ]
+      },
+      "activities": [
+        "Length check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

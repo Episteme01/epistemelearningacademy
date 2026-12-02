@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-N2-NUM-T2-W03",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 3,
+  "title": "Taking away",
+  "topic": "Subtracting",
+  "subtopics": [
+    "Taking away objects",
+    "Take-away stories",
+    "Counting back"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will take away objects from a group and say how many are left.",
+    "Children will count back on a number track."
+  ],
+  "vocabulary": [
+    "take away",
+    "left",
+    "minus",
+    "count back",
+    "fewer",
+    "remain"
+  ],
+  "content": "Taking away objects, take-away stories, and counting back.",
+  "teachingActivities": "Show taking away with real objects that physically leave the group (hide them, move them away, eat play food); say take away and how many are left; counting back from the larger number on a number line; connect to a story and later the minus sign; keep stories gentle and playful; keep objects large and counted.",
+  "learnerActivities": "Take away objects from a group, say how many are left and count back to find out.",
+  "resources": [
+    "Counters",
+    "Play fruit",
+    "A story mat",
+    "A rope number line",
+    "Minus and equals cards",
+    "Puppet"
+  ],
+  "assessment": "Observe whether each child takes away within 10 and says how many are left.",
+  "expectedOutcomes": [
+    "Takes away within 10 with objects.",
+    "Counts back to find how many are left."
+  ],
+  "crossCurricular": [
+    "Literacy: left and take away",
+    "PE: jumping back on a line",
+    "Science: removing objects"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T2-W03-D01",
+      "title": "Taking away",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Subtracting",
+      "subtopic": "Taking away objects",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will take some objects away from a group and say how many are left."
+      ],
+      "successCriteria": [
+        "Takes away objects",
+        "Says how many are left"
+      ],
+      "previousKnowledge": "Children can add within 10 and have found one less in Term 1.",
+      "vocabulary": [
+        "take away",
+        "left",
+        "minus",
+        "count back",
+        "fewer",
+        "remain"
+      ],
+      "resources": [
+        "Counters",
+        "A tray",
+        "A cloth to hide objects",
+        "A puppet"
+      ],
+      "starter": "Show five counters and say \"I will take two away. How many will be left?\"",
+      "teacherActivities": [
+        "Move two counters off the tray and say two have gone away.",
+        "Count the counters that are left and say three are left.",
+        "Say \"Five take away two leaves three.\"",
+        "Let pairs take away from their own groups and count what is left."
+      ],
+      "learnerActivities": [
+        "Children watch and say two went away.",
+        "Children count what is left.",
+        "Children repeat the sentence.",
+        "Pairs take away and count."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Move two counters off the tray and say two have gone away. Children: Children watch and say two went away.",
+        "Step 2. Teacher: Count the counters that are left and say three are left. Children: Children count what is left.",
+        "Step 3. Teacher: Say \"Five take away two leaves three.\" Children: Children repeat the sentence.",
+        "Step 4. Teacher: Let pairs take away from their own groups and count what is left. Children: Pairs take away and count."
+      ],
+      "practical": {
+        "title": "Take away",
+        "steps": [
+          "Count your counters.",
+          "Take some away.",
+          "Say how many are left."
+        ],
+        "safety": "Use large counters and count them back in at the end. Keep them on a tray and away from mouths."
+      },
+      "differentiation": {
+        "support": "Take away one counter from a group of 5.",
+        "extension": "Ask the child to take away from a group of 10."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is five take away two?",
+            "expected": "Three."
+          },
+          {
+            "question": "What does left mean?",
+            "expected": "The ones that stay."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Takes away objects",
+        "Says how many are left"
+      ],
+      "conclusion": "Count the counters back and say well done.",
+      "homeConnection": "Take stones away from a pile at home and say how many are left.",
+      "teacherReflection": [
+        "Which children could show \"take some objects away from a group and say how many are left\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TAKE AWAY",
+          "LEFT"
+        ],
+        "pictures": [
+          "A tray with counters taken away"
+        ]
+      },
+      "activities": [
+        "Take away"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W03-D02",
+      "title": "Take-away stories",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Subtracting",
+      "subtopic": "Take-away stories",
+      "dayType": "explore",
+      "objectives": [
+        "Children will act and tell take-away stories and say how many are left."
+      ],
+      "successCriteria": [
+        "Acts a take-away story",
+        "Says how many are left"
+      ],
+      "previousKnowledge": "Children can add within 10 and have found one less in Term 1.",
+      "vocabulary": [
+        "take away",
+        "left",
+        "minus",
+        "count back",
+        "fewer",
+        "remain"
+      ],
+      "resources": [
+        "Play fruit",
+        "A story mat",
+        "Toy animals",
+        "A puppet"
+      ],
+      "starter": "Say \"There were six mangoes on a tree. Four fell down. How many are left on the tree?\"",
+      "teacherActivities": [
+        "Act the mango story using play fruit on a tree picture.",
+        "Say the number sentence: six take away four leaves two.",
+        "Let pairs make up a take-away story with toys.",
+        "Share one story with the class and check."
+      ],
+      "learnerActivities": [
+        "Children watch and count.",
+        "Children repeat the sentence.",
+        "Pairs tell a story and find the answer.",
+        "Child tells their story."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Act the mango story using play fruit on a tree picture. Children: Children watch and count.",
+        "Step 2. Teacher: Say the number sentence: six take away four leaves two. Children: Children repeat the sentence.",
+        "Step 3. Teacher: Let pairs make up a take-away story with toys. Children: Pairs tell a story and find the answer.",
+        "Step 4. Teacher: Share one story with the class and check. Children: Child tells their story."
+      ],
+      "practical": {
+        "title": "Take-away stories",
+        "steps": [
+          "Choose a group of toys.",
+          "Tell a story of some leaving.",
+          "Say how many are left."
+        ],
+        "safety": "Use soft toys and play fruit and keep them on the mat. Count them back in at the end."
+      },
+      "differentiation": {
+        "support": "Act a story with the teacher.",
+        "extension": "Ask the child to tell a story that starts with ten."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many mangoes are left?",
+            "expected": "Two."
+          },
+          {
+            "question": "How do you know?",
+            "expected": "I took four away from six."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Acts and tells take-away stories",
+        "Finds how many are left"
+      ],
+      "conclusion": "Wave goodbye to the mangoes and say well done.",
+      "homeConnection": "Tell a family member a take-away story.",
+      "teacherReflection": [
+        "Which children could show \"act and tell take-away stories and say how many are left\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STORY",
+          "LEFT"
+        ],
+        "pictures": [
+          "A mango tree"
+        ]
+      },
+      "activities": [
+        "Take-away stories"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W03-D03",
+      "title": "Counting back",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Subtracting",
+      "subtopic": "Counting back",
+      "dayType": "practise",
+      "objectives": [
+        "Children will count back on a number line to find how many are left."
+      ],
+      "successCriteria": [
+        "Counts back on a number line",
+        "Says the answer"
+      ],
+      "previousKnowledge": "Children can add within 10 and have found one less in Term 1.",
+      "vocabulary": [
+        "take away",
+        "left",
+        "minus",
+        "count back",
+        "fewer",
+        "remain"
+      ],
+      "resources": [
+        "A rope number line 0 to 10",
+        "Counters",
+        "A puppet",
+        "Numeral cards"
+      ],
+      "starter": "Stand on 8 on the rope line and say \"Take away three. Which way do I go?\"",
+      "teacherActivities": [
+        "Step back three places from 8 saying seven, six, five.",
+        "Say the sentence: eight take away three leaves five.",
+        "Let each child pick a start card and a take-away number and step back.",
+        "Check the answer with counters."
+      ],
+      "learnerActivities": [
+        "Children count back with you.",
+        "Children repeat the sentence.",
+        "Child steps back and says the answer.",
+        "Child checks with counters."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Step back three places from 8 saying seven, six, five. Children: Children count back with you.",
+        "Step 2. Teacher: Say the sentence: eight take away three leaves five. Children: Children repeat the sentence.",
+        "Step 3. Teacher: Let each child pick a start card and a take-away number and step back. Children: Child steps back and says the answer.",
+        "Step 4. Teacher: Check the answer with counters. Children: Child checks with counters."
+      ],
+      "practical": {
+        "title": "Step back",
+        "steps": [
+          "Stand on the start number.",
+          "Step back the take-away number.",
+          "Say where you land."
+        ],
+        "safety": "Lay the rope flat and keep the floor clear. Take turns on the line and step slowly."
+      },
+      "differentiation": {
+        "support": "Take away one or two from numbers up to 6.",
+        "extension": "Ask the child to take away from numbers up to 20."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is seven take away two?",
+            "expected": "Five."
+          },
+          {
+            "question": "Which way do you go on the line?",
+            "expected": "Backwards."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts back on a number line",
+        "Finds the answer"
+      ],
+      "conclusion": "Walk back to your seat and say goodbye.",
+      "homeConnection": "Count back from ten with a family member.",
+      "teacherReflection": [
+        "Which children could show \"count back on a number line to find how many are left\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BACK",
+          "Letter -"
+        ],
+        "pictures": [
+          "A number line with steps back"
+        ]
+      },
+      "activities": [
+        "Step back"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W03-D04",
+      "title": "Take-away games",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Subtracting",
+      "subtopic": "Taking away objects",
+      "dayType": "apply",
+      "objectives": [
+        "Children will play take-away games and say the number sentences."
+      ],
+      "successCriteria": [
+        "Plays a take-away game",
+        "Says the sentence"
+      ],
+      "previousKnowledge": "Children can add within 10 and have found one less in Term 1.",
+      "vocabulary": [
+        "take away",
+        "left",
+        "minus",
+        "count back",
+        "fewer",
+        "remain"
+      ],
+      "resources": [
+        "Counters",
+        "Dice",
+        "A number track",
+        "A bag"
+      ],
+      "starter": "Say \"Today we play take-away games. Choose one and show how many are left.\"",
+      "teacherActivities": [
+        "Explain the games: roll the die and take that many counters away, and the bag game.",
+        "Let children choose a game and play in pairs.",
+        "Ask each pair to say one take-away sentence.",
+        "Swap games after five minutes."
+      ],
+      "learnerActivities": [
+        "Children listen.",
+        "Pairs play a game.",
+        "Child says a take-away sentence.",
+        "Children swap games."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the games: roll the die and take that many counters away, and the bag game. Children: Children listen.",
+        "Step 2. Teacher: Let children choose a game and play in pairs. Children: Pairs play a game.",
+        "Step 3. Teacher: Ask each pair to say one take-away sentence. Children: Child says a take-away sentence.",
+        "Step 4. Teacher: Swap games after five minutes. Children: Children swap games."
+      ],
+      "practical": {
+        "title": "Take-away games",
+        "steps": [
+          "Choose a game.",
+          "Take counters away.",
+          "Say how many are left."
+        ],
+        "safety": "Supervise each game and keep dice on a mat. Count counters in and out and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Play with a group of 5.",
+        "extension": "Ask the child to take away from 20."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many are left?",
+            "expected": "The number remaining."
+          },
+          {
+            "question": "What did you take away?",
+            "expected": "The number rolled."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays take-away games",
+        "Says sentences"
+      ],
+      "conclusion": "Pack away and say well done.",
+      "homeConnection": "Play a take-away game with family.",
+      "teacherReflection": [
+        "Which children could show \"play take-away games and say the number sentences\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GAME"
+        ],
+        "pictures": [
+          "A die and counters"
+        ]
+      },
+      "activities": [
+        "Take-away games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W03-D05",
+      "title": "Take-away check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Subtracting",
+      "subtopic": "Taking away objects",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child taking away within 10 and saying how many are left."
+      ],
+      "successCriteria": [
+        "Takes away within 10",
+        "Counts back"
+      ],
+      "previousKnowledge": "Children can add within 10 and have found one less in Term 1.",
+      "vocabulary": [
+        "take away",
+        "left",
+        "minus",
+        "count back",
+        "fewer",
+        "remain"
+      ],
+      "resources": [
+        "Counters",
+        "A number line",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about taking away.\"",
+      "teacherActivities": [
+        "Give the child a group and ask them to take some away.",
+        "Ask the child to say how many are left.",
+        "Ask the child to count back on the number line."
+      ],
+      "learnerActivities": [
+        "Child takes away and counts.",
+        "Child says how many are left.",
+        "Child counts back on the line."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child a group and ask them to take some away. Children: Child takes away and counts.",
+        "Step 2. Teacher: Ask the child to say how many are left. Children: Child says how many are left.",
+        "Step 3. Teacher: Ask the child to count back on the number line. Children: Child counts back on the line."
+      ],
+      "practical": {
+        "title": "Take-away check",
+        "steps": [
+          "Take some away.",
+          "Say how many are left.",
+          "Count back on the line."
+        ],
+        "safety": "Observe quietly and keep small items counted. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer a group of 5 and a helper.",
+        "extension": "Ask the child to tell a take-away story."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: takes away within 10; says how many are left; counts back; tells a take-away story.",
+        "questions": [
+          {
+            "question": "What is nine take away three?",
+            "expected": "Six."
+          },
+          {
+            "question": "How did you find it?",
+            "expected": "I counted back."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a take-away record",
+        "Takes away within 10"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show family how you take away.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child taking away within 10 and saying how many are left\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Counters with some removed"
+        ]
+      },
+      "activities": [
+        "Take-away check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

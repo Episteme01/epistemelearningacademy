@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N2-NUM-T2-W01",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 1,
+  "title": "Adding by counting on",
+  "topic": "Adding",
+  "subtopics": [
+    "Joining two groups",
+    "Counting on from the larger number",
+    "Adding with fingers and number tracks"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will join two groups and find the total by counting on.",
+    "Children will add on a number track."
+  ],
+  "vocabulary": [
+    "add",
+    "plus",
+    "total",
+    "altogether",
+    "count on",
+    "join"
+  ],
+  "content": "Joining two groups, counting on from the larger number, and adding with fingers and number tracks.",
+  "teachingActivities": "Start with real groups joined in a hoop or a bag; say the word add and the word altogether with each action; show counting on from the larger group using a number line and fingers; connect each joining to a short number sentence said aloud, such as three and two make five; keep objects large and counted.",
+  "learnerActivities": "Join two groups and find how many altogether by counting on.",
+  "resources": [
+    "Counters and bottle tops",
+    "Two hoops",
+    "A rope number line",
+    "Number tracks",
+    "Dice",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child joins two groups to 10 and counts on from the larger group.",
+  "expectedOutcomes": [
+    "Adds two groups to 10 by counting.",
+    "Counts on from the larger number."
+  ],
+  "crossCurricular": [
+    "Literacy: add and altogether",
+    "PE: jumps along a number line",
+    "Social Habits: sharing equipment"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T2-W01-D01",
+      "title": "Joining groups",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Adding",
+      "subtopic": "Joining two groups",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will join two groups of objects and find how many there are altogether."
+      ],
+      "successCriteria": [
+        "Joins two groups",
+        "Says how many altogether"
+      ],
+      "previousKnowledge": "Children can count to 20, compare numbers, know bonds to 5 and have counted on from a number in games.",
+      "vocabulary": [
+        "add",
+        "plus",
+        "total",
+        "altogether",
+        "count on",
+        "join"
+      ],
+      "resources": [
+        "Two hoops",
+        "Counters",
+        "A large hoop for altogether",
+        "A puppet"
+      ],
+      "starter": "Put three counters in one hoop and two in another and say \"How many will there be if we put them together?\"",
+      "teacherActivities": [
+        "Push the two groups into one big hoop and say we have joined them.",
+        "Count all the counters in the big hoop and say how many altogether.",
+        "Say the sentence \"Three and two make five altogether.\"",
+        "Let pairs make their own groups and join them."
+      ],
+      "learnerActivities": [
+        "Children watch and say joined.",
+        "Children count all the counters.",
+        "Children repeat the sentence.",
+        "Pairs join groups and say how many."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Push the two groups into one big hoop and say we have joined them. Children: Children watch and say joined.",
+        "Step 2. Teacher: Count all the counters in the big hoop and say how many altogether. Children: Children count all the counters.",
+        "Step 3. Teacher: Say the sentence \"Three and two make five altogether.\" Children: Children repeat the sentence.",
+        "Step 4. Teacher: Let pairs make their own groups and join them. Children: Pairs join groups and say how many."
+      ],
+      "practical": {
+        "title": "Join the groups",
+        "steps": [
+          "Make a group in each hoop.",
+          "Push them together.",
+          "Count how many altogether."
+        ],
+        "safety": "Use large counters and count them back in at the end. Keep hoops flat on a clear floor."
+      },
+      "differentiation": {
+        "support": "Join groups of one and two with a helper.",
+        "extension": "Ask the child to join two groups that each have more than five."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is three and two altogether?",
+            "expected": "Five."
+          },
+          {
+            "question": "What does altogether mean?",
+            "expected": "All of them together."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Joins two groups",
+        "Says how many altogether"
+      ],
+      "conclusion": "Count the counters back and say well done.",
+      "homeConnection": "Join two small piles of stones and count them at home.",
+      "teacherReflection": [
+        "Which children could show \"join two groups of objects and find how many there are altogether\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ADD",
+          "ALTOGETHER"
+        ],
+        "pictures": [
+          "Two hoops of counters"
+        ]
+      },
+      "activities": [
+        "Join the groups"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W01-D02",
+      "title": "Count on from the bigger",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Adding",
+      "subtopic": "Counting on from the larger number",
+      "dayType": "explore",
+      "objectives": [
+        "Children will start from the larger group and count on to find the total."
+      ],
+      "successCriteria": [
+        "Chooses the larger group to start from",
+        "Counts on to find the total"
+      ],
+      "previousKnowledge": "Children can count to 20, compare numbers, know bonds to 5 and have counted on from a number in games.",
+      "vocabulary": [
+        "add",
+        "plus",
+        "total",
+        "altogether",
+        "count on",
+        "join"
+      ],
+      "resources": [
+        "Two cups with counters",
+        "A rope number line",
+        "Numeral cards",
+        "A puppet"
+      ],
+      "starter": "Show a cup with six counters and a cup with two and say \"Do we need to count the six again?\"",
+      "teacherActivities": [
+        "Say the larger number first: six, then count on two more: seven, eight.",
+        "Show the same on the number line, jumping forward.",
+        "Let children try other pairs of groups using the cups.",
+        "Say that we start from the bigger number to save time."
+      ],
+      "learnerActivities": [
+        "Children say six then count on.",
+        "Children jump forward on the line.",
+        "Child counts on from the larger group.",
+        "Children say start from the bigger."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say the larger number first: six, then count on two more: seven, eight. Children: Children say six then count on.",
+        "Step 2. Teacher: Show the same on the number line, jumping forward. Children: Children jump forward on the line.",
+        "Step 3. Teacher: Let children try other pairs of groups using the cups. Children: Child counts on from the larger group.",
+        "Step 4. Teacher: Say that we start from the bigger number to save time. Children: Children say start from the bigger."
+      ],
+      "practical": {
+        "title": "Count on",
+        "steps": [
+          "Choose the bigger cup.",
+          "Say its number.",
+          "Count on the rest."
+        ],
+        "safety": "Use large counters and keep cups on a tray. Count counters in and out and keep them away from mouths."
+      },
+      "differentiation": {
+        "support": "Add one or two to a number up to 5.",
+        "extension": "Ask the child to add three to a number up to 10 by counting on."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where do you start counting?",
+            "expected": "From the bigger number."
+          },
+          {
+            "question": "What is six and two?",
+            "expected": "Eight."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts on from the larger number",
+        "Finds totals to 10"
+      ],
+      "conclusion": "Hop forward on the number line and say goodbye.",
+      "homeConnection": "Count on from the bigger number when you add at home.",
+      "teacherReflection": [
+        "Which children could show \"start from the larger group and count on to find the total\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "COUNT ON",
+          "BIGGER"
+        ],
+        "pictures": [
+          "A number line with jumps"
+        ]
+      },
+      "activities": [
+        "Count on"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W01-D03",
+      "title": "Fingers and number tracks",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Adding",
+      "subtopic": "Adding with fingers and number tracks",
+      "dayType": "practise",
+      "objectives": [
+        "Children will add using fingers and a number track and say the answer."
+      ],
+      "successCriteria": [
+        "Adds on a number track",
+        "Uses fingers to count on"
+      ],
+      "previousKnowledge": "Children can count to 20, compare numbers, know bonds to 5 and have counted on from a number in games.",
+      "vocabulary": [
+        "add",
+        "plus",
+        "total",
+        "altogether",
+        "count on",
+        "join"
+      ],
+      "resources": [
+        "Number tracks 0 to 10",
+        "Counters",
+        "Dice",
+        "A puppet"
+      ],
+      "starter": "Say \"We have fingers and number tracks to help us add. Let us try both.\"",
+      "teacherActivities": [
+        "Show adding with fingers: hold the first number in your head and put up fingers for the second.",
+        "Show the same on a number track by moving a counter forward.",
+        "Roll two dice and add the dots using a track or fingers.",
+        "Compare the two ways and say which was easier."
+      ],
+      "learnerActivities": [
+        "Children copy with their fingers.",
+        "Children move a counter on a track.",
+        "Child adds the dice.",
+        "Child says which way they liked."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show adding with fingers: hold the first number in your head and put up fingers for the second. Children: Children copy with their fingers.",
+        "Step 2. Teacher: Show the same on a number track by moving a counter forward. Children: Children move a counter on a track.",
+        "Step 3. Teacher: Roll two dice and add the dots using a track or fingers. Children: Child adds the dice.",
+        "Step 4. Teacher: Compare the two ways and say which was easier. Children: Child says which way they liked."
+      ],
+      "practical": {
+        "title": "Track and fingers",
+        "steps": [
+          "Roll the dice.",
+          "Move a counter along the track.",
+          "Say how many altogether."
+        ],
+        "safety": "Use soft dice and a mat so counters do not roll. Keep counters on the track and wash hands after play."
+      },
+      "differentiation": {
+        "support": "Use one die and add one.",
+        "extension": "Ask the child to add without the track or fingers."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is four and three?",
+            "expected": "Seven."
+          },
+          {
+            "question": "How did you find the answer?",
+            "expected": "I counted on from four."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Adds with fingers and a track",
+        "Says the total"
+      ],
+      "conclusion": "Show your fingers adding and wave goodbye.",
+      "homeConnection": "Add small numbers on your fingers with a family member.",
+      "teacherReflection": [
+        "Which children could show \"add using fingers and a number track and say the answer\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TRACK",
+          "FINGERS"
+        ],
+        "pictures": [
+          "A number track"
+        ]
+      },
+      "activities": [
+        "Track and fingers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W01-D04",
+      "title": "Adding in the market",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Adding",
+      "subtopic": "Joining two groups",
+      "dayType": "apply",
+      "objectives": [
+        "Children will add small amounts in a role-play market and say how many altogether."
+      ],
+      "successCriteria": [
+        "Adds items in a role-play",
+        "Says the total"
+      ],
+      "previousKnowledge": "Children can count to 20, compare numbers, know bonds to 5 and have counted on from a number in games.",
+      "vocabulary": [
+        "add",
+        "plus",
+        "total",
+        "altogether",
+        "count on",
+        "join"
+      ],
+      "resources": [
+        "Play fruit and vegetables",
+        "Baskets",
+        "A shop counter",
+        "Order tickets"
+      ],
+      "starter": "Say \"A customer wants three mangoes and two oranges. How many fruits altogether?\"",
+      "teacherActivities": [
+        "Show the order and put the fruit in a basket, counting aloud.",
+        "Let pairs take turns to be the seller and customer with tickets.",
+        "Ask the customer to check the number altogether.",
+        "Swap roles and use new tickets."
+      ],
+      "learnerActivities": [
+        "Children count the fruit.",
+        "Pairs play the market game.",
+        "Customer checks by counting on.",
+        "Children swap and play again."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the order and put the fruit in a basket, counting aloud. Children: Children count the fruit.",
+        "Step 2. Teacher: Let pairs take turns to be the seller and customer with tickets. Children: Pairs play the market game.",
+        "Step 3. Teacher: Ask the customer to check the number altogether. Children: Customer checks by counting on.",
+        "Step 4. Teacher: Swap roles and use new tickets. Children: Children swap and play again."
+      ],
+      "practical": {
+        "title": "Market adding",
+        "steps": [
+          "Read the order.",
+          "Put the fruit in the basket.",
+          "Say how many altogether."
+        ],
+        "safety": "Use only play food and keep the shop area clear. Take turns and share roles fairly."
+      },
+      "differentiation": {
+        "support": "Add two types of fruit with one each.",
+        "extension": "Ask the child to write a number sentence for an order."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many fruits did you sell?",
+            "expected": "The total, for example five."
+          },
+          {
+            "question": "How did you find out?",
+            "expected": "I counted on."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Adds in a real-life role-play",
+        "Says the total"
+      ],
+      "conclusion": "Close the market and say well done.",
+      "homeConnection": "Add the fruits at a market stall with an adult.",
+      "teacherReflection": [
+        "Which children could show \"add small amounts in a role-play market and say how many altogether\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MARKET"
+        ],
+        "pictures": [
+          "A play market"
+        ]
+      },
+      "activities": [
+        "Market adding"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W01-D05",
+      "title": "Adding check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Adding",
+      "subtopic": "Counting on from the larger number",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child joining groups and counting on."
+      ],
+      "successCriteria": [
+        "Joins two groups",
+        "Counts on from the larger"
+      ],
+      "previousKnowledge": "Children can count to 20, compare numbers, know bonds to 5 and have counted on from a number in games.",
+      "vocabulary": [
+        "add",
+        "plus",
+        "total",
+        "altogether",
+        "count on",
+        "join"
+      ],
+      "resources": [
+        "Counters",
+        "Cups",
+        "A number track",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you add two groups.\"",
+      "teacherActivities": [
+        "Show two groups and ask how many altogether.",
+        "Ask the child to say how they found the total.",
+        "Ask the child to add on the number track."
+      ],
+      "learnerActivities": [
+        "Child joins and counts.",
+        "Child explains how they counted.",
+        "Child adds on the track."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show two groups and ask how many altogether. Children: Child joins and counts.",
+        "Step 2. Teacher: Ask the child to say how they found the total. Children: Child explains how they counted.",
+        "Step 3. Teacher: Ask the child to add on the number track. Children: Child adds on the track."
+      ],
+      "practical": {
+        "title": "Adding check",
+        "steps": [
+          "Join two groups.",
+          "Count on from the bigger.",
+          "Say the total."
+        ],
+        "safety": "Observe quietly and keep small items counted. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer groups of one and two and a helper.",
+        "extension": "Ask the child to add three numbers."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: joins two groups; says how many altogether; counts on from the larger number; uses fingers or a track.",
+        "questions": [
+          {
+            "question": "What is five and three?",
+            "expected": "Eight."
+          },
+          {
+            "question": "How did you count?",
+            "expected": "I started from five and counted on."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an adding record",
+        "Adds within 10"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show family how you add two small piles.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child joining groups and counting on\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Two groups joined"
+        ]
+      },
+      "activities": [
+        "Adding check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

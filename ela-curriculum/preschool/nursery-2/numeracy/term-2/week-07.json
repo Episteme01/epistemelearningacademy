@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-N2-NUM-T2-W07",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 7,
+  "title": "Solid shapes",
+  "topic": "Shape",
+  "subtopics": [
+    "Cube, sphere, cylinder and cone",
+    "Rolling, stacking and sliding",
+    "Building with solid shapes"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name cubes, spheres, cylinders and cones.",
+    "Children will say which shapes roll, stack and slide."
+  ],
+  "vocabulary": [
+    "cube",
+    "sphere",
+    "cylinder",
+    "cone",
+    "roll",
+    "stack"
+  ],
+  "content": "Cube, sphere, cylinder and cone, rolling, stacking and sliding, and building with solid shapes.",
+  "teachingActivities": "Handle real solid objects (a dice, a ball, a tin, a funnel, a box) and name them as cube, sphere, cylinder, cone and cuboid; let children feel flat faces, curved surfaces and edges; test which roll, stack and slide; build towers and models; use only clean, empty, smooth objects with no sharp edges or cans; keep objects counted.",
+  "learnerActivities": "Name cubes, spheres, cylinders and cones and say which roll, stack and slide.",
+  "resources": [
+    "Wooden or plastic solid shapes",
+    "Clean empty boxes and containers",
+    "Balls",
+    "A ramp",
+    "A shape bag",
+    "Playdough"
+  ],
+  "assessment": "Observe whether each child names four solid shapes and sorts them by rolling and stacking.",
+  "expectedOutcomes": [
+    "Names four solid shapes.",
+    "Sorts by roll or stack."
+  ],
+  "crossCurricular": [
+    "Science: forces and rolling",
+    "Art: 3D models",
+    "Literacy: shape words"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T2-W07-D01",
+      "title": "Solid shapes",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Shape",
+      "subtopic": "Cube, sphere, cylinder and cone",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name a cube, sphere, cylinder and cone and say how they feel."
+      ],
+      "successCriteria": [
+        "Names four solid shapes",
+        "Describes one by its feel"
+      ],
+      "previousKnowledge": "Children know flat shapes and have counted sides and corners.",
+      "vocabulary": [
+        "cube",
+        "sphere",
+        "cylinder",
+        "cone",
+        "roll",
+        "stack"
+      ],
+      "resources": [
+        "Solid shapes",
+        "A shape bag",
+        "Pictures of everyday objects",
+        "A puppet"
+      ],
+      "starter": "Pull a ball from a bag and say \"This is a shape you can hold. What do you notice?\"",
+      "teacherActivities": [
+        "Show each solid shape and say its name: cube, sphere, cylinder, cone.",
+        "Let children hold each shape and say if it has flat faces or a curved surface.",
+        "Match each shape to an everyday object such as a dice or a ball.",
+        "Play a feel-and-guess game with the bag."
+      ],
+      "learnerActivities": [
+        "Children repeat each name.",
+        "Child holds a shape and describes it.",
+        "Child matches an object to a shape.",
+        "Child feels and names a shape."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each solid shape and say its name: cube, sphere, cylinder, cone. Children: Children repeat each name.",
+        "Step 2. Teacher: Let children hold each shape and say if it has flat faces or a curved surface. Children: Child holds a shape and describes it.",
+        "Step 3. Teacher: Match each shape to an everyday object such as a dice or a ball. Children: Child matches an object to a shape.",
+        "Step 4. Teacher: Play a feel-and-guess game with the bag. Children: Child feels and names a shape."
+      ],
+      "practical": {
+        "title": "Feel and name",
+        "steps": [
+          "Feel a shape in the bag.",
+          "Say its name.",
+          "Pull it out to check."
+        ],
+        "safety": "Use smooth wooden or plastic shapes without sharp edges. Count shapes in and out and keep them away from mouths."
+      },
+      "differentiation": {
+        "support": "Name the cube and the sphere.",
+        "extension": "Ask the child to describe a shape without naming it."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What shape is a ball?",
+            "expected": "A sphere."
+          },
+          {
+            "question": "What shape is a dice?",
+            "expected": "A cube."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names four solid shapes",
+        "Describes them by touch"
+      ],
+      "conclusion": "Draw a sphere in the air and wave goodbye.",
+      "homeConnection": "Find a cube, sphere, cylinder and cone-shaped thing at home.",
+      "teacherReflection": [
+        "Which children could show \"name a cube, sphere, cylinder and cone and say how they feel\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CUBE",
+          "SPHERE",
+          "CONE"
+        ],
+        "pictures": [
+          "Four solid shapes"
+        ]
+      },
+      "activities": [
+        "Feel and name"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W07-D02",
+      "title": "Roll, stack or slide",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Shape",
+      "subtopic": "Rolling, stacking and sliding",
+      "dayType": "explore",
+      "objectives": [
+        "Children will test which solid shapes roll, stack and slide."
+      ],
+      "successCriteria": [
+        "Tests a shape",
+        "Says roll, stack or slide"
+      ],
+      "previousKnowledge": "Children know flat shapes and have counted sides and corners.",
+      "vocabulary": [
+        "cube",
+        "sphere",
+        "cylinder",
+        "cone",
+        "roll",
+        "stack"
+      ],
+      "resources": [
+        "Solid shapes",
+        "A ramp",
+        "A tray",
+        "A recording sheet with three columns"
+      ],
+      "starter": "Roll a ball and stack a box and say \"Some shapes roll. Some shapes stack. Which is which?\"",
+      "teacherActivities": [
+        "Test a sphere on the ramp and say it rolls.",
+        "Try to stack a cube and a cylinder and say what happens.",
+        "Test each shape and record roll, stack or both on the sheet.",
+        "Say which shapes are best for rolling and which for building."
+      ],
+      "learnerActivities": [
+        "Children watch it roll.",
+        "Child stacks a shape.",
+        "Child ticks a column.",
+        "Child says which is best."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Test a sphere on the ramp and say it rolls. Children: Children watch it roll.",
+        "Step 2. Teacher: Try to stack a cube and a cylinder and say what happens. Children: Child stacks a shape.",
+        "Step 3. Teacher: Test each shape and record roll, stack or both on the sheet. Children: Child ticks a column.",
+        "Step 4. Teacher: Say which shapes are best for rolling and which for building. Children: Child says which is best."
+      ],
+      "practical": {
+        "title": "Test the shapes",
+        "steps": [
+          "Choose a shape.",
+          "Try rolling it.",
+          "Try stacking it."
+        ],
+        "safety": "Use a low ramp with a cushion at the bottom and keep other children behind a line. Keep towers low."
+      },
+      "differentiation": {
+        "support": "Test two shapes with the teacher.",
+        "extension": "Ask the child to predict before testing."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which shape rolls?",
+            "expected": "A sphere or a cylinder."
+          },
+          {
+            "question": "Which shape stacks well?",
+            "expected": "A cube."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tests and records shape properties",
+        "Says which roll and stack"
+      ],
+      "conclusion": "Tidy the shapes and say well done.",
+      "homeConnection": "Find things at home that roll and things that stack.",
+      "teacherReflection": [
+        "Which children could show \"test which solid shapes roll, stack and slide\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ROLL",
+          "STACK"
+        ],
+        "pictures": [
+          "A ramp with shapes"
+        ]
+      },
+      "activities": [
+        "Test the shapes"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W07-D03",
+      "title": "Building with solids",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Shape",
+      "subtopic": "Building with solid shapes",
+      "dayType": "practise",
+      "objectives": [
+        "Children will build a tower or model with solid shapes and name the shapes used."
+      ],
+      "successCriteria": [
+        "Builds with solid shapes",
+        "Names the shapes used"
+      ],
+      "previousKnowledge": "Children know flat shapes and have counted sides and corners.",
+      "vocabulary": [
+        "cube",
+        "sphere",
+        "cylinder",
+        "cone",
+        "roll",
+        "stack"
+      ],
+      "resources": [
+        "Blocks of different shapes",
+        "Boxes",
+        "Playdough",
+        "Paper to draw the model"
+      ],
+      "starter": "Say \"Which shapes will make a strong tower? Which will not?\"",
+      "teacherActivities": [
+        "Show a tower made of cubes and a tower with a sphere on the bottom.",
+        "Let children build their own tower or model with blocks.",
+        "Ask children to name the shapes they used.",
+        "Draw or tell about the model."
+      ],
+      "learnerActivities": [
+        "Children say which is stronger.",
+        "Child builds a model.",
+        "Child names the shapes.",
+        "Child tells about their model."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a tower made of cubes and a tower with a sphere on the bottom. Children: Children say which is stronger.",
+        "Step 2. Teacher: Let children build their own tower or model with blocks. Children: Child builds a model.",
+        "Step 3. Teacher: Ask children to name the shapes they used. Children: Child names the shapes.",
+        "Step 4. Teacher: Draw or tell about the model. Children: Child tells about their model."
+      ],
+      "practical": {
+        "title": "Build a model",
+        "steps": [
+          "Choose some blocks.",
+          "Build a tower or house.",
+          "Name the shapes you used."
+        ],
+        "safety": "Keep towers low and away from walkways and build on a flat table. Do not throw blocks."
+      },
+      "differentiation": {
+        "support": "Build with three blocks.",
+        "extension": "Ask the child to build a tower using four different shapes."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which shape did you use at the bottom?",
+            "expected": "A cube."
+          },
+          {
+            "question": "Why did you choose it?",
+            "expected": "It stays flat and stable."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Builds with solid shapes",
+        "Names shapes used"
+      ],
+      "conclusion": "Take photos and tidy up the blocks.",
+      "homeConnection": "Build a tower with boxes at home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"build a tower or model with solid shapes and name the shapes used\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BUILD",
+          "TOWER"
+        ],
+        "pictures": [
+          "A tower of blocks"
+        ]
+      },
+      "activities": [
+        "Build a model"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W07-D04",
+      "title": "Shape town",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Shape",
+      "subtopic": "Building with solid shapes",
+      "dayType": "apply",
+      "objectives": [
+        "Children will work together to build a town from solid shapes and talk about the shapes used."
+      ],
+      "successCriteria": [
+        "Works with others to build",
+        "Names shapes in the town"
+      ],
+      "previousKnowledge": "Children know flat shapes and have counted sides and corners.",
+      "vocabulary": [
+        "cube",
+        "sphere",
+        "cylinder",
+        "cone",
+        "roll",
+        "stack"
+      ],
+      "resources": [
+        "Boxes and containers",
+        "Blocks",
+        "Cardboard tubes",
+        "A large mat"
+      ],
+      "starter": "Say \"Our class will build a shape town. Each group builds a building.\"",
+      "teacherActivities": [
+        "Plan which buildings the town needs and which shapes to use.",
+        "Let groups build houses, towers and a market from boxes and tubes.",
+        "Join the buildings on the large mat to make a town.",
+        "Walk round the town and name the shapes."
+      ],
+      "learnerActivities": [
+        "Children suggest ideas.",
+        "Groups build a building.",
+        "Child places a building on the mat.",
+        "Child names shapes in the town."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Plan which buildings the town needs and which shapes to use. Children: Children suggest ideas.",
+        "Step 2. Teacher: Let groups build houses, towers and a market from boxes and tubes. Children: Groups build a building.",
+        "Step 3. Teacher: Join the buildings on the large mat to make a town. Children: Child places a building on the mat.",
+        "Step 4. Teacher: Walk round the town and name the shapes. Children: Child names shapes in the town."
+      ],
+      "practical": {
+        "title": "Build a town",
+        "steps": [
+          "Plan your building.",
+          "Build with boxes and tubes.",
+          "Place it on the mat."
+        ],
+        "safety": "Use only clean, empty, smooth boxes with no sharp edges. Keep towers low and avoid knocking them over onto others."
+      },
+      "differentiation": {
+        "support": "Build a small house with an adult.",
+        "extension": "Ask the child to count how many of each shape are in the town."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did your group build?",
+            "expected": "A house or a market."
+          },
+          {
+            "question": "Which shapes did you use?",
+            "expected": "Cubes and cylinders."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Builds in a group",
+        "Names solid shapes"
+      ],
+      "conclusion": "Take a photo of the town and say well done.",
+      "homeConnection": "Draw a town and name its shapes.",
+      "teacherReflection": [
+        "Which children could show \"work together to build a town from solid shapes and talk about the shapes used\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TOWN"
+        ],
+        "pictures": [
+          "A shape town"
+        ]
+      },
+      "activities": [
+        "Build a town"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W07-D05",
+      "title": "Solid shapes check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Shape",
+      "subtopic": "Cube, sphere, cylinder and cone",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child naming solid shapes and sorting them by roll and stack."
+      ],
+      "successCriteria": [
+        "Names four solid shapes",
+        "Sorts by roll and stack"
+      ],
+      "previousKnowledge": "Children know flat shapes and have counted sides and corners.",
+      "vocabulary": [
+        "cube",
+        "sphere",
+        "cylinder",
+        "cone",
+        "roll",
+        "stack"
+      ],
+      "resources": [
+        "Solid shapes",
+        "Two hoops: roll and stack",
+        "A shape bag",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about solid shapes.\"",
+      "teacherActivities": [
+        "Ask the child to name each shape you show.",
+        "Ask the child to sort shapes into rolls and stacks.",
+        "Ask which shape is best for a tower and why."
+      ],
+      "learnerActivities": [
+        "Child names the shapes.",
+        "Child sorts the shapes.",
+        "Child says a shape and why."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to name each shape you show. Children: Child names the shapes.",
+        "Step 2. Teacher: Ask the child to sort shapes into rolls and stacks. Children: Child sorts the shapes.",
+        "Step 3. Teacher: Ask which shape is best for a tower and why. Children: Child says a shape and why."
+      ],
+      "practical": {
+        "title": "Solid shapes check",
+        "steps": [
+          "Name the shapes.",
+          "Sort them.",
+          "Say which is best for a tower."
+        ],
+        "safety": "Observe quietly and count shapes in and out. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer two shapes and a helper.",
+        "extension": "Ask the child to compare a cube and a cuboid."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names cube, sphere, cylinder and cone; sorts by roll and stack; builds with solid shapes; describes shapes by their faces.",
+        "questions": [
+          {
+            "question": "What shape is a tin?",
+            "expected": "A cylinder."
+          },
+          {
+            "question": "Which shape cannot stack?",
+            "expected": "A sphere."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a solid shapes record",
+        "Names and sorts solids"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show family a shape that rolls.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child naming solid shapes and sorting them by roll and stack\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Solid shapes"
+        ]
+      },
+      "activities": [
+        "Solid shapes check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

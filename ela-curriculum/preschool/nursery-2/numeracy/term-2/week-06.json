@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-N2-NUM-T2-W06",
+  "class": "Nursery 2",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 6,
+  "title": "Doubles and halves",
+  "topic": "Early number",
+  "subtopics": [
+    "Doubles to 5 plus 5",
+    "Halving small groups",
+    "Sharing equally"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will find doubles to 5 plus 5 with objects.",
+    "Children will share a group equally between two."
+  ],
+  "vocabulary": [
+    "double",
+    "half",
+    "share",
+    "equal",
+    "two groups",
+    "same"
+  ],
+  "content": "Doubles to 5 plus 5, halving small groups, and sharing equally.",
+  "teachingActivities": "Show doubles with real pairs (two hands with five fingers, two shoes, two rows of dots) and say double means the same number twice; show halving by sharing a group into two equal sets one at a time; link sharing to fairness; use even groups first and say that odd groups cannot be shared equally; keep objects counted.",
+  "learnerActivities": "Find doubles to 5 plus 5, halve small groups and share objects equally between two.",
+  "resources": [
+    "Counters",
+    "Double dot cards",
+    "Two plates",
+    "A puppet",
+    "Play food",
+    "A mirror to show doubles"
+  ],
+  "assessment": "Observe whether each child finds doubles to 10 with objects and shares equally between two.",
+  "expectedOutcomes": [
+    "Finds doubles to 10 with objects.",
+    "Shares objects equally between two."
+  ],
+  "crossCurricular": [
+    "Social Habits: sharing fairly",
+    "Literacy: double and half",
+    "Art: symmetrical butterflies"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-N2-NUM-T2-W06-D01",
+      "title": "Doubles",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Early number",
+      "subtopic": "Doubles to 5 plus 5",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will find doubles of numbers to 5 using objects and pictures."
+      ],
+      "successCriteria": [
+        "Makes a double with objects",
+        "Says the double fact"
+      ],
+      "previousKnowledge": "Children can add, take away and know bonds to 10.",
+      "vocabulary": [
+        "double",
+        "half",
+        "share",
+        "equal",
+        "two groups",
+        "same"
+      ],
+      "resources": [
+        "Counters",
+        "Double dot cards",
+        "A mirror",
+        "A puppet"
+      ],
+      "starter": "Hold up two hands with three fingers each and say \"Three and three. This is a double.\"",
+      "teacherActivities": [
+        "Show a double with counters: put three in one row and three in another.",
+        "Say that double three is six and that a double is the same number twice.",
+        "Use a mirror to show a double with a counter and its reflection.",
+        "Let pairs make doubles of 1, 2, 3, 4 and 5 and say each."
+      ],
+      "learnerActivities": [
+        "Children say three and three make six.",
+        "Children say double three is six.",
+        "Children look at the mirror.",
+        "Pairs make and say doubles."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a double with counters: put three in one row and three in another. Children: Children say three and three make six.",
+        "Step 2. Teacher: Say that double three is six and that a double is the same number twice. Children: Children say double three is six.",
+        "Step 3. Teacher: Use a mirror to show a double with a counter and its reflection. Children: Children look at the mirror.",
+        "Step 4. Teacher: Let pairs make doubles of 1, 2, 3, 4 and 5 and say each. Children: Pairs make and say doubles."
+      ],
+      "practical": {
+        "title": "Make doubles",
+        "steps": [
+          "Take a numeral card.",
+          "Make that many twice.",
+          "Say the double."
+        ],
+        "safety": "Use large counters and keep them in rows on a tray. Count them back in at the end and keep them away from mouths."
+      },
+      "differentiation": {
+        "support": "Make doubles of 1, 2 and 3 with a helper.",
+        "extension": "Ask the child to find double 6 and double 7."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is double four?",
+            "expected": "Eight."
+          },
+          {
+            "question": "What does double mean?",
+            "expected": "The same number twice."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds doubles to 10",
+        "Says double facts"
+      ],
+      "conclusion": "Show a double with your hands and say goodbye.",
+      "homeConnection": "Find doubles at home such as two shoes or four wheels on two bikes.",
+      "teacherReflection": [
+        "Which children could show \"find doubles of numbers to 5 using objects and pictures\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DOUBLE",
+          "2+2=4"
+        ],
+        "pictures": [
+          "A double dot card"
+        ]
+      },
+      "activities": [
+        "Make doubles"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W06-D02",
+      "title": "Halves",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Early number",
+      "subtopic": "Halving small groups",
+      "dayType": "explore",
+      "objectives": [
+        "Children will halve a small group by sharing it between two and say the half."
+      ],
+      "successCriteria": [
+        "Halves a group of objects",
+        "Says the half"
+      ],
+      "previousKnowledge": "Children can add, take away and know bonds to 10.",
+      "vocabulary": [
+        "double",
+        "half",
+        "share",
+        "equal",
+        "two groups",
+        "same"
+      ],
+      "resources": [
+        "Counters",
+        "Two plates",
+        "A puppet",
+        "Play food"
+      ],
+      "starter": "Say \"Two friends want to share six mangoes fairly. How can we share them?\"",
+      "teacherActivities": [
+        "Deal six mangoes one at a time to two plates and count each plate.",
+        "Say that each plate has half of six and that half of six is three.",
+        "Try other even numbers: 2, 4, 8 and 10.",
+        "Show an odd number and discuss why it cannot be shared equally."
+      ],
+      "learnerActivities": [
+        "Children count each plate.",
+        "Children say half of six is three.",
+        "Child shares and says the half.",
+        "Child says one is left over."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Deal six mangoes one at a time to two plates and count each plate. Children: Children count each plate.",
+        "Step 2. Teacher: Say that each plate has half of six and that half of six is three. Children: Children say half of six is three.",
+        "Step 3. Teacher: Try other even numbers: 2, 4, 8 and 10. Children: Child shares and says the half.",
+        "Step 4. Teacher: Show an odd number and discuss why it cannot be shared equally. Children: Child says one is left over."
+      ],
+      "practical": {
+        "title": "Share in half",
+        "steps": [
+          "Take a group of objects.",
+          "Deal them onto two plates one by one.",
+          "Count each plate."
+        ],
+        "safety": "Use play food and counters only and count them in and out. Take turns and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Halve 2 and 4 with a helper.",
+        "extension": "Ask the child to halve 12 or 20."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is half of eight?",
+            "expected": "Four."
+          },
+          {
+            "question": "How do you know?",
+            "expected": "Each plate got four."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Halves small groups",
+        "Says the half"
+      ],
+      "conclusion": "Share a clap in two halves and wave goodbye.",
+      "homeConnection": "Share biscuits or fruit equally between two at home.",
+      "teacherReflection": [
+        "Which children could show \"halve a small group by sharing it between two and say the half\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HALF",
+          "SHARE"
+        ],
+        "pictures": [
+          "Two plates with equal counters"
+        ]
+      },
+      "activities": [
+        "Share in half"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W06-D03",
+      "title": "Sharing equally",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Early number",
+      "subtopic": "Sharing equally",
+      "dayType": "practise",
+      "objectives": [
+        "Children will share groups of objects equally between two and say if the sharing is fair."
+      ],
+      "successCriteria": [
+        "Shares equally between two",
+        "Says if it is fair"
+      ],
+      "previousKnowledge": "Children can add, take away and know bonds to 10.",
+      "vocabulary": [
+        "double",
+        "half",
+        "share",
+        "equal",
+        "two groups",
+        "same"
+      ],
+      "resources": [
+        "Counters",
+        "Two plates",
+        "Play food",
+        "A puppet who is unfair"
+      ],
+      "starter": "Show a puppet with six cookies for him and two for his friend and say \"Is this fair?\"",
+      "teacherActivities": [
+        "Ask children whether the puppet shared fairly and why not.",
+        "Show how to fix it by dealing one at a time.",
+        "Let pairs share groups of objects fairly between two plates.",
+        "Check with a partner by counting each plate."
+      ],
+      "learnerActivities": [
+        "Children say it is not fair.",
+        "Children watch and count.",
+        "Pairs share fairly.",
+        "Partner counts each plate."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children whether the puppet shared fairly and why not. Children: Children say it is not fair.",
+        "Step 2. Teacher: Show how to fix it by dealing one at a time. Children: Children watch and count.",
+        "Step 3. Teacher: Let pairs share groups of objects fairly between two plates. Children: Pairs share fairly.",
+        "Step 4. Teacher: Check with a partner by counting each plate. Children: Partner counts each plate."
+      ],
+      "practical": {
+        "title": "Fair shares",
+        "steps": [
+          "Take a group.",
+          "Deal one at a time onto two plates.",
+          "Check each plate has the same."
+        ],
+        "safety": "Use play food and counters only and keep them on trays. Take turns and be kind to each other."
+      },
+      "differentiation": {
+        "support": "Share groups of 4 with a helper.",
+        "extension": "Ask the child to share 10 and then 11 and explain."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is it fair if one plate has more?",
+            "expected": "No, it is not fair."
+          },
+          {
+            "question": "How do you share fairly?",
+            "expected": "One for you and one for me."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shares equally",
+        "Checks fairness"
+      ],
+      "conclusion": "Clap for fair sharing and say goodbye.",
+      "homeConnection": "Share your snack fairly with someone at home.",
+      "teacherReflection": [
+        "Which children could show \"share groups of objects equally between two and say if the sharing is fair\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAIR"
+        ],
+        "pictures": [
+          "Two plates with equal food"
+        ]
+      },
+      "activities": [
+        "Fair shares"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W06-D04",
+      "title": "Doubles and halves game",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Early number",
+      "subtopic": "Doubles to 5 plus 5",
+      "dayType": "apply",
+      "objectives": [
+        "Children will play a game that links doubles and halves."
+      ],
+      "successCriteria": [
+        "Plays a doubles and halves game",
+        "Says the double and half"
+      ],
+      "previousKnowledge": "Children can add, take away and know bonds to 10.",
+      "vocabulary": [
+        "double",
+        "half",
+        "share",
+        "equal",
+        "two groups",
+        "same"
+      ],
+      "resources": [
+        "Double dot cards",
+        "Counters",
+        "Numeral cards",
+        "A bag"
+      ],
+      "starter": "Say \"If double three is six, what is half of six? Let us play and find out.\"",
+      "teacherActivities": [
+        "Show a double and then share it back into two equal groups.",
+        "Let pairs take a card, make a double and then halve it back.",
+        "Say the pair: double 4 is 8 and half of 8 is 4.",
+        "Share their favourite pair with the class."
+      ],
+      "learnerActivities": [
+        "Children say double and then half.",
+        "Pairs make a double and halve it.",
+        "Child says the pair.",
+        "Child shares a pair."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a double and then share it back into two equal groups. Children: Children say double and then half.",
+        "Step 2. Teacher: Let pairs take a card, make a double and then halve it back. Children: Pairs make a double and halve it.",
+        "Step 3. Teacher: Say the pair: double 4 is 8 and half of 8 is 4. Children: Child says the pair.",
+        "Step 4. Teacher: Share their favourite pair with the class. Children: Child shares a pair."
+      ],
+      "practical": {
+        "title": "Double and half",
+        "steps": [
+          "Take a card.",
+          "Make the double.",
+          "Share it back into two."
+        ],
+        "safety": "Use large counters and count them in and out. Keep them on trays and share them fairly."
+      },
+      "differentiation": {
+        "support": "Use numbers 1 to 3.",
+        "extension": "Ask the child to find double and half for 10."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is half of ten?",
+            "expected": "Five."
+          },
+          {
+            "question": "What is double five?",
+            "expected": "Ten."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Links doubles and halves",
+        "Says pairs of facts"
+      ],
+      "conclusion": "Tidy up and say well done.",
+      "homeConnection": "Play double and half with spoons at home.",
+      "teacherReflection": [
+        "Which children could show \"play a game that links doubles and halves\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DOUBLE",
+          "HALF"
+        ],
+        "pictures": [
+          "Counters in two groups"
+        ]
+      },
+      "activities": [
+        "Double and half"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-N2-NUM-T2-W06-D05",
+      "title": "Doubles and halves check",
+      "class": "Nursery 2",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Early number",
+      "subtopic": "Doubles to 5 plus 5",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child finding doubles and halves and sharing equally."
+      ],
+      "successCriteria": [
+        "Finds doubles to 10",
+        "Shares equally between two"
+      ],
+      "previousKnowledge": "Children can add, take away and know bonds to 10.",
+      "vocabulary": [
+        "double",
+        "half",
+        "share",
+        "equal",
+        "two groups",
+        "same"
+      ],
+      "resources": [
+        "Counters",
+        "Two plates",
+        "Numeral cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about doubles and sharing.\"",
+      "teacherActivities": [
+        "Ask the child to make a double of a number you choose.",
+        "Give a group of counters and ask them to share it equally.",
+        "Ask the child to say half of the group."
+      ],
+      "learnerActivities": [
+        "Child makes a double.",
+        "Child shares equally.",
+        "Child says the half."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to make a double of a number you choose. Children: Child makes a double.",
+        "Step 2. Teacher: Give a group of counters and ask them to share it equally. Children: Child shares equally.",
+        "Step 3. Teacher: Ask the child to say half of the group. Children: Child says the half."
+      ],
+      "practical": {
+        "title": "Doubles and halves",
+        "steps": [
+          "Make a double.",
+          "Share equally.",
+          "Say the half."
+        ],
+        "safety": "Observe quietly and keep small items counted. Never compare children."
+      },
+      "differentiation": {
+        "support": "Offer numbers to 3 and a helper.",
+        "extension": "Ask the child to explain how doubling and halving are linked."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: finds doubles to 10; halves small groups; shares equally between two; links doubles and halves.",
+        "questions": [
+          {
+            "question": "What is double three?",
+            "expected": "Six."
+          },
+          {
+            "question": "What is half of six?",
+            "expected": "Three."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a doubles and halves record",
+        "Doubles, halves and shares"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show family a double and a half.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child finding doubles and halves and sharing equally\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Doubles and halves"
+        ]
+      },
+      "activities": [
+        "Doubles and halves"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
