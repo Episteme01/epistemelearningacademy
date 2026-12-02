@@ -39,7 +39,7 @@ export function PublicLayout() {
   ].filter((s) => s.href);
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="public-site flex min-h-screen flex-col">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-[200] focus:rounded focus:bg-white focus:px-3 focus:py-2">Skip to content</a>
       <div className="hidden bg-forest-800 text-[12.5px] text-forest-100 md:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-1.5">

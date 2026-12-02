@@ -4,8 +4,8 @@ import { addDoc, collection, serverTimestamp, where } from 'firebase/firestore';
 import { useForm } from 'react-hook-form';
 import { z } from 'zod';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { ArrowRight, BookOpen, CheckCircle2, Search as SearchIcon, GraduationCap, Monitor, ClipboardCheck, Video, Layers, ShieldCheck, BookMarked, Lightbulb, HeartHandshake, Globe } from 'lucide-react';
-import { BRAND, IMAGES, whatsappLink } from '@/config/brand';
+import { ArrowRight, BookOpen, CheckCircle2, Search as SearchIcon, GraduationCap, Monitor, ClipboardCheck, Video, Layers, ShieldCheck, BookMarked, Lightbulb, HeartHandshake, Globe, Mic2, Laptop, BriefcaseBusiness, Languages, PenLine, Compass, Sparkles, Target, Users, Rocket, Check } from 'lucide-react';
+import { BRAND, IMAGES, asset, whatsappLink } from '@/config/brand';
 import { db } from '@/config/firebase';
 import { C } from '@/config/collections';
 import { Button } from '@/components/ui/button';
@@ -33,7 +33,7 @@ interface HomeCfg { heroTitle: string; heroSubtitle: string; heroImage: string; 
 const HOME_DEFAULTS: HomeCfg = {
   heroTitle: 'Education That Builds Knowledge, Shapes Character and Inspires Purpose.',
   heroSubtitle: 'Discover a learning environment where academic excellence, practical skills and sound moral values work together to prepare learners for meaningful contributions to society.',
-  heroImage: IMAGES.hero, ctaLabel: 'Begin admission', ctaLink: '/admissions', secondaryLabel: 'Explore our programmes', secondaryLink: '/programmes',
+  heroImage: IMAGES.redesign.digital, ctaLabel: 'Begin admission', ctaLink: '/admissions', secondaryLabel: 'Explore our programmes', secondaryLink: '/programmes',
   introTitle: 'Welcome to Episteme',
   introText: 'Episteme Learning Academy is an educational community committed to nurturing the mind, developing practical abilities and strengthening character. We bring academic learning, digital skills and values-based development together in a supportive learning environment.',
 };
@@ -47,7 +47,7 @@ export function Rich({ html }: { html: string }) {
 }
 
 function Section({ children, tone = 'white', className = '' }: { children: React.ReactNode; tone?: 'white' | 'cream' | 'forest'; className?: string }) {
-  const bg = { white: 'bg-white', cream: 'bg-cream', forest: 'bg-forest-700 text-white' }[tone];
+  const bg = { white: 'bg-[#f3f7f5]', cream: 'bg-[#eaf1ef]', forest: 'bg-forest-700 text-white' }[tone];
   return <section className={`${bg} ${className}`}><div className="mx-auto max-w-7xl px-4 py-16 md:px-6 md:py-20">{children}</div></section>;
 }
 const Eyebrow = ({ children }: { children: React.ReactNode }) => <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-gold-500">{children}</p>;
@@ -87,7 +87,7 @@ export function HomePage() {
   return (
     <>
       {/* HERO */}
-      <section className="ela-hero relative isolate overflow-hidden bg-forest-800 text-white">
+      <section className="relative isolate overflow-hidden bg-forest-800 text-white">
         <div className="absolute inset-0 -z-10 opacity-25" style={{ backgroundImage: `url(${IMAGES.redesign.islamic})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
         <div className="absolute inset-0 -z-10 bg-forest-900/85" />
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:px-6 md:py-24 lg:grid-cols-[1.05fr_.95fr]">
@@ -104,8 +104,8 @@ export function HomePage() {
             </div>
           </div>
           <div className="relative mx-auto w-full max-w-xl">
-            <img src={home.heroImage || IMAGES.hero} alt="A welcoming, modern learning environment at Episteme Learning Academy" className="aspect-[5/4] w-full rounded-2xl border border-white/15 object-cover shadow-pop" fetchPriority="high" />
-            <div className="ela-glass-panel absolute -bottom-4 left-4 right-4 rounded-xl border border-white/20 p-4 text-forest-800 shadow-pop sm:left-8 sm:right-8">
+            <img src={home.heroImage || IMAGES.redesign.digital} alt="Digital learning tools and study resources" className="aspect-[5/4] w-full rounded-2xl border border-white/15 object-cover shadow-pop" fetchPriority="high" />
+            <div className="absolute -bottom-4 left-4 right-4 rounded-xl border border-white/20 bg-white/95 p-4 text-forest-800 shadow-pop sm:left-8 sm:right-8">
               <p className="font-heading text-sm font-semibold">Rooted in values. Driven by excellence.</p>
               <p className="mt-1 text-xs text-muted">Learning for knowledge, skills, character and contribution.</p>
             </div>
@@ -139,26 +139,7 @@ export function HomePage() {
             <Link to="/about" className="mt-6 inline-flex items-center gap-2 font-semibold text-forest-700 underline decoration-gold-400 underline-offset-4">Discover ELA <ArrowRight className="h-4 w-4" /></Link>
           </div>
           <div className="grid gap-3 sm:grid-cols-2">
-            {pillars.map(({ title, text, icon: Icon }) => <div key={title} className="ela-glass-card rounded-xl border border-line bg-cream p-5"><span className="inline-flex rounded-lg bg-forest-700 p-2.5 text-gold-300"><Icon className="h-5 w-5" /></span><h3 className="mt-4 text-lg font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-muted">{text}</p></div>)}
-          </div>
-        </div>
-      </Section>
-
-      {/* MEET THE FOUNDER */}
-      <Section>
-        <div className="ela-founder-panel grid items-center gap-8 overflow-hidden rounded-[2rem] border border-white/70 p-5 shadow-pop md:grid-cols-[.85fr_1.15fr] md:gap-12 md:p-10">
-          <div className="relative">
-            <div className="absolute -inset-3 rounded-[1.7rem] border border-gold-300/60" />
-            <img src={IMAGES.founder} alt="Salman Abdullateef O., founder of Episteme Learning Academy" className="relative aspect-[4/5] w-full rounded-[1.35rem] object-cover object-center shadow-xl" loading="lazy" />
-          </div>
-          <div className="relative py-3 md:py-6">
-            <Eyebrow>Leadership & vision</Eyebrow>
-            <h2 className="text-3xl font-semibold md:text-4xl">Meet the founder.</h2>
-            <p className="mt-2 font-heading text-lg font-medium text-gold-600">Salman Abdullateef O.</p>
-            <p className="mt-5 leading-8 text-muted">Episteme Learning Academy was founded by Salman Abdullateef O., a graduate of the University of Ilorin and Markazi Nabiyyi Arabic and Islamic Learning Center, with an academic background in Plant Biology and a deep passion for educational development.</p>
-            <p className="mt-4 leading-8 text-muted">His conviction is that education should do more than prepare learners for examinations: it should nurture intellect, strengthen character and equip people to contribute meaningfully to their families and society. This conviction informs ELA’s commitment to bringing knowledge, practical skills, moral development and purposeful learning together.</p>
-            <p className="mt-4 leading-8 text-muted">At ELA, that vision is expressed through accessible learning pathways, supportive guidance and a growing digital learning environment designed to make education more engaging and connected.</p>
-            <Link to="/about" className="mt-6 inline-flex items-center gap-2 font-semibold text-forest-700 underline decoration-gold-400 underline-offset-4">Read about our story <ArrowRight className="h-4 w-4" /></Link>
+            {pillars.map(({ title, text, icon: Icon }) => <div key={title} className="rounded-xl border border-line bg-cream p-5"><span className="inline-flex rounded-lg bg-forest-700 p-2.5 text-gold-300"><Icon className="h-5 w-5" /></span><h3 className="mt-4 text-lg font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-muted">{text}</p></div>)}
           </div>
         </div>
       </Section>
@@ -166,14 +147,14 @@ export function HomePage() {
       {/* PROGRAMMES */}
       <Section tone="cream">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-          <div><Eyebrow>Explore learning at ELA</Eyebrow><h2 className="text-3xl font-semibold md:text-4xl">Programmes for every stage.</h2><p className="mt-3 max-w-2xl text-muted">Explore what we teach, who each programme serves and the knowledge, skills and outcomes learners can work towards. Each pathway is designed to support purposeful growth at the learner’s stage.</p></div>
+          <div><Eyebrow>Explore learning at ELA</Eyebrow><h2 className="text-3xl font-semibold md:text-4xl">Programmes for every stage.</h2><p className="mt-3 max-w-2xl text-muted">A thoughtful range of academic, Islamic and skills-based programmes designed to nurture capable, confident and purpose-driven learners.</p></div>
           <Link to="/programmes" className="inline-flex shrink-0 items-center gap-2 font-semibold text-forest-700">View all programmes <ArrowRight className="h-4 w-4" /></Link>
         </div>
         <div className="mt-9 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {programmes.slice(0, 8).map((p, index) => (
-            <Link key={p.slug} to={p.link} className="ela-glass-card group overflow-hidden rounded-xl border border-line bg-white shadow-card transition-all duration-200 hover:-translate-y-1 hover:shadow-pop">
+            <Link key={p.slug} to={p.link} className="group overflow-hidden rounded-xl border border-line bg-white shadow-card transition-all duration-200 hover:-translate-y-1 hover:shadow-pop">
               <div className="overflow-hidden bg-forest-50"><img src={p.image || DEFAULT_PROGRAMMES[index % DEFAULT_PROGRAMMES.length].image} alt={p.title} className="aspect-[4/3] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" /></div>
-              <div className="p-5"><h3 className="font-heading text-base font-semibold">{p.title}</h3><p className="mt-2 text-sm leading-7 text-muted">{p.summary}</p><span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-forest-700">Learn more <ArrowRight className="h-4 w-4" /></span></div>
+              <div className="p-5"><h3 className="font-heading text-base font-semibold">{p.title}</h3><p className="mt-2 text-sm leading-6 text-muted">{p.summary}</p><span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-forest-700">Learn more <ArrowRight className="h-4 w-4" /></span></div>
             </Link>
           ))}
         </div>
@@ -220,6 +201,82 @@ export function PageHero({ title, lead, image }: { title: string; lead?: string;
   );
 }
 
+const IGNITE_PATHWAYS = [
+  { number: '01', title: 'Language & Communication', intro: 'Build the confidence to understand, write and communicate clearly in school, work and everyday life.', image: asset('images/ignite/language.jpg'), icon: Languages, topics: ['English proficiency and grammar', 'Speaking, listening, reading and writing', 'IELTS preparation and examination strategies', 'Vocabulary, comprehension and effective writing'] },
+  { number: '02', title: 'Digital Skills & Technology', intro: 'Become a capable, responsible and creative user of today’s digital tools, with a pathway into technology creation.', image: asset('images/ignite/digital.jpg'), icon: Laptop, topics: ['Computer appreciation and digital literacy', 'Productivity tools and online collaboration', 'Coding, programming and computational thinking', 'Graphics design and responsible AI use'] },
+  { number: '03', title: 'Handwriting & Written Expression', intro: 'Develop legible, consistent handwriting and present written work with greater care and confidence.', image: asset('images/ignite/handwriting.jpg'), icon: PenLine, topics: ['Nelson handwriting practice', 'Letter formation, spacing and alignment', 'Writing fluency and consistency', 'Neat presentation of schoolwork'] },
+  { number: '04', title: 'Skills Acquisition & Entrepreneurship', intro: 'Turn curiosity into practical ability and learn how skills can solve problems, create value and support enterprise.', image: asset('images/ignite/enterprise.jpg'), icon: BriefcaseBusiness, topics: ['Practical and vocational skill development', 'Creative projects and product development', 'Entrepreneurial thinking and business basics', 'Financial literacy, pricing and value creation'] },
+  { number: '05', title: 'Public Speaking & Leadership', intro: 'Find your voice, organise your ideas and communicate with clarity, confidence and respect.', image: asset('images/ignite/speaking.jpg'), icon: Mic2, topics: ['Speech preparation and delivery', 'Presentation and audience engagement', 'Debate, discussion and persuasive communication', 'Teamwork, initiative and leadership'] },
+  { number: '06', title: 'Mentorship & Personal Development', intro: 'Receive age-appropriate guidance to strengthen confidence, motivation, habits and responsible decision-making.', image: asset('images/ignite/mentorship.jpg'), icon: Users, topics: ['Mentorship and guidance for ages 7–15', 'Study habits and academic motivation', 'Self-awareness, confidence and goal setting', 'Responsibility, character and positive choices'] },
+  { number: '07', title: 'Personal & Professional Growth', intro: 'Develop the transferable habits and thinking skills that help people keep learning and adapt to new opportunities.', image: asset('images/ignite/growth.jpg'), icon: Compass, topics: ['Critical thinking and problem-solving', 'Creativity, innovation and adaptability', 'Time management and personal organisation', 'Career awareness and lifelong learning'] },
+];
+
+function IgnitePage({ cms }: { cms?: CmsPage | null }) {
+  const title = cms?.title || 'ELA Ignite';
+  const lead = cms?.summary || 'A practical development initiative for people ready to build skills, confidence and meaningful opportunities.';
+  useSeo(title, lead, asset('images/ignite/digital.jpg'));
+  return (
+    <div className="ignite-page">
+      <section className="ignite-hero">
+        <div className="ignite-hero-glow" />
+        <div className="ignite-wrap ignite-hero-grid">
+          <div className="ignite-hero-copy">
+            <span className="ignite-kicker"><Sparkles size={14} /> AN INITIATIVE OF EPISTEME LEARNING ACADEMY</span>
+            <p className="ignite-overline">BEYOND ACADEMICS. INTO POSSIBILITIES.</p>
+            <h1>{title}<span>Ignite what you are capable of.</span></h1>
+            <p className="ignite-lead">{lead} Through practical learning, guided development and real-world application, ELA Ignite helps learners turn potential into competence—and competence into contribution.</p>
+            <div className="ignite-actions">
+              <a className="ignite-button ignite-button-gold" href={whatsappLink('Hello ELA, I would like to enquire about ELA Ignite programmes.')} target="_blank" rel="noreferrer">Explore enrolment <ArrowRight size={17} /></a>
+              <a className="ignite-button ignite-button-glass" href="#ignite-pathways">Explore pathways</a>
+            </div>
+            <div className="ignite-hero-tags"><span>Discover</span><i /> <span>Develop</span><i /> <span>Empower</span><i /> <span>Excel</span></div>
+          </div>
+          <div className="ignite-hero-visual">
+            <img src={asset('images/ignite/digital.jpg')} alt="Learner developing practical digital skills" />
+            <div className="ignite-float-card"><span className="ignite-float-icon"><Rocket size={19}/></span><span><strong>Potential into progress</strong><small>Skills for learning, life and work</small></span></div>
+            <div className="ignite-visual-caption">LEARN WITH PURPOSE. GROW WITH CONFIDENCE.</div>
+          </div>
+        </div>
+      </section>
+
+      <section className="ignite-intro-section">
+        <div className="ignite-wrap ignite-intro-grid">
+          <div><p className="ignite-eyebrow">WHY ELA IGNITE</p><h2>Education should prepare you for <em>more.</em></h2></div>
+          <div className="ignite-intro-copy"><p>Academic knowledge matters. So do the skills to communicate, create, solve problems, use technology, lead and build something valuable. ELA Ignite brings these dimensions of development together in one purposeful learning initiative.</p><p>It is designed for children, teenagers and adults, with learning pathways and activities suited to different ages, goals and levels of experience.</p></div>
+        </div>
+        <div className="ignite-wrap ignite-outcomes">
+          {[{icon:BookOpen,title:'Knowledge',text:'Understand ideas and think critically.'},{icon:Target,title:'Competence',text:'Practise skills and apply what you learn.'},{icon:Users,title:'Confidence',text:'Communicate, collaborate and take initiative.'},{icon:Rocket,title:'Contribution',text:'Create value and make a positive impact.'}].map((item) => <article className="ignite-outcome" key={item.title}><span><item.icon size={21}/></span><h3>{item.title}</h3><p>{item.text}</p></article>)}
+        </div>
+      </section>
+
+      <section className="ignite-pathways-section" id="ignite-pathways">
+        <div className="ignite-wrap">
+          <div className="ignite-section-heading"><div><p className="ignite-eyebrow">EXPLORE THE PATHWAYS</p><h2>Seven ways to <em>grow.</em></h2></div><p>Choose a development pathway that matches your interests, goals and next step. Each pathway is built around practical learning and purposeful progress.</p></div>
+          <div className="ignite-pathway-grid">{IGNITE_PATHWAYS.map((item) => <article className="ignite-pathway-card" key={item.number}>
+            <div className="ignite-pathway-image"><img src={item.image} alt="" loading="lazy"/><span className="ignite-pathway-number">{item.number}</span><span className="ignite-pathway-icon"><item.icon size={20}/></span></div>
+            <div className="ignite-pathway-body"><h3>{item.title}</h3><p>{item.intro}</p><ul>{item.topics.map((topic) => <li key={topic}><Check size={14}/>{topic}</li>)}</ul></div>
+          </article>)}</div>
+        </div>
+      </section>
+
+      <section className="ignite-audience-section"><div className="ignite-wrap ignite-audience-grid">
+        <div className="ignite-audience-visual"><img src={asset('images/ignite/mentorship.jpg')} alt="Mentorship and guided learning" loading="lazy"/><div className="ignite-image-note"><strong>Growth at every stage.</strong><span>Age-aware pathways. Practical learning. Encouraging guidance.</span></div></div>
+        <div className="ignite-audience-copy"><p className="ignite-eyebrow">MADE FOR DIFFERENT JOURNEYS</p><h2>One initiative. <em>Different ambitions.</em></h2><p>ELA Ignite welcomes learners at different stages of life. The pathway, pace and learning activities should match the learner—not the other way around.</p>
+          <div className="ignite-audience-list"><div><span>01</span><p><strong>Children</strong><small>Foundational confidence, handwriting, digital awareness and age-appropriate personal development.</small></p></div><div><span>02</span><p><strong>Teenagers</strong><small>Communication, technology, leadership, practical skills and preparation for future opportunities.</small></p></div><div><span>03</span><p><strong>Adults</strong><small>Language development, digital capability, enterprise skills and personal or professional growth.</small></p></div></div>
+          <p className="ignite-age-note">Some pathways have specific entry ages or learning requirements. Enquire to identify the most suitable option.</p>
+        </div>
+      </div></section>
+
+      <section className="ignite-method-section"><div className="ignite-wrap"><div className="ignite-section-heading"><div><p className="ignite-eyebrow">HOW WE APPROACH DEVELOPMENT</p><h2>Learn it. Practise it. <em>Use it.</em></h2></div><p>We aim to make learning active, supportive and connected to real situations—not just information to memorise.</p></div>
+        <div className="ignite-method-grid"><article><span>01</span><h3>Discover</h3><p>Identify interests, strengths and development goals.</p></article><article><span>02</span><h3>Learn</h3><p>Build understanding through structured instruction and guided examples.</p></article><article><span>03</span><h3>Practise</h3><p>Apply new knowledge through exercises, projects and feedback.</p></article><article><span>04</span><h3>Progress</h3><p>Reflect on growth and identify the next skill to develop.</p></article></div>
+      </div></section>
+
+      {customCmsBody && <section className="ignite-cms-section"><div className="ignite-wrap"><p className="ignite-eyebrow">MORE FROM ELA IGNITE</p><div className="ignite-cms-card"><Rich html={customCmsBody}/></div></div></section>}
+      <section className="ignite-cta-section"><div className="ignite-wrap ignite-cta-panel"><div><p className="ignite-eyebrow">YOUR NEXT CHAPTER STARTS HERE</p><h2>Ready to turn potential into <em>possibility?</em></h2><p>Tell us what you want to learn or achieve. We will help you explore the most suitable ELA Ignite pathway.</p></div><div className="ignite-cta-actions"><a className="ignite-button ignite-button-gold" href={whatsappLink('Hello ELA, please guide me on ELA Ignite enrolment and available pathways.')} target="_blank" rel="noreferrer">Talk to our team <ArrowRight size={17}/></a><Link className="ignite-button ignite-button-outline" to="/contact">Contact ELA</Link></div></div></section>
+    </div>
+  );
+}
+
 export function ContentPage({ slug }: { slug: string }) {
   const def = DEFAULT_PAGES.find((p) => p.slug === slug);
   const [cms, setCms] = useState<CmsPage | null | undefined>(undefined);
@@ -231,6 +288,7 @@ export function ContentPage({ slug }: { slug: string }) {
   useSeo(cms?.seoTitle || title, cms?.seoDescription || cms?.summary || def?.lead, cms?.ogImage || cms?.heroImage || def?.image);
   if (cms === undefined) return <Spinner className="min-h-[50vh]" />;
   if (!cms && !def) return <NotFound />;
+  if (slug === 'ela-ignite') return <IgnitePage cms={cms} />;
   return (
     <>
       <PageHero title={title} lead={cms?.summary ?? def?.lead} image={cms?.heroImage || def?.image} />
