@@ -52,6 +52,17 @@ export const IMAGES = {
   integrating: asset('images/integrating.png'),
   graphics: asset('images/graphics.png'),
   learning: asset('images/learning.jpg'),
+  redesign: {
+    academic: asset('images/redesign/academic-learning.webp'),
+    islamic: asset('images/redesign/islamic-studies.webp'),
+    coding: asset('images/redesign/coding-programming.webp'),
+    ict: asset('images/redesign/ict-graphics.webp'),
+    skills: asset('images/redesign/skills-english.webp'),
+    mentorship: asset('images/redesign/mentorship-planning.webp'),
+    consultation: asset('images/redesign/educational-consultation.webp'),
+    curriculum: asset('images/redesign/curriculum-development.webp'),
+    digital: asset('images/redesign/digital-learning.webp'),
+  },
   icons: {
     facebook: asset('images/facebook-icon.png'),
     instagram: asset('images/instagram-icon.png'),
