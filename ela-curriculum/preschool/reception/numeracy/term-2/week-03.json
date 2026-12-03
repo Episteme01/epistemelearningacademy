@@ -1,0 +1,595 @@
+{
+  "id": "ELA-PS-REC-NUM-T2-W03",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 3,
+  "title": "Taking away from 20",
+  "topic": "Subtraction",
+  "subtopics": [
+    "Taking away with a number line",
+    "Finding the difference",
+    "Subtraction stories to 20"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will take away within 20 using a number line and objects.",
+    "Children will find how many more one number is than another."
+  ],
+  "vocabulary": [
+    "take away",
+    "difference",
+    "left",
+    "number line",
+    "how many more",
+    "fewer"
+  ],
+  "content": "Taking away with a number line, finding the difference, and subtraction stories to 20.",
+  "teachingActivities": "Extend subtraction to 20 using number line hops back, objects and ten frames; teach difference as how many more and compare two groups by matching; use stories of sharing, eating and losing; link subtraction to addition by asking what must be added; write minus sentences after acting; give time for explaining methods.",
+  "learnerActivities": "Take away within 20 and find the difference between two numbers.",
+  "resources": [
+    "A number line to 20",
+    "Counters in two colours",
+    "Ten frames",
+    "Number cards",
+    "Story cards",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child takes away within 20 and finds a difference.",
+  "expectedOutcomes": [
+    "Takes away within 20 with objects.",
+    "Finds a simple difference."
+  ],
+  "crossCurricular": [
+    "Literacy: story writing",
+    "Social Habits: sharing",
+    "Art: drawing stories"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T2-W03-D01",
+      "title": "Taking away with a number line",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Subtraction",
+      "subtopic": "Taking away with a number line",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will take away within 20 by hopping back on a number line."
+      ],
+      "successCriteria": [
+        "Starts at the bigger number",
+        "Hops back to find the answer"
+      ],
+      "previousKnowledge": "Children can add to 20 and take away within 10.",
+      "vocabulary": [
+        "take away",
+        "difference",
+        "left",
+        "number line",
+        "how many more",
+        "fewer"
+      ],
+      "resources": [
+        "A number line to 20",
+        "A toy frog",
+        "Number cards"
+      ],
+      "starter": "Say \"The frog is on 17 and jumps back 4. Where does he land?\"",
+      "teacherActivities": [
+        "Put the frog on 17 and hop back 4 saying sixteen, fifteen, fourteen, thirteen.",
+        "Say 17 take away 4 is 13.",
+        "Let children hop back other numbers such as 15 take away 3.",
+        "Let pairs pick two cards and hop back to find the answer."
+      ],
+      "learnerActivities": [
+        "Children say each number as the frog hops back.",
+        "Children say 17 take away 4 is 13.",
+        "Child hops back and says the answer.",
+        "Pair hops back on the number line."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put the frog on 17 and hop back 4 saying sixteen, fifteen, fourteen, thirteen. Children: Children say each number as the frog hops back.",
+        "Step 2. Teacher: Say 17 take away 4 is 13. Children: Children say 17 take away 4 is 13.",
+        "Step 3. Teacher: Let children hop back other numbers such as 15 take away 3. Children: Child hops back and says the answer.",
+        "Step 4. Teacher: Let pairs pick two cards and hop back to find the answer. Children: Pair hops back on the number line."
+      ],
+      "practical": {
+        "title": "Frog hops back",
+        "steps": [
+          "Put the frog on the big number.",
+          "Hop back the small number.",
+          "Say the answer."
+        ],
+        "safety": "Keep the number line flat on a table and use a light frog. Take turns hopping."
+      },
+      "differentiation": {
+        "support": "Take away 1, 2 or 3 from numbers up to 12 with a helper.",
+        "extension": "Ask the child to hop back from 20 by fours."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is 16 take away 3?",
+            "expected": "Thirteen."
+          },
+          {
+            "question": "Where do we start?",
+            "expected": "At the bigger number."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Subtracts on a number line",
+        "Finds answers within 20"
+      ],
+      "conclusion": "Hop the frog goodbye.",
+      "homeConnection": "Count back from 20 at home.",
+      "teacherReflection": [
+        "Which children could show \"take away within 20 by hopping back on a number line\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HOP BACK"
+        ],
+        "pictures": [
+          "A frog hopping back to 13"
+        ]
+      },
+      "activities": [
+        "Frog hops back"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W03-D02",
+      "title": "Finding the difference",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Subtraction",
+      "subtopic": "Finding the difference",
+      "dayType": "explore",
+      "objectives": [
+        "Children will compare two groups and find how many more one group has."
+      ],
+      "successCriteria": [
+        "Matches two groups",
+        "Says the difference"
+      ],
+      "previousKnowledge": "Children can add to 20 and take away within 10.",
+      "vocabulary": [
+        "take away",
+        "difference",
+        "left",
+        "number line",
+        "how many more",
+        "fewer"
+      ],
+      "resources": [
+        "Counters in two colours",
+        "Two trays",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet has 12 stones. You have 9. How many more does the puppet have?\"",
+      "teacherActivities": [
+        "Lay the two rows side by side and pair them one to one.",
+        "Count the counters left over in the longer row.",
+        "Say the difference between 12 and 9 is 3.",
+        "Let pairs make two rows and find the difference."
+      ],
+      "learnerActivities": [
+        "Children pair the counters.",
+        "Children count three left over.",
+        "Children say the difference is 3.",
+        "Pair finds the difference."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Lay the two rows side by side and pair them one to one. Children: Children pair the counters.",
+        "Step 2. Teacher: Count the counters left over in the longer row. Children: Children count three left over.",
+        "Step 3. Teacher: Say the difference between 12 and 9 is 3. Children: Children say the difference is 3.",
+        "Step 4. Teacher: Let pairs make two rows and find the difference. Children: Pair finds the difference."
+      ],
+      "practical": {
+        "title": "How many more",
+        "steps": [
+          "Make two rows.",
+          "Pair them up.",
+          "Count the extras."
+        ],
+        "safety": "Use large counters on trays and count them back in. Keep the table clear and share fairly."
+      },
+      "differentiation": {
+        "support": "Compare rows up to 6 with a helper.",
+        "extension": "Ask the child to find the difference using a number line."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the difference between 10 and 7?",
+            "expected": "Three."
+          },
+          {
+            "question": "Who has more?",
+            "expected": "The one with the longer row."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds a difference",
+        "Compares by matching"
+      ],
+      "conclusion": "Tidy the counters and say goodbye.",
+      "homeConnection": "Compare two piles and say how many more.",
+      "teacherReflection": [
+        "Which children could show \"compare two groups and find how many more one group has\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DIFFERENCE"
+        ],
+        "pictures": [
+          "Two rows of counters"
+        ]
+      },
+      "activities": [
+        "How many more"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W03-D03",
+      "title": "Subtraction practice",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Subtraction",
+      "subtopic": "Taking away with a number line",
+      "dayType": "practise",
+      "objectives": [
+        "Children will practise taking away and finding the difference with different methods."
+      ],
+      "successCriteria": [
+        "Chooses a method",
+        "Subtracts correctly within 20"
+      ],
+      "previousKnowledge": "Children can add to 20 and take away within 10.",
+      "vocabulary": [
+        "take away",
+        "difference",
+        "left",
+        "number line",
+        "how many more",
+        "fewer"
+      ],
+      "resources": [
+        "Number line",
+        "Counters",
+        "Number cards",
+        "Recording sheet"
+      ],
+      "starter": "Say \"You can take away with objects, hop back or find the difference. Pick your way.\"",
+      "teacherActivities": [
+        "Model one subtraction in two ways and say they give the same answer.",
+        "Let children pick two cards and choose a method.",
+        "Record the sentence on a sheet.",
+        "Share the method with a partner."
+      ],
+      "learnerActivities": [
+        "Children say the same answer.",
+        "Child picks a method.",
+        "Child writes the sentence.",
+        "Child tells a partner their method."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model one subtraction in two ways and say they give the same answer. Children: Children say the same answer.",
+        "Step 2. Teacher: Let children pick two cards and choose a method. Children: Child picks a method.",
+        "Step 3. Teacher: Record the sentence on a sheet. Children: Child writes the sentence.",
+        "Step 4. Teacher: Share the method with a partner. Children: Child tells a partner their method."
+      ],
+      "practical": {
+        "title": "Choose a method",
+        "steps": [
+          "Pick two cards.",
+          "Choose your method.",
+          "Write the sentence."
+        ],
+        "safety": "Use large counters and a flat line and take turns. Keep pencils in a pot and count counters back in."
+      },
+      "differentiation": {
+        "support": "Use one method with a helper.",
+        "extension": "Ask the child to write an addition fact that matches the subtraction."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is 14 minus 5?",
+            "expected": "Nine."
+          },
+          {
+            "question": "Which method did you use?",
+            "expected": "Hopping or counters."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Subtracts within 20 with methods",
+        "Writes the sentence"
+      ],
+      "conclusion": "Tidy the cards and say goodbye.",
+      "homeConnection": "Take away spoons from a pile at home.",
+      "teacherReflection": [
+        "Which children could show \"practise taking away and finding the difference with different methods\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MINUS"
+        ],
+        "pictures": [
+          "A number line and counters"
+        ]
+      },
+      "activities": [
+        "Choose a method"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W03-D04",
+      "title": "Subtraction stories to 20",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Subtraction",
+      "subtopic": "Subtraction stories to 20",
+      "dayType": "apply",
+      "objectives": [
+        "Children will tell and solve subtraction stories within 20."
+      ],
+      "successCriteria": [
+        "Tells a subtraction story",
+        "Solves it within 20"
+      ],
+      "previousKnowledge": "Children can add to 20 and take away within 10.",
+      "vocabulary": [
+        "take away",
+        "difference",
+        "left",
+        "number line",
+        "how many more",
+        "fewer"
+      ],
+      "resources": [
+        "Story cards: sweets eaten, children go home, buses leave",
+        "Counters",
+        "Paper and crayons"
+      ],
+      "starter": "Say \"There were 15 children in the playground. 6 went in to wash their hands. How many are left?\"",
+      "teacherActivities": [
+        "Model the story with counters and say 15 - 6 = 9.",
+        "Let pairs choose a story card and act it with counters.",
+        "Draw the story and write the sentence.",
+        "Let children tell their story to the class."
+      ],
+      "learnerActivities": [
+        "Children say the sentence.",
+        "Pair acts the story.",
+        "Child draws and writes the sentence.",
+        "Child tells a story to the class."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model the story with counters and say 15 - 6 = 9. Children: Children say the sentence.",
+        "Step 2. Teacher: Let pairs choose a story card and act it with counters. Children: Pair acts the story.",
+        "Step 3. Teacher: Draw the story and write the sentence. Children: Child draws and writes the sentence.",
+        "Step 4. Teacher: Let children tell their story to the class. Children: Child tells a story to the class."
+      ],
+      "practical": {
+        "title": "Subtraction stories",
+        "steps": [
+          "Choose a story card.",
+          "Act it with counters.",
+          "Write the sentence."
+        ],
+        "safety": "Use large counters and keep crayons in a tray. Take turns telling stories and keep paper off the floor."
+      },
+      "differentiation": {
+        "support": "Act a story with an adult.",
+        "extension": "Ask the child to make a story that uses finding the difference."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many are left?",
+            "expected": "The number left."
+          },
+          {
+            "question": "What is the sentence?",
+            "expected": "The number sentence."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells and solves subtraction stories",
+        "Writes the sentence"
+      ],
+      "conclusion": "Share a story and say goodbye.",
+      "homeConnection": "Tell a take away story about your family.",
+      "teacherReflection": [
+        "Which children could show \"tell and solve subtraction stories within 20\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STORY"
+        ],
+        "pictures": [
+          "Children in the playground"
+        ]
+      },
+      "activities": [
+        "Subtraction stories"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W03-D05",
+      "title": "Taking away from 20 check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Subtraction",
+      "subtopic": "Subtraction stories to 20",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child taking away within 20 and finding a difference."
+      ],
+      "successCriteria": [
+        "Takes away within 20",
+        "Finds a difference"
+      ],
+      "previousKnowledge": "Children can add to 20 and take away within 10.",
+      "vocabulary": [
+        "take away",
+        "difference",
+        "left",
+        "number line",
+        "how many more",
+        "fewer"
+      ],
+      "resources": [
+        "Counters",
+        "Number line",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you take away bigger numbers and how you find the difference.\"",
+      "teacherActivities": [
+        "Ask the child to find 15 take away 4.",
+        "Ask the child to find the difference between 12 and 8.",
+        "Ask the child to write the sentence."
+      ],
+      "learnerActivities": [
+        "Child takes away and says eleven.",
+        "Child finds the difference.",
+        "Child writes the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to find 15 take away 4. Children: Child takes away and says eleven.",
+        "Step 2. Teacher: Ask the child to find the difference between 12 and 8. Children: Child finds the difference.",
+        "Step 3. Teacher: Ask the child to write the sentence. Children: Child writes the sentence."
+      ],
+      "practical": {
+        "title": "Subtraction check",
+        "steps": [
+          "Take away a number.",
+          "Find a difference.",
+          "Write a sentence."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count counters back in."
+      },
+      "differentiation": {
+        "support": "Offer numbers to 12 and a helper.",
+        "extension": "Ask the child to solve a story with a missing start."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: takes away with a number line; finds the difference; tells subtraction stories; explains the method.",
+        "questions": [
+          {
+            "question": "What is 18 minus 6?",
+            "expected": "Twelve."
+          },
+          {
+            "question": "What is the difference between 9 and 5?",
+            "expected": "Four."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a taking away from 20 record",
+        "Subtracts within 20"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Take away numbers at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child taking away within 20 and finding a difference\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A number line to 20"
+        ]
+      },
+      "activities": [
+        "Subtraction check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

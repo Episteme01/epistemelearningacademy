@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-REC-NUM-T2-W01",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 1,
+  "title": "Doubles and halves",
+  "topic": "Number",
+  "subtopics": [
+    "Doubles to 10",
+    "Halves of even numbers",
+    "Doubles and halves in real life"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will double numbers to 5 and find halves of even numbers to 10.",
+    "Children will use doubles and halves to solve real problems."
+  ],
+  "vocabulary": [
+    "double",
+    "half",
+    "twice",
+    "share",
+    "equal",
+    "even"
+  ],
+  "content": "Doubles to 10, halves of even numbers, and doubles and halves in real life.",
+  "teachingActivities": "Teach doubling as adding the same number twice and halving as sharing into two equal groups; use mirrors, ladybird spots, two hands and egg boxes for doubles; share objects one for you and one for me to find halves; link doubles to halves as opposites; use real contexts such as two sandals, pairs of eyes and sharing a mango between two friends; include only even numbers for halving.",
+  "learnerActivities": "Double numbers to 10 and halve even numbers to 20.",
+  "resources": [
+    "Counters",
+    "A small mirror",
+    "Egg boxes",
+    "Ladybird picture with spots",
+    "Plates",
+    "Play fruit"
+  ],
+  "assessment": "Observe whether each child doubles numbers to 10 and halves even numbers by sharing.",
+  "expectedOutcomes": [
+    "Doubles numbers to 5.",
+    "Halves even numbers to 10."
+  ],
+  "crossCurricular": [
+    "Science: pairs in living things",
+    "Social Habits: fair sharing",
+    "Art: symmetrical pictures"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T2-W01-D01",
+      "title": "Doubles to 10",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Doubles to 10",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will double a number by making two equal groups and counting all."
+      ],
+      "successCriteria": [
+        "Makes two equal groups",
+        "Says the double"
+      ],
+      "previousKnowledge": "Children can add and take away within 10 and know pairs that make 10.",
+      "vocabulary": [
+        "double",
+        "half",
+        "twice",
+        "share",
+        "equal",
+        "even"
+      ],
+      "resources": [
+        "Counters",
+        "A ladybird picture",
+        "A small mirror",
+        "A puppet"
+      ],
+      "starter": "Say \"A ladybird has 3 spots on one wing. It has the same on the other. How many spots?\"",
+      "teacherActivities": [
+        "Put 3 counters on each wing of the ladybird picture and count all.",
+        "Say double 3 is 6 because 3 and 3 make 6.",
+        "Use a mirror to show a counter and its double.",
+        "Let pairs double numbers from 1 to 5 with counters."
+      ],
+      "learnerActivities": [
+        "Children count six spots.",
+        "Children say double 3 is 6.",
+        "Children see two counters in the mirror.",
+        "Pair doubles a number with counters."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put 3 counters on each wing of the ladybird picture and count all. Children: Children count six spots.",
+        "Step 2. Teacher: Say double 3 is 6 because 3 and 3 make 6. Children: Children say double 3 is 6.",
+        "Step 3. Teacher: Use a mirror to show a counter and its double. Children: Children see two counters in the mirror.",
+        "Step 4. Teacher: Let pairs double numbers from 1 to 5 with counters. Children: Pair doubles a number with counters."
+      ],
+      "practical": {
+        "title": "Ladybird doubles",
+        "steps": [
+          "Make one wing.",
+          "Make the same on the other wing.",
+          "Count all the spots."
+        ],
+        "safety": "Use large counters on a mat and a plastic mirror that is not breakable. Count all counters back in."
+      },
+      "differentiation": {
+        "support": "Double 1, 2 and 3 with a helper.",
+        "extension": "Ask the child to find double 8 and double 9."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is double 4?",
+            "expected": "Eight."
+          },
+          {
+            "question": "What is double 5?",
+            "expected": "Ten."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Doubles numbers to 10",
+        "Makes two equal groups"
+      ],
+      "conclusion": "Tidy the counters and say goodbye.",
+      "homeConnection": "Show a double with your two hands at home.",
+      "teacherReflection": [
+        "Which children could show \"double a number by making two equal groups and counting all\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DOUBLE"
+        ],
+        "pictures": [
+          "A ladybird with spots"
+        ]
+      },
+      "activities": [
+        "Ladybird doubles"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W01-D02",
+      "title": "Halves of even numbers",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Halves of even numbers",
+      "dayType": "explore",
+      "objectives": [
+        "Children will share an even number of objects into two equal groups to find half."
+      ],
+      "successCriteria": [
+        "Shares into two equal groups",
+        "Says half of the number"
+      ],
+      "previousKnowledge": "Children can add and take away within 10 and know pairs that make 10.",
+      "vocabulary": [
+        "double",
+        "half",
+        "twice",
+        "share",
+        "equal",
+        "even"
+      ],
+      "resources": [
+        "Counters",
+        "Two plates",
+        "Play fruit",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet has 8 mangoes to share fairly between two friends. How many each?\"",
+      "teacherActivities": [
+        "Share the mangoes one for you and one for me onto two plates.",
+        "Count each plate and say they are the same.",
+        "Say half of 8 is 4.",
+        "Let pairs share their own even number onto two plates."
+      ],
+      "learnerActivities": [
+        "Children say one for you, one for me.",
+        "Children count four on each plate.",
+        "Children say half of 8 is 4.",
+        "Pair shares and says the half."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Share the mangoes one for you and one for me onto two plates. Children: Children say one for you, one for me.",
+        "Step 2. Teacher: Count each plate and say they are the same. Children: Children count four on each plate.",
+        "Step 3. Teacher: Say half of 8 is 4. Children: Children say half of 8 is 4.",
+        "Step 4. Teacher: Let pairs share their own even number onto two plates. Children: Pair shares and says the half."
+      ],
+      "practical": {
+        "title": "Fair sharing",
+        "steps": [
+          "Take an even number.",
+          "Share onto two plates.",
+          "Say what half is."
+        ],
+        "safety": "Use play fruit or large counters only, no real food. Count all items back in and wipe the table."
+      },
+      "differentiation": {
+        "support": "Share 4 or 6 objects with a helper.",
+        "extension": "Ask the child to find half of 14 and 18."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is half of 6?",
+            "expected": "Three."
+          },
+          {
+            "question": "Why must the plates be equal?",
+            "expected": "So it is fair."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds half by sharing",
+        "Says half of an even number"
+      ],
+      "conclusion": "Tidy the plates and say goodbye.",
+      "homeConnection": "Share biscuits or toys fairly between two people.",
+      "teacherReflection": [
+        "Which children could show \"share an even number of objects into two equal groups to find half\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HALF",
+          "SHARE"
+        ],
+        "pictures": [
+          "Two plates with shared fruit"
+        ]
+      },
+      "activities": [
+        "Fair sharing"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W01-D03",
+      "title": "Doubling and halving practice",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Doubles to 10",
+      "dayType": "practise",
+      "objectives": [
+        "Children will practise doubling and halving and see that they are opposites."
+      ],
+      "successCriteria": [
+        "Doubles and halves",
+        "Says they are opposites"
+      ],
+      "previousKnowledge": "Children can add and take away within 10 and know pairs that make 10.",
+      "vocabulary": [
+        "double",
+        "half",
+        "twice",
+        "share",
+        "equal",
+        "even"
+      ],
+      "resources": [
+        "Egg boxes",
+        "Counters",
+        "Number cards",
+        "Recording sheet"
+      ],
+      "starter": "Say \"Double 4 is 8. Half of 8 is 4. They are like friends that undo each other.\"",
+      "teacherActivities": [
+        "Fill 4 cups of an egg box then fill the matching cups beside to double.",
+        "Share the 8 counters back into the two rows to show half.",
+        "Let pairs pick a card and double it, then halve the answer.",
+        "Record the pair of facts on a recording sheet."
+      ],
+      "learnerActivities": [
+        "Children say double 4 is 8.",
+        "Children say half of 8 is 4.",
+        "Pair doubles and halves.",
+        "Child writes double and half facts."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Fill 4 cups of an egg box then fill the matching cups beside to double. Children: Children say double 4 is 8.",
+        "Step 2. Teacher: Share the 8 counters back into the two rows to show half. Children: Children say half of 8 is 4.",
+        "Step 3. Teacher: Let pairs pick a card and double it, then halve the answer. Children: Pair doubles and halves.",
+        "Step 4. Teacher: Record the pair of facts on a recording sheet. Children: Child writes double and half facts."
+      ],
+      "practical": {
+        "title": "Double and halve",
+        "steps": [
+          "Pick a number card.",
+          "Double it in the egg box.",
+          "Halve it back."
+        ],
+        "safety": "Use cardboard egg boxes that are clean and dry and large counters. Count all counters back in."
+      },
+      "differentiation": {
+        "support": "Use cards 1 to 3 with a helper.",
+        "extension": "Ask the child to find a pattern in the doubles."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is half of double 3?",
+            "expected": "Three."
+          },
+          {
+            "question": "Double 2 is what?",
+            "expected": "Four."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Doubles and halves numbers",
+        "Sees they are opposites"
+      ],
+      "conclusion": "Tidy the egg boxes and say goodbye.",
+      "homeConnection": "Double and halve numbers at home with your fingers.",
+      "teacherReflection": [
+        "Which children could show \"practise doubling and halving and see that they are opposites\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DOUBLE",
+          "HALF"
+        ],
+        "pictures": [
+          "An egg box with counters"
+        ]
+      },
+      "activities": [
+        "Double and halve"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W01-D04",
+      "title": "Doubles and halves around us",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Doubles and halves in real life",
+      "dayType": "apply",
+      "objectives": [
+        "Children will find doubles and halves in real life and solve simple stories."
+      ],
+      "successCriteria": [
+        "Finds doubles in real life",
+        "Solves a halving story"
+      ],
+      "previousKnowledge": "Children can add and take away within 10 and know pairs that make 10.",
+      "vocabulary": [
+        "double",
+        "half",
+        "twice",
+        "share",
+        "equal",
+        "even"
+      ],
+      "resources": [
+        "Pictures of sandals, eyes, wheels",
+        "Play fruit",
+        "Counters",
+        "Paper and crayons"
+      ],
+      "starter": "Say \"We have two eyes, two hands and two feet. Let us find more doubles around us.\"",
+      "teacherActivities": [
+        "Show pictures of pairs such as sandals, bicycles wheels and eyes.",
+        "Ask how many wheels on 3 bicycles and use counters to double.",
+        "Tell a halving story: 10 sweets shared between 2 children.",
+        "Let children draw a double or a half they found."
+      ],
+      "learnerActivities": [
+        "Children say the pairs.",
+        "Child doubles to find the wheels.",
+        "Child says each gets 5.",
+        "Child draws and says the number."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of pairs such as sandals, bicycles wheels and eyes. Children: Children say the pairs.",
+        "Step 2. Teacher: Ask how many wheels on 3 bicycles and use counters to double. Children: Child doubles to find the wheels.",
+        "Step 3. Teacher: Tell a halving story: 10 sweets shared between 2 children. Children: Child says each gets 5.",
+        "Step 4. Teacher: Let children draw a double or a half they found. Children: Child draws and says the number."
+      ],
+      "practical": {
+        "title": "Real life doubles",
+        "steps": [
+          "Look at the pictures.",
+          "Double or halve with counters.",
+          "Draw your answer."
+        ],
+        "safety": "Use pictures and play items only and keep crayons in a tray. Count all counters back in."
+      },
+      "differentiation": {
+        "support": "Find a pair of eyes and feet with a helper.",
+        "extension": "Ask the child to make a halving story for a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many wheels on 2 bicycles?",
+            "expected": "Four."
+          },
+          {
+            "question": "Half of 10 sweets is how many?",
+            "expected": "Five."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds doubles in real life",
+        "Solves halving stories"
+      ],
+      "conclusion": "Share a double and say goodbye.",
+      "homeConnection": "Count pairs of shoes at home and say the double.",
+      "teacherReflection": [
+        "Which children could show \"find doubles and halves in real life and solve simple stories\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PAIRS"
+        ],
+        "pictures": [
+          "Pairs of sandals"
+        ]
+      },
+      "activities": [
+        "Real life doubles"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W01-D05",
+      "title": "Doubles and halves check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Doubles and halves in real life",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child doubling and halving within 10 and 20."
+      ],
+      "successCriteria": [
+        "Doubles to 10",
+        "Halves even numbers"
+      ],
+      "previousKnowledge": "Children can add and take away within 10 and know pairs that make 10.",
+      "vocabulary": [
+        "double",
+        "half",
+        "twice",
+        "share",
+        "equal",
+        "even"
+      ],
+      "resources": [
+        "Counters",
+        "Two plates",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you double and how you halve.\"",
+      "teacherActivities": [
+        "Ask the child to double 5 with counters.",
+        "Ask the child to share 12 counters between two plates and say half.",
+        "Ask the child to explain how doubling and halving are linked."
+      ],
+      "learnerActivities": [
+        "Child makes ten.",
+        "Child says six.",
+        "Child explains they undo each other."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to double 5 with counters. Children: Child makes ten.",
+        "Step 2. Teacher: Ask the child to share 12 counters between two plates and say half. Children: Child says six.",
+        "Step 3. Teacher: Ask the child to explain how doubling and halving are linked. Children: Child explains they undo each other."
+      ],
+      "practical": {
+        "title": "Doubles and halves check",
+        "steps": [
+          "Double a number.",
+          "Share to halve.",
+          "Explain the link."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count counters back in."
+      },
+      "differentiation": {
+        "support": "Offer smaller numbers and a helper.",
+        "extension": "Ask the child to find double 9 and half of 18."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: doubles to 10; halves even numbers; links doubles and halves; solves a real life story.",
+        "questions": [
+          {
+            "question": "What is double 6?",
+            "expected": "Twelve."
+          },
+          {
+            "question": "What is half of 10?",
+            "expected": "Five."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a doubles and halves record",
+        "Doubles and halves reliably"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Double and halve with food or toys at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child doubling and halving within 10 and 20\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Two plates with counters"
+        ]
+      },
+      "activities": [
+        "Doubles and halves check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

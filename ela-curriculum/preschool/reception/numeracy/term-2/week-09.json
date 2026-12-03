@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-REC-NUM-T2-W09",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 9,
+  "title": "Maths in the garden",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Counting and measuring plants",
+    "Sorting garden things",
+    "Garden number stories"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will use counting, measuring and sorting in a real garden or outdoor space.",
+    "Children will tell number stories about what they find."
+  ],
+  "vocabulary": [
+    "plant",
+    "leaf",
+    "measure",
+    "count",
+    "sort",
+    "story"
+  ],
+  "content": "Counting and measuring plants, sorting garden things, and garden number stories.",
+  "teachingActivities": "Take number work outdoors to the school garden or a safe grassy area; count seeds, leaves and plants, measure plant heights with cubes or string, sort leaves, stones and seeds by size and shape, and tell number stories about the garden; set safety rules before going out: no picking or tasting plants, wash hands after soil, wear hats in strong sun, stay within the marked area; have a rainy day plan with pictures and collected items indoors.",
+  "learnerActivities": "Use counting, measuring and sorting in a garden setting.",
+  "resources": [
+    "String and cubes for measuring",
+    "Trays and bags for collecting fallen leaves and stones",
+    "Plant pictures for a rainy day",
+    "A notice board chart",
+    "Hats and water bottles",
+    "Wet wipes"
+  ],
+  "assessment": "Observe whether each child counts, measures and sorts accurately in the garden.",
+  "expectedOutcomes": [
+    "Counts and measures in the garden.",
+    "Tells a number story."
+  ],
+  "crossCurricular": [
+    "Science: plants and growth",
+    "Art: leaf rubbings",
+    "Physical Development: walking and carrying"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T2-W09-D01",
+      "title": "Counting and measuring plants",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Counting and measuring plants",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will count plants and leaves and measure the height of a plant with string and cubes."
+      ],
+      "successCriteria": [
+        "Counts plants and leaves",
+        "Measures height with units"
+      ],
+      "previousKnowledge": "Children can add, take away, measure and name solid shapes.",
+      "vocabulary": [
+        "plant",
+        "leaf",
+        "measure",
+        "count",
+        "sort",
+        "story"
+      ],
+      "resources": [
+        "String",
+        "Linking cubes",
+        "A chart",
+        "Pencils"
+      ],
+      "starter": "Say \"Today we are garden detectives. How many plants can you count in this bed?\"",
+      "teacherActivities": [
+        "Set the safety rules: look but do not pick, and stay in the marked area.",
+        "Count the plants in a bed one by one and record the number.",
+        "Measure one plant by holding the string beside it and then laying the string along cubes.",
+        "Compare the tallest and shortest plant."
+      ],
+      "learnerActivities": [
+        "Children repeat the rules.",
+        "Children count the plants.",
+        "Child counts the cubes for the height.",
+        "Child says which is taller."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set the safety rules: look but do not pick, and stay in the marked area. Children: Children repeat the rules.",
+        "Step 2. Teacher: Count the plants in a bed one by one and record the number. Children: Children count the plants.",
+        "Step 3. Teacher: Measure one plant by holding the string beside it and then laying the string along cubes. Children: Child counts the cubes for the height.",
+        "Step 4. Teacher: Compare the tallest and shortest plant. Children: Child says which is taller."
+      ],
+      "practical": {
+        "title": "Plant detectives",
+        "steps": [
+          "Count the plants.",
+          "Hold the string by a plant.",
+          "Count the cubes."
+        ],
+        "safety": "Stay in the marked area and do not pick or taste plants. Wear hats in strong sun and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Count 5 plants with a helper.",
+        "extension": "Ask the child to find the difference between two plant heights."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many plants did you count?",
+            "expected": "The number counted."
+          },
+          {
+            "question": "Which plant is tallest?",
+            "expected": "The tallest one measured."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts and measures plants",
+        "Compares heights"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Count plants or flowers near your home.",
+      "teacherReflection": [
+        "Which children could show \"count plants and leaves and measure the height of a plant with string and cubes\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GARDEN",
+          "COUNT"
+        ],
+        "pictures": [
+          "Plants in a garden bed"
+        ]
+      },
+      "activities": [
+        "Plant detectives"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W09-D02",
+      "title": "Sorting garden things",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sorting garden things",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will sort leaves, stones and seeds by size and shape and say their rule."
+      ],
+      "successCriteria": [
+        "Sorts by a rule",
+        "Counts each group"
+      ],
+      "previousKnowledge": "Children can add, take away, measure and name solid shapes.",
+      "vocabulary": [
+        "plant",
+        "leaf",
+        "measure",
+        "count",
+        "sort",
+        "story"
+      ],
+      "resources": [
+        "Fallen leaves, stones and seeds in a tray",
+        "Hoops",
+        "Rule cards",
+        "Wet wipes"
+      ],
+      "starter": "Say \"We found lots of treasures. Can we sort them so that the same things are together?\"",
+      "teacherActivities": [
+        "Set the rule: only pick up fallen leaves and stones, never plants growing.",
+        "Collect fallen leaves and stones in a tray and bring them to the sorting area.",
+        "Sort by big and small or by shape and say the rule.",
+        "Count each group and say which has more."
+      ],
+      "learnerActivities": [
+        "Children repeat the rule.",
+        "Children collect items.",
+        "Child sorts and says the rule.",
+        "Child counts and compares the groups."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set the rule: only pick up fallen leaves and stones, never plants growing. Children: Children repeat the rule.",
+        "Step 2. Teacher: Collect fallen leaves and stones in a tray and bring them to the sorting area. Children: Children collect items.",
+        "Step 3. Teacher: Sort by big and small or by shape and say the rule. Children: Child sorts and says the rule.",
+        "Step 4. Teacher: Count each group and say which has more. Children: Child counts and compares the groups."
+      ],
+      "practical": {
+        "title": "Sort the treasures",
+        "steps": [
+          "Collect fallen items.",
+          "Sort into hoops.",
+          "Count each group."
+        ],
+        "safety": "Collect only fallen leaves and smooth stones and do not put anything in mouths. Wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Sort by one rule with a helper.",
+        "extension": "Ask the child to sort by two rules."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What was your rule?",
+            "expected": "Their rule."
+          },
+          {
+            "question": "Which group has more?",
+            "expected": "The larger group."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts garden items",
+        "Counts and compares groups"
+      ],
+      "conclusion": "Return the items and say goodbye.",
+      "homeConnection": "Sort stones or leaves near your home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"sort leaves, stones and seeds by size and shape and say their rule\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SORT"
+        ],
+        "pictures": [
+          "Leaves sorted into hoops"
+        ]
+      },
+      "activities": [
+        "Sort the treasures"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W09-D03",
+      "title": "Garden shapes and patterns",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sorting garden things",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will find shapes and patterns in the garden and make a leaf pattern."
+      ],
+      "successCriteria": [
+        "Finds shapes in nature",
+        "Makes a leaf pattern"
+      ],
+      "previousKnowledge": "Children can add, take away, measure and name solid shapes.",
+      "vocabulary": [
+        "plant",
+        "leaf",
+        "measure",
+        "count",
+        "sort",
+        "story"
+      ],
+      "resources": [
+        "Fallen leaves and stones",
+        "Paper",
+        "Crayons for rubbings",
+        "A clipboard"
+      ],
+      "starter": "Say \"Look closely at a leaf. Can you find a shape or a pattern on it?\"",
+      "teacherActivities": [
+        "Look at leaves and find shapes like ovals and triangles.",
+        "Make a leaf rubbing with a crayon on paper.",
+        "Make a repeating pattern with leaves and stones.",
+        "Say what repeats in the pattern."
+      ],
+      "learnerActivities": [
+        "Children name shapes in leaves.",
+        "Child makes a leaf rubbing.",
+        "Child makes a pattern.",
+        "Child says what repeats."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Look at leaves and find shapes like ovals and triangles. Children: Children name shapes in leaves.",
+        "Step 2. Teacher: Make a leaf rubbing with a crayon on paper. Children: Child makes a leaf rubbing.",
+        "Step 3. Teacher: Make a repeating pattern with leaves and stones. Children: Child makes a pattern.",
+        "Step 4. Teacher: Say what repeats in the pattern. Children: Child says what repeats."
+      ],
+      "practical": {
+        "title": "Leaf patterns",
+        "steps": [
+          "Look at a leaf.",
+          "Make a rubbing.",
+          "Make a pattern."
+        ],
+        "safety": "Use only fallen leaves and wash hands after. Do not put anything in mouths and keep crayons in a tray."
+      },
+      "differentiation": {
+        "support": "Make a simple AB pattern with an adult.",
+        "extension": "Ask the child to make an ABC pattern."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What shape is your leaf?",
+            "expected": "Their shape."
+          },
+          {
+            "question": "What repeats in your pattern?",
+            "expected": "The pattern unit."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds shapes in nature",
+        "Makes a leaf pattern"
+      ],
+      "conclusion": "Display the patterns and say goodbye.",
+      "homeConnection": "Look for shapes in leaves on your way home.",
+      "teacherReflection": [
+        "Which children could show \"find shapes and patterns in the garden and make a leaf pattern\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PATTERN"
+        ],
+        "pictures": [
+          "A leaf pattern"
+        ]
+      },
+      "activities": [
+        "Leaf patterns"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W09-D04",
+      "title": "Garden number stories",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Garden number stories",
+      "dayType": "apply",
+      "objectives": [
+        "Children will tell and solve number stories about the garden."
+      ],
+      "successCriteria": [
+        "Tells a garden story",
+        "Solves it with objects"
+      ],
+      "previousKnowledge": "Children can add, take away, measure and name solid shapes.",
+      "vocabulary": [
+        "plant",
+        "leaf",
+        "measure",
+        "count",
+        "sort",
+        "story"
+      ],
+      "resources": [
+        "Counters or stones",
+        "Paper and crayons",
+        "A puppet",
+        "Story starters"
+      ],
+      "starter": "Say \"There were 9 flowers in the bed and 4 more grew. How many flowers now?\"",
+      "teacherActivities": [
+        "Model the story with stones and say 9 + 4 = 13.",
+        "Tell a take away story: 12 leaves fell and the wind took 5.",
+        "Let pairs make their own garden story with stones.",
+        "Draw the story and write the sentence."
+      ],
+      "learnerActivities": [
+        "Children say the sentence.",
+        "Children solve the story.",
+        "Pair makes a garden story.",
+        "Child draws and writes the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model the story with stones and say 9 + 4 = 13. Children: Children say the sentence.",
+        "Step 2. Teacher: Tell a take away story: 12 leaves fell and the wind took 5. Children: Children solve the story.",
+        "Step 3. Teacher: Let pairs make their own garden story with stones. Children: Pair makes a garden story.",
+        "Step 4. Teacher: Draw the story and write the sentence. Children: Child draws and writes the sentence."
+      ],
+      "practical": {
+        "title": "Garden stories",
+        "steps": [
+          "Make a story.",
+          "Act it with stones.",
+          "Write the sentence."
+        ],
+        "safety": "Use smooth stones and keep them out of mouths. Count all stones back in and wash hands."
+      },
+      "differentiation": {
+        "support": "Act a story with an adult.",
+        "extension": "Ask the child to make a two-step garden story."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many flowers altogether?",
+            "expected": "The total."
+          },
+          {
+            "question": "What is the sentence?",
+            "expected": "The number sentence."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells and solves garden stories",
+        "Writes the sentence"
+      ],
+      "conclusion": "Share a story and say goodbye.",
+      "homeConnection": "Tell a garden story to your family.",
+      "teacherReflection": [
+        "Which children could show \"tell and solve number stories about the garden\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STORY"
+        ],
+        "pictures": [
+          "Flowers in a bed"
+        ]
+      },
+      "activities": [
+        "Garden stories"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W09-D05",
+      "title": "Garden maths check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Garden number stories",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child counting, measuring and sorting in a garden setting."
+      ],
+      "successCriteria": [
+        "Counts and measures",
+        "Sorts and solves stories"
+      ],
+      "previousKnowledge": "Children can add, take away, measure and name solid shapes.",
+      "vocabulary": [
+        "plant",
+        "leaf",
+        "measure",
+        "count",
+        "sort",
+        "story"
+      ],
+      "resources": [
+        "String",
+        "Cubes",
+        "Stones",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me your garden maths. Count, measure and sort for me.\"",
+      "teacherActivities": [
+        "Ask the child to count a group of leaves or stones.",
+        "Ask the child to measure a plant or stick with cubes.",
+        "Ask the child to solve a garden story."
+      ],
+      "learnerActivities": [
+        "Child counts the group.",
+        "Child measures with cubes.",
+        "Child solves the story."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to count a group of leaves or stones. Children: Child counts the group.",
+        "Step 2. Teacher: Ask the child to measure a plant or stick with cubes. Children: Child measures with cubes.",
+        "Step 3. Teacher: Ask the child to solve a garden story. Children: Child solves the story."
+      ],
+      "practical": {
+        "title": "Garden maths check",
+        "steps": [
+          "Count a group.",
+          "Measure an item.",
+          "Solve a story."
+        ],
+        "safety": "Observe one by one in the marked area. Never compare children aloud and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Offer smaller numbers and a helper.",
+        "extension": "Ask the child to explain how they sorted."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: counts plants and leaves; measures with units; sorts by a rule; solves garden number stories.",
+        "questions": [
+          {
+            "question": "How many stones are there?",
+            "expected": "The number counted."
+          },
+          {
+            "question": "How tall is the plant in cubes?",
+            "expected": "The number of cubes."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a garden maths record",
+        "Counts, measures and sorts outdoors"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Count things in your yard with your family.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child counting, measuring and sorting in a garden setting\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A garden bed"
+        ]
+      },
+      "activities": [
+        "Garden maths check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

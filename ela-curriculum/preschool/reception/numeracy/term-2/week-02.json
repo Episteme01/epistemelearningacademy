@@ -1,0 +1,596 @@
+{
+  "id": "ELA-PS-REC-NUM-T2-W02",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 2,
+  "title": "Adding to 20",
+  "topic": "Addition",
+  "subtopics": [
+    "Adding with a number line",
+    "Making ten then adding more",
+    "Addition stories to 20"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will add within 20 using a number line and objects.",
+    "Children will use making ten to add numbers that cross ten."
+  ],
+  "vocabulary": [
+    "add",
+    "number line",
+    "ten",
+    "more",
+    "total",
+    "jump"
+  ],
+  "content": "Adding with a number line, making ten then adding more, and addition stories to 20.",
+  "teachingActivities": "Extend addition beyond 10: use a number line to 20 and hops for counting on; teach the make ten strategy by filling a ten frame first and then adding the rest, such as 8 + 5 as 8 + 2 + 3; use ten frames and two colours of counters; use stories from market and school; write number sentences after acting; encourage children to explain their method.",
+  "learnerActivities": "Add two numbers with a total up to 20.",
+  "resources": [
+    "A number line to 20",
+    "Ten frames",
+    "Counters in two colours",
+    "Number cards to 10",
+    "Story cards",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child adds two numbers to 20 and explains the method.",
+  "expectedOutcomes": [
+    "Adds within 20 with objects.",
+    "Uses a number line to add."
+  ],
+  "crossCurricular": [
+    "Literacy: story writing",
+    "Social Habits: explaining to a partner",
+    "Art: drawing stories"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T2-W02-D01",
+      "title": "Adding with a number line",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Addition",
+      "subtopic": "Adding with a number line",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will add numbers to 20 by hopping on a number line."
+      ],
+      "successCriteria": [
+        "Starts at the bigger number",
+        "Hops on to find the total"
+      ],
+      "previousKnowledge": "Children can add within 10 and know doubles and halves.",
+      "vocabulary": [
+        "add",
+        "number line",
+        "ten",
+        "more",
+        "total",
+        "jump"
+      ],
+      "resources": [
+        "A number line to 20",
+        "A toy frog",
+        "Number cards"
+      ],
+      "starter": "Say \"The frog is on 12 and jumps 4 more. Where does he land?\"",
+      "teacherActivities": [
+        "Put the frog on 12 and hop 4 times saying thirteen, fourteen, fifteen, sixteen.",
+        "Say 12 and 4 make 16.",
+        "Let children hop other additions such as 15 and 3.",
+        "Let pairs pick two cards and hop to find the total."
+      ],
+      "learnerActivities": [
+        "Children say each number as the frog hops.",
+        "Children say 12 and 4 make 16.",
+        "Child hops and says the total.",
+        "Pair hops on the number line."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put the frog on 12 and hop 4 times saying thirteen, fourteen, fifteen, sixteen. Children: Children say each number as the frog hops.",
+        "Step 2. Teacher: Say 12 and 4 make 16. Children: Children say 12 and 4 make 16.",
+        "Step 3. Teacher: Let children hop other additions such as 15 and 3. Children: Child hops and says the total.",
+        "Step 4. Teacher: Let pairs pick two cards and hop to find the total. Children: Pair hops on the number line."
+      ],
+      "practical": {
+        "title": "Frog hops to twenty",
+        "steps": [
+          "Put the frog on the big number.",
+          "Hop on the small number.",
+          "Say the total."
+        ],
+        "safety": "Keep the number line flat on a table and use a light frog. Take turns hopping."
+      },
+      "differentiation": {
+        "support": "Add 1, 2 or 3 to numbers up to 12 with a helper.",
+        "extension": "Ask the child to hop two numbers that make exactly 20."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is 14 and 3?",
+            "expected": "Seventeen."
+          },
+          {
+            "question": "Where do we start?",
+            "expected": "At the bigger number."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Adds on a number line",
+        "Finds totals to 20"
+      ],
+      "conclusion": "Hop the frog goodbye.",
+      "homeConnection": "Count on from 10 using your fingers.",
+      "teacherReflection": [
+        "Which children could show \"add numbers to 20 by hopping on a number line\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HOP ON"
+        ],
+        "pictures": [
+          "A frog on a number line to 20"
+        ]
+      },
+      "activities": [
+        "Frog hops to twenty"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W02-D02",
+      "title": "Make ten first",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Addition",
+      "subtopic": "Making ten then adding more",
+      "dayType": "explore",
+      "objectives": [
+        "Children will add by making ten first and then adding the rest."
+      ],
+      "successCriteria": [
+        "Fills a ten frame first",
+        "Adds the rest"
+      ],
+      "previousKnowledge": "Children can add within 10 and know doubles and halves.",
+      "vocabulary": [
+        "add",
+        "number line",
+        "ten",
+        "more",
+        "total",
+        "jump"
+      ],
+      "resources": [
+        "Ten frames",
+        "Counters in two colours",
+        "Number cards"
+      ],
+      "starter": "Say \"To add 8 and 5, let us first fill the ten frame. How many more make ten?\"",
+      "teacherActivities": [
+        "Put 8 red counters in a ten frame and ask how many more make 10.",
+        "Take 2 from the 5 yellow counters to fill the frame.",
+        "Count the 3 left and say 10 and 3 make 13.",
+        "Let pairs try 9 and 4 and 7 and 6 with their own frames."
+      ],
+      "learnerActivities": [
+        "Children say two more.",
+        "Children say the frame is full.",
+        "Children say 8 and 5 make 13.",
+        "Pair makes ten first."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put 8 red counters in a ten frame and ask how many more make 10. Children: Children say two more.",
+        "Step 2. Teacher: Take 2 from the 5 yellow counters to fill the frame. Children: Children say the frame is full.",
+        "Step 3. Teacher: Count the 3 left and say 10 and 3 make 13. Children: Children say 8 and 5 make 13.",
+        "Step 4. Teacher: Let pairs try 9 and 4 and 7 and 6 with their own frames. Children: Pair makes ten first."
+      ],
+      "practical": {
+        "title": "Fill the frame",
+        "steps": [
+          "Put the big number in the frame.",
+          "Move counters to make ten.",
+          "Add the rest."
+        ],
+        "safety": "Use large counters in frames on a table. Count all counters back in."
+      },
+      "differentiation": {
+        "support": "Use 9 and a small number with a helper.",
+        "extension": "Ask the child to explain why making ten helps."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many more make 10 from 8?",
+            "expected": "Two."
+          },
+          {
+            "question": "What is 9 and 3?",
+            "expected": "Twelve."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes ten first",
+        "Adds the rest"
+      ],
+      "conclusion": "Tidy the frames and say goodbye.",
+      "homeConnection": "Make ten with two piles of spoons at home.",
+      "teacherReflection": [
+        "Which children could show \"add by making ten first and then adding the rest\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MAKE TEN"
+        ],
+        "pictures": [
+          "A ten frame filled with counters"
+        ]
+      },
+      "activities": [
+        "Fill the frame"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W02-D03",
+      "title": "Adding practice to 20",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Addition",
+      "subtopic": "Adding with a number line",
+      "dayType": "practise",
+      "objectives": [
+        "Children will practise adding to 20 with number line and ten frame methods."
+      ],
+      "successCriteria": [
+        "Chooses a method",
+        "Adds correctly to 20"
+      ],
+      "previousKnowledge": "Children can add within 10 and know doubles and halves.",
+      "vocabulary": [
+        "add",
+        "number line",
+        "ten",
+        "more",
+        "total",
+        "jump"
+      ],
+      "resources": [
+        "Number line to 20",
+        "Ten frames",
+        "Number cards",
+        "Recording sheet"
+      ],
+      "starter": "Say \"You have two ways to add: hop on the line or make ten. Pick the one you like.\"",
+      "teacherActivities": [
+        "Model one addition both ways and say they give the same answer.",
+        "Let children pick two cards and choose a method.",
+        "Record the sentence and the method on a sheet.",
+        "Share different methods with a partner."
+      ],
+      "learnerActivities": [
+        "Children say the same answer.",
+        "Child picks a method.",
+        "Child writes the sentence.",
+        "Child tells a partner their method."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model one addition both ways and say they give the same answer. Children: Children say the same answer.",
+        "Step 2. Teacher: Let children pick two cards and choose a method. Children: Child picks a method.",
+        "Step 3. Teacher: Record the sentence and the method on a sheet. Children: Child writes the sentence.",
+        "Step 4. Teacher: Share different methods with a partner. Children: Child tells a partner their method."
+      ],
+      "practical": {
+        "title": "Two methods",
+        "steps": [
+          "Pick two cards.",
+          "Choose hop or make ten.",
+          "Write the sentence."
+        ],
+        "safety": "Use large counters and a flat line and take turns. Keep pencils in a pot and count counters back in."
+      },
+      "differentiation": {
+        "support": "Use one method with a helper.",
+        "extension": "Ask the child to add three numbers to 20."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is 7 plus 8?",
+            "expected": "Fifteen."
+          },
+          {
+            "question": "Which method did you use?",
+            "expected": "Hopping or making ten."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Adds to 20 with two methods",
+        "Writes the sentence"
+      ],
+      "conclusion": "Tidy the cards and say goodbye.",
+      "homeConnection": "Add two small numbers at home and say your method.",
+      "teacherReflection": [
+        "Which children could show \"practise adding to 20 with number line and ten frame methods\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ADD TO 20"
+        ],
+        "pictures": [
+          "A number line and ten frame"
+        ]
+      },
+      "activities": [
+        "Two methods"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W02-D04",
+      "title": "Addition stories to 20",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Addition",
+      "subtopic": "Addition stories to 20",
+      "dayType": "apply",
+      "objectives": [
+        "Children will tell and solve addition stories with totals up to 20."
+      ],
+      "successCriteria": [
+        "Tells an addition story",
+        "Solves it to 20"
+      ],
+      "previousKnowledge": "Children can add within 10 and know doubles and halves.",
+      "vocabulary": [
+        "add",
+        "number line",
+        "ten",
+        "more",
+        "total",
+        "jump"
+      ],
+      "resources": [
+        "Story cards: mangoes at market, children in class, birds in a tree",
+        "Counters",
+        "Paper and crayons"
+      ],
+      "starter": "Say \"At the market, Mama had 9 oranges. She bought 6 more. How many now?\"",
+      "teacherActivities": [
+        "Model the story with counters and say 9 + 6 = 15.",
+        "Let pairs choose a story card and act it with counters.",
+        "Draw the story and write the sentence.",
+        "Let children tell their story to the class."
+      ],
+      "learnerActivities": [
+        "Children say the sentence.",
+        "Pair acts the story.",
+        "Child draws and writes the sentence.",
+        "Child tells a story to the class."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model the story with counters and say 9 + 6 = 15. Children: Children say the sentence.",
+        "Step 2. Teacher: Let pairs choose a story card and act it with counters. Children: Pair acts the story.",
+        "Step 3. Teacher: Draw the story and write the sentence. Children: Child draws and writes the sentence.",
+        "Step 4. Teacher: Let children tell their story to the class. Children: Child tells a story to the class."
+      ],
+      "practical": {
+        "title": "Addition stories to 20",
+        "steps": [
+          "Choose a story card.",
+          "Act it with counters.",
+          "Write the sentence."
+        ],
+        "safety": "Use large counters and keep crayons in a tray. Take turns telling stories and keep paper off the floor."
+      },
+      "differentiation": {
+        "support": "Act a story with an adult.",
+        "extension": "Ask the child to make a story with two sets and a total over 15."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many altogether?",
+            "expected": "The total."
+          },
+          {
+            "question": "What is the sentence?",
+            "expected": "The number sentence."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells and solves stories to 20",
+        "Writes the sentence"
+      ],
+      "conclusion": "Share a story and say goodbye.",
+      "homeConnection": "Tell an addition story about your family.",
+      "teacherReflection": [
+        "Which children could show \"tell and solve addition stories with totals up to 20\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STORY"
+        ],
+        "pictures": [
+          "Oranges at the market"
+        ]
+      },
+      "activities": [
+        "Addition stories to 20"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W02-D05",
+      "title": "Adding to 20 check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Addition",
+      "subtopic": "Addition stories to 20",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child adding to 20 and explaining their method."
+      ],
+      "successCriteria": [
+        "Adds to 20",
+        "Explains the method"
+      ],
+      "previousKnowledge": "Children can add within 10 and know doubles and halves.",
+      "vocabulary": [
+        "add",
+        "number line",
+        "ten",
+        "more",
+        "total",
+        "jump"
+      ],
+      "resources": [
+        "Counters",
+        "Number line",
+        "Ten frames",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you add big numbers and tell me how you did it.\"",
+      "teacherActivities": [
+        "Ask the child to add 12 and 5.",
+        "Ask the child to add 8 and 6 and say how.",
+        "Ask the child to write one sentence."
+      ],
+      "learnerActivities": [
+        "Child adds and says the total.",
+        "Child adds and explains the method.",
+        "Child writes the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to add 12 and 5. Children: Child adds and says the total.",
+        "Step 2. Teacher: Ask the child to add 8 and 6 and say how. Children: Child adds and explains the method.",
+        "Step 3. Teacher: Ask the child to write one sentence. Children: Child writes the sentence."
+      ],
+      "practical": {
+        "title": "Adding to 20 check",
+        "steps": [
+          "Add a small number.",
+          "Add by making ten.",
+          "Write a sentence."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count counters back in."
+      },
+      "differentiation": {
+        "support": "Offer totals to 12 and a helper.",
+        "extension": "Ask the child to find two numbers that add to 20."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: adds with a number line; makes ten first; tells addition stories; explains the method.",
+        "questions": [
+          {
+            "question": "What is 9 plus 7?",
+            "expected": "Sixteen."
+          },
+          {
+            "question": "How did you work it out?",
+            "expected": "I made ten first or hopped."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an adding to 20 record",
+        "Adds to 20"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Add two numbers at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child adding to 20 and explaining their method\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A ten frame"
+        ]
+      },
+      "activities": [
+        "Adding to 20 check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

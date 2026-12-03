@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-NUM-T2-W04",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 2,
+  "week": 4,
+  "title": "Odd and even numbers",
+  "topic": "Number",
+  "subtopics": [
+    "Pairs and odd one out",
+    "Even numbers to 20",
+    "Odd numbers to 19"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say that even numbers make pairs with none left over and odd numbers leave one.",
+    "Children will sort numbers to 20 into odd and even."
+  ],
+  "vocabulary": [
+    "odd",
+    "even",
+    "pair",
+    "left over",
+    "twos",
+    "sort"
+  ],
+  "content": "Pairs and the odd one out, even numbers to 20, and odd numbers to 19.",
+  "teachingActivities": "Teach even as numbers that can be shared into pairs with none left over and odd as numbers that leave one odd one out; use counters in twos, children lining up in pairs and shoes; link even numbers to doubles; colour even numbers on a number line to see the pattern of ones digits 0, 2, 4, 6, 8; use mixed language: even is the same, odd leaves one.",
+  "learnerActivities": "Say whether a number to 20 is odd or even and list odd and even numbers.",
+  "resources": [
+    "Counters",
+    "Number cards to 20",
+    "A number line to 20",
+    "Two colours of crayons",
+    "Pairs of shoes",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child says if a number is odd or even and gives examples.",
+  "expectedOutcomes": [
+    "Sorts numbers to 20 into odd and even.",
+    "Explains odd and even with pairs."
+  ],
+  "crossCurricular": [
+    "Social Habits: lining up in pairs",
+    "Literacy: sorting words",
+    "Art: colouring patterns"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T2-W04-D01",
+      "title": "Pairs and the odd one out",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Pairs and odd one out",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will put objects into pairs and find whether one is left over."
+      ],
+      "successCriteria": [
+        "Makes pairs",
+        "Says when one is left over"
+      ],
+      "previousKnowledge": "Children can add and take away within 20 and know doubles and halves.",
+      "vocabulary": [
+        "odd",
+        "even",
+        "pair",
+        "left over",
+        "twos",
+        "sort"
+      ],
+      "resources": [
+        "Counters",
+        "Pairs of shoes",
+        "A puppet"
+      ],
+      "starter": "Say \"Line up in pairs. Is there someone without a partner? That one is the odd one out.\"",
+      "teacherActivities": [
+        "Ask children to line up in pairs and see if one is left over.",
+        "Put counters in pairs and count how many are left over.",
+        "Say that when none is left over the number is even.",
+        "Let pairs make pairs with different numbers of counters."
+      ],
+      "learnerActivities": [
+        "Children line up in pairs.",
+        "Children pair counters.",
+        "Children say even means no odd one.",
+        "Pair makes pairs of counters."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to line up in pairs and see if one is left over. Children: Children line up in pairs.",
+        "Step 2. Teacher: Put counters in pairs and count how many are left over. Children: Children pair counters.",
+        "Step 3. Teacher: Say that when none is left over the number is even. Children: Children say even means no odd one.",
+        "Step 4. Teacher: Let pairs make pairs with different numbers of counters. Children: Pair makes pairs of counters."
+      ],
+      "practical": {
+        "title": "Make pairs",
+        "steps": [
+          "Take some counters.",
+          "Put them in pairs.",
+          "Say if one is left over."
+        ],
+        "safety": "Use large counters on a mat and walk carefully when lining up. Count all counters back in."
+      },
+      "differentiation": {
+        "support": "Pair up to 6 counters with a helper.",
+        "extension": "Ask the child to predict if a number will have an odd one out."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Are 6 counters in pairs with none left?",
+            "expected": "Yes, none left."
+          },
+          {
+            "question": "What if one is left?",
+            "expected": "It is odd."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes pairs",
+        "Finds the odd one out"
+      ],
+      "conclusion": "Line up in pairs and say goodbye.",
+      "homeConnection": "Pair shoes at home and see if one is left.",
+      "teacherReflection": [
+        "Which children could show \"put objects into pairs and find whether one is left over\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PAIRS",
+          "ODD ONE OUT"
+        ],
+        "pictures": [
+          "Pairs of counters"
+        ]
+      },
+      "activities": [
+        "Make pairs"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W04-D02",
+      "title": "Even numbers to 20",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Even numbers to 20",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find even numbers to 20 and see the pattern."
+      ],
+      "successCriteria": [
+        "Finds even numbers",
+        "Notices the pattern of ones digits"
+      ],
+      "previousKnowledge": "Children can add and take away within 20 and know doubles and halves.",
+      "vocabulary": [
+        "odd",
+        "even",
+        "pair",
+        "left over",
+        "twos",
+        "sort"
+      ],
+      "resources": [
+        "A number line to 20",
+        "Crayons in one colour",
+        "Counters",
+        "Number cards"
+      ],
+      "starter": "Say \"Let us colour all numbers that make pairs. Which ones do you think they are?\"",
+      "teacherActivities": [
+        "Make each number from 1 to 20 with counters and pair them.",
+        "Colour the number on the line when no counter is left over.",
+        "Read the coloured numbers aloud: two, four, six, to twenty.",
+        "Look at the last digit of each coloured number."
+      ],
+      "learnerActivities": [
+        "Children pair counters for numbers.",
+        "Children colour even numbers.",
+        "Children say the even numbers.",
+        "Child says 0, 2, 4, 6 or 8."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Make each number from 1 to 20 with counters and pair them. Children: Children pair counters for numbers.",
+        "Step 2. Teacher: Colour the number on the line when no counter is left over. Children: Children colour even numbers.",
+        "Step 3. Teacher: Read the coloured numbers aloud: two, four, six, to twenty. Children: Children say the even numbers.",
+        "Step 4. Teacher: Look at the last digit of each coloured number. Children: Child says 0, 2, 4, 6 or 8."
+      ],
+      "practical": {
+        "title": "Find even numbers",
+        "steps": [
+          "Make a number with counters.",
+          "Pair the counters.",
+          "Colour even numbers."
+        ],
+        "safety": "Use crayons in a tray and large counters. Count all counters back in and keep paper on the table."
+      },
+      "differentiation": {
+        "support": "Find even numbers to 10 with a helper.",
+        "extension": "Ask the child to say if 26 or 38 is even without counters."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is 8 even?",
+            "expected": "Yes it is even."
+          },
+          {
+            "question": "What do even numbers end in?",
+            "expected": "Zero, two, four, six or eight."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds even numbers to 20",
+        "Notices the pattern"
+      ],
+      "conclusion": "Clap on even numbers and say goodbye.",
+      "homeConnection": "Count in twos at home.",
+      "teacherReflection": [
+        "Which children could show \"find even numbers to 20 and see the pattern\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "EVEN"
+        ],
+        "pictures": [
+          "Even numbers on a number line"
+        ]
+      },
+      "activities": [
+        "Find even numbers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W04-D03",
+      "title": "Odd numbers to 19",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Odd numbers to 19",
+      "dayType": "practise",
+      "objectives": [
+        "Children will find odd numbers to 19 and say why they leave one over."
+      ],
+      "successCriteria": [
+        "Finds odd numbers",
+        "Says why one is left"
+      ],
+      "previousKnowledge": "Children can add and take away within 20 and know doubles and halves.",
+      "vocabulary": [
+        "odd",
+        "even",
+        "pair",
+        "left over",
+        "twos",
+        "sort"
+      ],
+      "resources": [
+        "A number line to 20",
+        "Crayons in another colour",
+        "Counters",
+        "Number cards"
+      ],
+      "starter": "Say \"Some numbers always have an odd one out. Let us find them and colour them blue.\"",
+      "teacherActivities": [
+        "Make numbers with counters and pair them to find those with one left.",
+        "Colour the odd numbers on the line with a second colour.",
+        "Read the odd numbers aloud: one, three, five, to nineteen.",
+        "Sort number cards into odd and even hoops."
+      ],
+      "learnerActivities": [
+        "Children find numbers with one left.",
+        "Children colour odd numbers.",
+        "Children say the odd numbers.",
+        "Child sorts a card into a hoop."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Make numbers with counters and pair them to find those with one left. Children: Children find numbers with one left.",
+        "Step 2. Teacher: Colour the odd numbers on the line with a second colour. Children: Children colour odd numbers.",
+        "Step 3. Teacher: Read the odd numbers aloud: one, three, five, to nineteen. Children: Children say the odd numbers.",
+        "Step 4. Teacher: Sort number cards into odd and even hoops. Children: Child sorts a card into a hoop."
+      ],
+      "practical": {
+        "title": "Find odd numbers",
+        "steps": [
+          "Make a number with counters.",
+          "Pair the counters.",
+          "Colour the odd numbers."
+        ],
+        "safety": "Use crayons in a tray and large counters. Count all counters back in and keep hoops flat on the floor."
+      },
+      "differentiation": {
+        "support": "Find odd numbers to 9 with a helper.",
+        "extension": "Ask the child to say if a number such as 31 is odd."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is 7 odd or even?",
+            "expected": "Odd."
+          },
+          {
+            "question": "What is left over in an odd number?",
+            "expected": "One."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds odd numbers to 19",
+        "Sorts odd and even"
+      ],
+      "conclusion": "Tidy the hoops and say goodbye.",
+      "homeConnection": "Find odd and even house numbers on your street.",
+      "teacherReflection": [
+        "Which children could show \"find odd numbers to 19 and say why they leave one over\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ODD"
+        ],
+        "pictures": [
+          "Odd and even hoops"
+        ]
+      },
+      "activities": [
+        "Find odd numbers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W04-D04",
+      "title": "Odd and even game",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Even numbers to 20",
+      "dayType": "apply",
+      "objectives": [
+        "Children will play a game to say whether a number is odd or even and give a reason."
+      ],
+      "successCriteria": [
+        "Says odd or even",
+        "Gives a reason"
+      ],
+      "previousKnowledge": "Children can add and take away within 20 and know doubles and halves.",
+      "vocabulary": [
+        "odd",
+        "even",
+        "pair",
+        "left over",
+        "twos",
+        "sort"
+      ],
+      "resources": [
+        "Number cards to 20",
+        "Counters",
+        "Two hoops",
+        "Dice"
+      ],
+      "starter": "Say \"Roll the dice and add. Is the answer odd or even? Prove it with counters.\"",
+      "teacherActivities": [
+        "Model the game and show how counters prove odd or even.",
+        "Let pairs roll two dice, add and decide odd or even.",
+        "Check with counters in pairs.",
+        "Ask what always happens when you add two even numbers."
+      ],
+      "learnerActivities": [
+        "Children watch the model.",
+        "Pair rolls and decides.",
+        "Child checks with counters.",
+        "Child says the answer is even."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model the game and show how counters prove odd or even. Children: Children watch the model.",
+        "Step 2. Teacher: Let pairs roll two dice, add and decide odd or even. Children: Pair rolls and decides.",
+        "Step 3. Teacher: Check with counters in pairs. Children: Child checks with counters.",
+        "Step 4. Teacher: Ask what always happens when you add two even numbers. Children: Child says the answer is even."
+      ],
+      "practical": {
+        "title": "Odd or even game",
+        "steps": [
+          "Roll two dice.",
+          "Add the numbers.",
+          "Prove odd or even."
+        ],
+        "safety": "Roll dice in a tray and play at a table. Count all counters and dice back in."
+      },
+      "differentiation": {
+        "support": "Roll one dice with a helper.",
+        "extension": "Ask the child to find a rule for adding two odd numbers."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is 3 plus 5?",
+            "expected": "Eight and it is even."
+          },
+          {
+            "question": "How do you know?",
+            "expected": "No counter is left over."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says odd or even in a game",
+        "Gives a reason"
+      ],
+      "conclusion": "Tidy the dice and say goodbye.",
+      "homeConnection": "Play an odd or even game with a family member.",
+      "teacherReflection": [
+        "Which children could show \"play a game to say whether a number is odd or even and give a reason\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ODD OR EVEN"
+        ],
+        "pictures": [
+          "Dice and counters"
+        ]
+      },
+      "activities": [
+        "Odd or even game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T2-W04-D05",
+      "title": "Odd and even check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 2,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Odd numbers to 19",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child saying whether numbers to 20 are odd or even."
+      ],
+      "successCriteria": [
+        "Says odd or even",
+        "Gives examples"
+      ],
+      "previousKnowledge": "Children can add and take away within 20 and know doubles and halves.",
+      "vocabulary": [
+        "odd",
+        "even",
+        "pair",
+        "left over",
+        "twos",
+        "sort"
+      ],
+      "resources": [
+        "Counters",
+        "Number cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about odd and even numbers.\"",
+      "teacherActivities": [
+        "Show a number card and ask odd or even.",
+        "Ask the child to prove it with counters.",
+        "Ask the child to give two odd and two even numbers."
+      ],
+      "learnerActivities": [
+        "Child says odd or even.",
+        "Child proves it with counters.",
+        "Child gives examples."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a number card and ask odd or even. Children: Child says odd or even.",
+        "Step 2. Teacher: Ask the child to prove it with counters. Children: Child proves it with counters.",
+        "Step 3. Teacher: Ask the child to give two odd and two even numbers. Children: Child gives examples."
+      ],
+      "practical": {
+        "title": "Odd and even check",
+        "steps": [
+          "Say odd or even.",
+          "Prove with counters.",
+          "Give examples."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count counters back in."
+      },
+      "differentiation": {
+        "support": "Offer numbers to 10 and a helper.",
+        "extension": "Ask the child to say a number over 30 and decide."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: makes pairs; names even numbers; names odd numbers; explains with counters.",
+        "questions": [
+          {
+            "question": "Is 13 odd or even?",
+            "expected": "Odd."
+          },
+          {
+            "question": "Is 16 odd or even?",
+            "expected": "Even."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an odd and even record",
+        "Says odd or even"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Say if numbers at home are odd or even.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child saying whether numbers to 20 are odd or even\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Odd and even hoops"
+        ]
+      },
+      "activities": [
+        "Odd and even check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
