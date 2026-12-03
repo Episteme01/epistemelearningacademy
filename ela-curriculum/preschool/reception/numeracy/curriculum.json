@@ -1,0 +1,917 @@
+{
+  "id": "ELA-PS-REC-NUM",
+  "title": "Reception Numeracy",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "level": "Early Years",
+  "philosophy": "Numeracy in Reception is where number becomes confident, flexible and joyful. Children handle real objects, tell number stories, play games and talk about what they notice until number feels like a friend and not a test. ELA's Reception Numeracy keeps every idea concrete and local: counting seeds, bottle tops, bean bags and market goods, sharing groundnuts, measuring with hand spans and cups, and using play naira in the class shop. Children explain their thinking aloud, use the language of mathematics correctly and learn that a mistake is a chance to look again. Written number work is introduced gently and always follows practical work.",
+  "rationale": "This programme builds on Nursery 2 Numeracy. Nursery 2 children counted to 20, added and took away with objects, met number bonds and doubles, solid shapes, measures, time, money and simple graphs. Reception children deepen each strand and begin to record: they count to 50 and beyond in tens, compare and order numbers, add and subtract within 20 with objects, pictures and number sentences, learn doubles, halves, odd and even, explore shapes and their features, measure with units, tell the time to the hour and half hour, use play money, share equally and read simple graphs. Term 1 secures counting, comparing and number bonds and introduces number sentences and shapes. Term 2 extends to 20, doubles and halves, odd and even, measures and solid shapes. Term 3 teaches counting in twos, fives and tens, time, money, sharing, data, position and problem solving, and prepares children for Year 1. All materials are cheap and found locally.",
+  "aims": [
+    "To count, read, write and order numbers to 50 and count in tens to 100.",
+    "To add and subtract within 20 using objects, pictures and number sentences.",
+    "To know number bonds to 10, doubles and halves of small numbers and odd and even.",
+    "To name and describe flat and solid shapes and to make and continue patterns.",
+    "To measure length, weight, capacity and time with non-standard units and to use play money.",
+    "To share equally, collect data and solve simple number problems and explain how."
+  ],
+  "learningOutcomes": [
+    "Counts reliably to 50 and counts in tens to 100.",
+    "Reads, writes and orders numbers to 20 and recognises numbers to 50.",
+    "Adds and subtracts within 10 securely and within 20 with objects.",
+    "Knows number bonds to 10 and doubles and halves of small numbers.",
+    "Names and describes flat and solid shapes and continues patterns.",
+    "Compares and measures length, weight and capacity and tells the time to the hour and half hour.",
+    "Uses play money to pay and give change for small amounts.",
+    "Shares equally, makes a tally and reads a simple graph and solves a number problem and says how."
+  ],
+  "developmentalExpectations": [
+    "Children learn number by handling real things and moving, so every lesson includes a practical activity.",
+    "Understanding comes before recording: children say and show before they write.",
+    "Language matters: children are asked to explain how they know and to use words such as more, fewer, altogether, left and equal.",
+    "Concentration is growing but still short, so each lesson has several brief activities, a game and movement.",
+    "Errors are normal and are used to teach, never to shame."
+  ],
+  "keyCompetencies": [
+    "Counting, ordering and comparing numbers.",
+    "Adding, subtracting and number bonds.",
+    "Shape, pattern and measure.",
+    "Time, money and data.",
+    "Reasoning and explaining."
+  ],
+  "strands": [
+    {
+      "id": "NC",
+      "title": "Number and counting",
+      "description": "Counting to 50 and beyond in tens, numerals, comparing, ordering and odd and even."
+    },
+    {
+      "id": "OP",
+      "title": "Early operations",
+      "description": "Adding and subtracting within 20, number bonds, doubles, halves and sharing."
+    },
+    {
+      "id": "SH",
+      "title": "Shape and pattern",
+      "description": "Flat shapes, solid shapes, sorting and repeating patterns."
+    },
+    {
+      "id": "MS",
+      "title": "Measures, time and money",
+      "description": "Length, weight, capacity, time, days and play money."
+    },
+    {
+      "id": "PS",
+      "title": "Position, data and problem solving",
+      "description": "Position and direction, ordinal numbers, tallies, graphs and number problems."
+    }
+  ],
+  "priorKnowledge": "Children are expected to count to 20, recognise numerals to 20, add and take away with objects within 10, know bonds to 10 with support, name flat and solid shapes, compare length, weight and capacity, and know the days and play money (Nursery 2 Numeracy). Use the first two weeks to observe how each child counts and talks about number and record it as the baseline. Do not assume every child has had these experiences.",
+  "yearProgression": [
+    "Term 1 teaches counting to 20 and 50, comparing and ordering, adding and taking away within 10, number bonds to 10, shape features, sorting and patterns and number games.",
+    "Term 2 teaches doubles and halves, adding and taking away within 20, odd and even, problem solving, length and height, weight and capacity and solid shapes.",
+    "Term 3 teaches counting in twos, fives and tens, time, money, sharing, tallies and graphs, position and direction, ordinal numbers, number stories and getting ready for Year 1."
+  ],
+  "assessmentPrinciples": [
+    "Assessment is by watching, listening and recording what children say, do and show with objects. Written tasks are short and only after practical work.",
+    "Levels Emerging, Developing, Secure and Exceeding follow the lesson success criteria (see ASSESSMENT_FRAMEWORK.md).",
+    "Check understanding by asking children to explain how they know and to show with objects.",
+    "Share with parents in plain language, always with a strength, a next step and a home idea."
+  ],
+  "inclusion": [
+    "Every lesson has a support and an extension version.",
+    "Offer concrete objects and pictures for children who find abstract number hard and let children answer by showing.",
+    "Use home languages for counting and number words alongside English.",
+    "Allow extra time and smaller numbers for children who need it and bigger numbers for those who are ready.",
+    "Refer any child with persistent difficulty with number, sorting or memory to the school's special needs lead."
+  ],
+  "crossCurricular": [
+    "Literacy: number words, number stories and explaining how we know.",
+    "Science: measuring, sorting and recording.",
+    "Social Habits: sharing, taking turns and working in teams.",
+    "EYFS mapping: Mathematics and Communication and Language (see STANDARDS_ALIGNMENT.md)."
+  ],
+  "parentConnection": [
+    "Every lesson ends with a short home idea that uses everyday objects and talk.",
+    "Parents are invited to count, measure and sort at home during daily routines.",
+    "Families are invited to share local number games and rhymes."
+  ],
+  "scopeAndSequence": [
+    {
+      "term": 1,
+      "week": 1,
+      "weekId": "ELA-PS-REC-NUM-T1-W01",
+      "topic": "Counting",
+      "subtopics": [
+        "Counting forwards to 20",
+        "Counting backwards from 20",
+        "Counting objects accurately"
+      ],
+      "objectives": [
+        "Children will count forwards and backwards within 20 with confidence.",
+        "Children will count a set of objects accurately by touching each one once."
+      ],
+      "vocabulary": [
+        "count",
+        "forwards",
+        "backwards",
+        "number",
+        "how many",
+        "altogether"
+      ],
+      "expectedOutcomes": [
+        "Counts forwards and backwards within 20.",
+        "Counts up to 20 objects accurately."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 2,
+      "weekId": "ELA-PS-REC-NUM-T1-W02",
+      "topic": "Counting",
+      "subtopics": [
+        "Counting to 30",
+        "Counting to 50 in tens and ones",
+        "Reading and writing numbers to 20"
+      ],
+      "objectives": [
+        "Children will count to 30 and then to 50 using tens and ones.",
+        "Children will read and write numerals to 20."
+      ],
+      "vocabulary": [
+        "tens",
+        "ones",
+        "thirty",
+        "forty",
+        "fifty",
+        "numeral"
+      ],
+      "expectedOutcomes": [
+        "Counts aloud to 50.",
+        "Writes numerals to 20."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 3,
+      "weekId": "ELA-PS-REC-NUM-T1-W03",
+      "topic": "Number",
+      "subtopics": [
+        "More, fewer and the same",
+        "Greater than and less than",
+        "Putting numbers in order"
+      ],
+      "objectives": [
+        "Children will compare two sets and two numbers using more, fewer, greater and less.",
+        "Children will order numbers to 20 from smallest to largest."
+      ],
+      "vocabulary": [
+        "more",
+        "fewer",
+        "same",
+        "greater",
+        "less",
+        "order"
+      ],
+      "expectedOutcomes": [
+        "Says which set or number is greater.",
+        "Orders numbers to 20."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 4,
+      "weekId": "ELA-PS-REC-NUM-T1-W04",
+      "topic": "Addition",
+      "subtopics": [
+        "Adding by combining two groups",
+        "Adding by counting on",
+        "Writing addition sentences"
+      ],
+      "objectives": [
+        "Children will add two groups by combining and counting all and by counting on.",
+        "Children will write a simple addition sentence using plus and equals."
+      ],
+      "vocabulary": [
+        "add",
+        "plus",
+        "equals",
+        "altogether",
+        "count on",
+        "sum"
+      ],
+      "expectedOutcomes": [
+        "Adds two numbers within 10.",
+        "Writes an addition sentence."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 5,
+      "weekId": "ELA-PS-REC-NUM-T1-W05",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Counting and comparing games",
+        "Adding games",
+        "Number card and dice games"
+      ],
+      "objectives": [
+        "Children will practise counting, comparing and adding in games.",
+        "Children will play number card and dice games fairly and talk about their moves."
+      ],
+      "vocabulary": [
+        "game",
+        "dice",
+        "card",
+        "score",
+        "turn",
+        "winner"
+      ],
+      "expectedOutcomes": [
+        "Plays a counting game by the rules.",
+        "Adds the numbers on two dice."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 6,
+      "weekId": "ELA-PS-REC-NUM-T1-W06",
+      "topic": "Subtraction",
+      "subtopics": [
+        "Taking away objects",
+        "Counting back",
+        "Writing subtraction sentences"
+      ],
+      "objectives": [
+        "Children will take away from a group of up to 10 and say how many are left.",
+        "Children will write a simple subtraction sentence using minus and equals."
+      ],
+      "vocabulary": [
+        "take away",
+        "minus",
+        "left",
+        "count back",
+        "fewer",
+        "subtract"
+      ],
+      "expectedOutcomes": [
+        "Takes away within 10.",
+        "Writes a subtraction sentence."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 7,
+      "weekId": "ELA-PS-REC-NUM-T1-W07",
+      "topic": "Number",
+      "subtopics": [
+        "Pairs that make 5",
+        "Pairs that make 10",
+        "Number bonds with ten frames"
+      ],
+      "objectives": [
+        "Children will find pairs of numbers that make 5 and 10.",
+        "Children will use ten frames to show and record number bonds."
+      ],
+      "vocabulary": [
+        "bond",
+        "pair",
+        "ten frame",
+        "make",
+        "total",
+        "partner"
+      ],
+      "expectedOutcomes": [
+        "Names pairs that make 10.",
+        "Shows a number bond on a ten frame."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 8,
+      "weekId": "ELA-PS-REC-NUM-T1-W08",
+      "topic": "Shape",
+      "subtopics": [
+        "Circle, square, rectangle and triangle",
+        "Sides and corners",
+        "Making pictures with shapes"
+      ],
+      "objectives": [
+        "Children will name and describe flat shapes by their sides and corners.",
+        "Children will make a picture from shapes and say which shapes they used."
+      ],
+      "vocabulary": [
+        "circle",
+        "square",
+        "rectangle",
+        "triangle",
+        "side",
+        "corner"
+      ],
+      "expectedOutcomes": [
+        "Names four flat shapes.",
+        "Counts the sides and corners of a shape."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 9,
+      "weekId": "ELA-PS-REC-NUM-T1-W09",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Sorting by more than one rule",
+        "Continuing patterns",
+        "Making our own patterns"
+      ],
+      "objectives": [
+        "Children will sort objects by two rules and explain the rules.",
+        "Children will continue and make repeating patterns with objects and shapes."
+      ],
+      "vocabulary": [
+        "sort",
+        "rule",
+        "pattern",
+        "repeat",
+        "next",
+        "colour"
+      ],
+      "expectedOutcomes": [
+        "Sorts by two rules.",
+        "Continues a repeating pattern."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 10,
+      "weekId": "ELA-PS-REC-NUM-T1-W10",
+      "topic": "Revision and assessment",
+      "subtopics": [
+        "Revising counting, comparing and adding",
+        "Revising taking away, bonds and shapes",
+        "Term 1 celebration and record"
+      ],
+      "objectives": [
+        "Children will revisit this term's number ideas through games.",
+        "Children will celebrate what they have learned."
+      ],
+      "vocabulary": [
+        "count",
+        "add",
+        "take away",
+        "bond",
+        "shape",
+        "pattern"
+      ],
+      "expectedOutcomes": [
+        "Joins in number games with confidence.",
+        "Shows a maths skill they are proud of."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 1,
+      "weekId": "ELA-PS-REC-NUM-T2-W01",
+      "topic": "Number",
+      "subtopics": [
+        "Doubles to 10",
+        "Halves of even numbers",
+        "Doubles and halves in real life"
+      ],
+      "objectives": [
+        "Children will double numbers to 5 and find halves of even numbers to 10.",
+        "Children will use doubles and halves to solve real problems."
+      ],
+      "vocabulary": [
+        "double",
+        "half",
+        "twice",
+        "share",
+        "equal",
+        "even"
+      ],
+      "expectedOutcomes": [
+        "Doubles numbers to 5.",
+        "Halves even numbers to 10."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 2,
+      "weekId": "ELA-PS-REC-NUM-T2-W02",
+      "topic": "Addition",
+      "subtopics": [
+        "Adding with a number line",
+        "Making ten then adding more",
+        "Addition stories to 20"
+      ],
+      "objectives": [
+        "Children will add within 20 using a number line and objects.",
+        "Children will use making ten to add numbers that cross ten."
+      ],
+      "vocabulary": [
+        "add",
+        "number line",
+        "ten",
+        "more",
+        "total",
+        "jump"
+      ],
+      "expectedOutcomes": [
+        "Adds within 20 with objects.",
+        "Uses a number line to add."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 3,
+      "weekId": "ELA-PS-REC-NUM-T2-W03",
+      "topic": "Subtraction",
+      "subtopics": [
+        "Taking away with a number line",
+        "Finding the difference",
+        "Subtraction stories to 20"
+      ],
+      "objectives": [
+        "Children will take away within 20 using a number line and objects.",
+        "Children will find how many more one number is than another."
+      ],
+      "vocabulary": [
+        "take away",
+        "difference",
+        "left",
+        "number line",
+        "how many more",
+        "fewer"
+      ],
+      "expectedOutcomes": [
+        "Takes away within 20 with objects.",
+        "Finds a simple difference."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 4,
+      "weekId": "ELA-PS-REC-NUM-T2-W04",
+      "topic": "Number",
+      "subtopics": [
+        "Pairs and odd one out",
+        "Even numbers to 20",
+        "Odd numbers to 19"
+      ],
+      "objectives": [
+        "Children will say that even numbers make pairs with none left over and odd numbers leave one.",
+        "Children will sort numbers to 20 into odd and even."
+      ],
+      "vocabulary": [
+        "odd",
+        "even",
+        "pair",
+        "left over",
+        "twos",
+        "sort"
+      ],
+      "expectedOutcomes": [
+        "Sorts numbers to 20 into odd and even.",
+        "Explains odd and even with pairs."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 5,
+      "weekId": "ELA-PS-REC-NUM-T2-W05",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Choosing add or take away",
+        "Number puzzles",
+        "Explaining how I know"
+      ],
+      "objectives": [
+        "Children will choose whether to add or take away to solve a story problem.",
+        "Children will explain how they solved a problem using objects or drawings."
+      ],
+      "vocabulary": [
+        "problem",
+        "solve",
+        "puzzle",
+        "explain",
+        "because",
+        "check"
+      ],
+      "expectedOutcomes": [
+        "Solves a number story problem.",
+        "Explains how they solved it."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 6,
+      "weekId": "ELA-PS-REC-NUM-T2-W06",
+      "topic": "Measures",
+      "subtopics": [
+        "Measuring with hand spans and cubes",
+        "Longer and shorter, taller and shorter",
+        "Ordering by length"
+      ],
+      "objectives": [
+        "Children will measure length with the same units laid end to end.",
+        "Children will compare and order three or more objects by length or height."
+      ],
+      "vocabulary": [
+        "measure",
+        "length",
+        "height",
+        "longer",
+        "shorter",
+        "unit"
+      ],
+      "expectedOutcomes": [
+        "Measures with non-standard units.",
+        "Orders three objects by length."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 7,
+      "weekId": "ELA-PS-REC-NUM-T2-W07",
+      "topic": "Measures",
+      "subtopics": [
+        "Heavier and lighter on a balance",
+        "Full, empty and holds more",
+        "Measuring capacity with cups"
+      ],
+      "objectives": [
+        "Children will compare weights using a balance and say which is heavier and lighter.",
+        "Children will compare capacities and measure with cups."
+      ],
+      "vocabulary": [
+        "heavy",
+        "light",
+        "balance",
+        "full",
+        "empty",
+        "capacity"
+      ],
+      "expectedOutcomes": [
+        "Compares weights on a balance.",
+        "Measures capacity with cups."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 8,
+      "weekId": "ELA-PS-REC-NUM-T2-W08",
+      "topic": "Shape",
+      "subtopics": [
+        "Cube, cuboid, sphere and cylinder",
+        "Faces, edges and corners",
+        "Building with solid shapes"
+      ],
+      "objectives": [
+        "Children will name solid shapes and describe them by faces, edges and curves.",
+        "Children will build a model and say which solid shapes they used."
+      ],
+      "vocabulary": [
+        "cube",
+        "cuboid",
+        "sphere",
+        "cylinder",
+        "face",
+        "edge"
+      ],
+      "expectedOutcomes": [
+        "Names four solid shapes.",
+        "Describes a solid shape."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 9,
+      "weekId": "ELA-PS-REC-NUM-T2-W09",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Counting and measuring plants",
+        "Sorting garden things",
+        "Garden number stories"
+      ],
+      "objectives": [
+        "Children will use counting, measuring and sorting in a real garden or outdoor space.",
+        "Children will tell number stories about what they find."
+      ],
+      "vocabulary": [
+        "plant",
+        "leaf",
+        "measure",
+        "count",
+        "sort",
+        "story"
+      ],
+      "expectedOutcomes": [
+        "Counts and measures in the garden.",
+        "Tells a number story."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 10,
+      "weekId": "ELA-PS-REC-NUM-T2-W10",
+      "topic": "Revision and assessment",
+      "subtopics": [
+        "Revising doubles, halves and odd and even",
+        "Revising adding, taking away and measures",
+        "Term 2 celebration and record"
+      ],
+      "objectives": [
+        "Children will revisit this term's number ideas through games.",
+        "Children will celebrate what they have learned."
+      ],
+      "vocabulary": [
+        "double",
+        "half",
+        "odd",
+        "even",
+        "measure",
+        "solid"
+      ],
+      "expectedOutcomes": [
+        "Joins in number games with confidence.",
+        "Shows a maths skill they are proud of."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 1,
+      "weekId": "ELA-PS-REC-NUM-T3-W01",
+      "topic": "Number",
+      "subtopics": [
+        "Counting in twos",
+        "Counting in fives",
+        "Counting in tens to 100"
+      ],
+      "objectives": [
+        "Children will count in twos, fives and tens using objects, hands and a number line.",
+        "Children will count in tens to 100."
+      ],
+      "vocabulary": [
+        "twos",
+        "fives",
+        "tens",
+        "hundred",
+        "skip count",
+        "pattern"
+      ],
+      "expectedOutcomes": [
+        "Counts in twos, fives and tens.",
+        "Counts in tens to 100."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 2,
+      "weekId": "ELA-PS-REC-NUM-T3-W02",
+      "topic": "Measures",
+      "subtopics": [
+        "Days, weeks and months",
+        "Telling the time to the hour",
+        "Half past"
+      ],
+      "objectives": [
+        "Children will order the days of the week and the months of the year.",
+        "Children will tell the time to the hour and half hour on a clock."
+      ],
+      "vocabulary": [
+        "hour",
+        "minute",
+        "clock",
+        "o'clock",
+        "half past",
+        "month"
+      ],
+      "expectedOutcomes": [
+        "Tells the time to the hour.",
+        "Names the days and some months."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 3,
+      "weekId": "ELA-PS-REC-NUM-T3-W03",
+      "topic": "Measures",
+      "subtopics": [
+        "Coins and notes",
+        "Paying for things",
+        "Giving change"
+      ],
+      "objectives": [
+        "Children will name play coins and notes and say their value.",
+        "Children will pay for small amounts and give simple change using play money."
+      ],
+      "vocabulary": [
+        "coin",
+        "note",
+        "naira",
+        "pay",
+        "change",
+        "cost"
+      ],
+      "expectedOutcomes": [
+        "Names play coins and notes.",
+        "Pays for an item with play money."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 4,
+      "weekId": "ELA-PS-REC-NUM-T3-W04",
+      "topic": "Operations",
+      "subtopics": [
+        "Sharing equally",
+        "Making equal groups",
+        "Remainders: what is left over"
+      ],
+      "objectives": [
+        "Children will share objects equally and make equal groups.",
+        "Children will say what is left over when a share is not exact."
+      ],
+      "vocabulary": [
+        "share",
+        "equal",
+        "group",
+        "each",
+        "left over",
+        "fair"
+      ],
+      "expectedOutcomes": [
+        "Shares objects equally.",
+        "Says what is left over."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 5,
+      "weekId": "ELA-PS-REC-NUM-T3-W05",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Making a tally",
+        "Making a picture graph",
+        "Reading a graph"
+      ],
+      "objectives": [
+        "Children will collect data with tally marks and make a picture graph.",
+        "Children will read a graph and answer questions about it."
+      ],
+      "vocabulary": [
+        "tally",
+        "graph",
+        "data",
+        "most",
+        "least",
+        "question"
+      ],
+      "expectedOutcomes": [
+        "Makes a tally and a graph.",
+        "Reads a graph to answer questions."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 6,
+      "weekId": "ELA-PS-REC-NUM-T3-W06",
+      "topic": "Position",
+      "subtopics": [
+        "Left and right",
+        "Giving and following directions",
+        "Making a simple map"
+      ],
+      "objectives": [
+        "Children will use left and right and describe where things are.",
+        "Children will give and follow directions and make a simple map."
+      ],
+      "vocabulary": [
+        "left",
+        "right",
+        "forward",
+        "turn",
+        "map",
+        "direction"
+      ],
+      "expectedOutcomes": [
+        "Uses left and right correctly.",
+        "Follows simple directions."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 7,
+      "weekId": "ELA-PS-REC-NUM-T3-W07",
+      "topic": "Number",
+      "subtopics": [
+        "First to twentieth",
+        "Number lines to 20",
+        "Missing numbers"
+      ],
+      "objectives": [
+        "Children will use ordinal numbers to describe position in a line.",
+        "Children will use a number line and find missing numbers to 20."
+      ],
+      "vocabulary": [
+        "first",
+        "second",
+        "third",
+        "last",
+        "missing",
+        "number line"
+      ],
+      "expectedOutcomes": [
+        "Uses ordinal numbers to tenth.",
+        "Finds a missing number on a line."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 8,
+      "weekId": "ELA-PS-REC-NUM-T3-W08",
+      "topic": "Problem solving",
+      "subtopics": [
+        "Writing number stories",
+        "Two-step problems",
+        "Checking my answer"
+      ],
+      "objectives": [
+        "Children will make and solve number stories with objects and number sentences.",
+        "Children will solve two-step problems and check their answers."
+      ],
+      "vocabulary": [
+        "story",
+        "problem",
+        "step",
+        "check",
+        "answer",
+        "sentence"
+      ],
+      "expectedOutcomes": [
+        "Tells and solves a number story.",
+        "Checks an answer."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 9,
+      "weekId": "ELA-PS-REC-NUM-T3-W09",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Counting and number sentences",
+        "Measures, time and money",
+        "Our Reception maths book"
+      ],
+      "objectives": [
+        "Children will practise the key number skills for Year 1 in games and activities.",
+        "Children will make a maths book that shows what they can do."
+      ],
+      "vocabulary": [
+        "number",
+        "add",
+        "measure",
+        "time",
+        "money",
+        "ready"
+      ],
+      "expectedOutcomes": [
+        "Shows key number skills.",
+        "Makes a maths book page."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 10,
+      "weekId": "ELA-PS-REC-NUM-T3-W10",
+      "topic": "Revision and assessment",
+      "subtopics": [
+        "Revising number, adding and taking away",
+        "Revising measures, time, money and data",
+        "Celebration and end-of-year record"
+      ],
+      "objectives": [
+        "Children will revisit this year's number ideas through games.",
+        "Children will celebrate the year and say goodbye to Reception."
+      ],
+      "vocabulary": [
+        "number",
+        "add",
+        "measure",
+        "time",
+        "money",
+        "graph"
+      ],
+      "expectedOutcomes": [
+        "Joins in number games with confidence.",
+        "Shows a maths skill they are proud of."
+      ]
+    }
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft"
+}
