@@ -6,10 +6,10 @@ Updated at the end of every batch. Counts come from `tools/validate.mjs`; see `v
 
 | Item | Done | Target |
 | --- | --- | --- |
-| Programmes complete | 12 (all four Toddler subjects; all four Nursery 1 subjects; Nursery 2 Numeracy, Literacy, Science and Social Habits; all draft) | 16 |
-| Programme frameworks written | 12 (all Toddler and Nursery 1 subjects and all four Nursery 2 subjects; each with 30-week scope and sequence) | 16 |
-| Weekly plans | 360 | 480 |
-| Daily lessons | 1,800 | 2,400 |
+| Programmes complete | 14 (all four Toddler subjects; all four Nursery 1 subjects; all four Nursery 2 subjects; Reception Numeracy and Literacy; all draft) | 16 |
+| Programme frameworks written | 14 (all Toddler, Nursery 1 and Nursery 2 subjects and Reception Numeracy and Literacy; each with 30-week scope and sequence) | 16 |
+| Weekly plans | 420 | 480 |
+| Daily lessons | 2,100 | 2,400 |
 
 ## Batch log
 
@@ -31,6 +31,8 @@ Updated at the end of every batch. Counts come from `tools/validate.mjs`; see `v
 | 12 | Nursery 2 Literacy complete: framework, 30-week scope following shared/phonics-sequence.md (Set 4 in Term 1, Set 5 in Term 2, digraphs sh ch th ng in Term 3), Terms 1 to 3 (150 lessons) and term schemes of work | Passes validator (0 errors); 501 warnings across ten programmes, mostly short Day 5 presentations | Status draft. Needs a phonics-trained teacher to check pure-sound guidance, especially /h/, /ks/, /kw/, /th/ and /ng/. Original rhyme (Wet Dog on a Log) and story (Ade and the Lost Hen) were written for ELA and should be read aloud once before use. The tricky words he, me, be, is, his, has, we, you, they, are, was and all are ELA's choice, not from a named scheme |
 | 13 | Nursery 2 Science complete: framework, 30-week scope (five strands), Terms 1 to 3 (150 lessons) and term schemes of work (batches 13 and 14) | Passes validator (0 errors); 529 warnings across eleven programmes, mostly short Day 5 presentations | Status draft. Untested with children. Practicals involving water, ice, balloons (teacher only), clay, torches and sealed batteries, filters, garden work and litter picking need a school safety read-through; the electricity-safety week uses pictures and a sealed torch only, with no mains equipment. |
 | 14 | Nursery 2 Social Habits complete: framework, 30-week scope (six strands), Terms 1 to 3 (150 lessons) and term schemes of work. The Nursery 2 class is now complete (600 lessons) | Passes validator (0 errors); 559 warnings across twelve programmes, mostly short Day 5 presentations | Status draft. Untested with children. T3 Week 6 (staying safe and body safety) needs a safeguarding lead check and a parent notice before teaching. Week 7 (Nigeria) uses only the flag colours and the school's own routines, with no anthem or pledge wording. Week 8 (culture, festivals and beliefs) needs parent input and allergy and dietary checks. Bullying, anger and worry lessons use puppets and stories only; staff must follow the school pastoral and safeguarding policy for any real disclosure. |
+| 15 | Reception Numeracy complete: framework, 30-week scope (five strands), Terms 1 to 3 (150 lessons) and term schemes of work (batch 16) | Passes validator (0 errors); 593 warnings across thirteen programmes, mostly short Day 5 presentations | Status draft. Untested with children. Money weeks (T3 Week 3) use play money only and never real coins or notes; sharing and grouping, pouring and garden weeks use play fruit, counters, dry rice or sand rather than real food, with spills mopped and no tasting of plants; time, solid shapes and garden lessons need a school safety read-through (clean smooth tins, low ramps, supervised outdoor area, hats and handwashing); surveys avoid food and health questions. Teachers staple the maths book, never children. |
+| 16 | Reception Literacy complete: framework, 30-week scope (five strands), Terms 1 to 3 (150 lessons) and term schemes of work (batch 17). Follows shared/phonics-sequence.md: ai, ee, igh, oa in Term 1; long and short oo, two-syllable words, s endings in Term 2; consonant clusters, tricky words and punctuation in Term 3 | Passes validator (0 errors); 624 warnings across fourteen programmes, mostly short Day 5 presentations | Status draft. Untested with children. Vowel digraph pronunciation (including the two sounds of oo and the three-letter igh) must be checked by a phonics-trained teacher before teaching. Tricky words, stories (Ade and the Goat) and the moon poem are original ELA text; no published rhymes or books are reproduced. Stories, poems and cards for families avoid home addresses and phone numbers; the book-handling, sand-tray, dry-wipe pen and display-pin notes in the lessons need a school safety read-through. Teachers staple books and pin displays, never children. |
 
 ## Remaining for Toddler Numeracy and Literacy
 
@@ -40,7 +42,7 @@ Updated at the end of every batch. Counts come from `tools/validate.mjs`; see `v
 
 ## Remaining programmes (not started)
 
-Reception (all four subjects: Numeracy, Literacy, Science, Social Habits). Each needs a framework, scope and 150 lessons.
+Reception Science and Social Habits. Each needs a framework, scope and 150 lessons.
 
 ## Status of everything written
 
