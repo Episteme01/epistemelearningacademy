@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-LIT-T3-W09",
+  "class": "Reception",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 9,
+  "title": "Ready for Year 1",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Reading and spelling review",
+    "My reading and writing book",
+    "Sharing what I can do"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will review their reading and spelling and make a personal reading and writing book.",
+    "Children will share what they can do with a friend or adult."
+  ],
+  "vocabulary": [
+    "read",
+    "write",
+    "book",
+    "proud",
+    "share",
+    "year"
+  ],
+  "content": "Reading and spelling review, my reading and writing book, and sharing what I can do.",
+  "teachingActivities": "Consolidate the Reception year without pressure: review reading and spelling through short games, let children choose favourite activities and gather each child's best work into a Reception reading and writing book with a front cover, pages for sounds, words, sentences, a story and a self-assessment page with smiley faces; remind children and parents that Year 1 will build on what they know; ask each child to share what they can do with a friend or adult; keep the mood confident and calm.",
+  "learnerActivities": "Review Reception reading and writing and make a personal reading and writing book.",
+  "resources": [
+    "Sound and word cards",
+    "Sentence strips",
+    "Children's earlier work",
+    "Paper for books",
+    "Crayons and glue sticks",
+    "Smiley face stickers"
+  ],
+  "assessment": "Observe whether each child shows secure reading and spelling skills and can explain what they are proud of.",
+  "expectedOutcomes": [
+    "Shows secure reading and spelling skills.",
+    "Shares their book with others."
+  ],
+  "crossCurricular": [
+    "Social Habits: confidence and pride",
+    "Numeracy: counting pages",
+    "Creative Development: book covers"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-LIT-T3-W09-D01",
+      "title": "Reading review",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Reading and spelling review",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will review reading words, tricky words and sentences through quick games."
+      ],
+      "successCriteria": [
+        "Reads words and sentences",
+        "Reads tricky words"
+      ],
+      "previousKnowledge": "Children can read books, write for real purposes and use basic punctuation.",
+      "vocabulary": [
+        "read",
+        "write",
+        "book",
+        "proud",
+        "share",
+        "year"
+      ],
+      "resources": [
+        "Word cards",
+        "Tricky word cards",
+        "Sentence strips",
+        "Hoops"
+      ],
+      "starter": "Say \"Show me what a super reader you are. Read the words, the tricky words and the sentences.\"",
+      "teacherActivities": [
+        "Show word cards from all the sound sets and ask children to read them.",
+        "Show tricky word cards and ask children to read them quickly.",
+        "Read a sentence strip together with expression.",
+        "Say which reading was easiest and which was tricky."
+      ],
+      "learnerActivities": [
+        "Child reads a word card.",
+        "Child reads tricky words fast.",
+        "Children read a sentence.",
+        "Child says easy and tricky reading."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show word cards from all the sound sets and ask children to read them. Children: Child reads a word card.",
+        "Step 2. Teacher: Show tricky word cards and ask children to read them quickly. Children: Child reads tricky words fast.",
+        "Step 3. Teacher: Read a sentence strip together with expression. Children: Children read a sentence.",
+        "Step 4. Teacher: Say which reading was easiest and which was tricky. Children: Child says easy and tricky reading."
+      ],
+      "practical": {
+        "title": "Reading games",
+        "steps": [
+          "Read the words.",
+          "Read the tricky words.",
+          "Read a sentence."
+        ],
+        "safety": "Play at tables and count the cards back in. Keep the floor clear and cards away from mouths."
+      },
+      "differentiation": {
+        "support": "Read five words with a helper.",
+        "extension": "Ask the child to read a short unseen text."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is this word?",
+            "expected": "The word on the card."
+          },
+          {
+            "question": "Which reading was tricky?",
+            "expected": "The one they found hard."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reviews reading skills",
+        "Names what is tricky"
+      ],
+      "conclusion": "Pack the cards and say goodbye.",
+      "homeConnection": "Read a book at home.",
+      "teacherReflection": [
+        "Which children could show \"review reading words, tricky words and sentences through quick games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "READ"
+        ],
+        "pictures": [
+          "Word cards"
+        ]
+      },
+      "activities": [
+        "Reading games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W09-D02",
+      "title": "Spelling review",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Reading and spelling review",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will review spelling words and sentences through short games."
+      ],
+      "successCriteria": [
+        "Spells words by sounds",
+        "Writes a sentence"
+      ],
+      "previousKnowledge": "Children can read books, write for real purposes and use basic punctuation.",
+      "vocabulary": [
+        "read",
+        "write",
+        "book",
+        "proud",
+        "share",
+        "year"
+      ],
+      "resources": [
+        "Whiteboards and pens",
+        "Picture cards",
+        "Counters",
+        "Sound mats"
+      ],
+      "starter": "Say \"Show me how well you can spell. Say it, count it, write it, read it back.\"",
+      "teacherActivities": [
+        "Say a word with a digraph and ask children to write it.",
+        "Say a word with a consonant cluster and ask children to write it.",
+        "Say a sentence and ask children to write it.",
+        "Check with a friend and say what you did well."
+      ],
+      "learnerActivities": [
+        "Child writes a digraph word.",
+        "Child writes a cluster word.",
+        "Child writes a sentence.",
+        "Child checks with a friend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say a word with a digraph and ask children to write it. Children: Child writes a digraph word.",
+        "Step 2. Teacher: Say a word with a consonant cluster and ask children to write it. Children: Child writes a cluster word.",
+        "Step 3. Teacher: Say a sentence and ask children to write it. Children: Child writes a sentence.",
+        "Step 4. Teacher: Check with a friend and say what you did well. Children: Child checks with a friend."
+      ],
+      "practical": {
+        "title": "Spelling games",
+        "steps": [
+          "Say the word slowly.",
+          "Write it carefully.",
+          "Check it with a friend."
+        ],
+        "safety": "Use dry-wipe pens with caps on and wash hands after. Keep counters on a tray and count them back in."
+      },
+      "differentiation": {
+        "support": "Spell two words with a helper.",
+        "extension": "Ask the child to write a short paragraph."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many sounds in chain?",
+            "expected": "Three."
+          },
+          {
+            "question": "What goes at the end of a sentence?",
+            "expected": "A full stop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reviews spelling skills",
+        "Writes words and a sentence"
+      ],
+      "conclusion": "Wipe the boards and say goodbye.",
+      "homeConnection": "Write three words at home.",
+      "teacherReflection": [
+        "Which children could show \"review spelling words and sentences through short games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SPELL"
+        ],
+        "pictures": [
+          "A whiteboard"
+        ]
+      },
+      "activities": [
+        "Spelling games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W09-D03",
+      "title": "Choose your favourite literacy",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sharing what I can do",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will choose a favourite reading or writing activity and say why they like it."
+      ],
+      "successCriteria": [
+        "Chooses an activity",
+        "Says why they like it"
+      ],
+      "previousKnowledge": "Children can read books, write for real purposes and use basic punctuation.",
+      "vocabulary": [
+        "read",
+        "write",
+        "book",
+        "proud",
+        "share",
+        "year"
+      ],
+      "resources": [
+        "Activity trays: stories, poems, word games, writing, books",
+        "Recording slips"
+      ],
+      "starter": "Say \"Choose the reading or writing you enjoyed most this year and do it again.\"",
+      "teacherActivities": [
+        "Show the activity trays and describe each one.",
+        "Let children choose and work with a friend.",
+        "Ask each child to say why they like their activity.",
+        "Draw a happy face on the recording slip and write one sentence."
+      ],
+      "learnerActivities": [
+        "Children listen to the choices.",
+        "Child works with a friend.",
+        "Child says why they like it.",
+        "Child draws and writes."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the activity trays and describe each one. Children: Children listen to the choices.",
+        "Step 2. Teacher: Let children choose and work with a friend. Children: Child works with a friend.",
+        "Step 3. Teacher: Ask each child to say why they like their activity. Children: Child says why they like it.",
+        "Step 4. Teacher: Draw a happy face on the recording slip and write one sentence. Children: Child draws and writes."
+      ],
+      "practical": {
+        "title": "Favourite literacy",
+        "steps": [
+          "Choose an activity.",
+          "Work with a friend.",
+          "Say why you like it."
+        ],
+        "safety": "Use only classroom activity trays and keep small items counted. Tidy trays at the signal."
+      },
+      "differentiation": {
+        "support": "Choose with an adult beside the child.",
+        "extension": "Ask the child to teach their favourite to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you choose?",
+            "expected": "Their chosen activity."
+          },
+          {
+            "question": "Why do you like it?",
+            "expected": "Their own reason."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses and explains favourite literacy",
+        "Works with a friend"
+      ],
+      "conclusion": "Tidy the trays and say goodbye.",
+      "homeConnection": "Show your family your favourite word game.",
+      "teacherReflection": [
+        "Which children could show \"choose a favourite reading or writing activity and say why they like it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAVOURITE"
+        ],
+        "pictures": [
+          "Activity trays"
+        ]
+      },
+      "activities": [
+        "Favourite literacy"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W09-D04",
+      "title": "My reading and writing book",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "My reading and writing book",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a personal reading and writing book with their best work and a self-assessment page."
+      ],
+      "successCriteria": [
+        "Collects best work",
+        "Reflects on their learning"
+      ],
+      "previousKnowledge": "Children can read books, write for real purposes and use basic punctuation.",
+      "vocabulary": [
+        "read",
+        "write",
+        "book",
+        "proud",
+        "share",
+        "year"
+      ],
+      "resources": [
+        "Paper pages",
+        "Children's earlier work",
+        "Crayons",
+        "Glue sticks",
+        "Smiley face stickers"
+      ],
+      "starter": "Say \"Today you are authors. Make a book about all the reading and writing you can do.\"",
+      "teacherActivities": [
+        "Show a sample book with a cover and a page for sounds, words, sentences and a story.",
+        "Let children choose their best work and glue it onto pages.",
+        "Let children add a smiley face for how well they know each part.",
+        "Let children write or say one thing they are proud of."
+      ],
+      "learnerActivities": [
+        "Children look at the sample book.",
+        "Child glues work onto pages.",
+        "Child adds smiley faces.",
+        "Child says what they are proud of."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sample book with a cover and a page for sounds, words, sentences and a story. Children: Children look at the sample book.",
+        "Step 2. Teacher: Let children choose their best work and glue it onto pages. Children: Child glues work onto pages.",
+        "Step 3. Teacher: Let children add a smiley face for how well they know each part. Children: Child adds smiley faces.",
+        "Step 4. Teacher: Let children write or say one thing they are proud of. Children: Child says what they are proud of."
+      ],
+      "practical": {
+        "title": "Make my book",
+        "steps": [
+          "Choose best work.",
+          "Glue it in.",
+          "Add a smiley face."
+        ],
+        "safety": "Use glue sticks and wash hands after. A teacher staples the book later and children never use staplers."
+      },
+      "differentiation": {
+        "support": "Choose three pieces of work with an adult.",
+        "extension": "Ask the child to write a page for next year's Reception class."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What are you proud of?",
+            "expected": "Their own work."
+          },
+          {
+            "question": "What do you know best?",
+            "expected": "The part they chose."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a reading and writing book",
+        "Reflects on learning"
+      ],
+      "conclusion": "Stack the books and say goodbye.",
+      "homeConnection": "Show your family your reading and writing book.",
+      "teacherReflection": [
+        "Which children could show \"make a personal reading and writing book with their best work and a self-assessment page\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MY BOOK"
+        ],
+        "pictures": [
+          "A child's reading and writing book"
+        ]
+      },
+      "activities": [
+        "Make my book"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W09-D05",
+      "title": "Ready for Year 1 check",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sharing what I can do",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child sharing their book and showing secure reading, spelling and writing skills."
+      ],
+      "successCriteria": [
+        "Shares what they can do",
+        "Shows secure literacy skills"
+      ],
+      "previousKnowledge": "Children can read books, write for real purposes and use basic punctuation.",
+      "vocabulary": [
+        "read",
+        "write",
+        "book",
+        "proud",
+        "share",
+        "year"
+      ],
+      "resources": [
+        "Children's books",
+        "Word cards",
+        "Whiteboard and pen",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me some of the reading and writing you can do so I can tell Year 1 how well you do.\"",
+      "teacherActivities": [
+        "Ask the child to read a page of their book or a short text.",
+        "Ask the child to spell three words and write a sentence.",
+        "Ask the child to say what they are most proud of."
+      ],
+      "learnerActivities": [
+        "Child reads aloud.",
+        "Child spells and writes.",
+        "Child says what they are proud of."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to read a page of their book or a short text. Children: Child reads aloud.",
+        "Step 2. Teacher: Ask the child to spell three words and write a sentence. Children: Child spells and writes.",
+        "Step 3. Teacher: Ask the child to say what they are most proud of. Children: Child says what they are proud of."
+      ],
+      "practical": {
+        "title": "Ready check",
+        "steps": [
+          "Read a page.",
+          "Spell words.",
+          "Write a sentence."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep pens in a pot."
+      },
+      "differentiation": {
+        "support": "Offer a shorter text and a helper.",
+        "extension": "Ask the child to read an unseen page and write two sentences."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: reads words and sentences; reads tricky words; spells by sounds; writes a sentence with punctuation; talks about their reading and writing.",
+        "questions": [
+          {
+            "question": "What is this word?",
+            "expected": "The word on the card."
+          },
+          {
+            "question": "What are you proud of?",
+            "expected": "Something they read or wrote."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a ready for Year 1 record",
+        "Shows secure skills"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family one thing you can read or write.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child sharing their book and showing secure reading, spelling and writing skills\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A book"
+        ]
+      },
+      "activities": [
+        "Ready check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

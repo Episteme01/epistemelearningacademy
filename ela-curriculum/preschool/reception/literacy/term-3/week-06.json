@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-LIT-T3-W06",
+  "class": "Reception",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 6,
+  "title": "Reading books",
+  "topic": "Reading",
+  "subtopics": [
+    "Choosing a book",
+    "Reading a book to a friend",
+    "Talking about the book"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will choose a book they can read and read it to a friend.",
+    "Children will talk about the book and say what they liked."
+  ],
+  "vocabulary": [
+    "book",
+    "title",
+    "author",
+    "page",
+    "favourite",
+    "read"
+  ],
+  "content": "Choosing a book, reading a book to a friend, and talking about the book.",
+  "teachingActivities": "Build confident, independent readers: teach children how to choose a book they can read by trying a page and counting the words they cannot read, three or more means choose an easier book; teach book handling, the title, author, front, back and page turning; partner reading where each child reads a page and the friend listens and helps kindly; talk about the book with who, what, where, why and what do you think questions; use short decodable books and picture books from the school collection; encourage re-reading for fluency; give every child a book bag if the school allows.",
+  "learnerActivities": "Choose a book, read it to a friend and talk about it.",
+  "resources": [
+    "A range of decodable books and picture books",
+    "A book basket for each table",
+    "Question cards",
+    "Sticky notes",
+    "A reading corner",
+    "Book bag labels"
+  ],
+  "assessment": "Observe whether each child chooses a suitable book, reads it to a friend and talks about it.",
+  "expectedOutcomes": [
+    "Reads a book to a friend.",
+    "Talks about a book."
+  ],
+  "crossCurricular": [
+    "Social Habits: sharing and kindness",
+    "Numeracy: counting pages",
+    "Creative Development: drawing a favourite page"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-LIT-T3-W06-D01",
+      "title": "Choosing a book",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Choosing a book",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will choose a book they can read by looking at the cover and trying a page."
+      ],
+      "successCriteria": [
+        "Chooses a suitable book",
+        "Tries a page first"
+      ],
+      "previousKnowledge": "Children can read longer words, spell by sounds and read many tricky words.",
+      "vocabulary": [
+        "book",
+        "title",
+        "author",
+        "page",
+        "favourite",
+        "read"
+      ],
+      "resources": [
+        "A basket of books at different levels",
+        "A puppet",
+        "A rule card: try one page"
+      ],
+      "starter": "Say \"The puppet picked a book that was too hard. How can we choose a book we can read?\"",
+      "teacherActivities": [
+        "Show the front cover and read the title then ask what the book might be about.",
+        "Try one page and count how many words we cannot read.",
+        "Say that if there are three or more hard words it is better to choose an easier book.",
+        "Let each child choose a book to try."
+      ],
+      "learnerActivities": [
+        "Children guess what it is about.",
+        "Child tries a page and counts.",
+        "Child says it is too hard or just right.",
+        "Child chooses a book."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the front cover and read the title then ask what the book might be about. Children: Children guess what it is about.",
+        "Step 2. Teacher: Try one page and count how many words we cannot read. Children: Child tries a page and counts.",
+        "Step 3. Teacher: Say that if there are three or more hard words it is better to choose an easier book. Children: Child says it is too hard or just right.",
+        "Step 4. Teacher: Let each child choose a book to try. Children: Child chooses a book."
+      ],
+      "practical": {
+        "title": "Choose and try",
+        "steps": [
+          "Look at the cover.",
+          "Try one page.",
+          "Choose just right."
+        ],
+        "safety": "Handle books gently and sit with space between children. Put books back in the basket and count them."
+      },
+      "differentiation": {
+        "support": "Choose a book with a helper.",
+        "extension": "Ask the child to explain why they chose a book."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you do before choosing a book?",
+            "expected": "Try one page."
+          },
+          {
+            "question": "When is a book too hard?",
+            "expected": "When there are many words we cannot read."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses a suitable book",
+        "Tries a page first"
+      ],
+      "conclusion": "Put the books away and say goodbye.",
+      "homeConnection": "Choose a book at home and try one page.",
+      "teacherReflection": [
+        "Which children could show \"choose a book they can read by looking at the cover and trying a page\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "title",
+          "page"
+        ],
+        "pictures": [
+          "A basket of books"
+        ]
+      },
+      "activities": [
+        "Choose and try"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W06-D02",
+      "title": "Reading to a friend",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading a book to a friend",
+      "dayType": "explore",
+      "objectives": [
+        "Children will read a page of a book aloud to a friend and listen to their friend read."
+      ],
+      "successCriteria": [
+        "Reads a page aloud",
+        "Listens kindly to a friend"
+      ],
+      "previousKnowledge": "Children can read longer words, spell by sounds and read many tricky words.",
+      "vocabulary": [
+        "book",
+        "title",
+        "author",
+        "page",
+        "favourite",
+        "read"
+      ],
+      "resources": [
+        "Books children have chosen",
+        "Reading corner mats",
+        "A helping card: wait, then help"
+      ],
+      "starter": "Say \"A good reading partner listens, waits and helps kindly. Let us practise.\"",
+      "teacherActivities": [
+        "Model partner reading with a child and show how to wait before helping.",
+        "Let pairs read a page each to each other.",
+        "Say a kind thing about your friend's reading.",
+        "Swap books and read again."
+      ],
+      "learnerActivities": [
+        "Children watch the model.",
+        "Pair reads pages to each other.",
+        "Child says something kind.",
+        "Child reads a new book."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model partner reading with a child and show how to wait before helping. Children: Children watch the model.",
+        "Step 2. Teacher: Let pairs read a page each to each other. Children: Pair reads pages to each other.",
+        "Step 3. Teacher: Say a kind thing about your friend's reading. Children: Child says something kind.",
+        "Step 4. Teacher: Swap books and read again. Children: Child reads a new book."
+      ],
+      "practical": {
+        "title": "Partner reading",
+        "steps": [
+          "Read a page.",
+          "Listen to your friend.",
+          "Wait, then help."
+        ],
+        "safety": "Sit on mats with space between pairs and speak gently. Put books back in the basket."
+      },
+      "differentiation": {
+        "support": "Read one line with a helper.",
+        "extension": "Ask the child to read a whole book to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you do when your friend is stuck?",
+            "expected": "Wait, then help."
+          },
+          {
+            "question": "What kind thing did you say?",
+            "expected": "Something kind about their reading."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads to a friend",
+        "Listens and helps kindly"
+      ],
+      "conclusion": "Put the books away and say goodbye.",
+      "homeConnection": "Read a page to someone at home.",
+      "teacherReflection": [
+        "Which children could show \"read a page of a book aloud to a friend and listen to their friend read\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PARTNERS"
+        ],
+        "pictures": [
+          "Two children reading"
+        ]
+      },
+      "activities": [
+        "Partner reading"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W06-D03",
+      "title": "Talking about a book",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Talking about the book",
+      "dayType": "practise",
+      "objectives": [
+        "Children will talk about a book using who, what, where and what did you think questions."
+      ],
+      "successCriteria": [
+        "Answers questions about a book",
+        "Says what they think"
+      ],
+      "previousKnowledge": "Children can read longer words, spell by sounds and read many tricky words.",
+      "vocabulary": [
+        "book",
+        "title",
+        "author",
+        "page",
+        "favourite",
+        "read"
+      ],
+      "resources": [
+        "Books children have read",
+        "Question cards",
+        "A puppet",
+        "Sticky notes"
+      ],
+      "starter": "Say \"After we read a book we talk about it. What was your favourite part?\"",
+      "teacherActivities": [
+        "Model asking and answering questions about a book with a child.",
+        "Let pairs take question cards and ask each other about their books.",
+        "Say what you liked and why.",
+        "Mark a favourite page with a sticky note."
+      ],
+      "learnerActivities": [
+        "Children listen to the model.",
+        "Pair asks and answers questions.",
+        "Child says what they liked and why.",
+        "Child marks a favourite page."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model asking and answering questions about a book with a child. Children: Children listen to the model.",
+        "Step 2. Teacher: Let pairs take question cards and ask each other about their books. Children: Pair asks and answers questions.",
+        "Step 3. Teacher: Say what you liked and why. Children: Child says what they liked and why.",
+        "Step 4. Teacher: Mark a favourite page with a sticky note. Children: Child marks a favourite page."
+      ],
+      "practical": {
+        "title": "Book talk",
+        "steps": [
+          "Read a page.",
+          "Ask a question.",
+          "Say what you think."
+        ],
+        "safety": "Handle books gently and count sticky notes in and out. Keep notes away from mouths."
+      },
+      "differentiation": {
+        "support": "Answer one question with a helper.",
+        "extension": "Ask the child to compare two books."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What was your favourite part?",
+            "expected": "A part of their book."
+          },
+          {
+            "question": "Why did you like it?",
+            "expected": "Their own reason."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Talks about a book",
+        "Says what they think"
+      ],
+      "conclusion": "Tidy the notes and say goodbye.",
+      "homeConnection": "Tell your family about a book you like.",
+      "teacherReflection": [
+        "Which children could show \"talk about a book using who, what, where and what did you think questions\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Who?",
+          "What?",
+          "Why?"
+        ],
+        "pictures": [
+          "Children talking about a book"
+        ]
+      },
+      "activities": [
+        "Book talk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W06-D04",
+      "title": "Book review",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Choosing a book",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a simple book review with a picture, a sentence and a score."
+      ],
+      "successCriteria": [
+        "Writes a sentence about a book",
+        "Gives a score"
+      ],
+      "previousKnowledge": "Children can read longer words, spell by sounds and read many tricky words.",
+      "vocabulary": [
+        "book",
+        "title",
+        "author",
+        "page",
+        "favourite",
+        "read"
+      ],
+      "resources": [
+        "Review sheets with a picture box, a sentence line and stars",
+        "Crayons",
+        "Pencils",
+        "Books"
+      ],
+      "starter": "Say \"A review tells other children about a book. Give it stars and say why.\"",
+      "teacherActivities": [
+        "Show a sample review and read it aloud.",
+        "Let children draw their favourite part in the picture box.",
+        "Let children write a sentence such as I like this book.",
+        "Colour stars for how much they liked it and share with the class."
+      ],
+      "learnerActivities": [
+        "Children listen to the review.",
+        "Child draws a favourite part.",
+        "Child writes a sentence.",
+        "Child colours stars and shares."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sample review and read it aloud. Children: Children listen to the review.",
+        "Step 2. Teacher: Let children draw their favourite part in the picture box. Children: Child draws a favourite part.",
+        "Step 3. Teacher: Let children write a sentence such as I like this book. Children: Child writes a sentence.",
+        "Step 4. Teacher: Colour stars for how much they liked it and share with the class. Children: Child colours stars and shares."
+      ],
+      "practical": {
+        "title": "Book review",
+        "steps": [
+          "Draw a favourite part.",
+          "Write a sentence.",
+          "Colour the stars."
+        ],
+        "safety": "Use crayons in a tray and blunt pencils. Keep paper on the table and wash hands after."
+      },
+      "differentiation": {
+        "support": "Write a three word sentence with a helper.",
+        "extension": "Ask the child to write two sentences."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your book called?",
+            "expected": "The title of the book."
+          },
+          {
+            "question": "How many stars did you give?",
+            "expected": "The number they coloured."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a book review",
+        "Writes a sentence about a book"
+      ],
+      "conclusion": "Display the reviews and say goodbye.",
+      "homeConnection": "Tell your family how many stars you give your book.",
+      "teacherReflection": [
+        "Which children could show \"make a simple book review with a picture, a sentence and a score\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "REVIEW"
+        ],
+        "pictures": [
+          "A book review"
+        ]
+      },
+      "activities": [
+        "Book review"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W06-D05",
+      "title": "Reading books check",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Talking about the book",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child choosing a book, reading it aloud and talking about it."
+      ],
+      "successCriteria": [
+        "Chooses and reads a book",
+        "Talks about the book"
+      ],
+      "previousKnowledge": "Children can read longer words, spell by sounds and read many tricky words.",
+      "vocabulary": [
+        "book",
+        "title",
+        "author",
+        "page",
+        "favourite",
+        "read"
+      ],
+      "resources": [
+        "A basket of books",
+        "Question cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Choose a book and read me a page. Then we will talk about it.\"",
+      "teacherActivities": [
+        "Ask the child to choose a book and say why.",
+        "Ask the child to read a page aloud.",
+        "Ask two questions about the book."
+      ],
+      "learnerActivities": [
+        "Child chooses and says why.",
+        "Child reads a page.",
+        "Child answers the questions."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to choose a book and say why. Children: Child chooses and says why.",
+        "Step 2. Teacher: Ask the child to read a page aloud. Children: Child reads a page.",
+        "Step 3. Teacher: Ask two questions about the book. Children: Child answers the questions."
+      ],
+      "practical": {
+        "title": "Reading books check",
+        "steps": [
+          "Choose a book.",
+          "Read a page.",
+          "Answer questions."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count the books back in."
+      },
+      "differentiation": {
+        "support": "Offer two books and a helper.",
+        "extension": "Ask the child to read two pages fluently."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: chooses a suitable book; reads aloud; listens to a friend; talks about a book; gives an opinion.",
+        "questions": [
+          {
+            "question": "What is the title?",
+            "expected": "The title on the cover."
+          },
+          {
+            "question": "What was your favourite part?",
+            "expected": "A part of the book."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a reading books record",
+        "Reads and talks about a book"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Read a book at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child choosing a book, reading it aloud and talking about it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A book"
+        ]
+      },
+      "activities": [
+        "Reading books check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-REC-LIT-T3-W03",
+  "class": "Reception",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 3,
+  "title": "Spelling longer words",
+  "topic": "Writing",
+  "subtopics": [
+    "Writing words with two consonants together",
+    "Spelling by sounds",
+    "Using longer words in sentences"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will segment longer words into sounds and write them.",
+    "Children will use longer words in sentences."
+  ],
+  "vocabulary": [
+    "spell",
+    "sound",
+    "frog",
+    "stop",
+    "clap",
+    "sentence"
+  ],
+  "content": "Writing words with two consonants together, spelling by sounds, and using longer words in sentences.",
+  "teachingActivities": "Teach spelling as listening: say the word slowly, count the sounds on fingers or with counters, write one sound at a time including digraphs; for consonant clusters say the sounds close together and listen for each one; use a spelling routine of say it, count the sounds, write it, read it back; use sound mats showing the digraphs; praise good attempts and always tell children which sounds they got right; use decodable words such as stop, frog, clap, flag, drum, swim, step, crab, skip, spin, trip, snap, sheep, chain, green and thick.",
+  "learnerActivities": "Spell longer words by listening for each sound and use them in sentences.",
+  "resources": [
+    "Counters",
+    "Whiteboards and pens",
+    "Sound mats with all digraphs",
+    "Picture cards",
+    "Sand trays",
+    "Paper and pencils"
+  ],
+  "assessment": "Observe whether each child segments longer words and writes them with correct sounds and uses them in a sentence.",
+  "expectedOutcomes": [
+    "Segments and writes longer words.",
+    "Uses longer words in sentences."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting sounds",
+    "Social Habits: helping each other",
+    "Creative Development: drawing for a sentence"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-LIT-T3-W03-D01",
+      "title": "Writing consonant clusters",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Writing words with two consonants together",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will write words that have two consonants together by listening for each sound."
+      ],
+      "successCriteria": [
+        "Listens for each sound",
+        "Writes both consonants"
+      ],
+      "previousKnowledge": "Children can read words with two digraphs and with consonant clusters.",
+      "vocabulary": [
+        "spell",
+        "sound",
+        "frog",
+        "stop",
+        "clap",
+        "sentence"
+      ],
+      "resources": [
+        "Picture cards: frog, flag, drum, crab",
+        "Counters",
+        "Whiteboards and pens",
+        "A puppet"
+      ],
+      "starter": "Say \"In frog, I hear f-r-o-g. Four sounds. Let us listen for every one before we write.\"",
+      "teacherActivities": [
+        "Say frog slowly and push a counter for each sound.",
+        "Write frog one sound at a time on the board.",
+        "Let children choose a picture and say the sounds, push counters and write the word.",
+        "Read back what was written with a finger."
+      ],
+      "learnerActivities": [
+        "Children push four counters.",
+        "Children say each sound as you write.",
+        "Child writes a cluster word.",
+        "Child reads the word they wrote."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say frog slowly and push a counter for each sound. Children: Children push four counters.",
+        "Step 2. Teacher: Write frog one sound at a time on the board. Children: Children say each sound as you write.",
+        "Step 3. Teacher: Let children choose a picture and say the sounds, push counters and write the word. Children: Child writes a cluster word.",
+        "Step 4. Teacher: Read back what was written with a finger. Children: Child reads the word they wrote."
+      ],
+      "practical": {
+        "title": "Listen, push, write",
+        "steps": [
+          "Say the word slowly.",
+          "Push a counter for each sound.",
+          "Write the word."
+        ],
+        "safety": "Use dry-wipe pens with caps on and wash hands after. Keep counters on a tray and count them back in."
+      },
+      "differentiation": {
+        "support": "Write frog with a helper holding the card.",
+        "extension": "Ask the child to write three cluster words without pictures."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many sounds in flag?",
+            "expected": "Four."
+          },
+          {
+            "question": "What are the first two sounds in drum?",
+            "expected": "D and r."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Writes words with two consonants together",
+        "Listens for each sound"
+      ],
+      "conclusion": "Wipe the boards and say goodbye.",
+      "homeConnection": "Write the word frog or drum at home.",
+      "teacherReflection": [
+        "Which children could show \"write words that have two consonants together by listening for each sound\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "frog",
+          "flag"
+        ],
+        "pictures": [
+          "A frog and a flag"
+        ]
+      },
+      "activities": [
+        "Listen, push, write"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W03-D02",
+      "title": "Spelling by sounds",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Spelling by sounds",
+      "dayType": "explore",
+      "objectives": [
+        "Children will spell words with digraphs and clusters by listening, counting sounds and using a sound mat."
+      ],
+      "successCriteria": [
+        "Counts the sounds",
+        "Writes digraphs as one sound"
+      ],
+      "previousKnowledge": "Children can read words with two digraphs and with consonant clusters.",
+      "vocabulary": [
+        "spell",
+        "sound",
+        "frog",
+        "stop",
+        "clap",
+        "sentence"
+      ],
+      "resources": [
+        "Sound mats showing all digraphs",
+        "Picture cards: sheep, chain, crab, thick",
+        "Counters",
+        "Whiteboards and pens"
+      ],
+      "starter": "Say \"Use your sound mat if you cannot remember how to write a sound. It is a helper.\"",
+      "teacherActivities": [
+        "Say sheep, push three counters for sh, ee, p and use the sound mat to find sh and ee.",
+        "Write sheep with a line under each digraph.",
+        "Let children choose a picture and spell the word using the mat.",
+        "Check the word by reading it back."
+      ],
+      "learnerActivities": [
+        "Children find sh and ee on the mat.",
+        "Children say each sound as you write.",
+        "Child spells a word using the mat.",
+        "Child checks their word."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say sheep, push three counters for sh, ee, p and use the sound mat to find sh and ee. Children: Children find sh and ee on the mat.",
+        "Step 2. Teacher: Write sheep with a line under each digraph. Children: Children say each sound as you write.",
+        "Step 3. Teacher: Let children choose a picture and spell the word using the mat. Children: Child spells a word using the mat.",
+        "Step 4. Teacher: Check the word by reading it back. Children: Child checks their word."
+      ],
+      "practical": {
+        "title": "Sound mat spelling",
+        "steps": [
+          "Say the word.",
+          "Count the sounds.",
+          "Use the mat to write it."
+        ],
+        "safety": "Use dry-wipe pens with caps on and wash hands after. Keep mats on the table and count them back in."
+      },
+      "differentiation": {
+        "support": "Spell a word with a helper pointing to the mat.",
+        "extension": "Ask the child to spell four words with digraphs."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many sounds in chain?",
+            "expected": "Three."
+          },
+          {
+            "question": "Which sound is ai?",
+            "expected": "The vowel digraph ai."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Spells words with digraphs",
+        "Uses a sound mat"
+      ],
+      "conclusion": "Tidy the mats and say goodbye.",
+      "homeConnection": "Spell a word at home by counting sounds.",
+      "teacherReflection": [
+        "Which children could show \"spell words with digraphs and clusters by listening, counting sounds and using a sound mat\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "sheep",
+          "chain"
+        ],
+        "pictures": [
+          "A sound mat"
+        ]
+      },
+      "activities": [
+        "Sound mat spelling"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W03-D03",
+      "title": "Spelling practice",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Writing words with two consonants together",
+      "dayType": "practise",
+      "objectives": [
+        "Children will practise spelling longer words in sand and on boards and check their own spelling."
+      ],
+      "successCriteria": [
+        "Spells longer words",
+        "Checks their own spelling"
+      ],
+      "previousKnowledge": "Children can read words with two digraphs and with consonant clusters.",
+      "vocabulary": [
+        "spell",
+        "sound",
+        "frog",
+        "stop",
+        "clap",
+        "sentence"
+      ],
+      "resources": [
+        "Word list: stop, step, skip, spin, trip, snap, swim, drum",
+        "Sand trays",
+        "Whiteboards and pens",
+        "Counters"
+      ],
+      "starter": "Say \"Say it, count it, write it, read it back. Four steps for spelling.\"",
+      "teacherActivities": [
+        "Say a word such as skip and push counters for each sound.",
+        "Write it in sand and then on a whiteboard.",
+        "Read it back and check each sound.",
+        "Choose a harder word from the list and try it."
+      ],
+      "learnerActivities": [
+        "Children push four counters.",
+        "Child writes the word twice.",
+        "Child checks each sound.",
+        "Child spells a harder word."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say a word such as skip and push counters for each sound. Children: Children push four counters.",
+        "Step 2. Teacher: Write it in sand and then on a whiteboard. Children: Child writes the word twice.",
+        "Step 3. Teacher: Read it back and check each sound. Children: Child checks each sound.",
+        "Step 4. Teacher: Choose a harder word from the list and try it. Children: Child spells a harder word."
+      ],
+      "practical": {
+        "title": "Spell it four ways",
+        "steps": [
+          "Say the word.",
+          "Count the sounds.",
+          "Write and check it."
+        ],
+        "safety": "Use clean fine sand in a tray and keep it from eyes and mouths. Wash hands afterwards and sweep spills at once."
+      },
+      "differentiation": {
+        "support": "Spell two words with a helper.",
+        "extension": "Ask the child to spell six words and write a sentence."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many sounds in skip?",
+            "expected": "Four."
+          },
+          {
+            "question": "Which sound comes last in swim?",
+            "expected": "The sound m."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Spells longer words",
+        "Checks spelling"
+      ],
+      "conclusion": "Smooth the sand and say goodbye.",
+      "homeConnection": "Spell two words aloud to your family.",
+      "teacherReflection": [
+        "Which children could show \"practise spelling longer words in sand and on boards and check their own spelling\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "stop",
+          "skip"
+        ],
+        "pictures": [
+          "A sand tray"
+        ]
+      },
+      "activities": [
+        "Spell it four ways"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W03-D04",
+      "title": "Longer words in sentences",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Using longer words in sentences",
+      "dayType": "apply",
+      "objectives": [
+        "Children will write a sentence that includes a longer word and check it."
+      ],
+      "successCriteria": [
+        "Writes a sentence with a longer word",
+        "Checks it with a checklist"
+      ],
+      "previousKnowledge": "Children can read words with two digraphs and with consonant clusters.",
+      "vocabulary": [
+        "spell",
+        "sound",
+        "frog",
+        "stop",
+        "clap",
+        "sentence"
+      ],
+      "resources": [
+        "Picture cards",
+        "Whiteboards and pens",
+        "Paper and pencils",
+        "Checklist cards"
+      ],
+      "starter": "Say \"Pick a picture and say a sentence with a longer word in it. Then write it down.\"",
+      "teacherActivities": [
+        "Model saying and writing A frog can swim in the pond.",
+        "Let children choose a picture and say a sentence about it.",
+        "Let children write the sentence and check it.",
+        "Read the sentence to a friend."
+      ],
+      "learnerActivities": [
+        "Children say the sentence.",
+        "Child says a sentence.",
+        "Child writes and checks a sentence.",
+        "Child reads to a friend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model saying and writing A frog can swim in the pond. Children: Children say the sentence.",
+        "Step 2. Teacher: Let children choose a picture and say a sentence about it. Children: Child says a sentence.",
+        "Step 3. Teacher: Let children write the sentence and check it. Children: Child writes and checks a sentence.",
+        "Step 4. Teacher: Read the sentence to a friend. Children: Child reads to a friend."
+      ],
+      "practical": {
+        "title": "Write a sentence",
+        "steps": [
+          "Say the sentence.",
+          "Write each word.",
+          "Check it with the list."
+        ],
+        "safety": "Use dry-wipe pens with caps on and blunt pencils. Keep paper on the table and wash hands after."
+      },
+      "differentiation": {
+        "support": "Write a three word sentence with a helper.",
+        "extension": "Ask the child to write two sentences with longer words."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your longer word?",
+            "expected": "The longer word in their sentence."
+          },
+          {
+            "question": "What goes at the end?",
+            "expected": "A full stop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses longer words in sentences",
+        "Checks a sentence"
+      ],
+      "conclusion": "Wipe the boards and say goodbye.",
+      "homeConnection": "Write a sentence at home with a longer word.",
+      "teacherReflection": [
+        "Which children could show \"write a sentence that includes a longer word and check it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "A frog can swim."
+        ],
+        "pictures": [
+          "A frog in a pond"
+        ]
+      },
+      "activities": [
+        "Write a sentence"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W03-D05",
+      "title": "Spelling check",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Spelling by sounds",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child spelling longer words by listening for each sound."
+      ],
+      "successCriteria": [
+        "Spells longer words",
+        "Writes digraphs and clusters"
+      ],
+      "previousKnowledge": "Children can read words with two digraphs and with consonant clusters.",
+      "vocabulary": [
+        "spell",
+        "sound",
+        "frog",
+        "stop",
+        "clap",
+        "sentence"
+      ],
+      "resources": [
+        "Whiteboard and pen",
+        "Picture cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"I will say a word. You say it slowly and write it.\"",
+      "teacherActivities": [
+        "Say a cluster word such as drum and ask the child to write it.",
+        "Say a word with a digraph such as sheep and ask the child to write it.",
+        "Ask the child to write a sentence with one of the words."
+      ],
+      "learnerActivities": [
+        "Child writes drum.",
+        "Child writes sheep.",
+        "Child writes a sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say a cluster word such as drum and ask the child to write it. Children: Child writes drum.",
+        "Step 2. Teacher: Say a word with a digraph such as sheep and ask the child to write it. Children: Child writes sheep.",
+        "Step 3. Teacher: Ask the child to write a sentence with one of the words. Children: Child writes a sentence."
+      ],
+      "practical": {
+        "title": "Spelling check",
+        "steps": [
+          "Say the word slowly.",
+          "Write the word.",
+          "Write a sentence."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep pens in a pot."
+      },
+      "differentiation": {
+        "support": "Offer two words and a helper.",
+        "extension": "Ask the child to spell six words and write a longer sentence."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: writes consonant cluster words; writes words with digraphs; uses a sound mat; writes a sentence with a longer word.",
+        "questions": [
+          {
+            "question": "How many sounds in drum?",
+            "expected": "Four."
+          },
+          {
+            "question": "Which digraph is in sheep?",
+            "expected": "Sh and ee."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a spelling record",
+        "Spells longer words"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Write two words at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child spelling longer words by listening for each sound\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A child writing"
+        ]
+      },
+      "activities": [
+        "Spelling check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

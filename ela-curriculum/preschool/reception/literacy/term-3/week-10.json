@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-REC-LIT-T3-W10",
+  "class": "Reception",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 10,
+  "title": "Our reading celebration",
+  "topic": "Revision and assessment",
+  "subtopics": [
+    "Revising sounds, words and sentences",
+    "Revising stories, books and writing",
+    "Celebration and end-of-year record"
+  ],
+  "weekType": "revision-assessment",
+  "objectives": [
+    "Children will show what they have learned this year through games and stations.",
+    "Children will celebrate their learning and have an end-of-year record made."
+  ],
+  "vocabulary": [
+    "sound",
+    "word",
+    "sentence",
+    "story",
+    "book",
+    "celebrate"
+  ],
+  "content": "Revising sounds, words and sentences, revising stories, books and writing, and a celebration and end-of-year record.",
+  "teachingActivities": "End the year with joyful revision through games and stations; children visit stations on sounds, words, sentences, stories, books and writing while teachers observe with record sheets; hold a reading celebration where children share their reading and writing books and a poem or story with families or the school; give certificates for effort; complete the end-of-year record and write a note for parents and the Year 1 teacher; never compare children aloud.",
+  "learnerActivities": "Show and celebrate what we have learned this year.",
+  "resources": [
+    "Letter and word cards",
+    "Sentence strips",
+    "Whiteboards",
+    "Books",
+    "Story cards",
+    "Poem chart",
+    "Certificates",
+    "Record sheets"
+  ],
+  "assessment": "Use the end-of-year record to note each child's level for sounds, reading words, sentences and books, spelling, writing and speaking.",
+  "expectedOutcomes": [
+    "Shows year learning in reading and writing.",
+    "Celebrates with others."
+  ],
+  "crossCurricular": [
+    "Social Habits: celebrating together",
+    "Music: poems and songs",
+    "Creative Development: certificates"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-LIT-T3-W10-D01",
+      "title": "Revision: sounds, words and sentences",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 10,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising sounds, words and sentences",
+      "dayType": "revision",
+      "objectives": [
+        "Children will revise sounds, words and sentences through quick games."
+      ],
+      "successCriteria": [
+        "Says sounds and reads words",
+        "Reads and writes sentences"
+      ],
+      "previousKnowledge": "Children have learned sounds, digraphs, vowel digraphs, longer words, tricky words, sentences, stories and books this year.",
+      "vocabulary": [
+        "sound",
+        "word",
+        "sentence",
+        "story",
+        "book",
+        "celebrate"
+      ],
+      "resources": [
+        "Letter and digraph cards",
+        "Word cards",
+        "Sentence strips",
+        "Whiteboards and pens"
+      ],
+      "starter": "Say \"Warm up your reading. Say the sounds, read the words and then read a sentence.\"",
+      "teacherActivities": [
+        "Show letter and digraph cards quickly and say the sounds.",
+        "Show word cards and ask children to read them.",
+        "Read a sentence strip together with expression.",
+        "Write a sentence on a whiteboard."
+      ],
+      "learnerActivities": [
+        "Children say the sounds.",
+        "Child reads a word.",
+        "Children read a sentence.",
+        "Child writes a sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show letter and digraph cards quickly and say the sounds. Children: Children say the sounds.",
+        "Step 2. Teacher: Show word cards and ask children to read them. Children: Child reads a word.",
+        "Step 3. Teacher: Read a sentence strip together with expression. Children: Children read a sentence.",
+        "Step 4. Teacher: Write a sentence on a whiteboard. Children: Child writes a sentence."
+      ],
+      "practical": {
+        "title": "Quick reading games",
+        "steps": [
+          "Say the sounds.",
+          "Read the words.",
+          "Write a sentence."
+        ],
+        "safety": "Play at tables and use dry-wipe pens with caps on. Count the cards back in and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Use fewer cards with a helper.",
+        "extension": "Ask the child to write two sentences."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What sound is in night?",
+            "expected": "The sound igh."
+          },
+          {
+            "question": "What goes at the end of a sentence?",
+            "expected": "A full stop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Revises sounds, words and sentences",
+        "Names what is tricky"
+      ],
+      "conclusion": "Say the sounds and say goodbye.",
+      "homeConnection": "Read a book at home every day.",
+      "teacherReflection": [
+        "Which children could show \"revise sounds, words and sentences through quick games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "REVISE"
+        ],
+        "pictures": [
+          "Letter cards"
+        ]
+      },
+      "activities": [
+        "Quick reading games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W10-D02",
+      "title": "Revision: stories, books and writing",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 10,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising stories, books and writing",
+      "dayType": "revision",
+      "objectives": [
+        "Children will revise retelling stories, reading books and writing for a purpose through quick activities."
+      ],
+      "successCriteria": [
+        "Retells a story",
+        "Writes for a purpose"
+      ],
+      "previousKnowledge": "Children have learned sounds, digraphs, vowel digraphs, longer words, tricky words, sentences, stories and books this year.",
+      "vocabulary": [
+        "sound",
+        "word",
+        "sentence",
+        "story",
+        "book",
+        "celebrate"
+      ],
+      "resources": [
+        "Story cards",
+        "Short books",
+        "Paper and pencils",
+        "A poem chart"
+      ],
+      "starter": "Say \"Warm up your story brain. Retell a story, read a page and say our poem.\"",
+      "teacherActivities": [
+        "Put story cards in order and retell the story.",
+        "Read a page of a book to a friend.",
+        "Say the moon poem together with actions.",
+        "Write a short card or label for the display."
+      ],
+      "learnerActivities": [
+        "Child retells a story.",
+        "Child reads a page to a friend.",
+        "Children say the poem together.",
+        "Child writes a short message."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put story cards in order and retell the story. Children: Child retells a story.",
+        "Step 2. Teacher: Read a page of a book to a friend. Children: Child reads a page to a friend.",
+        "Step 3. Teacher: Say the moon poem together with actions. Children: Children say the poem together.",
+        "Step 4. Teacher: Write a short card or label for the display. Children: Child writes a short message."
+      ],
+      "practical": {
+        "title": "Quick story games",
+        "steps": [
+          "Retell a story.",
+          "Read a page.",
+          "Write a message."
+        ],
+        "safety": "Handle books gently and sit with space between children. Keep pencils in a pot and count cards back in."
+      },
+      "differentiation": {
+        "support": "Retell with three cards and a helper.",
+        "extension": "Ask the child to retell with a new ending."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What happened first in the story?",
+            "expected": "The start of the story."
+          },
+          {
+            "question": "What is a caption?",
+            "expected": "A sentence about a picture."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Revises stories, books and writing",
+        "Names what is tricky"
+      ],
+      "conclusion": "Say the poem and say goodbye.",
+      "homeConnection": "Tell a story to your family.",
+      "teacherReflection": [
+        "Which children could show \"revise retelling stories, reading books and writing for a purpose through quick activities\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "REVISE"
+        ],
+        "pictures": [
+          "Story cards"
+        ]
+      },
+      "activities": [
+        "Quick story games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W10-D03",
+      "title": "Reading stations",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 10,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising stories, books and writing",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child at stations covering sounds, words, sentences, stories, books and writing."
+      ],
+      "successCriteria": [
+        "Completes six station tasks",
+        "Shows secure skills"
+      ],
+      "previousKnowledge": "Children have learned sounds, digraphs, vowel digraphs, longer words, tricky words, sentences, stories and books this year.",
+      "vocabulary": [
+        "sound",
+        "word",
+        "sentence",
+        "story",
+        "book",
+        "celebrate"
+      ],
+      "resources": [
+        "Station cards",
+        "Letter cards",
+        "Word cards",
+        "Sentence strips",
+        "Books",
+        "Story cards",
+        "Whiteboards",
+        "Record sheets"
+      ],
+      "starter": "Say \"Today you visit six reading stations. Do your best and enjoy each one.\"",
+      "teacherActivities": [
+        "Explain the six stations and show one task at each.",
+        "Let groups rotate every five minutes with a bell.",
+        "Watch and record while the children work.",
+        "Gather and say what we enjoyed most."
+      ],
+      "learnerActivities": [
+        "Children listen and look.",
+        "Children rotate to a new station.",
+        "Children complete the tasks.",
+        "Child says what they enjoyed."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the six stations and show one task at each. Children: Children listen and look.",
+        "Step 2. Teacher: Let groups rotate every five minutes with a bell. Children: Children rotate to a new station.",
+        "Step 3. Teacher: Watch and record while the children work. Children: Children complete the tasks.",
+        "Step 4. Teacher: Gather and say what we enjoyed most. Children: Child says what they enjoyed."
+      ],
+      "practical": {
+        "title": "Six stations",
+        "steps": [
+          "Sounds at station one.",
+          "Read words, sentences and a book.",
+          "Retell and write."
+        ],
+        "safety": "Place one adult at each station and keep the area clear. Count all cards and books back in and move calmly at the bell."
+      },
+      "differentiation": {
+        "support": "Walk with an adult around the stations.",
+        "extension": "Ask the child to create a new task for a station."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says sounds; reads words; reads a sentence; reads a book page; retells a story; writes a sentence.",
+        "questions": [
+          {
+            "question": "What did you read at the station?",
+            "expected": "A word or a sentence."
+          },
+          {
+            "question": "What did you write?",
+            "expected": "A sentence or a message."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a station record",
+        "Shows end-of-year skills"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about the stations.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child at stations covering sounds, words, sentences, stories, books and writing\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STATIONS"
+        ],
+        "pictures": [
+          "Children at reading stations"
+        ]
+      },
+      "activities": [
+        "Six stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W10-D04",
+      "title": "Our reading celebration",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 10,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Celebration and end-of-year record",
+      "dayType": "apply",
+      "objectives": [
+        "Children will celebrate a year of reading and writing by sharing their reading and writing books, a story or a poem."
+      ],
+      "successCriteria": [
+        "Shares their book or a poem",
+        "Celebrates with others"
+      ],
+      "previousKnowledge": "Children have learned sounds, digraphs, vowel digraphs, longer words, tricky words, sentences, stories and books this year.",
+      "vocabulary": [
+        "sound",
+        "word",
+        "sentence",
+        "story",
+        "book",
+        "celebrate"
+      ],
+      "resources": [
+        "Children's reading and writing books",
+        "Certificates",
+        "Stickers",
+        "A poem to say together"
+      ],
+      "starter": "Say \"Today we celebrate everything we learned in reading and writing this year. Bring your book to share.\"",
+      "teacherActivities": [
+        "Welcome families or the school and thank the children for working hard.",
+        "Let each child share one page from their book or tell a short story.",
+        "Say the moon poem together with actions.",
+        "Give out certificates and stickers for effort."
+      ],
+      "learnerActivities": [
+        "Children listen and smile.",
+        "Child shares a page or a story.",
+        "Children say the poem together.",
+        "Child receives a certificate kindly."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Welcome families or the school and thank the children for working hard. Children: Children listen and smile.",
+        "Step 2. Teacher: Let each child share one page from their book or tell a short story. Children: Child shares a page or a story.",
+        "Step 3. Teacher: Say the moon poem together with actions. Children: Children say the poem together.",
+        "Step 4. Teacher: Give out certificates and stickers for effort. Children: Child receives a certificate kindly."
+      ],
+      "practical": {
+        "title": "Reading celebration",
+        "steps": [
+          "Share a page.",
+          "Say the poem.",
+          "Receive a certificate."
+        ],
+        "safety": "Keep the area clear and supervise movement. Give every child a certificate for effort."
+      },
+      "differentiation": {
+        "support": "Share with a friend and a helper beside you.",
+        "extension": "Ask the child to read a longer piece to the class."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you like best?",
+            "expected": "Their favourite reading or writing."
+          },
+          {
+            "question": "What are you ready for next?",
+            "expected": "Year 1."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Celebrates learning",
+        "Shares their book or a poem"
+      ],
+      "conclusion": "Cheer together and say goodbye.",
+      "homeConnection": "Show your certificate and book and tell your family what you learned.",
+      "teacherReflection": [
+        "Which children could show \"celebrate a year of reading and writing by sharing their reading and writing books, a story or a poem\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WELL DONE"
+        ],
+        "pictures": [
+          "A class celebration"
+        ]
+      },
+      "activities": [
+        "Reading celebration"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W10-D05",
+      "title": "End-of-year record",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 10,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Celebration and end-of-year record",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will complete each child's end-of-year literacy record while the children enjoy books and play freely."
+      ],
+      "successCriteria": [
+        "Chooses and reads books freely",
+        "Shows secure literacy skills"
+      ],
+      "previousKnowledge": "Children have learned sounds, digraphs, vowel digraphs, longer words, tricky words, sentences, stories and books this year.",
+      "vocabulary": [
+        "sound",
+        "word",
+        "sentence",
+        "story",
+        "book",
+        "celebrate"
+      ],
+      "resources": [
+        "A book corner with picture books, fact books and decodable books",
+        "Free-play letter and word games",
+        "Record sheets"
+      ],
+      "starter": "Say \"Choose any book or word game you like from the corner. I will watch and enjoy it with you.\"",
+      "teacherActivities": [
+        "Open the book and game corner and let children choose freely.",
+        "Watch and ask a question such as what is this word or what happens next.",
+        "Note the level for each skill on the record sheet."
+      ],
+      "learnerActivities": [
+        "Child chooses a book or a game.",
+        "Child answers the question.",
+        "Child plays on happily."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Open the book and game corner and let children choose freely. Children: Child chooses a book or a game.",
+        "Step 2. Teacher: Watch and ask a question such as what is this word or what happens next. Children: Child answers the question.",
+        "Step 3. Teacher: Note the level for each skill on the record sheet. Children: Child plays on happily."
+      ],
+      "practical": {
+        "title": "Free choice record",
+        "steps": [
+          "Choose a book.",
+          "Read or look at it.",
+          "Answer a question."
+        ],
+        "safety": "Supervise the corner and keep books and cards counted. Tidy at the signal and wash hands before snack."
+      },
+      "differentiation": {
+        "support": "Look at a book alongside an adult.",
+        "extension": "Ask the child to explain how they play a word game."
+      },
+      "assessment": {
+        "method": "Record Emerging, Developing, Secure or Exceeding for each end-of-year skill: sounds and digraphs; vowel digraphs; reading words and tricky words; reading sentences and books; spelling by sounds; writing sentences with punctuation; writing for a purpose; stories, facts and poems; listening and speaking. Write a note for parents and the Year 1 teacher.",
+        "questions": [
+          {
+            "question": "What book did you choose?",
+            "expected": "The book they chose."
+          },
+          {
+            "question": "What do you like to read?",
+            "expected": "Their favourite kind of book."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an end-of-year record",
+        "Shows literacy skills in free choice"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Read a book with someone at home every day during the holiday.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will complete each child's end-of-year literacy record while the children enjoy books and play freely\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WELL DONE"
+        ],
+        "pictures": [
+          "A book corner"
+        ]
+      },
+      "activities": [
+        "Free choice record"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

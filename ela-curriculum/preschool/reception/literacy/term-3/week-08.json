@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-LIT-T3-W08",
+  "class": "Reception",
+  "subject": "Literacy",
+  "term": 3,
+  "week": 8,
+  "title": "Sentences and punctuation",
+  "topic": "Writing",
+  "subtopics": [
+    "Capital letters and full stops",
+    "Question marks",
+    "Reading with expression"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will use capital letters and full stops and recognise a question mark.",
+    "Children will read sentences with expression."
+  ],
+  "vocabulary": [
+    "capital letter",
+    "full stop",
+    "question mark",
+    "question",
+    "sentence",
+    "voice"
+  ],
+  "content": "Capital letters and full stops, question marks, and reading with expression.",
+  "teachingActivities": "Teach punctuation by meaning, not by rule alone: a capital letter starts a sentence and the word I and names; a full stop ends a telling sentence; a question mark ends a sentence that asks; practise by reading sentences aloud and showing with the voice what the mark means: stop at a full stop and lift the voice at a question mark; use sentence cards that children correct and sort into telling and asking sentences; model reading with expression and let children try happy, sad and surprised voices; use the sentences I like, What is it, Who is there and Can you see the moon.",
+  "learnerActivities": "Use capital letters, full stops and question marks and read with expression.",
+  "resources": [
+    "Sentence cards with and without punctuation",
+    "Capital letter, full stop and question mark cards",
+    "Whiteboards and pens",
+    "Puppets",
+    "Picture cards",
+    "A voice chart with happy, sad, surprised"
+  ],
+  "assessment": "Observe whether each child uses capital letters, full stops and question marks correctly and reads with expression.",
+  "expectedOutcomes": [
+    "Uses capital letters and full stops.",
+    "Reads a question with expression."
+  ],
+  "crossCurricular": [
+    "Social Habits: asking polite questions",
+    "Numeracy: counting words and marks",
+    "Creative Development: drama voices"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-LIT-T3-W08-D01",
+      "title": "Capital letters and full stops",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Capital letters and full stops",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will use a capital letter at the start of a sentence and a full stop at the end."
+      ],
+      "successCriteria": [
+        "Starts with a capital letter",
+        "Ends with a full stop"
+      ],
+      "previousKnowledge": "Children can write sentences with capital letters and full stops and read with some expression.",
+      "vocabulary": [
+        "capital letter",
+        "full stop",
+        "question mark",
+        "question",
+        "sentence",
+        "voice"
+      ],
+      "resources": [
+        "Sentence cards missing capitals and full stops",
+        "Capital letter and full stop cards",
+        "Whiteboards and pens"
+      ],
+      "starter": "Say \"A sentence puts on a hat, the capital, and a shoe, the full stop. Can you dress these sentences?\"",
+      "teacherActivities": [
+        "Show a sentence with no capital or full stop and read it without stopping.",
+        "Add a capital letter at the start and a full stop at the end.",
+        "Let children correct sentence cards by adding the missing marks.",
+        "Write a sentence on a whiteboard and check it."
+      ],
+      "learnerActivities": [
+        "Children say something is missing.",
+        "Children read it again with a stop.",
+        "Child corrects a sentence card.",
+        "Child writes and checks a sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sentence with no capital or full stop and read it without stopping. Children: Children say something is missing.",
+        "Step 2. Teacher: Add a capital letter at the start and a full stop at the end. Children: Children read it again with a stop.",
+        "Step 3. Teacher: Let children correct sentence cards by adding the missing marks. Children: Child corrects a sentence card.",
+        "Step 4. Teacher: Write a sentence on a whiteboard and check it. Children: Child writes and checks a sentence."
+      ],
+      "practical": {
+        "title": "Dress the sentence",
+        "steps": [
+          "Read the sentence.",
+          "Add a capital letter.",
+          "Add a full stop."
+        ],
+        "safety": "Use dry-wipe pens with caps on and wash hands after. Keep cards on the table and count them back in."
+      },
+      "differentiation": {
+        "support": "Add a full stop only with a helper.",
+        "extension": "Ask the child to find the capital I and names in sentences."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What goes at the start of a sentence?",
+            "expected": "A capital letter."
+          },
+          {
+            "question": "What goes at the end?",
+            "expected": "A full stop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses capital letters and full stops",
+        "Corrects sentences"
+      ],
+      "conclusion": "Wipe the boards and say goodbye.",
+      "homeConnection": "Find a capital letter and a full stop in a book at home.",
+      "teacherReflection": [
+        "Which children could show \"use a capital letter at the start of a sentence and a full stop at the end\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "The goat is here."
+        ],
+        "pictures": [
+          "A sentence with a hat and shoe"
+        ]
+      },
+      "activities": [
+        "Dress the sentence"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W08-D02",
+      "title": "Question marks",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Question marks",
+      "dayType": "explore",
+      "objectives": [
+        "Children will tell a question from a telling sentence and use a question mark."
+      ],
+      "successCriteria": [
+        "Tells a question from a statement",
+        "Uses a question mark"
+      ],
+      "previousKnowledge": "Children can write sentences with capital letters and full stops and read with some expression.",
+      "vocabulary": [
+        "capital letter",
+        "full stop",
+        "question mark",
+        "question",
+        "sentence",
+        "voice"
+      ],
+      "resources": [
+        "Sentence cards: What is it? Is it a goat? The goat is on the road.",
+        "A question mark card",
+        "Whiteboards and pens",
+        "A puppet"
+      ],
+      "starter": "Say \"Some sentences tell us something. Some ask us something. Listen: The goat is here. Is the goat here?\"",
+      "teacherActivities": [
+        "Say a telling sentence and a question sentence and ask which asks.",
+        "Show the question mark and say it goes at the end of a question.",
+        "Sort sentence cards into telling and asking.",
+        "Write a question for a friend to answer."
+      ],
+      "learnerActivities": [
+        "Children say which one asks.",
+        "Children say question mark.",
+        "Child sorts a sentence card.",
+        "Child writes a question."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say a telling sentence and a question sentence and ask which asks. Children: Children say which one asks.",
+        "Step 2. Teacher: Show the question mark and say it goes at the end of a question. Children: Children say question mark.",
+        "Step 3. Teacher: Sort sentence cards into telling and asking. Children: Child sorts a sentence card.",
+        "Step 4. Teacher: Write a question for a friend to answer. Children: Child writes a question."
+      ],
+      "practical": {
+        "title": "Tell or ask?",
+        "steps": [
+          "Read the sentence.",
+          "Decide tell or ask.",
+          "Add the mark."
+        ],
+        "safety": "Use dry-wipe pens with caps on and wash hands after. Keep cards on the table."
+      },
+      "differentiation": {
+        "support": "Sort two sentences with a helper.",
+        "extension": "Ask the child to write two different questions."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What goes at the end of a question?",
+            "expected": "A question mark."
+          },
+          {
+            "question": "Is What is it? a question?",
+            "expected": "Yes it is a question."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells questions from statements",
+        "Uses a question mark"
+      ],
+      "conclusion": "Wipe the boards and say goodbye.",
+      "homeConnection": "Ask your family a question and say the question mark.",
+      "teacherReflection": [
+        "Which children could show \"tell a question from a telling sentence and use a question mark\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Letter ?",
+          "What is it?"
+        ],
+        "pictures": [
+          "A question mark"
+        ]
+      },
+      "activities": [
+        "Tell or ask?"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W08-D03",
+      "title": "Reading with expression",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Reading with expression",
+      "dayType": "practise",
+      "objectives": [
+        "Children will read sentences with expression, stopping at full stops and lifting their voice at question marks."
+      ],
+      "successCriteria": [
+        "Stops at full stops",
+        "Lifts the voice at question marks"
+      ],
+      "previousKnowledge": "Children can write sentences with capital letters and full stops and read with some expression.",
+      "vocabulary": [
+        "capital letter",
+        "full stop",
+        "question mark",
+        "question",
+        "sentence",
+        "voice"
+      ],
+      "resources": [
+        "Sentence strips: I like it. What is it? Look at the moon! Is it a goat?",
+        "A voice chart with happy, sad, surprised",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet reads without any voice. It is boring. Let us show him how to read with expression.\"",
+      "teacherActivities": [
+        "Read a sentence in a flat voice and then with expression.",
+        "Read What is it? with the voice going up at the end.",
+        "Let pairs read sentences in happy, sad and surprised voices.",
+        "Tell which voice fits which sentence."
+      ],
+      "learnerActivities": [
+        "Children say which is better.",
+        "Children copy the rising voice.",
+        "Pair reads in different voices.",
+        "Child says which voice fits."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read a sentence in a flat voice and then with expression. Children: Children say which is better.",
+        "Step 2. Teacher: Read What is it? with the voice going up at the end. Children: Children copy the rising voice.",
+        "Step 3. Teacher: Let pairs read sentences in happy, sad and surprised voices. Children: Pair reads in different voices.",
+        "Step 4. Teacher: Tell which voice fits which sentence. Children: Child says which voice fits."
+      ],
+      "practical": {
+        "title": "Voice practice",
+        "steps": [
+          "Read the sentence.",
+          "Choose a voice.",
+          "Stop or lift at the mark."
+        ],
+        "safety": "Sit with space between pairs and keep voices pleasant, not shouting. Count strips back in."
+      },
+      "differentiation": {
+        "support": "Read one sentence with a helper.",
+        "extension": "Ask the child to read a short page with expression."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does the voice do at a question mark?",
+            "expected": "It goes up."
+          },
+          {
+            "question": "What do we do at a full stop?",
+            "expected": "We stop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads with expression",
+        "Follows punctuation"
+      ],
+      "conclusion": "Pack the strips and say goodbye.",
+      "homeConnection": "Read a sentence with a happy voice and a sad voice.",
+      "teacherReflection": [
+        "Which children could show \"read sentences with expression, stopping at full stops and lifting their voice at question marks\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Letter !",
+          "Letter ?",
+          "Letter ."
+        ],
+        "pictures": [
+          "Faces showing happy and surprised"
+        ]
+      },
+      "activities": [
+        "Voice practice"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W08-D04",
+      "title": "Punctuation detectives",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Capital letters and full stops",
+      "dayType": "apply",
+      "objectives": [
+        "Children will find and fix missing punctuation in a short text and read it with expression."
+      ],
+      "successCriteria": [
+        "Finds missing punctuation",
+        "Reads the fixed text with expression"
+      ],
+      "previousKnowledge": "Children can write sentences with capital letters and full stops and read with some expression.",
+      "vocabulary": [
+        "capital letter",
+        "full stop",
+        "question mark",
+        "question",
+        "sentence",
+        "voice"
+      ],
+      "resources": [
+        "A short text with missing capital letters, full stops and question marks",
+        "Coloured pencils",
+        "Whiteboards"
+      ],
+      "starter": "Say \"A naughty wind blew away some marks. You are detectives. Find where they should go.\"",
+      "teacherActivities": [
+        "Read the short text without marks and see that it is hard to understand.",
+        "Let pairs find where capitals, full stops and question marks should go.",
+        "Fix the text with coloured pencils.",
+        "Read the fixed text with expression."
+      ],
+      "learnerActivities": [
+        "Children say it is hard to read.",
+        "Pair finds missing marks.",
+        "Child fixes the text.",
+        "Child reads it with expression."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read the short text without marks and see that it is hard to understand. Children: Children say it is hard to read.",
+        "Step 2. Teacher: Let pairs find where capitals, full stops and question marks should go. Children: Pair finds missing marks.",
+        "Step 3. Teacher: Fix the text with coloured pencils. Children: Child fixes the text.",
+        "Step 4. Teacher: Read the fixed text with expression. Children: Child reads it with expression."
+      ],
+      "practical": {
+        "title": "Fix the text",
+        "steps": [
+          "Read the text.",
+          "Find the missing marks.",
+          "Fix and read it."
+        ],
+        "safety": "Use coloured pencils in a tray and keep paper on the table. Sit with space between pairs."
+      },
+      "differentiation": {
+        "support": "Fix one sentence with a helper.",
+        "extension": "Ask the child to write their own text for a friend to fix."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where does a capital go?",
+            "expected": "At the start of a sentence."
+          },
+          {
+            "question": "Where does a question mark go?",
+            "expected": "At the end of a question."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds and fixes punctuation",
+        "Reads with expression"
+      ],
+      "conclusion": "Tidy the pencils and say goodbye.",
+      "homeConnection": "Find punctuation in a book at home.",
+      "teacherReflection": [
+        "Which children could show \"find and fix missing punctuation in a short text and read it with expression\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DETECTIVES"
+        ],
+        "pictures": [
+          "A detective with a magnifying glass"
+        ]
+      },
+      "activities": [
+        "Fix the text"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T3-W08-D05",
+      "title": "Punctuation check",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 3,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Reading with expression",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child using punctuation and reading with expression."
+      ],
+      "successCriteria": [
+        "Uses capital letters and full stops",
+        "Reads with expression"
+      ],
+      "previousKnowledge": "Children can write sentences with capital letters and full stops and read with some expression.",
+      "vocabulary": [
+        "capital letter",
+        "full stop",
+        "question mark",
+        "question",
+        "sentence",
+        "voice"
+      ],
+      "resources": [
+        "Sentence cards",
+        "Whiteboard and pen",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you use marks in sentences and how you read them.\"",
+      "teacherActivities": [
+        "Ask the child to write a telling sentence with a capital and a full stop.",
+        "Ask the child to write a question with a question mark.",
+        "Ask the child to read both with expression."
+      ],
+      "learnerActivities": [
+        "Child writes a sentence.",
+        "Child writes a question.",
+        "Child reads both sentences."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to write a telling sentence with a capital and a full stop. Children: Child writes a sentence.",
+        "Step 2. Teacher: Ask the child to write a question with a question mark. Children: Child writes a question.",
+        "Step 3. Teacher: Ask the child to read both with expression. Children: Child reads both sentences."
+      ],
+      "practical": {
+        "title": "Punctuation check",
+        "steps": [
+          "Write a sentence.",
+          "Write a question.",
+          "Read them aloud."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep pens in a pot."
+      },
+      "differentiation": {
+        "support": "Offer one sentence and a helper.",
+        "extension": "Ask the child to write an exclamation with an exclamation mark."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: uses a capital letter; uses a full stop; uses a question mark; reads with expression.",
+        "questions": [
+          {
+            "question": "What goes at the end of a telling sentence?",
+            "expected": "A full stop."
+          },
+          {
+            "question": "What goes at the end of a question?",
+            "expected": "A question mark."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a punctuation record",
+        "Uses marks and expression"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Write a question at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child using punctuation and reading with expression\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A question mark"
+        ]
+      },
+      "activities": [
+        "Punctuation check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
