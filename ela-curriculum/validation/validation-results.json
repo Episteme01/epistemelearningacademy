@@ -9,12 +9,12 @@
     "lessons": 2400
   },
   "found": {
-    "programmesComplete": 12,
-    "weeks": 360,
-    "lessons": 1800
+    "programmesComplete": 14,
+    "weeks": 420,
+    "lessons": 2100
   },
   "errorCount": 0,
-  "warningCount": 559,
+  "warningCount": 624,
   "errors": [],
   "warnings": [
     {
@@ -1003,31 +1003,31 @@
       "id": "ELA-PS-REC-NUM",
       "class": "Reception",
       "subject": "Numeracy",
-      "status": "not-started",
-      "frameworkJson": false,
+      "status": "complete",
+      "frameworkJson": true,
       "termWeeks": [
-        0,
-        0,
-        0
+        10,
+        10,
+        10
       ],
-      "weeks": 0,
-      "lessons": 0,
-      "missingWeeks": 30
+      "weeks": 30,
+      "lessons": 150,
+      "missingWeeks": 0
     },
     {
       "id": "ELA-PS-REC-LIT",
       "class": "Reception",
       "subject": "Literacy",
-      "status": "not-started",
-      "frameworkJson": false,
+      "status": "complete",
+      "frameworkJson": true,
       "termWeeks": [
-        0,
-        0,
-        0
+        10,
+        10,
+        10
       ],
-      "weeks": 0,
-      "lessons": 0,
-      "missingWeeks": 30
+      "weeks": 30,
+      "lessons": 150,
+      "missingWeeks": 0
     },
     {
       "id": "ELA-PS-REC-SCI",
