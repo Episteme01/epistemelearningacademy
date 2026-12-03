@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-REC-NUM-T3-W04",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 3,
+  "week": 4,
+  "title": "Sharing and grouping",
+  "topic": "Operations",
+  "subtopics": [
+    "Sharing equally",
+    "Making equal groups",
+    "Remainders: what is left over"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will share objects equally and make equal groups.",
+    "Children will say what is left over when a share is not exact."
+  ],
+  "vocabulary": [
+    "share",
+    "equal",
+    "group",
+    "each",
+    "left over",
+    "fair"
+  ],
+  "content": "Sharing equally, making equal groups, and remainders: what is left over.",
+  "teachingActivities": "Teach sharing as fair sharing one for you, one for me and grouping as making equal groups of a given size; link halving to sharing between two; use counters, plates and play fruit; introduce what is left over as the remainder in simple cases; use real life examples of sharing sweets, books and chairs in classroom groups; keep numbers to 20; link to repeated addition and counting in twos, fives and tens.",
+  "learnerActivities": "Share into equal groups, make equal groups and say what is left over.",
+  "resources": [
+    "Counters",
+    "Plates or hoops",
+    "Play fruit",
+    "Number cards",
+    "Recording sheets",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child shares equally, makes equal groups and says what is left over.",
+  "expectedOutcomes": [
+    "Shares objects equally.",
+    "Says what is left over."
+  ],
+  "crossCurricular": [
+    "Social Habits: fairness",
+    "Literacy: sharing stories",
+    "Science: groups of living things"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T3-W04-D01",
+      "title": "Sharing equally",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Operations",
+      "subtopic": "Sharing equally",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will share objects equally between 2, 3 or 4 plates and say how many on each."
+      ],
+      "successCriteria": [
+        "Shares one for you, one for me",
+        "Checks each plate is equal"
+      ],
+      "previousKnowledge": "Children can double and halve, count in groups and use money.",
+      "vocabulary": [
+        "share",
+        "equal",
+        "group",
+        "each",
+        "left over",
+        "fair"
+      ],
+      "resources": [
+        "Counters",
+        "Plates",
+        "Play fruit",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet has 12 mangoes to share fairly among 3 friends. How can we do it?\"",
+      "teacherActivities": [
+        "Share the mangoes one at a time onto three plates.",
+        "Count each plate and check they are the same.",
+        "Say 12 shared among 3 is 4 each.",
+        "Let pairs share their own counters among two, three or four plates."
+      ],
+      "learnerActivities": [
+        "Children share one for you, one for me.",
+        "Children count four on each plate.",
+        "Children say 4 each.",
+        "Pair shares and counts each plate."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Share the mangoes one at a time onto three plates. Children: Children share one for you, one for me.",
+        "Step 2. Teacher: Count each plate and check they are the same. Children: Children count four on each plate.",
+        "Step 3. Teacher: Say 12 shared among 3 is 4 each. Children: Children say 4 each.",
+        "Step 4. Teacher: Let pairs share their own counters among two, three or four plates. Children: Pair shares and counts each plate."
+      ],
+      "practical": {
+        "title": "Fair sharing",
+        "steps": [
+          "Take some counters.",
+          "Share one at a time.",
+          "Check each plate."
+        ],
+        "safety": "Use play fruit or large counters only, no real food. Count all items back in and wipe the table."
+      },
+      "differentiation": {
+        "support": "Share 6 among 2 plates with a helper.",
+        "extension": "Ask the child to find a number that can be shared equally among 2, 3 and 4."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many each if 8 are shared between 2?",
+            "expected": "Four each."
+          },
+          {
+            "question": "How do we check it is fair?",
+            "expected": "Each plate has the same."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shares equally",
+        "Checks fairness"
+      ],
+      "conclusion": "Tidy the plates and say goodbye.",
+      "homeConnection": "Share biscuits or toys fairly at home.",
+      "teacherReflection": [
+        "Which children could show \"share objects equally between 2, 3 or 4 plates and say how many on each\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHARE"
+        ],
+        "pictures": [
+          "Plates with shared fruit"
+        ]
+      },
+      "activities": [
+        "Fair sharing"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W04-D02",
+      "title": "Making equal groups",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Operations",
+      "subtopic": "Making equal groups",
+      "dayType": "explore",
+      "objectives": [
+        "Children will make equal groups of a given size and say how many groups."
+      ],
+      "successCriteria": [
+        "Makes equal groups",
+        "Says how many groups"
+      ],
+      "previousKnowledge": "Children can double and halve, count in groups and use money.",
+      "vocabulary": [
+        "share",
+        "equal",
+        "group",
+        "each",
+        "left over",
+        "fair"
+      ],
+      "resources": [
+        "Counters",
+        "Hoops",
+        "Number cards",
+        "A puppet"
+      ],
+      "starter": "Say \"Put these 12 counters into groups of 3. How many groups can you make?\"",
+      "teacherActivities": [
+        "Put 3 counters into one hoop and keep going until none are left.",
+        "Count the groups and say 4 groups of 3.",
+        "Try groups of 2 or 4 with the same counters.",
+        "Say what is the same and what is different."
+      ],
+      "learnerActivities": [
+        "Children make groups of three.",
+        "Children say 4 groups of 3.",
+        "Children make groups of two or four.",
+        "Child says the total is the same."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put 3 counters into one hoop and keep going until none are left. Children: Children make groups of three.",
+        "Step 2. Teacher: Count the groups and say 4 groups of 3. Children: Children say 4 groups of 3.",
+        "Step 3. Teacher: Try groups of 2 or 4 with the same counters. Children: Children make groups of two or four.",
+        "Step 4. Teacher: Say what is the same and what is different. Children: Child says the total is the same."
+      ],
+      "practical": {
+        "title": "Equal groups",
+        "steps": [
+          "Choose a group size.",
+          "Make the groups in hoops.",
+          "Count the groups."
+        ],
+        "safety": "Use large counters and hoops flat on the table. Count all counters back in."
+      },
+      "differentiation": {
+        "support": "Make groups of 2 with a helper.",
+        "extension": "Ask the child to write a repeated addition sentence for their groups."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many groups of 5 in 15?",
+            "expected": "Three."
+          },
+          {
+            "question": "What makes a group equal?",
+            "expected": "Each has the same amount."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes equal groups",
+        "Counts the groups"
+      ],
+      "conclusion": "Tidy the hoops and say goodbye.",
+      "homeConnection": "Put spoons or beans into equal groups at home.",
+      "teacherReflection": [
+        "Which children could show \"make equal groups of a given size and say how many groups\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GROUPS"
+        ],
+        "pictures": [
+          "Counters in hoops"
+        ]
+      },
+      "activities": [
+        "Equal groups"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W04-D03",
+      "title": "What is left over?",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Operations",
+      "subtopic": "Remainders: what is left over",
+      "dayType": "practise",
+      "objectives": [
+        "Children will share or group and say what is left over when it does not divide exactly."
+      ],
+      "successCriteria": [
+        "Says how many are left over",
+        "Explains why"
+      ],
+      "previousKnowledge": "Children can double and halve, count in groups and use money.",
+      "vocabulary": [
+        "share",
+        "equal",
+        "group",
+        "each",
+        "left over",
+        "fair"
+      ],
+      "resources": [
+        "Counters",
+        "Plates",
+        "Hoops",
+        "Number cards"
+      ],
+      "starter": "Say \"We have 7 counters to share between 2 plates. What happens to the last one?\"",
+      "teacherActivities": [
+        "Share 7 counters onto two plates one at a time.",
+        "Notice that one counter is left over and say it is the remainder.",
+        "Try 10 into groups of 3 and say what is left over.",
+        "Let pairs try different numbers and record what is left."
+      ],
+      "learnerActivities": [
+        "Children share counters.",
+        "Children say one is left over.",
+        "Child says one is left over.",
+        "Pair records the remainder."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Share 7 counters onto two plates one at a time. Children: Children share counters.",
+        "Step 2. Teacher: Notice that one counter is left over and say it is the remainder. Children: Children say one is left over.",
+        "Step 3. Teacher: Try 10 into groups of 3 and say what is left over. Children: Child says one is left over.",
+        "Step 4. Teacher: Let pairs try different numbers and record what is left. Children: Pair records the remainder."
+      ],
+      "practical": {
+        "title": "Share and leftovers",
+        "steps": [
+          "Take some counters.",
+          "Share or group them.",
+          "Say what is left over."
+        ],
+        "safety": "Use large counters at a table and count them all back in. Share fairly and keep the table clear."
+      },
+      "differentiation": {
+        "support": "Share 5 between 2 plates with a helper.",
+        "extension": "Ask the child to find a number that leaves nothing over when shared in 4."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is left when 9 are put into groups of 4?",
+            "expected": "One."
+          },
+          {
+            "question": "Can a leftover be shared fairly?",
+            "expected": "No it is left over."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds what is left over",
+        "Explains the remainder"
+      ],
+      "conclusion": "Tidy the counters and say goodbye.",
+      "homeConnection": "Share a number of beans and see if any are left over.",
+      "teacherReflection": [
+        "Which children could show \"share or group and say what is left over when it does not divide exactly\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LEFT OVER"
+        ],
+        "pictures": [
+          "Counters with one left over"
+        ]
+      },
+      "activities": [
+        "Share and leftovers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W04-D04",
+      "title": "Sharing stories",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Operations",
+      "subtopic": "Sharing equally",
+      "dayType": "apply",
+      "objectives": [
+        "Children will solve sharing and grouping stories and explain what happens to leftovers."
+      ],
+      "successCriteria": [
+        "Solves a sharing story",
+        "Explains leftovers"
+      ],
+      "previousKnowledge": "Children can double and halve, count in groups and use money.",
+      "vocabulary": [
+        "share",
+        "equal",
+        "group",
+        "each",
+        "left over",
+        "fair"
+      ],
+      "resources": [
+        "Story cards: sharing sweets, books and chairs",
+        "Counters",
+        "Paper and crayons"
+      ],
+      "starter": "Say \"Mama has 14 oranges for 4 children. How many does each get and what is left?\"",
+      "teacherActivities": [
+        "Model the story with counters and plates.",
+        "Say each child gets 3 and 2 are left over.",
+        "Let pairs choose a story card and act it.",
+        "Draw the story and tell what is left."
+      ],
+      "learnerActivities": [
+        "Children act the story.",
+        "Children say 3 each and 2 left.",
+        "Pair acts a sharing story.",
+        "Child draws and tells the answer."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model the story with counters and plates. Children: Children act the story.",
+        "Step 2. Teacher: Say each child gets 3 and 2 are left over. Children: Children say 3 each and 2 left.",
+        "Step 3. Teacher: Let pairs choose a story card and act it. Children: Pair acts a sharing story.",
+        "Step 4. Teacher: Draw the story and tell what is left. Children: Child draws and tells the answer."
+      ],
+      "practical": {
+        "title": "Sharing stories",
+        "steps": [
+          "Choose a story card.",
+          "Act it with counters.",
+          "Draw the answer."
+        ],
+        "safety": "Use counters or play fruit only and wipe the table after. Count all items back in."
+      },
+      "differentiation": {
+        "support": "Act a story with an adult.",
+        "extension": "Ask the child to make a sharing story with a remainder."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many each?",
+            "expected": "The number each gets."
+          },
+          {
+            "question": "What is left over?",
+            "expected": "The leftover number."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Solves sharing stories",
+        "Explains leftovers"
+      ],
+      "conclusion": "Share a story and say goodbye.",
+      "homeConnection": "Tell your family a sharing story.",
+      "teacherReflection": [
+        "Which children could show \"solve sharing and grouping stories and explain what happens to leftovers\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STORY"
+        ],
+        "pictures": [
+          "Children sharing oranges"
+        ]
+      },
+      "activities": [
+        "Sharing stories"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W04-D05",
+      "title": "Sharing and grouping check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Operations",
+      "subtopic": "Remainders: what is left over",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child sharing equally, making equal groups and naming what is left over."
+      ],
+      "successCriteria": [
+        "Shares equally",
+        "Says what is left over"
+      ],
+      "previousKnowledge": "Children can double and halve, count in groups and use money.",
+      "vocabulary": [
+        "share",
+        "equal",
+        "group",
+        "each",
+        "left over",
+        "fair"
+      ],
+      "resources": [
+        "Counters",
+        "Plates",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you share fairly and what you do with leftovers.\"",
+      "teacherActivities": [
+        "Ask the child to share 12 counters among 3 plates.",
+        "Ask the child to make groups of 5 from 11 counters.",
+        "Ask the child to say what is left over."
+      ],
+      "learnerActivities": [
+        "Child shares among three plates.",
+        "Child makes groups of five.",
+        "Child says one is left over."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to share 12 counters among 3 plates. Children: Child shares among three plates.",
+        "Step 2. Teacher: Ask the child to make groups of 5 from 11 counters. Children: Child makes groups of five.",
+        "Step 3. Teacher: Ask the child to say what is left over. Children: Child says one is left over."
+      ],
+      "practical": {
+        "title": "Sharing check",
+        "steps": [
+          "Share equally.",
+          "Make equal groups.",
+          "Say what is left."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count counters back in."
+      },
+      "differentiation": {
+        "support": "Offer smaller numbers and a helper.",
+        "extension": "Ask the child to explain why leftovers happen."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: shares equally; makes equal groups; says how many groups; names what is left over.",
+        "questions": [
+          {
+            "question": "What is 10 shared between 2?",
+            "expected": "Five each."
+          },
+          {
+            "question": "What is left from 7 in groups of 3?",
+            "expected": "One."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a sharing and grouping record",
+        "Shares and groups equally"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Share toys fairly at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child sharing equally, making equal groups and naming what is left over\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Plates with counters"
+        ]
+      },
+      "activities": [
+        "Sharing check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

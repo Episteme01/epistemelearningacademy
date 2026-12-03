@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-NUM-T3-W01",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 3,
+  "week": 1,
+  "title": "Counting in twos, fives and tens",
+  "topic": "Number",
+  "subtopics": [
+    "Counting in twos",
+    "Counting in fives",
+    "Counting in tens to 100"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will count in twos, fives and tens using objects, hands and a number line.",
+    "Children will count in tens to 100."
+  ],
+  "vocabulary": [
+    "twos",
+    "fives",
+    "tens",
+    "hundred",
+    "skip count",
+    "pattern"
+  ],
+  "content": "Counting in twos, counting in fives, and counting in tens to 100.",
+  "teachingActivities": "Teach skip counting as repeated groups: twos with pairs of shoes and hands, fives with fingers on one hand and tens with fingers on two hands; use a hundred square to colour the pattern; use rhythm, clapping and stepping to build fluency; link counting in groups to adding the same number again and again; count real groups such as pairs of sandals, hands and bundles of ten sticks.",
+  "learnerActivities": "Count in twos, fives and tens and use the patterns on a hundred square.",
+  "resources": [
+    "A hundred square",
+    "Crayons",
+    "Pairs of shoes or picture cards",
+    "Counters",
+    "Bundles of ten sticks",
+    "A number track"
+  ],
+  "assessment": "Observe whether each child counts in twos, fives and tens forwards and finds the patterns.",
+  "expectedOutcomes": [
+    "Counts in twos, fives and tens.",
+    "Counts in tens to 100."
+  ],
+  "crossCurricular": [
+    "Music: rhythm and clapping",
+    "Physical Development: jumping in groups",
+    "Literacy: chanting rhymes"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T3-W01-D01",
+      "title": "Counting in twos",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Counting in twos",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will count in twos to 20 using pairs and rhythm."
+      ],
+      "successCriteria": [
+        "Counts in twos to 20",
+        "Says how many pairs"
+      ],
+      "previousKnowledge": "Children can add and take away within 20, know odd and even numbers and measure length, weight and capacity.",
+      "vocabulary": [
+        "twos",
+        "fives",
+        "tens",
+        "hundred",
+        "skip count",
+        "pattern"
+      ],
+      "resources": [
+        "Pairs of shoes or picture cards",
+        "A hundred square",
+        "Counters",
+        "A puppet"
+      ],
+      "starter": "Say \"Here are pairs of sandals. How can we count them quickly without counting one by one?\"",
+      "teacherActivities": [
+        "Count the pairs of sandals saying two, four, six, eight, ten, twelve and onwards.",
+        "Clap on each even number as we count and whisper the others.",
+        "Colour the twos on the hundred square and look at the pattern.",
+        "Let pairs make groups of two with counters and count in twos."
+      ],
+      "learnerActivities": [
+        "Children count in twos with you.",
+        "Children clap on even numbers.",
+        "Children say the pattern of twos.",
+        "Pair counts in twos."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Count the pairs of sandals saying two, four, six, eight, ten, twelve and onwards. Children: Children count in twos with you.",
+        "Step 2. Teacher: Clap on each even number as we count and whisper the others. Children: Children clap on even numbers.",
+        "Step 3. Teacher: Colour the twos on the hundred square and look at the pattern. Children: Children say the pattern of twos.",
+        "Step 4. Teacher: Let pairs make groups of two with counters and count in twos. Children: Pair counts in twos."
+      ],
+      "practical": {
+        "title": "Counting twos",
+        "steps": [
+          "Make pairs of counters.",
+          "Touch each pair.",
+          "Count in twos."
+        ],
+        "safety": "Use large counters on a mat and count them back in. Keep the floor clear when clapping and stepping."
+      },
+      "differentiation": {
+        "support": "Count in twos to 10 with a helper.",
+        "extension": "Ask the child to count in twos from 2 to 30."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes after 8 when counting in twos?",
+            "expected": "Ten."
+          },
+          {
+            "question": "How many in 5 pairs?",
+            "expected": "Ten."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts in twos",
+        "Finds the twos pattern"
+      ],
+      "conclusion": "Count in twos and say goodbye.",
+      "homeConnection": "Count pairs of shoes in twos at home.",
+      "teacherReflection": [
+        "Which children could show \"count in twos to 20 using pairs and rhythm\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TWOS"
+        ],
+        "pictures": [
+          "Pairs of sandals"
+        ]
+      },
+      "activities": [
+        "Counting twos"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W01-D02",
+      "title": "Counting in fives",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Counting in fives",
+      "dayType": "explore",
+      "objectives": [
+        "Children will count in fives to 50 using fingers and hands."
+      ],
+      "successCriteria": [
+        "Counts in fives to 50",
+        "Says how many hands"
+      ],
+      "previousKnowledge": "Children can add and take away within 20, know odd and even numbers and measure length, weight and capacity.",
+      "vocabulary": [
+        "twos",
+        "fives",
+        "tens",
+        "hundred",
+        "skip count",
+        "pattern"
+      ],
+      "resources": [
+        "A hundred square",
+        "Hand cut-outs",
+        "Counters",
+        "Crayons"
+      ],
+      "starter": "Say \"One hand has five fingers. How many fingers on two hands, three hands, four hands?\"",
+      "teacherActivities": [
+        "Show hands one at a time and count five, ten, fifteen, twenty.",
+        "Colour the fives on the hundred square and look at the pattern.",
+        "Stamp or step on each count of five along a number track.",
+        "Let pairs count groups of five counters in fives."
+      ],
+      "learnerActivities": [
+        "Children count in fives.",
+        "Children say the numbers end in 0 or 5.",
+        "Children step and count.",
+        "Pair counts in fives."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show hands one at a time and count five, ten, fifteen, twenty. Children: Children count in fives.",
+        "Step 2. Teacher: Colour the fives on the hundred square and look at the pattern. Children: Children say the numbers end in 0 or 5.",
+        "Step 3. Teacher: Stamp or step on each count of five along a number track. Children: Children step and count.",
+        "Step 4. Teacher: Let pairs count groups of five counters in fives. Children: Pair counts in fives."
+      ],
+      "practical": {
+        "title": "Counting fives",
+        "steps": [
+          "Make groups of five.",
+          "Touch each group.",
+          "Count in fives."
+        ],
+        "safety": "Use large counters and walk gently along the track. Count all counters back in."
+      },
+      "differentiation": {
+        "support": "Count in fives to 20 with a helper.",
+        "extension": "Ask the child to count in fives to 100."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes after 15 in fives?",
+            "expected": "Twenty."
+          },
+          {
+            "question": "How many fingers on 3 hands?",
+            "expected": "Fifteen."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts in fives",
+        "Finds the fives pattern"
+      ],
+      "conclusion": "Wave five fingers and say goodbye.",
+      "homeConnection": "Count your fingers in fives at home.",
+      "teacherReflection": [
+        "Which children could show \"count in fives to 50 using fingers and hands\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FIVES"
+        ],
+        "pictures": [
+          "Hands showing five fingers"
+        ]
+      },
+      "activities": [
+        "Counting fives"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W01-D03",
+      "title": "Counting in tens to 100",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Counting in tens to 100",
+      "dayType": "practise",
+      "objectives": [
+        "Children will count in tens to 100 using bundles and the hundred square."
+      ],
+      "successCriteria": [
+        "Counts in tens to 100",
+        "Links tens to bundles"
+      ],
+      "previousKnowledge": "Children can add and take away within 20, know odd and even numbers and measure length, weight and capacity.",
+      "vocabulary": [
+        "twos",
+        "fives",
+        "tens",
+        "hundred",
+        "skip count",
+        "pattern"
+      ],
+      "resources": [
+        "Bundles of ten sticks",
+        "A hundred square",
+        "Crayons",
+        "Number cards 10 to 100"
+      ],
+      "starter": "Say \"One bundle is ten sticks. How many sticks in two bundles, three bundles, ten bundles?\"",
+      "teacherActivities": [
+        "Count bundles in tens: ten, twenty, thirty, to one hundred.",
+        "Colour the tens on the hundred square and look at the pattern.",
+        "Order the tens cards from 10 to 100.",
+        "Let pairs make a number of tens with bundles and say how many."
+      ],
+      "learnerActivities": [
+        "Children count in tens.",
+        "Children say each tens number ends in zero.",
+        "Child orders the tens cards.",
+        "Pair makes tens with bundles."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Count bundles in tens: ten, twenty, thirty, to one hundred. Children: Children count in tens.",
+        "Step 2. Teacher: Colour the tens on the hundred square and look at the pattern. Children: Children say each tens number ends in zero.",
+        "Step 3. Teacher: Order the tens cards from 10 to 100. Children: Child orders the tens cards.",
+        "Step 4. Teacher: Let pairs make a number of tens with bundles and say how many. Children: Pair makes tens with bundles."
+      ],
+      "practical": {
+        "title": "Counting tens",
+        "steps": [
+          "Take some bundles.",
+          "Touch each bundle.",
+          "Count in tens."
+        ],
+        "safety": "Use smooth blunt sticks tied loosely with soft bands. Keep sticks away from eyes and count them back in."
+      },
+      "differentiation": {
+        "support": "Count in tens to 50 with a helper.",
+        "extension": "Ask the child to count back in tens from 100."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes after 60 in tens?",
+            "expected": "Seventy."
+          },
+          {
+            "question": "How many tens in 100?",
+            "expected": "Ten tens."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts in tens to 100",
+        "Links tens to bundles"
+      ],
+      "conclusion": "Count tens and say goodbye.",
+      "homeConnection": "Count to 100 in tens with your family.",
+      "teacherReflection": [
+        "Which children could show \"count in tens to 100 using bundles and the hundred square\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TENS"
+        ],
+        "pictures": [
+          "Bundles of ten sticks"
+        ]
+      },
+      "activities": [
+        "Counting tens"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W01-D04",
+      "title": "Skip counting games",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Counting in fives",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use twos, fives and tens to count large groups and play a game."
+      ],
+      "successCriteria": [
+        "Chooses twos, fives or tens",
+        "Counts a large group quickly"
+      ],
+      "previousKnowledge": "Children can add and take away within 20, know odd and even numbers and measure length, weight and capacity.",
+      "vocabulary": [
+        "twos",
+        "fives",
+        "tens",
+        "hundred",
+        "skip count",
+        "pattern"
+      ],
+      "resources": [
+        "A large collection of counters",
+        "Hundred squares",
+        "Dice",
+        "Recording sheet"
+      ],
+      "starter": "Say \"There are lots of counters. Which is quicker to count, twos, fives or tens?\"",
+      "teacherActivities": [
+        "Count a large pile in ones and then in tens to compare the time.",
+        "Let pairs choose twos, fives or tens and count a collection.",
+        "Play a game: roll a dice and jump that many fives along a track.",
+        "Say which counting was easiest and why."
+      ],
+      "learnerActivities": [
+        "Children say tens is quicker.",
+        "Pair counts a collection.",
+        "Child jumps in fives.",
+        "Child says which counting was easiest."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Count a large pile in ones and then in tens to compare the time. Children: Children say tens is quicker.",
+        "Step 2. Teacher: Let pairs choose twos, fives or tens and count a collection. Children: Pair counts a collection.",
+        "Step 3. Teacher: Play a game: roll a dice and jump that many fives along a track. Children: Child jumps in fives.",
+        "Step 4. Teacher: Say which counting was easiest and why. Children: Child says which counting was easiest."
+      ],
+      "practical": {
+        "title": "Skip counting game",
+        "steps": [
+          "Choose how to count.",
+          "Count the collection.",
+          "Write the total."
+        ],
+        "safety": "Roll dice in a tray and play at a table. Count all counters back in and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Count in twos with a helper.",
+        "extension": "Ask the child to count a collection in two different ways and compare."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How did you count?",
+            "expected": "In twos, fives or tens."
+          },
+          {
+            "question": "What is the total?",
+            "expected": "The total counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts large groups in twos, fives and tens",
+        "Explains the choice"
+      ],
+      "conclusion": "Tidy the counters and say goodbye.",
+      "homeConnection": "Count a pile of spoons in twos at home.",
+      "teacherReflection": [
+        "Which children could show \"use twos, fives and tens to count large groups and play a game\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SKIP COUNT"
+        ],
+        "pictures": [
+          "A large pile of counters"
+        ]
+      },
+      "activities": [
+        "Skip counting game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W01-D05",
+      "title": "Skip counting check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Counting in tens to 100",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child counting in twos, fives and tens."
+      ],
+      "successCriteria": [
+        "Counts in twos, fives and tens",
+        "Finds the patterns"
+      ],
+      "previousKnowledge": "Children can add and take away within 20, know odd and even numbers and measure length, weight and capacity.",
+      "vocabulary": [
+        "twos",
+        "fives",
+        "tens",
+        "hundred",
+        "skip count",
+        "pattern"
+      ],
+      "resources": [
+        "A hundred square",
+        "Counters",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you count in twos, fives and tens.\"",
+      "teacherActivities": [
+        "Ask the child to count in twos to 20.",
+        "Ask the child to count in fives to 50 and tens to 100.",
+        "Ask the child to say what they notice on the hundred square."
+      ],
+      "learnerActivities": [
+        "Child counts in twos.",
+        "Child counts in fives and tens.",
+        "Child says the pattern."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to count in twos to 20. Children: Child counts in twos.",
+        "Step 2. Teacher: Ask the child to count in fives to 50 and tens to 100. Children: Child counts in fives and tens.",
+        "Step 3. Teacher: Ask the child to say what they notice on the hundred square. Children: Child says the pattern."
+      ],
+      "practical": {
+        "title": "Skip counting check",
+        "steps": [
+          "Count in twos.",
+          "Count in fives.",
+          "Count in tens."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count counters back in."
+      },
+      "differentiation": {
+        "support": "Offer twos to 10 and a helper.",
+        "extension": "Ask the child to continue from any starting number."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: counts in twos; counts in fives; counts in tens to 100; describes the pattern.",
+        "questions": [
+          {
+            "question": "What comes after 30 in fives?",
+            "expected": "Thirty-five."
+          },
+          {
+            "question": "What comes after 14 in twos?",
+            "expected": "Sixteen."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a skip counting record",
+        "Counts in twos, fives and tens"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Count in fives at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child counting in twos, fives and tens\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A hundred square"
+        ]
+      },
+      "activities": [
+        "Skip counting check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

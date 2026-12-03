@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-REC-NUM-T3-W03",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 3,
+  "week": 3,
+  "title": "Money",
+  "topic": "Measures",
+  "subtopics": [
+    "Coins and notes",
+    "Paying for things",
+    "Giving change"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name play coins and notes and say their value.",
+    "Children will pay for small amounts and give simple change using play money."
+  ],
+  "vocabulary": [
+    "coin",
+    "note",
+    "naira",
+    "pay",
+    "change",
+    "cost"
+  ],
+  "content": "Coins and notes, paying for things, and giving change.",
+  "teachingActivities": "Teach money using play money only: card or plastic copies of Nigerian coins and notes made for the classroom, clearly marked as play money; never use real coins or notes with children; teach names and values of the commonly used coins and notes shown on the play money set and keep amounts small; play shop and market games; paying exact amounts first, then change from a larger note by counting on; link to real life in the market and tuck shop with care, never asking children to bring money; keep the focus on counting and fair exchange.",
+  "learnerActivities": "Name play coins and notes, pay for items and find change with small amounts.",
+  "resources": [
+    "Play money sets with notes and coins",
+    "Price tags",
+    "Shop items such as toy fruit and boxes",
+    "A till",
+    "Paper bags",
+    "Number cards"
+  ],
+  "assessment": "Observe whether each child names coins and notes, pays exact amounts and finds simple change.",
+  "expectedOutcomes": [
+    "Names play coins and notes.",
+    "Pays for an item with play money."
+  ],
+  "crossCurricular": [
+    "Social Habits: honesty and fair exchange",
+    "Literacy: shop signs",
+    "Art: making play money"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T3-W03-D01",
+      "title": "Coins and notes",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Measures",
+      "subtopic": "Coins and notes",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name play coins and notes and say their values."
+      ],
+      "successCriteria": [
+        "Names play coins and notes",
+        "Says the value"
+      ],
+      "previousKnowledge": "Children can count in twos, fives and tens and tell the time.",
+      "vocabulary": [
+        "coin",
+        "note",
+        "naira",
+        "pay",
+        "change",
+        "cost"
+      ],
+      "resources": [
+        "Play money coins and notes marked as play money",
+        "A sorting tray",
+        "A puppet"
+      ],
+      "starter": "Say \"In the market people use money to buy things. Today we use play money. It is not real.\"",
+      "teacherActivities": [
+        "Show the play coins and notes and say their names and values.",
+        "Say that we never play with real money at school.",
+        "Sort the play money into coins and notes.",
+        "Let pairs match each play coin or note to its value card."
+      ],
+      "learnerActivities": [
+        "Children repeat the names and values.",
+        "Children say play money only.",
+        "Child sorts coins and notes.",
+        "Pair matches money to value cards."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the play coins and notes and say their names and values. Children: Children repeat the names and values.",
+        "Step 2. Teacher: Say that we never play with real money at school. Children: Children say play money only.",
+        "Step 3. Teacher: Sort the play money into coins and notes. Children: Child sorts coins and notes.",
+        "Step 4. Teacher: Let pairs match each play coin or note to its value card. Children: Pair matches money to value cards."
+      ],
+      "practical": {
+        "title": "Sort the money",
+        "steps": [
+          "Pick a play coin or note.",
+          "Say its value.",
+          "Put it in the right tray."
+        ],
+        "safety": "Use play money only and never real coins or notes. Count all pieces back in and keep them out of mouths."
+      },
+      "differentiation": {
+        "support": "Name two coins with an adult.",
+        "extension": "Ask the child to order the coins and notes from smallest to biggest value."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Do we use real money in class?",
+            "expected": "No, only play money."
+          },
+          {
+            "question": "Which has more value, a coin or a note?",
+            "expected": "The one with the bigger number."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names play coins and notes",
+        "Says their values"
+      ],
+      "conclusion": "Count the play money back in and say goodbye.",
+      "homeConnection": "Look at coins at home with an adult and say their names.",
+      "teacherReflection": [
+        "Which children could show \"name play coins and notes and say their values\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLAY MONEY"
+        ],
+        "pictures": [
+          "Play coins and notes"
+        ]
+      },
+      "activities": [
+        "Sort the money"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W03-D02",
+      "title": "Paying for things",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Measures",
+      "subtopic": "Paying for things",
+      "dayType": "explore",
+      "objectives": [
+        "Children will pay exact amounts for items in a play shop using play money."
+      ],
+      "successCriteria": [
+        "Reads a price",
+        "Pays the exact amount"
+      ],
+      "previousKnowledge": "Children can count in twos, fives and tens and tell the time.",
+      "vocabulary": [
+        "coin",
+        "note",
+        "naira",
+        "pay",
+        "change",
+        "cost"
+      ],
+      "resources": [
+        "Toy fruit and boxes with price tags",
+        "Play money",
+        "A till and bags"
+      ],
+      "starter": "Say \"Welcome to our class shop. The mango costs five naira. How can we pay for it?\"",
+      "teacherActivities": [
+        "Read the price on a toy item and count out the play money.",
+        "Pay the shopkeeper who checks that the amount is right.",
+        "Swap roles and buy a different item.",
+        "Try buying two items and count the total together."
+      ],
+      "learnerActivities": [
+        "Children count out the play money.",
+        "Child pays and shopkeeper checks.",
+        "Child swaps roles.",
+        "Child adds two prices."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read the price on a toy item and count out the play money. Children: Children count out the play money.",
+        "Step 2. Teacher: Pay the shopkeeper who checks that the amount is right. Children: Child pays and shopkeeper checks.",
+        "Step 3. Teacher: Swap roles and buy a different item. Children: Child swaps roles.",
+        "Step 4. Teacher: Try buying two items and count the total together. Children: Child adds two prices."
+      ],
+      "practical": {
+        "title": "Class shop",
+        "steps": [
+          "Read the price.",
+          "Count out play money.",
+          "Pay the shopkeeper."
+        ],
+        "safety": "Use play money only and keep the shop area clear. Count all play money back in and say please and thank you."
+      },
+      "differentiation": {
+        "support": "Buy a cheap item with a helper.",
+        "extension": "Ask the child to find two items they can buy with 20 naira of play money."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How much is the mango?",
+            "expected": "The price on the tag."
+          },
+          {
+            "question": "What do we say when we pay?",
+            "expected": "Please and thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Pays exact amounts",
+        "Reads prices"
+      ],
+      "conclusion": "Close the shop and say goodbye.",
+      "homeConnection": "Ask an adult how much something costs at home.",
+      "teacherReflection": [
+        "Which children could show \"pay exact amounts for items in a play shop using play money\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHOP",
+          "PRICE"
+        ],
+        "pictures": [
+          "A class play shop"
+        ]
+      },
+      "activities": [
+        "Class shop"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W03-D03",
+      "title": "Giving change",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Measures",
+      "subtopic": "Giving change",
+      "dayType": "practise",
+      "objectives": [
+        "Children will find change from a larger play note by counting on."
+      ],
+      "successCriteria": [
+        "Counts on to find change",
+        "Gives the right change"
+      ],
+      "previousKnowledge": "Children can count in twos, fives and tens and tell the time.",
+      "vocabulary": [
+        "coin",
+        "note",
+        "naira",
+        "pay",
+        "change",
+        "cost"
+      ],
+      "resources": [
+        "Play money",
+        "Toy items with small prices",
+        "A number line",
+        "A till"
+      ],
+      "starter": "Say \"The customer pays with a ten naira play note for a six naira item. What change does she get?\"",
+      "teacherActivities": [
+        "Put the item price on the number line and count on to ten.",
+        "Say the change is the number counted on.",
+        "Give the play change with coins and check together.",
+        "Let pairs play shop and give change in turns."
+      ],
+      "learnerActivities": [
+        "Children count on to ten.",
+        "Children say the change is four.",
+        "Child gives the change.",
+        "Pair plays shop with change."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put the item price on the number line and count on to ten. Children: Children count on to ten.",
+        "Step 2. Teacher: Say the change is the number counted on. Children: Children say the change is four.",
+        "Step 3. Teacher: Give the play change with coins and check together. Children: Child gives the change.",
+        "Step 4. Teacher: Let pairs play shop and give change in turns. Children: Pair plays shop with change."
+      ],
+      "practical": {
+        "title": "Count on for change",
+        "steps": [
+          "Say the price.",
+          "Count on to the note.",
+          "Give the change."
+        ],
+        "safety": "Use play money only and keep the table clear. Count all play money back in."
+      },
+      "differentiation": {
+        "support": "Find change from 10 with a helper.",
+        "extension": "Ask the child to find change from 20."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the change from 10 for a 7 item?",
+            "expected": "Three."
+          },
+          {
+            "question": "How did you find it?",
+            "expected": "I counted on."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds change by counting on",
+        "Gives the right change"
+      ],
+      "conclusion": "Count the play money back in and say goodbye.",
+      "homeConnection": "Count on from a small number to ten at home.",
+      "teacherReflection": [
+        "Which children could show \"find change from a larger play note by counting on\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CHANGE"
+        ],
+        "pictures": [
+          "A shop with change"
+        ]
+      },
+      "activities": [
+        "Count on for change"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W03-D04",
+      "title": "Market day",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Measures",
+      "subtopic": "Paying for things",
+      "dayType": "apply",
+      "objectives": [
+        "Children will run a class market with play money, buying, selling and giving change."
+      ],
+      "successCriteria": [
+        "Buys and sells",
+        "Gives change and says thank you"
+      ],
+      "previousKnowledge": "Children can count in twos, fives and tens and tell the time.",
+      "vocabulary": [
+        "coin",
+        "note",
+        "naira",
+        "pay",
+        "change",
+        "cost"
+      ],
+      "resources": [
+        "Stalls with toy items and price tags",
+        "Play money",
+        "Bags",
+        "Record sheets"
+      ],
+      "starter": "Say \"Today our class is a market. Some of you sell and some buy. Then we swap.\"",
+      "teacherActivities": [
+        "Set up stalls and agree the market rules.",
+        "Let sellers and buyers trade with play money.",
+        "Swap roles and visit a new stall.",
+        "Talk about what we bought and how much we spent."
+      ],
+      "learnerActivities": [
+        "Children listen to the market rules.",
+        "Child buys or sells.",
+        "Child swaps roles.",
+        "Child says what they bought and spent."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up stalls and agree the market rules. Children: Children listen to the market rules.",
+        "Step 2. Teacher: Let sellers and buyers trade with play money. Children: Child buys or sells.",
+        "Step 3. Teacher: Swap roles and visit a new stall. Children: Child swaps roles.",
+        "Step 4. Teacher: Talk about what we bought and how much we spent. Children: Child says what they bought and spent."
+      ],
+      "practical": {
+        "title": "Market day",
+        "steps": [
+          "Choose an item.",
+          "Pay with play money.",
+          "Give or get change."
+        ],
+        "safety": "Use play money only and have an adult at each stall. Count all play money back in and tidy the stalls."
+      },
+      "differentiation": {
+        "support": "Shop with an adult.",
+        "extension": "Ask the child to plan a shopping list within 30 naira of play money."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you buy?",
+            "expected": "The item they bought."
+          },
+          {
+            "question": "How much change did you get?",
+            "expected": "The change they got."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Buys, sells and gives change",
+        "Uses polite language"
+      ],
+      "conclusion": "Close the market and say goodbye.",
+      "homeConnection": "Tell your family what you bought at class market.",
+      "teacherReflection": [
+        "Which children could show \"run a class market with play money, buying, selling and giving change\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MARKET"
+        ],
+        "pictures": [
+          "A class market"
+        ]
+      },
+      "activities": [
+        "Market day"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W03-D05",
+      "title": "Money check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Measures",
+      "subtopic": "Giving change",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child naming play money, paying exact amounts and giving change."
+      ],
+      "successCriteria": [
+        "Names coins and notes",
+        "Pays and finds change"
+      ],
+      "previousKnowledge": "Children can count in twos, fives and tens and tell the time.",
+      "vocabulary": [
+        "coin",
+        "note",
+        "naira",
+        "pay",
+        "change",
+        "cost"
+      ],
+      "resources": [
+        "Play money",
+        "Toy items with prices",
+        "Record sheet"
+      ],
+      "starter": "Say \"Come to my shop and show me how you pay and how you check your change.\"",
+      "teacherActivities": [
+        "Ask the child to name three play coins or notes.",
+        "Ask the child to buy an item and pay the exact amount.",
+        "Ask the child to pay with a bigger note and find the change."
+      ],
+      "learnerActivities": [
+        "Child names the money.",
+        "Child pays the exact amount.",
+        "Child finds the change."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to name three play coins or notes. Children: Child names the money.",
+        "Step 2. Teacher: Ask the child to buy an item and pay the exact amount. Children: Child pays the exact amount.",
+        "Step 3. Teacher: Ask the child to pay with a bigger note and find the change. Children: Child finds the change."
+      ],
+      "practical": {
+        "title": "Money check",
+        "steps": [
+          "Name the money.",
+          "Pay exactly.",
+          "Find the change."
+        ],
+        "safety": "Observe one by one at the shop. Never compare children aloud and count all play money back in."
+      },
+      "differentiation": {
+        "support": "Offer cheap items and a helper.",
+        "extension": "Ask the child to explain how they know the change is right."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names play coins and notes; pays exact amounts; finds change by counting on; uses polite shop language.",
+        "questions": [
+          {
+            "question": "What is the change from 10 for a 4 item?",
+            "expected": "Six."
+          },
+          {
+            "question": "Is the money we use in class real?",
+            "expected": "No it is play money."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a money record",
+        "Pays and gives change"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Count small amounts with an adult.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child naming play money, paying exact amounts and giving change\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Play money"
+        ]
+      },
+      "activities": [
+        "Money check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

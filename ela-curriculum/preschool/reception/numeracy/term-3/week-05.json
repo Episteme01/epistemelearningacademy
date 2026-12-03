@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-NUM-T3-W05",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 3,
+  "week": 5,
+  "title": "Tallies and graphs",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Making a tally",
+    "Making a picture graph",
+    "Reading a graph"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will collect data with tally marks and make a picture graph.",
+    "Children will read a graph and answer questions about it."
+  ],
+  "vocabulary": [
+    "tally",
+    "graph",
+    "data",
+    "most",
+    "least",
+    "question"
+  ],
+  "content": "Making a tally, making a picture graph, and reading a graph.",
+  "teachingActivities": "Consolidate counting and sorting through data: ask a simple question such as what is your favourite fruit; collect answers with tally marks in fives, one mark for each child and a line across for five; build a picture graph with one picture for each child and the same size squares; read the graph using more, fewer, most, least and how many altogether; use non-food real life topics such as favourite colours, pets, games and ways to come to school to avoid food allergy issues; keep numbers to 20.",
+  "learnerActivities": "Collect data with tallies, make a picture graph and read it.",
+  "resources": [
+    "Large paper for graphs",
+    "Picture cards",
+    "Counters",
+    "Sticky notes",
+    "Pencils",
+    "A chart on the wall"
+  ],
+  "assessment": "Observe whether each child makes a tally, builds a picture graph and answers questions about it.",
+  "expectedOutcomes": [
+    "Makes a tally and a graph.",
+    "Reads a graph to answer questions."
+  ],
+  "crossCurricular": [
+    "Social Habits: listening to each other",
+    "Literacy: question words",
+    "Art: drawing pictures for the graph"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T3-W05-D01",
+      "title": "Making a tally",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making a tally",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will collect answers to a question and record them with tally marks in fives."
+      ],
+      "successCriteria": [
+        "Makes tally marks",
+        "Counts tallies in fives"
+      ],
+      "previousKnowledge": "Children can count, sort, share and group objects.",
+      "vocabulary": [
+        "tally",
+        "graph",
+        "data",
+        "most",
+        "least",
+        "question"
+      ],
+      "resources": [
+        "A chart",
+        "Pencils",
+        "A question card: What is your favourite colour?",
+        "A puppet"
+      ],
+      "starter": "Say \"I want to know our favourite colour. How can we find out and keep count?\"",
+      "teacherActivities": [
+        "Ask the question and make one tally mark for each answer.",
+        "Show that four marks and a line across make five.",
+        "Let pairs ask three friends a question and make tally marks.",
+        "Count the tallies together and say which has most."
+      ],
+      "learnerActivities": [
+        "Children answer and watch the marks.",
+        "Children count in fives.",
+        "Pair collects a tally.",
+        "Child says which colour has most."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the question and make one tally mark for each answer. Children: Children answer and watch the marks.",
+        "Step 2. Teacher: Show that four marks and a line across make five. Children: Children count in fives.",
+        "Step 3. Teacher: Let pairs ask three friends a question and make tally marks. Children: Pair collects a tally.",
+        "Step 4. Teacher: Count the tallies together and say which has most. Children: Child says which colour has most."
+      ],
+      "practical": {
+        "title": "Collect a tally",
+        "steps": [
+          "Ask the question.",
+          "Make a tally mark.",
+          "Count in fives."
+        ],
+        "safety": "Use pencils at tables and walk calmly when asking friends. Never ask about food allergies in a graph."
+      },
+      "differentiation": {
+        "support": "Make tally marks to 5 with a helper.",
+        "extension": "Ask the child to make a tally of ten answers to their own question."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many marks make a group?",
+            "expected": "Five."
+          },
+          {
+            "question": "Which colour has most?",
+            "expected": "The one with the most marks."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a tally",
+        "Counts in fives"
+      ],
+      "conclusion": "Tidy the pencils and say goodbye.",
+      "homeConnection": "Make a tally of the birds or cars you see.",
+      "teacherReflection": [
+        "Which children could show \"collect answers to a question and record them with tally marks in fives\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TALLY"
+        ],
+        "pictures": [
+          "Tally marks"
+        ]
+      },
+      "activities": [
+        "Collect a tally"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W05-D02",
+      "title": "Making a picture graph",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making a picture graph",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will turn their tally into a picture graph with one picture for each child."
+      ],
+      "successCriteria": [
+        "Makes a picture graph",
+        "Uses equal squares"
+      ],
+      "previousKnowledge": "Children can count, sort, share and group objects.",
+      "vocabulary": [
+        "tally",
+        "graph",
+        "data",
+        "most",
+        "least",
+        "question"
+      ],
+      "resources": [
+        "Large paper with columns",
+        "Picture cards or sticky notes",
+        "Glue sticks",
+        "Crayons"
+      ],
+      "starter": "Say \"A graph is a picture of our answers. Let us put one picture for each person.\"",
+      "teacherActivities": [
+        "Draw columns on the paper with a heading and a title.",
+        "Stick one picture or note for each answer in the right column.",
+        "Check that every picture is the same size and lined up.",
+        "Count each column and write the number at the bottom."
+      ],
+      "learnerActivities": [
+        "Children name the columns.",
+        "Child sticks a picture.",
+        "Child checks the lines.",
+        "Child counts and writes the number."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Draw columns on the paper with a heading and a title. Children: Children name the columns.",
+        "Step 2. Teacher: Stick one picture or note for each answer in the right column. Children: Child sticks a picture.",
+        "Step 3. Teacher: Check that every picture is the same size and lined up. Children: Child checks the lines.",
+        "Step 4. Teacher: Count each column and write the number at the bottom. Children: Child counts and writes the number."
+      ],
+      "practical": {
+        "title": "Build the graph",
+        "steps": [
+          "Draw the columns.",
+          "Stick one picture each.",
+          "Count the columns."
+        ],
+        "safety": "Use glue sticks and crayons at tables. Wash hands after gluing and keep scraps off the floor."
+      },
+      "differentiation": {
+        "support": "Stick pictures in two columns with a helper.",
+        "extension": "Ask the child to give the graph a title and write labels."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many pictures in the red column?",
+            "expected": "The number counted."
+          },
+          {
+            "question": "Why are the pictures the same size?",
+            "expected": "To make it fair."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a picture graph",
+        "Counts the columns"
+      ],
+      "conclusion": "Hang the graph and say goodbye.",
+      "homeConnection": "Draw a small graph of your family's favourite colours.",
+      "teacherReflection": [
+        "Which children could show \"turn their tally into a picture graph with one picture for each child\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GRAPH"
+        ],
+        "pictures": [
+          "A picture graph"
+        ]
+      },
+      "activities": [
+        "Build the graph"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W05-D03",
+      "title": "Reading a graph",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Reading a graph",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will read a picture graph and answer questions using most, least and how many more."
+      ],
+      "successCriteria": [
+        "Reads a graph",
+        "Answers questions with most and least"
+      ],
+      "previousKnowledge": "Children can count, sort, share and group objects.",
+      "vocabulary": [
+        "tally",
+        "graph",
+        "data",
+        "most",
+        "least",
+        "question"
+      ],
+      "resources": [
+        "The class picture graph",
+        "Question cards",
+        "Counters",
+        "Pencils"
+      ],
+      "starter": "Say \"Look at our graph. Which column is the tallest? What does that tell us?\"",
+      "teacherActivities": [
+        "Ask which column has the most and which has the least.",
+        "Ask how many altogether by counting all the pictures.",
+        "Ask how many more one column has than another.",
+        "Let pairs make a question for a friend to answer from the graph."
+      ],
+      "learnerActivities": [
+        "Children point to most and least.",
+        "Children count altogether.",
+        "Child finds the difference.",
+        "Pair asks a graph question."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask which column has the most and which has the least. Children: Children point to most and least.",
+        "Step 2. Teacher: Ask how many altogether by counting all the pictures. Children: Children count altogether.",
+        "Step 3. Teacher: Ask how many more one column has than another. Children: Child finds the difference.",
+        "Step 4. Teacher: Let pairs make a question for a friend to answer from the graph. Children: Pair asks a graph question."
+      ],
+      "practical": {
+        "title": "Read the graph",
+        "steps": [
+          "Point to the tallest column.",
+          "Count altogether.",
+          "Find how many more."
+        ],
+        "safety": "Stand calmly near the graph on the wall and take turns. Keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Find the most with a helper.",
+        "extension": "Ask the child to write a sentence about what the graph shows."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which has the most?",
+            "expected": "The tallest column."
+          },
+          {
+            "question": "How many more is blue than green?",
+            "expected": "The difference counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads a graph",
+        "Uses most and least"
+      ],
+      "conclusion": "Cheer the graph readers and say goodbye.",
+      "homeConnection": "Ask a family member to read your graph.",
+      "teacherReflection": [
+        "Which children could show \"read a picture graph and answer questions using most, least and how many more\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MOST",
+          "LEAST"
+        ],
+        "pictures": [
+          "A picture graph with questions"
+        ]
+      },
+      "activities": [
+        "Read the graph"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W05-D04",
+      "title": "Our own survey",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making a tally",
+      "dayType": "apply",
+      "objectives": [
+        "Children will plan their own survey, collect a tally and make a graph in groups."
+      ],
+      "successCriteria": [
+        "Plans a question",
+        "Collects and graphs the data"
+      ],
+      "previousKnowledge": "Children can count, sort, share and group objects.",
+      "vocabulary": [
+        "tally",
+        "graph",
+        "data",
+        "most",
+        "least",
+        "question"
+      ],
+      "resources": [
+        "Chart paper",
+        "Pencils",
+        "Stickers",
+        "Question suggestion cards: pets, games, ways to school"
+      ],
+      "starter": "Say \"Today you are the researchers. Choose a question, ask the class and show the answers.\"",
+      "teacherActivities": [
+        "Show question ideas and let each group choose one.",
+        "Let groups collect a tally from the class.",
+        "Let groups make a picture graph from their tally.",
+        "Let each group present one fact from their graph."
+      ],
+      "learnerActivities": [
+        "Group chooses a question.",
+        "Group collects a tally.",
+        "Group makes a graph.",
+        "Child tells a graph fact."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show question ideas and let each group choose one. Children: Group chooses a question.",
+        "Step 2. Teacher: Let groups collect a tally from the class. Children: Group collects a tally.",
+        "Step 3. Teacher: Let groups make a picture graph from their tally. Children: Group makes a graph.",
+        "Step 4. Teacher: Let each group present one fact from their graph. Children: Child tells a graph fact."
+      ],
+      "practical": {
+        "title": "Survey groups",
+        "steps": [
+          "Choose a question.",
+          "Collect a tally.",
+          "Make a graph."
+        ],
+        "safety": "Walk calmly when asking friends and have an adult with each group. Do not ask food or health questions."
+      },
+      "differentiation": {
+        "support": "Collect a tally with an adult.",
+        "extension": "Ask the child to compare two graphs."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What was your question?",
+            "expected": "Their question."
+          },
+          {
+            "question": "What did you find out?",
+            "expected": "The result from the graph."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plans and carries out a survey",
+        "Presents the findings"
+      ],
+      "conclusion": "Display the graphs and say goodbye.",
+      "homeConnection": "Ask your family your survey question.",
+      "teacherReflection": [
+        "Which children could show \"plan their own survey, collect a tally and make a graph in groups\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SURVEY"
+        ],
+        "pictures": [
+          "Children making graphs"
+        ]
+      },
+      "activities": [
+        "Survey groups"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W05-D05",
+      "title": "Tallies and graphs check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Reading a graph",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child making a tally, building a graph and answering questions."
+      ],
+      "successCriteria": [
+        "Makes a tally",
+        "Reads a graph"
+      ],
+      "previousKnowledge": "Children can count, sort, share and group objects.",
+      "vocabulary": [
+        "tally",
+        "graph",
+        "data",
+        "most",
+        "least",
+        "question"
+      ],
+      "resources": [
+        "A simple graph",
+        "Pencils",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you make a tally and how you read a graph.\"",
+      "teacherActivities": [
+        "Ask the child to tally ten answers read aloud.",
+        "Ask the child to say which has the most and the least on a graph.",
+        "Ask the child to find how many altogether."
+      ],
+      "learnerActivities": [
+        "Child makes tally marks.",
+        "Child says most and least.",
+        "Child counts altogether."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to tally ten answers read aloud. Children: Child makes tally marks.",
+        "Step 2. Teacher: Ask the child to say which has the most and the least on a graph. Children: Child says most and least.",
+        "Step 3. Teacher: Ask the child to find how many altogether. Children: Child counts altogether."
+      ],
+      "practical": {
+        "title": "Graphs check",
+        "steps": [
+          "Make a tally.",
+          "Read the graph.",
+          "Count altogether."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep pencils in a pot."
+      },
+      "differentiation": {
+        "support": "Offer a smaller graph and a helper.",
+        "extension": "Ask the child to write a sentence about the graph."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: makes tally marks; counts tallies in fives; builds a picture graph; reads a graph.",
+        "questions": [
+          {
+            "question": "How many marks make a group?",
+            "expected": "Five."
+          },
+          {
+            "question": "Which column has the least?",
+            "expected": "The shortest column."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a tallies and graphs record",
+        "Makes and reads graphs"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Make a tally at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child making a tally, building a graph and answering questions\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A picture graph"
+        ]
+      },
+      "activities": [
+        "Graphs check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

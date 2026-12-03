@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-REC-NUM-T3-W06",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 3,
+  "week": 6,
+  "title": "Position and direction",
+  "topic": "Position",
+  "subtopics": [
+    "Left and right",
+    "Giving and following directions",
+    "Making a simple map"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will use left and right and describe where things are.",
+    "Children will give and follow directions and make a simple map."
+  ],
+  "vocabulary": [
+    "left",
+    "right",
+    "forward",
+    "turn",
+    "map",
+    "direction"
+  ],
+  "content": "Left and right, giving and following directions, and making a simple map.",
+  "teachingActivities": "Teach left and right using the body first: the left hand and the right hand with a wristband or a coloured sticker on the right hand; use a simple game such as Simon says; teach position words in front of, behind, next to, between, above and below; give and follow directions with steps and turns; make a simple map of the classroom or playground with symbols; walk the route safely with an adult.",
+  "learnerActivities": "Use left and right and position words, give and follow directions and make a simple map.",
+  "resources": [
+    "Wristbands or stickers for the right hand",
+    "Cones or markers",
+    "Paper and crayons",
+    "A toy car or beanbag",
+    "Floor tape",
+    "Map symbols cards"
+  ],
+  "assessment": "Observe whether each child uses left and right correctly, follows two-step directions and draws a simple map.",
+  "expectedOutcomes": [
+    "Uses left and right correctly.",
+    "Follows simple directions."
+  ],
+  "crossCurricular": [
+    "Physical Development: moving and turning",
+    "Literacy: direction words",
+    "Social Habits: safe walking"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T3-W06-D01",
+      "title": "Left and right",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Position",
+      "subtopic": "Left and right",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will identify their left and right hands and feet and use the words in games."
+      ],
+      "successCriteria": [
+        "Says left and right",
+        "Points to the correct side"
+      ],
+      "previousKnowledge": "Children can count in groups, tell the time, use play money and read simple graphs.",
+      "vocabulary": [
+        "left",
+        "right",
+        "forward",
+        "turn",
+        "map",
+        "direction"
+      ],
+      "resources": [
+        "Wristbands or stickers",
+        "Cones",
+        "A puppet"
+      ],
+      "starter": "Say \"Hold up the hand you write with. Put a sticker on it. That is your right hand.\"",
+      "teacherActivities": [
+        "Show the sticker on the right hand and say that is your right hand.",
+        "Say the other is your left hand and wave it.",
+        "Play a game where we touch the left knee and the right ear.",
+        "Let pairs face each other and name each other's left and right."
+      ],
+      "learnerActivities": [
+        "Children hold up their right hands.",
+        "Children wave their left hands.",
+        "Children touch the named parts.",
+        "Pair says left and right."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the sticker on the right hand and say that is your right hand. Children: Children hold up their right hands.",
+        "Step 2. Teacher: Say the other is your left hand and wave it. Children: Children wave their left hands.",
+        "Step 3. Teacher: Play a game where we touch the left knee and the right ear. Children: Children touch the named parts.",
+        "Step 4. Teacher: Let pairs face each other and name each other's left and right. Children: Pair says left and right."
+      ],
+      "practical": {
+        "title": "Left and right game",
+        "steps": [
+          "Find your right hand.",
+          "Listen to the instruction.",
+          "Touch the correct part."
+        ],
+        "safety": "Play in a clear space with enough room between children. Move calmly and stop at the signal."
+      },
+      "differentiation": {
+        "support": "Use stickers on both hands with a helper.",
+        "extension": "Ask the child to say left and right for a friend facing them."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which hand has the sticker?",
+            "expected": "The right hand."
+          },
+          {
+            "question": "Which foot is the left?",
+            "expected": "The left foot is on the left."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Identifies left and right",
+        "Uses the words in play"
+      ],
+      "conclusion": "Wave the left hand and say goodbye.",
+      "homeConnection": "Put on your right shoe first and tell your family.",
+      "teacherReflection": [
+        "Which children could show \"identify their left and right hands and feet and use the words in games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LEFT",
+          "RIGHT"
+        ],
+        "pictures": [
+          "A child holding up a right hand"
+        ]
+      },
+      "activities": [
+        "Left and right game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W06-D02",
+      "title": "Giving and following directions",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Position",
+      "subtopic": "Giving and following directions",
+      "dayType": "explore",
+      "objectives": [
+        "Children will give and follow directions using forward, back, left and right."
+      ],
+      "successCriteria": [
+        "Follows two-step directions",
+        "Gives directions to a friend"
+      ],
+      "previousKnowledge": "Children can count in groups, tell the time, use play money and read simple graphs.",
+      "vocabulary": [
+        "left",
+        "right",
+        "forward",
+        "turn",
+        "map",
+        "direction"
+      ],
+      "resources": [
+        "Cones",
+        "Floor tape",
+        "A toy car or beanbag",
+        "Direction cards"
+      ],
+      "starter": "Say \"A robot only follows exact directions. Let me be the robot and you be the programmer.\"",
+      "teacherActivities": [
+        "Move a child robot using words such as forward two steps and turn left.",
+        "Let a pair play robot and programmer along a taped path.",
+        "Use direction cards to build a route and follow it.",
+        "Swap and give directions to find a hidden beanbag."
+      ],
+      "learnerActivities": [
+        "Children give directions to the robot.",
+        "Pair plays robot and programmer.",
+        "Child follows a card route.",
+        "Child gives directions to find it."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Move a child robot using words such as forward two steps and turn left. Children: Children give directions to the robot.",
+        "Step 2. Teacher: Let a pair play robot and programmer along a taped path. Children: Pair plays robot and programmer.",
+        "Step 3. Teacher: Use direction cards to build a route and follow it. Children: Child follows a card route.",
+        "Step 4. Teacher: Swap and give directions to find a hidden beanbag. Children: Child gives directions to find it."
+      ],
+      "practical": {
+        "title": "Robot game",
+        "steps": [
+          "Listen to the words.",
+          "Move forward or turn.",
+          "Reach the target."
+        ],
+        "safety": "Walk slowly in a clear space and keep cones low. Pick up all markers at the end."
+      },
+      "differentiation": {
+        "support": "Follow one-step directions with an adult.",
+        "extension": "Ask the child to give three-step directions to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say to turn to the left?",
+            "expected": "Turn left."
+          },
+          {
+            "question": "What happens if we go forward 3 steps?",
+            "expected": "We move three steps ahead."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Follows directions",
+        "Gives directions"
+      ],
+      "conclusion": "Switch off the robots and say goodbye.",
+      "homeConnection": "Give directions to find something at home.",
+      "teacherReflection": [
+        "Which children could show \"give and follow directions using forward, back, left and right\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FORWARD",
+          "TURN"
+        ],
+        "pictures": [
+          "A robot game with cones"
+        ]
+      },
+      "activities": [
+        "Robot game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W06-D03",
+      "title": "Where is it?",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Position",
+      "subtopic": "Left and right",
+      "dayType": "practise",
+      "objectives": [
+        "Children will use position words to say where objects are."
+      ],
+      "successCriteria": [
+        "Uses position words",
+        "Places an object as told"
+      ],
+      "previousKnowledge": "Children can count in groups, tell the time, use play money and read simple graphs.",
+      "vocabulary": [
+        "left",
+        "right",
+        "forward",
+        "turn",
+        "map",
+        "direction"
+      ],
+      "resources": [
+        "A toy and a box",
+        "A table and a chair",
+        "Position cards",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet hid the toy. It is behind the box. Can you find it?\"",
+      "teacherActivities": [
+        "Place the toy in front of, behind, next to and between objects and say the words.",
+        "Say where an object is and let a child place it.",
+        "Let pairs take turns to hide a toy and give a position clue.",
+        "Draw a picture of where the toy was hidden."
+      ],
+      "learnerActivities": [
+        "Children say each position word.",
+        "Child places the toy as told.",
+        "Pair hides and finds the toy.",
+        "Child draws and labels it."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Place the toy in front of, behind, next to and between objects and say the words. Children: Children say each position word.",
+        "Step 2. Teacher: Say where an object is and let a child place it. Children: Child places the toy as told.",
+        "Step 3. Teacher: Let pairs take turns to hide a toy and give a position clue. Children: Pair hides and finds the toy.",
+        "Step 4. Teacher: Draw a picture of where the toy was hidden. Children: Child draws and labels it."
+      ],
+      "practical": {
+        "title": "Position clues",
+        "steps": [
+          "Listen to the clue.",
+          "Find the toy.",
+          "Say where it was."
+        ],
+        "safety": "Hide toys only in the clear area and walk carefully. Count all toys back in."
+      },
+      "differentiation": {
+        "support": "Use two position words with a helper.",
+        "extension": "Ask the child to give a clue using left or right and between."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where is the toy if it is behind the box?",
+            "expected": "It is at the back of the box."
+          },
+          {
+            "question": "What does between mean?",
+            "expected": "In the middle of two things."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses position words",
+        "Gives a position clue"
+      ],
+      "conclusion": "Hide the toy and say goodbye.",
+      "homeConnection": "Say where objects are at home using position words.",
+      "teacherReflection": [
+        "Which children could show \"use position words to say where objects are\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BEHIND",
+          "BETWEEN"
+        ],
+        "pictures": [
+          "A toy behind a box"
+        ]
+      },
+      "activities": [
+        "Position clues"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W06-D04",
+      "title": "Making a simple map",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Position",
+      "subtopic": "Making a simple map",
+      "dayType": "apply",
+      "objectives": [
+        "Children will draw a simple map of the classroom or play area and follow a route on it."
+      ],
+      "successCriteria": [
+        "Draws a simple map",
+        "Describes a route"
+      ],
+      "previousKnowledge": "Children can count in groups, tell the time, use play money and read simple graphs.",
+      "vocabulary": [
+        "left",
+        "right",
+        "forward",
+        "turn",
+        "map",
+        "direction"
+      ],
+      "resources": [
+        "Paper",
+        "Crayons",
+        "Map symbol cards",
+        "A toy car"
+      ],
+      "starter": "Say \"A map is a picture from above. Can you draw our classroom as a bird sees it?\"",
+      "teacherActivities": [
+        "Show a simple map and name the symbols for door, table and shelf.",
+        "Walk around the room together noting where things are.",
+        "Let children draw their own map with symbols.",
+        "Describe a route from the door to the book corner using left and right."
+      ],
+      "learnerActivities": [
+        "Children name the symbols.",
+        "Children walk and look.",
+        "Child draws a map.",
+        "Child describes a route."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a simple map and name the symbols for door, table and shelf. Children: Children name the symbols.",
+        "Step 2. Teacher: Walk around the room together noting where things are. Children: Children walk and look.",
+        "Step 3. Teacher: Let children draw their own map with symbols. Children: Child draws a map.",
+        "Step 4. Teacher: Describe a route from the door to the book corner using left and right. Children: Child describes a route."
+      ],
+      "practical": {
+        "title": "Draw the map",
+        "steps": [
+          "Look at the room.",
+          "Draw the symbols.",
+          "Describe a route."
+        ],
+        "safety": "Walk calmly with an adult and keep crayons in a tray. Keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Draw three objects with a helper.",
+        "extension": "Ask the child to add a treasure and give directions to find it."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a map?",
+            "expected": "A picture of a place from above."
+          },
+          {
+            "question": "How do we get from the door to the book corner?",
+            "expected": "Using the directions on the map."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Draws a simple map",
+        "Describes a route"
+      ],
+      "conclusion": "Display the maps and say goodbye.",
+      "homeConnection": "Draw a map of your bedroom.",
+      "teacherReflection": [
+        "Which children could show \"draw a simple map of the classroom or play area and follow a route on it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MAP"
+        ],
+        "pictures": [
+          "A simple classroom map"
+        ]
+      },
+      "activities": [
+        "Draw the map"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W06-D05",
+      "title": "Position and direction check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Position",
+      "subtopic": "Giving and following directions",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child using left and right, following directions and reading a simple map."
+      ],
+      "successCriteria": [
+        "Uses left and right",
+        "Follows directions"
+      ],
+      "previousKnowledge": "Children can count in groups, tell the time, use play money and read simple graphs.",
+      "vocabulary": [
+        "left",
+        "right",
+        "forward",
+        "turn",
+        "map",
+        "direction"
+      ],
+      "resources": [
+        "Cones",
+        "A simple map",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me left and right and follow my directions.\"",
+      "teacherActivities": [
+        "Ask the child to show their left and right hands.",
+        "Give two-step directions and watch the child follow them.",
+        "Ask the child to say where an object is on a map."
+      ],
+      "learnerActivities": [
+        "Child shows left and right.",
+        "Child follows the directions.",
+        "Child says where it is."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to show their left and right hands. Children: Child shows left and right.",
+        "Step 2. Teacher: Give two-step directions and watch the child follow them. Children: Child follows the directions.",
+        "Step 3. Teacher: Ask the child to say where an object is on a map. Children: Child says where it is."
+      ],
+      "practical": {
+        "title": "Direction check",
+        "steps": [
+          "Show left and right.",
+          "Follow directions.",
+          "Read the map."
+        ],
+        "safety": "Observe one by one in a clear space. Never compare children aloud and pick up all cones."
+      },
+      "differentiation": {
+        "support": "Offer one-step directions and a helper.",
+        "extension": "Ask the child to give three-step directions."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says left and right; uses position words; follows directions; draws a simple map.",
+        "questions": [
+          {
+            "question": "Which is your right hand?",
+            "expected": "The one they write with."
+          },
+          {
+            "question": "What do we call a picture of a place from above?",
+            "expected": "A map."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a position and direction record",
+        "Follows and gives directions"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Follow directions to find a toy at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child using left and right, following directions and reading a simple map\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A simple map"
+        ]
+      },
+      "activities": [
+        "Direction check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

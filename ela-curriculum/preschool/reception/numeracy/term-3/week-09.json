@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-REC-NUM-T3-W09",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 3,
+  "week": 9,
+  "title": "Ready for Year 1",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Counting and number sentences",
+    "Measures, time and money",
+    "Our Reception maths book"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will practise the key number skills for Year 1 in games and activities.",
+    "Children will make a maths book that shows what they can do."
+  ],
+  "vocabulary": [
+    "number",
+    "add",
+    "measure",
+    "time",
+    "money",
+    "ready"
+  ],
+  "content": "Counting and number sentences, measures, time and money, and our Reception maths book.",
+  "teachingActivities": "Consolidate the Reception year without pressure: revisit counting, number sentences, measures, time and money through games and short tasks; let children choose favourite activities; gather each child's best work into a Reception maths book with a front cover, a page for each topic and a self-assessment page using smiley faces; tell children and parents that Year 1 will build on what they know; keep the mood confident and calm.",
+  "learnerActivities": "Review Reception maths and make a personal maths book.",
+  "resources": [
+    "Number cards",
+    "Counters",
+    "A balance",
+    "Cups",
+    "A teaching clock",
+    "Play money",
+    "Paper for books",
+    "Crayons and staplers for teachers only"
+  ],
+  "assessment": "Observe whether each child shows secure number, measure, time and money skills and can explain their favourite maths.",
+  "expectedOutcomes": [
+    "Shows key number skills.",
+    "Makes a maths book page."
+  ],
+  "crossCurricular": [
+    "Literacy: writing about learning",
+    "Art: book covers",
+    "Social Habits: confidence and pride"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T3-W09-D01",
+      "title": "Counting and number sentences",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Counting and number sentences",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will review counting to 100 and writing add and take away sentences."
+      ],
+      "successCriteria": [
+        "Counts to 100",
+        "Writes number sentences"
+      ],
+      "previousKnowledge": "Children can solve number stories, use time, money and graphs and follow directions.",
+      "vocabulary": [
+        "number",
+        "add",
+        "measure",
+        "time",
+        "money",
+        "ready"
+      ],
+      "resources": [
+        "A hundred square",
+        "Counters",
+        "Number cards",
+        "Paper and pencils"
+      ],
+      "starter": "Say \"Count to 100 with me and clap on every tens number. Then show me a number sentence.\"",
+      "teacherActivities": [
+        "Count to 100 together and clap on tens.",
+        "Show counters and write an add sentence together.",
+        "Show counters taken away and write a take away sentence.",
+        "Let pairs write one sentence and read it to a friend."
+      ],
+      "learnerActivities": [
+        "Children count and clap.",
+        "Children write an add sentence.",
+        "Children write a take away sentence.",
+        "Pair writes and reads a sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Count to 100 together and clap on tens. Children: Children count and clap.",
+        "Step 2. Teacher: Show counters and write an add sentence together. Children: Children write an add sentence.",
+        "Step 3. Teacher: Show counters taken away and write a take away sentence. Children: Children write a take away sentence.",
+        "Step 4. Teacher: Let pairs write one sentence and read it to a friend. Children: Pair writes and reads a sentence."
+      ],
+      "practical": {
+        "title": "Number sentences",
+        "steps": [
+          "Count to 100.",
+          "Make a group.",
+          "Write the sentence."
+        ],
+        "safety": "Use large counters and pencils at tables. Count counters back in and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Write a sentence with a helper.",
+        "extension": "Ask the child to write a sentence using three numbers."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes after 99?",
+            "expected": "One hundred."
+          },
+          {
+            "question": "What is 12 plus 5?",
+            "expected": "Seventeen."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts to 100",
+        "Writes number sentences"
+      ],
+      "conclusion": "Count to ten and say goodbye.",
+      "homeConnection": "Write a number sentence at home.",
+      "teacherReflection": [
+        "Which children could show \"review counting to 100 and writing add and take away sentences\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "COUNT",
+          "SENTENCE"
+        ],
+        "pictures": [
+          "A hundred square"
+        ]
+      },
+      "activities": [
+        "Number sentences"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W09-D02",
+      "title": "Measures, time and money review",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Measures, time and money",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will review measuring, telling the time and using play money in mixed activities."
+      ],
+      "successCriteria": [
+        "Measures and compares",
+        "Tells time and uses play money"
+      ],
+      "previousKnowledge": "Children can solve number stories, use time, money and graphs and follow directions.",
+      "vocabulary": [
+        "number",
+        "add",
+        "measure",
+        "time",
+        "money",
+        "ready"
+      ],
+      "resources": [
+        "Cubes",
+        "A balance",
+        "A clock",
+        "Play money",
+        "Station cards"
+      ],
+      "starter": "Say \"Four quick stations: measure, weigh, tell the time and pay for an item. Ready?\"",
+      "teacherActivities": [
+        "Explain the four stations and show a task at each.",
+        "Let groups rotate every five minutes.",
+        "Watch and ask questions at each station.",
+        "Say which station was easiest and which was tricky."
+      ],
+      "learnerActivities": [
+        "Children listen to the tasks.",
+        "Children rotate to a new station.",
+        "Child answers a question.",
+        "Child says easy and tricky stations."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the four stations and show a task at each. Children: Children listen to the tasks.",
+        "Step 2. Teacher: Let groups rotate every five minutes. Children: Children rotate to a new station.",
+        "Step 3. Teacher: Watch and ask questions at each station. Children: Child answers a question.",
+        "Step 4. Teacher: Say which station was easiest and which was tricky. Children: Child says easy and tricky stations."
+      ],
+      "practical": {
+        "title": "Four stations",
+        "steps": [
+          "Measure with cubes.",
+          "Weigh on the balance.",
+          "Read the clock and pay."
+        ],
+        "safety": "Use play money only and dry rice or sand for weight if needed. Count all items back in and mop any spills."
+      },
+      "differentiation": {
+        "support": "Visit stations with an adult.",
+        "extension": "Ask the child to invent a station problem."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What time is half past three?",
+            "expected": "The long hand at six and short hand past three."
+          },
+          {
+            "question": "How do we pay exactly?",
+            "expected": "Count out the right play money."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reviews measures, time and money",
+        "Names what is tricky"
+      ],
+      "conclusion": "Tidy the stations and say goodbye.",
+      "homeConnection": "Tell your family the time on a clock.",
+      "teacherReflection": [
+        "Which children could show \"review measuring, telling the time and using play money in mixed activities\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STATIONS"
+        ],
+        "pictures": [
+          "A clock and play money"
+        ]
+      },
+      "activities": [
+        "Four stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W09-D03",
+      "title": "Choose your favourite maths",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Counting and number sentences",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will choose a favourite maths activity to do and explain why they like it."
+      ],
+      "successCriteria": [
+        "Chooses an activity",
+        "Says why they like it"
+      ],
+      "previousKnowledge": "Children can solve number stories, use time, money and graphs and follow directions.",
+      "vocabulary": [
+        "number",
+        "add",
+        "measure",
+        "time",
+        "money",
+        "ready"
+      ],
+      "resources": [
+        "Activity trays: shapes, patterns, number games, measures, money",
+        "Recording slips"
+      ],
+      "starter": "Say \"Choose the maths you enjoyed most this year and do it again. Tell me why you chose it.\"",
+      "teacherActivities": [
+        "Show the activity trays and describe each one.",
+        "Let children choose and work with a friend.",
+        "Ask each child to say why they like their activity.",
+        "Draw a happy face on the recording slip and write one sentence."
+      ],
+      "learnerActivities": [
+        "Children listen to the choices.",
+        "Child works with a friend.",
+        "Child says why they like it.",
+        "Child draws and writes."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the activity trays and describe each one. Children: Children listen to the choices.",
+        "Step 2. Teacher: Let children choose and work with a friend. Children: Child works with a friend.",
+        "Step 3. Teacher: Ask each child to say why they like their activity. Children: Child says why they like it.",
+        "Step 4. Teacher: Draw a happy face on the recording slip and write one sentence. Children: Child draws and writes."
+      ],
+      "practical": {
+        "title": "Favourite maths",
+        "steps": [
+          "Choose an activity.",
+          "Work with a friend.",
+          "Say why you like it."
+        ],
+        "safety": "Use only classroom activity trays and keep small items counted. Tidy trays at the signal."
+      },
+      "differentiation": {
+        "support": "Choose with an adult beside the child.",
+        "extension": "Ask the child to teach their favourite to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you choose?",
+            "expected": "Their chosen activity."
+          },
+          {
+            "question": "Why do you like it?",
+            "expected": "Their own reason."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses and explains favourite maths",
+        "Works with a friend"
+      ],
+      "conclusion": "Tidy the trays and say goodbye.",
+      "homeConnection": "Show your family your favourite maths game.",
+      "teacherReflection": [
+        "Which children could show \"choose a favourite maths activity to do and explain why they like it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAVOURITE"
+        ],
+        "pictures": [
+          "Activity trays"
+        ]
+      },
+      "activities": [
+        "Favourite maths"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W09-D04",
+      "title": "Our Reception maths book",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our Reception maths book",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a personal Reception maths book with their best work and a self-assessment page."
+      ],
+      "successCriteria": [
+        "Collects best work",
+        "Reflects on their learning"
+      ],
+      "previousKnowledge": "Children can solve number stories, use time, money and graphs and follow directions.",
+      "vocabulary": [
+        "number",
+        "add",
+        "measure",
+        "time",
+        "money",
+        "ready"
+      ],
+      "resources": [
+        "Paper pages",
+        "Children's earlier work",
+        "Crayons",
+        "Glue sticks",
+        "Smiley face stickers"
+      ],
+      "starter": "Say \"Today you are authors. Make a book about all the maths you have learned in Reception.\"",
+      "teacherActivities": [
+        "Show a sample book with a cover and a page for each topic.",
+        "Let children choose best work and glue it onto pages.",
+        "Let children add a smiley face for how well they know each topic.",
+        "Let children write or say one thing they are proud of."
+      ],
+      "learnerActivities": [
+        "Children look at the sample book.",
+        "Child glues work onto pages.",
+        "Child adds smiley faces.",
+        "Child says what they are proud of."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sample book with a cover and a page for each topic. Children: Children look at the sample book.",
+        "Step 2. Teacher: Let children choose best work and glue it onto pages. Children: Child glues work onto pages.",
+        "Step 3. Teacher: Let children add a smiley face for how well they know each topic. Children: Child adds smiley faces.",
+        "Step 4. Teacher: Let children write or say one thing they are proud of. Children: Child says what they are proud of."
+      ],
+      "practical": {
+        "title": "Make my book",
+        "steps": [
+          "Choose best work.",
+          "Glue it in.",
+          "Add a smiley face."
+        ],
+        "safety": "Use glue sticks and wash hands after. A teacher staples the book later and children never use staplers."
+      },
+      "differentiation": {
+        "support": "Choose three pieces of work with an adult.",
+        "extension": "Ask the child to write a short page for next year's Reception class."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What are you proud of?",
+            "expected": "Their own work."
+          },
+          {
+            "question": "Which maths do you know best?",
+            "expected": "The topic they chose."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a maths book",
+        "Reflects on learning"
+      ],
+      "conclusion": "Stack the books and say goodbye.",
+      "homeConnection": "Show your family your maths book.",
+      "teacherReflection": [
+        "Which children could show \"make a personal Reception maths book with their best work and a self-assessment page\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MY BOOK"
+        ],
+        "pictures": [
+          "A children's maths book"
+        ]
+      },
+      "activities": [
+        "Make my book"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W09-D05",
+      "title": "Ready for Year 1 check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Measures, time and money",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child showing secure counting, number sentence, measure, time and money skills."
+      ],
+      "successCriteria": [
+        "Counts and writes sentences",
+        "Uses measures, time and money"
+      ],
+      "previousKnowledge": "Children can solve number stories, use time, money and graphs and follow directions.",
+      "vocabulary": [
+        "number",
+        "add",
+        "measure",
+        "time",
+        "money",
+        "ready"
+      ],
+      "resources": [
+        "Counters",
+        "A clock",
+        "Play money",
+        "Cubes",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me some of the maths you know so I can tell Year 1 how well you do.\"",
+      "teacherActivities": [
+        "Ask the child to count and write an add sentence.",
+        "Ask the child to measure an object with cubes and read a clock time.",
+        "Ask the child to pay for an item with play money."
+      ],
+      "learnerActivities": [
+        "Child counts and writes a sentence.",
+        "Child measures and reads the time.",
+        "Child pays with play money."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to count and write an add sentence. Children: Child counts and writes a sentence.",
+        "Step 2. Teacher: Ask the child to measure an object with cubes and read a clock time. Children: Child measures and reads the time.",
+        "Step 3. Teacher: Ask the child to pay for an item with play money. Children: Child pays with play money."
+      ],
+      "practical": {
+        "title": "Ready check",
+        "steps": [
+          "Count and write.",
+          "Measure and read the time.",
+          "Pay with play money."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count all items back in."
+      },
+      "differentiation": {
+        "support": "Offer smaller numbers and a helper.",
+        "extension": "Ask the child to explain how they know each answer."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: counts to 100; writes number sentences; measures; tells the time; uses play money.",
+        "questions": [
+          {
+            "question": "What is 14 take away 6?",
+            "expected": "Eight."
+          },
+          {
+            "question": "What time is it at three o clock?",
+            "expected": "The short hand is at three."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a ready for Year 1 record",
+        "Shows secure skills"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family one thing you can do in maths.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child showing secure counting, number sentence, measure, time and money skills\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A clock and counters"
+        ]
+      },
+      "activities": [
+        "Ready check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

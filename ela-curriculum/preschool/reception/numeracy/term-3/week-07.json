@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-NUM-T3-W07",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 3,
+  "week": 7,
+  "title": "Ordinal numbers and number lines",
+  "topic": "Number",
+  "subtopics": [
+    "First to twentieth",
+    "Number lines to 20",
+    "Missing numbers"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will use ordinal numbers to describe position in a line.",
+    "Children will use a number line and find missing numbers to 20."
+  ],
+  "vocabulary": [
+    "first",
+    "second",
+    "third",
+    "last",
+    "missing",
+    "number line"
+  ],
+  "content": "First to twentieth, number lines to 20, and missing numbers.",
+  "teachingActivities": "Teach ordinal numbers by lining up children and objects: first, second, third up to tenth, then eleventh to twentieth through the number line; link ordinal names to cardinal numbers; use number lines to 20 with hops and a marker; make number lines with pegs; teach missing numbers by covering one number on a line and asking which one; use real routines such as races, line-up and birthdays.",
+  "learnerActivities": "Use ordinal numbers to twentieth and fill in missing numbers on a number line.",
+  "resources": [
+    "A floor number line to 20",
+    "Number cards 1 to 20",
+    "Ordinal cards",
+    "A string and pegs",
+    "Toy cars",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child uses ordinal numbers correctly and finds missing numbers on a number line.",
+  "expectedOutcomes": [
+    "Uses ordinal numbers to tenth.",
+    "Finds a missing number on a line."
+  ],
+  "crossCurricular": [
+    "Literacy: ordinal words",
+    "Physical Development: races",
+    "Social Habits: lining up fairly"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T3-W07-D01",
+      "title": "First to tenth",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "First to twentieth",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will use ordinal numbers first to tenth to say position in a line."
+      ],
+      "successCriteria": [
+        "Says first to tenth",
+        "Says position in a line"
+      ],
+      "previousKnowledge": "Children can follow directions and use numbers to 20 and beyond.",
+      "vocabulary": [
+        "first",
+        "second",
+        "third",
+        "last",
+        "missing",
+        "number line"
+      ],
+      "resources": [
+        "Ordinal cards",
+        "Toy cars",
+        "A line of children",
+        "A puppet"
+      ],
+      "starter": "Say \"Line up for a race. Who is first? Who is second? Who is third?\"",
+      "teacherActivities": [
+        "Line up ten children and say each position: first, second, third, to tenth.",
+        "Match ordinal cards to each child in the line.",
+        "Line up toy cars and ask which is fifth or last.",
+        "Let pairs line up cars and ask questions about positions."
+      ],
+      "learnerActivities": [
+        "Children say the position words.",
+        "Child places an ordinal card.",
+        "Child says the position of a car.",
+        "Pair asks and answers about positions."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Line up ten children and say each position: first, second, third, to tenth. Children: Children say the position words.",
+        "Step 2. Teacher: Match ordinal cards to each child in the line. Children: Child places an ordinal card.",
+        "Step 3. Teacher: Line up toy cars and ask which is fifth or last. Children: Child says the position of a car.",
+        "Step 4. Teacher: Let pairs line up cars and ask questions about positions. Children: Pair asks and answers about positions."
+      ],
+      "practical": {
+        "title": "Line up the cars",
+        "steps": [
+          "Line up the cars.",
+          "Say each position.",
+          "Answer a question."
+        ],
+        "safety": "Line up calmly with a gap between children and play with toy cars on the table only. Count all cars back in."
+      },
+      "differentiation": {
+        "support": "Say first, second and third with a helper.",
+        "extension": "Ask the child to say the position of the tenth car and the one before it."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who comes before the third?",
+            "expected": "The second."
+          },
+          {
+            "question": "What is the position after ninth?",
+            "expected": "Tenth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses ordinal numbers to tenth",
+        "Says position"
+      ],
+      "conclusion": "Line up in order and say goodbye.",
+      "homeConnection": "Say who finished first, second and third in a family game.",
+      "teacherReflection": [
+        "Which children could show \"use ordinal numbers first to tenth to say position in a line\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FIRST",
+          "SECOND"
+        ],
+        "pictures": [
+          "Toy cars in a line"
+        ]
+      },
+      "activities": [
+        "Line up the cars"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W07-D02",
+      "title": "Number lines to 20",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Number lines to 20",
+      "dayType": "explore",
+      "objectives": [
+        "Children will use a number line to 20 to say ordinal positions and find numbers."
+      ],
+      "successCriteria": [
+        "Uses a number line to 20",
+        "Says eleventh to twentieth"
+      ],
+      "previousKnowledge": "Children can follow directions and use numbers to 20 and beyond.",
+      "vocabulary": [
+        "first",
+        "second",
+        "third",
+        "last",
+        "missing",
+        "number line"
+      ],
+      "resources": [
+        "A floor number line to 20",
+        "Number cards",
+        "A marker",
+        "A puppet"
+      ],
+      "starter": "Say \"A number line is a path of numbers. Let us walk along it to the twentieth step.\"",
+      "teacherActivities": [
+        "Walk the number line saying each number and its ordinal up to twentieth.",
+        "Put the marker on a number and ask its ordinal name.",
+        "Ask which number is two after the fifteenth.",
+        "Let pairs place the marker and ask each other positions."
+      ],
+      "learnerActivities": [
+        "Children say numbers and positions.",
+        "Child says the ordinal name.",
+        "Child finds the number on the line.",
+        "Pair asks and answers about the line."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Walk the number line saying each number and its ordinal up to twentieth. Children: Children say numbers and positions.",
+        "Step 2. Teacher: Put the marker on a number and ask its ordinal name. Children: Child says the ordinal name.",
+        "Step 3. Teacher: Ask which number is two after the fifteenth. Children: Child finds the number on the line.",
+        "Step 4. Teacher: Let pairs place the marker and ask each other positions. Children: Pair asks and answers about the line."
+      ],
+      "practical": {
+        "title": "Walk the line",
+        "steps": [
+          "Step on a number.",
+          "Say its position.",
+          "Find the next one."
+        ],
+        "safety": "Place the line flat on a clear floor and walk slowly. Remove shoes only if the floor is clean and dry."
+      },
+      "differentiation": {
+        "support": "Walk to ten with a helper.",
+        "extension": "Ask the child to find the number halfway between 10 and 20."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the number after the fifteenth?",
+            "expected": "Sixteen."
+          },
+          {
+            "question": "What position is 20?",
+            "expected": "The twentieth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses a number line to 20",
+        "Says ordinals to twentieth"
+      ],
+      "conclusion": "Walk the line once more and say goodbye.",
+      "homeConnection": "Count along your steps to twenty at home.",
+      "teacherReflection": [
+        "Which children could show \"use a number line to 20 to say ordinal positions and find numbers\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "NUMBER LINE"
+        ],
+        "pictures": [
+          "A number line to 20"
+        ]
+      },
+      "activities": [
+        "Walk the line"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W07-D03",
+      "title": "Missing numbers",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Missing numbers",
+      "dayType": "practise",
+      "objectives": [
+        "Children will find missing numbers on a number line and in a number track."
+      ],
+      "successCriteria": [
+        "Finds a missing number",
+        "Says how they know"
+      ],
+      "previousKnowledge": "Children can follow directions and use numbers to 20 and beyond.",
+      "vocabulary": [
+        "first",
+        "second",
+        "third",
+        "last",
+        "missing",
+        "number line"
+      ],
+      "resources": [
+        "A number line to 20",
+        "Number cards",
+        "Pegs and string",
+        "A cloth"
+      ],
+      "starter": "Say \"I hid a number under the cloth. Which number is missing from the line?\"",
+      "teacherActivities": [
+        "Cover one number on the line and ask which one is missing.",
+        "Ask how they know using the numbers before and after.",
+        "Let pairs make number lines with pegs and hide a number.",
+        "Try two missing numbers and find both."
+      ],
+      "learnerActivities": [
+        "Children say the missing number.",
+        "Child says how they know.",
+        "Pair hides and finds a number.",
+        "Child finds two missing numbers."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Cover one number on the line and ask which one is missing. Children: Children say the missing number.",
+        "Step 2. Teacher: Ask how they know using the numbers before and after. Children: Child says how they know.",
+        "Step 3. Teacher: Let pairs make number lines with pegs and hide a number. Children: Pair hides and finds a number.",
+        "Step 4. Teacher: Try two missing numbers and find both. Children: Child finds two missing numbers."
+      ],
+      "practical": {
+        "title": "Find the missing number",
+        "steps": [
+          "Look at the line.",
+          "Find the gap.",
+          "Say the number."
+        ],
+        "safety": "Use string between two chairs low and secure and pegs counted in and out. Keep pegs away from mouths."
+      },
+      "differentiation": {
+        "support": "Find missing numbers to 10 with a helper.",
+        "extension": "Ask the child to find missing numbers when counting in twos."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What number is missing between 13 and 15?",
+            "expected": "Fourteen."
+          },
+          {
+            "question": "How do you know?",
+            "expected": "It comes after thirteen."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds missing numbers",
+        "Explains how"
+      ],
+      "conclusion": "Tidy the line and say goodbye.",
+      "homeConnection": "Hide a number card and ask your family to find it.",
+      "teacherReflection": [
+        "Which children could show \"find missing numbers on a number line and in a number track\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MISSING"
+        ],
+        "pictures": [
+          "A number line with a gap"
+        ]
+      },
+      "activities": [
+        "Find the missing number"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W07-D04",
+      "title": "Race day",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "First to twentieth",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use ordinal numbers and number lines in a race day game and recording sheet."
+      ],
+      "successCriteria": [
+        "Uses ordinals in a game",
+        "Records positions"
+      ],
+      "previousKnowledge": "Children can follow directions and use numbers to 20 and beyond.",
+      "vocabulary": [
+        "first",
+        "second",
+        "third",
+        "last",
+        "missing",
+        "number line"
+      ],
+      "resources": [
+        "Cones for a track",
+        "Bibs or ribbons",
+        "Ordinal cards",
+        "Recording sheets"
+      ],
+      "starter": "Say \"Today is Race Day. We will say who was first, second and third, and write it down.\"",
+      "teacherActivities": [
+        "Explain the rules for a safe walking or hopping race.",
+        "Run a short race with small groups and call positions.",
+        "Record the positions on a sheet with ordinal words.",
+        "Talk about who was first and who was last and why every runner matters."
+      ],
+      "learnerActivities": [
+        "Children repeat the rules.",
+        "Child says the finishing positions.",
+        "Child records the positions.",
+        "Child says every runner matters."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the rules for a safe walking or hopping race. Children: Children repeat the rules.",
+        "Step 2. Teacher: Run a short race with small groups and call positions. Children: Child says the finishing positions.",
+        "Step 3. Teacher: Record the positions on a sheet with ordinal words. Children: Child records the positions.",
+        "Step 4. Teacher: Talk about who was first and who was last and why every runner matters. Children: Child says every runner matters."
+      ],
+      "practical": {
+        "title": "Race day",
+        "steps": [
+          "Line up at the start.",
+          "Move to the finish.",
+          "Say the positions."
+        ],
+        "safety": "Use a short flat track, walk or hop only and check the ground is clear. Keep groups small and cheer every child."
+      },
+      "differentiation": {
+        "support": "Race with an adult beside the child.",
+        "extension": "Ask the child to order the results of a race of eight."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who was first?",
+            "expected": "The child who finished first."
+          },
+          {
+            "question": "Who finished before the fourth?",
+            "expected": "The third."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses ordinal numbers",
+        "Records positions"
+      ],
+      "conclusion": "Cheer for everyone and say goodbye.",
+      "homeConnection": "Say positions after a family game.",
+      "teacherReflection": [
+        "Which children could show \"use ordinal numbers and number lines in a race day game and recording sheet\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RACE"
+        ],
+        "pictures": [
+          "Children in a race"
+        ]
+      },
+      "activities": [
+        "Race day"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T3-W07-D05",
+      "title": "Ordinals and number lines check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 3,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Number",
+      "subtopic": "Missing numbers",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child using ordinal numbers and finding missing numbers."
+      ],
+      "successCriteria": [
+        "Uses ordinal numbers",
+        "Finds missing numbers"
+      ],
+      "previousKnowledge": "Children can follow directions and use numbers to 20 and beyond.",
+      "vocabulary": [
+        "first",
+        "second",
+        "third",
+        "last",
+        "missing",
+        "number line"
+      ],
+      "resources": [
+        "Ordinal cards",
+        "A number line",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me what you know about positions and number lines.\"",
+      "teacherActivities": [
+        "Ask the child to say the first five ordinal words.",
+        "Ask the child to say which toy is seventh in a line.",
+        "Cover a number on the line and ask which is missing."
+      ],
+      "learnerActivities": [
+        "Child says the ordinal words.",
+        "Child points to the seventh.",
+        "Child finds the missing number."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say the first five ordinal words. Children: Child says the ordinal words.",
+        "Step 2. Teacher: Ask the child to say which toy is seventh in a line. Children: Child points to the seventh.",
+        "Step 3. Teacher: Cover a number on the line and ask which is missing. Children: Child finds the missing number."
+      ],
+      "practical": {
+        "title": "Ordinals check",
+        "steps": [
+          "Say the positions.",
+          "Find the seventh.",
+          "Find the missing number."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count cards back in."
+      },
+      "differentiation": {
+        "support": "Offer first to fifth and a helper.",
+        "extension": "Ask the child to name the position of the number 17."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says ordinal words to tenth; uses a number line to 20; finds missing numbers; explains how they know.",
+        "questions": [
+          {
+            "question": "What comes after the ninth?",
+            "expected": "The tenth."
+          },
+          {
+            "question": "What is missing in 6, 7, blank, 9?",
+            "expected": "Eight."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an ordinals and number lines record",
+        "Uses ordinals and finds missing numbers"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Say positions of things at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child using ordinal numbers and finding missing numbers\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A number line to 20"
+        ]
+      },
+      "activities": [
+        "Ordinals check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
