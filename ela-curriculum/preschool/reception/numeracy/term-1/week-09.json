@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-NUM-T1-W09",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 9,
+  "title": "Sorting and patterns",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Sorting by more than one rule",
+    "Continuing patterns",
+    "Making our own patterns"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will sort objects by two rules and explain the rules.",
+    "Children will continue and make repeating patterns with objects and shapes."
+  ],
+  "vocabulary": [
+    "sort",
+    "rule",
+    "pattern",
+    "repeat",
+    "next",
+    "colour"
+  ],
+  "content": "Sorting by more than one rule, continuing patterns, and making our own patterns.",
+  "teachingActivities": "Consolidate sorting and pattern work using real objects such as bottle tops, beads on strings, leaves, cloth scraps and shapes; teach sorting with two rules such as big and red; encourage children to name their own rule; teach repeating patterns such as AB, ABB and ABC and say them aloud; ask what comes next and why; link patterns to Nigerian cloth designs and drum rhythms.",
+  "learnerActivities": "Sort by two rules and continue and make patterns.",
+  "resources": [
+    "Bottle tops in colours and sizes",
+    "Large beads and laces",
+    "Cloth scraps",
+    "Shapes",
+    "Hoops",
+    "Paper and crayons"
+  ],
+  "assessment": "Observe whether each child sorts by two rules and continues and makes a repeating pattern.",
+  "expectedOutcomes": [
+    "Sorts by two rules.",
+    "Continues a repeating pattern."
+  ],
+  "crossCurricular": [
+    "Art: pattern printing",
+    "Music: rhythm patterns",
+    "Social Habits: working together"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T1-W09-D01",
+      "title": "Sorting by two rules",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sorting by more than one rule",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will sort objects using two rules, such as big and red."
+      ],
+      "successCriteria": [
+        "Sorts by two rules",
+        "Says the rule used"
+      ],
+      "previousKnowledge": "Children know flat shapes and can count, add and take away within 10.",
+      "vocabulary": [
+        "sort",
+        "rule",
+        "pattern",
+        "repeat",
+        "next",
+        "colour"
+      ],
+      "resources": [
+        "Bottle tops in two sizes and colours",
+        "Hoops",
+        "Rule cards"
+      ],
+      "starter": "Say \"These bottle tops are mixed up. Can we find the big red ones together?\"",
+      "teacherActivities": [
+        "Put out mixed bottle tops and ask what we could sort by.",
+        "Sort all the red ones, then find the big red ones.",
+        "Let pairs choose two rules and sort their own set.",
+        "Ask each pair to say their rule and guess another pair's rule."
+      ],
+      "learnerActivities": [
+        "Children say colour or size.",
+        "Children pick big red tops.",
+        "Pair sorts by two rules.",
+        "Child names a rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put out mixed bottle tops and ask what we could sort by. Children: Children say colour or size.",
+        "Step 2. Teacher: Sort all the red ones, then find the big red ones. Children: Children pick big red tops.",
+        "Step 3. Teacher: Let pairs choose two rules and sort their own set. Children: Pair sorts by two rules.",
+        "Step 4. Teacher: Ask each pair to say their rule and guess another pair's rule. Children: Child names a rule."
+      ],
+      "practical": {
+        "title": "Two rule sorting",
+        "steps": [
+          "Choose two rules.",
+          "Sort the objects.",
+          "Tell the rule."
+        ],
+        "safety": "Use large clean bottle tops only and count them back in. Do not let children put them in mouths."
+      },
+      "differentiation": {
+        "support": "Sort by one rule with a helper.",
+        "extension": "Ask the child to sort by three rules."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What was your rule?",
+            "expected": "Their rule."
+          },
+          {
+            "question": "How many are big and red?",
+            "expected": "The number in the group."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts by two rules",
+        "Names the rule"
+      ],
+      "conclusion": "Tidy the tops and say goodbye.",
+      "homeConnection": "Sort spoons and cups at home by two rules.",
+      "teacherReflection": [
+        "Which children could show \"sort objects using two rules, such as big and red\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SORT",
+          "RULE"
+        ],
+        "pictures": [
+          "Sorted bottle tops"
+        ]
+      },
+      "activities": [
+        "Two rule sorting"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W09-D02",
+      "title": "Continuing patterns",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Continuing patterns",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will continue a repeating pattern and say what comes next."
+      ],
+      "successCriteria": [
+        "Says the pattern aloud",
+        "Continues the pattern"
+      ],
+      "previousKnowledge": "Children know flat shapes and can count, add and take away within 10.",
+      "vocabulary": [
+        "sort",
+        "rule",
+        "pattern",
+        "repeat",
+        "next",
+        "colour"
+      ],
+      "resources": [
+        "Beads or counters in two or three colours",
+        "Pattern cards",
+        "Laces"
+      ],
+      "starter": "Say \"Red, blue, red, blue. What comes next? Let us clap the pattern too.\"",
+      "teacherActivities": [
+        "Make an AB pattern with beads and read it aloud.",
+        "Ask what comes next and why.",
+        "Make an ABC pattern and continue it together.",
+        "Let pairs continue pattern cards with their own beads."
+      ],
+      "learnerActivities": [
+        "Children read the pattern.",
+        "Child says the next bead and why.",
+        "Children continue the pattern.",
+        "Pair continues a pattern."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Make an AB pattern with beads and read it aloud. Children: Children read the pattern.",
+        "Step 2. Teacher: Ask what comes next and why. Children: Child says the next bead and why.",
+        "Step 3. Teacher: Make an ABC pattern and continue it together. Children: Children continue the pattern.",
+        "Step 4. Teacher: Let pairs continue pattern cards with their own beads. Children: Pair continues a pattern."
+      ],
+      "practical": {
+        "title": "Continue the pattern",
+        "steps": [
+          "Read the pattern.",
+          "Say what comes next.",
+          "Add three more."
+        ],
+        "safety": "Use large beads on thick laces and tie off the ends. Count all beads back in and keep them out of mouths."
+      },
+      "differentiation": {
+        "support": "Continue an AB pattern with a helper.",
+        "extension": "Ask the child to find the mistake in a wrong pattern."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes next in red blue red blue?",
+            "expected": "Red."
+          },
+          {
+            "question": "How do you know?",
+            "expected": "The pattern repeats."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Continues patterns",
+        "Explains the repeat"
+      ],
+      "conclusion": "Clap a pattern and say goodbye.",
+      "homeConnection": "Make a pattern with spoons and cups at home.",
+      "teacherReflection": [
+        "Which children could show \"continue a repeating pattern and say what comes next\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PATTERN"
+        ],
+        "pictures": [
+          "A bead pattern"
+        ]
+      },
+      "activities": [
+        "Continue the pattern"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W09-D03",
+      "title": "Patterns in cloth and sound",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Continuing patterns",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will find patterns in cloth and make sound patterns with their bodies."
+      ],
+      "successCriteria": [
+        "Finds a pattern in cloth",
+        "Makes a sound pattern"
+      ],
+      "previousKnowledge": "Children know flat shapes and can count, add and take away within 10.",
+      "vocabulary": [
+        "sort",
+        "rule",
+        "pattern",
+        "repeat",
+        "next",
+        "colour"
+      ],
+      "resources": [
+        "Cloth scraps or pictures of cloth",
+        "Drums or tins",
+        "Pattern cards"
+      ],
+      "starter": "Say \"Look at this cloth. Do you see something that repeats? Let us tap it too.\"",
+      "teacherActivities": [
+        "Show a cloth with a repeating design and point to the repeat.",
+        "Tap a sound pattern such as tap tap clap and repeat it.",
+        "Let children make their own sound patterns in pairs.",
+        "Draw the sound pattern with symbols."
+      ],
+      "learnerActivities": [
+        "Children find the repeating part.",
+        "Children copy the sound pattern.",
+        "Pair makes a sound pattern.",
+        "Child draws the pattern."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a cloth with a repeating design and point to the repeat. Children: Children find the repeating part.",
+        "Step 2. Teacher: Tap a sound pattern such as tap tap clap and repeat it. Children: Children copy the sound pattern.",
+        "Step 3. Teacher: Let children make their own sound patterns in pairs. Children: Pair makes a sound pattern.",
+        "Step 4. Teacher: Draw the sound pattern with symbols. Children: Child draws the pattern."
+      ],
+      "practical": {
+        "title": "Sound patterns",
+        "steps": [
+          "Listen to the pattern.",
+          "Copy it carefully.",
+          "Make your own."
+        ],
+        "safety": "Use soft drums and tins on a table and take turns so noise stays gentle. Pick up all items at the end."
+      },
+      "differentiation": {
+        "support": "Copy a short pattern with an adult.",
+        "extension": "Ask the child to teach a new pattern to the class."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What repeats in the cloth?",
+            "expected": "The design."
+          },
+          {
+            "question": "What is your sound pattern?",
+            "expected": "Their pattern."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Finds and makes patterns",
+        "Draws a pattern"
+      ],
+      "conclusion": "Play one last pattern and say goodbye.",
+      "homeConnection": "Find a pattern on cloth at home.",
+      "teacherReflection": [
+        "Which children could show \"find patterns in cloth and make sound patterns with their bodies\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "REPEAT"
+        ],
+        "pictures": [
+          "A patterned cloth"
+        ]
+      },
+      "activities": [
+        "Sound patterns"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W09-D04",
+      "title": "Pattern and sort fair",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making our own patterns",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make their own pattern and sort objects, then show them to a friend."
+      ],
+      "successCriteria": [
+        "Makes an original pattern",
+        "Explains it to a friend"
+      ],
+      "previousKnowledge": "Children know flat shapes and can count, add and take away within 10.",
+      "vocabulary": [
+        "sort",
+        "rule",
+        "pattern",
+        "repeat",
+        "next",
+        "colour"
+      ],
+      "resources": [
+        "Beads",
+        "Shapes",
+        "Paper",
+        "Crayons",
+        "Glue sticks"
+      ],
+      "starter": "Say \"Today you are pattern makers. Make a pattern that nobody has seen before.\"",
+      "teacherActivities": [
+        "Show a gallery of patterns and say what repeats in each.",
+        "Let children make their own pattern with beads or shapes.",
+        "Let children draw or glue their pattern on paper.",
+        "Ask children to show their friend and say the rule."
+      ],
+      "learnerActivities": [
+        "Children say what repeats.",
+        "Child makes a pattern.",
+        "Child records the pattern.",
+        "Child tells the rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a gallery of patterns and say what repeats in each. Children: Children say what repeats.",
+        "Step 2. Teacher: Let children make their own pattern with beads or shapes. Children: Child makes a pattern.",
+        "Step 3. Teacher: Let children draw or glue their pattern on paper. Children: Child records the pattern.",
+        "Step 4. Teacher: Ask children to show their friend and say the rule. Children: Child tells the rule."
+      ],
+      "practical": {
+        "title": "Pattern makers",
+        "steps": [
+          "Choose materials.",
+          "Make a pattern.",
+          "Show a friend."
+        ],
+        "safety": "Use large beads and glue sticks and keep a tray for scraps. Wash hands after gluing."
+      },
+      "differentiation": {
+        "support": "Make a two-colour pattern with a helper.",
+        "extension": "Ask the child to make a pattern with three different shapes."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your pattern?",
+            "expected": "Their pattern."
+          },
+          {
+            "question": "What repeats?",
+            "expected": "The pattern unit."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes patterns",
+        "Explains the rule"
+      ],
+      "conclusion": "Display the patterns and say goodbye.",
+      "homeConnection": "Make a pattern with leaves at home.",
+      "teacherReflection": [
+        "Which children could show \"make their own pattern and sort objects, then show them to a friend\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MY PATTERN"
+        ],
+        "pictures": [
+          "Children's patterns"
+        ]
+      },
+      "activities": [
+        "Pattern makers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W09-D05",
+      "title": "Sorting and patterns check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Making our own patterns",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child sorting by two rules and making a pattern."
+      ],
+      "successCriteria": [
+        "Sorts by two rules",
+        "Continues and makes patterns"
+      ],
+      "previousKnowledge": "Children know flat shapes and can count, add and take away within 10.",
+      "vocabulary": [
+        "sort",
+        "rule",
+        "pattern",
+        "repeat",
+        "next",
+        "colour"
+      ],
+      "resources": [
+        "Bottle tops",
+        "Beads",
+        "Pattern cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you sort and make patterns.\"",
+      "teacherActivities": [
+        "Give the child mixed objects and ask them to sort by two rules.",
+        "Show an ABC pattern and ask the child to continue it.",
+        "Ask the child to make a pattern of their own."
+      ],
+      "learnerActivities": [
+        "Child sorts and says the rule.",
+        "Child continues the pattern.",
+        "Child makes a pattern."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child mixed objects and ask them to sort by two rules. Children: Child sorts and says the rule.",
+        "Step 2. Teacher: Show an ABC pattern and ask the child to continue it. Children: Child continues the pattern.",
+        "Step 3. Teacher: Ask the child to make a pattern of their own. Children: Child makes a pattern."
+      ],
+      "practical": {
+        "title": "Patterns check",
+        "steps": [
+          "Sort by two rules.",
+          "Continue a pattern.",
+          "Make your own."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count items back in."
+      },
+      "differentiation": {
+        "support": "Offer one rule and an AB pattern.",
+        "extension": "Ask the child to make an ABB pattern."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: sorts by one rule; sorts by two rules; continues a pattern; makes an original pattern.",
+        "questions": [
+          {
+            "question": "What comes next in A B A B?",
+            "expected": "It is A again."
+          },
+          {
+            "question": "What was your rule?",
+            "expected": "Their rule."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a sorting and patterns record",
+        "Sorts and makes patterns"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Make a pattern at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child sorting by two rules and making a pattern\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A bead pattern"
+        ]
+      },
+      "activities": [
+        "Patterns check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

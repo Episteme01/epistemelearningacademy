@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-NUM-T1-W05",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 5,
+  "title": "Number games",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Counting and comparing games",
+    "Adding games",
+    "Number card and dice games"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will practise counting, comparing and adding in games.",
+    "Children will play number card and dice games fairly and talk about their moves."
+  ],
+  "vocabulary": [
+    "game",
+    "dice",
+    "card",
+    "score",
+    "turn",
+    "winner"
+  ],
+  "content": "Counting and comparing games, adding games, and number card and dice games.",
+  "teachingActivities": "Consolidate Term 1 skills through games rather than worksheets; use dice with dots and numeral dice, number cards, number lines and simple board games; teach game rules and fair play; ask children to say their calculations aloud; make sure every child plays and wins sometimes; keep dice rolling in trays so they do not roll away; count all items in and out.",
+  "learnerActivities": "Use counting, comparing and adding in games.",
+  "resources": [
+    "Dice",
+    "Number cards",
+    "Counters",
+    "Game boards",
+    "A number line",
+    "Trays"
+  ],
+  "assessment": "Observe whether each child counts, compares and adds correctly during games.",
+  "expectedOutcomes": [
+    "Plays a counting game by the rules.",
+    "Adds the numbers on two dice."
+  ],
+  "crossCurricular": [
+    "Social Habits: fair play and turn taking",
+    "Literacy: game instructions",
+    "Physical Development: moving on a board"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T1-W05-D01",
+      "title": "Counting games",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Counting and comparing games",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will play counting games that need accurate counting and say how they counted."
+      ],
+      "successCriteria": [
+        "Counts accurately in a game",
+        "Says how they counted"
+      ],
+      "previousKnowledge": "Children can count, compare and add within 10.",
+      "vocabulary": [
+        "game",
+        "dice",
+        "card",
+        "score",
+        "turn",
+        "winner"
+      ],
+      "resources": [
+        "A dice",
+        "Counters",
+        "A game board with 20 squares",
+        "A tray"
+      ],
+      "starter": "Say \"A game is a fun way to count. Roll the dice and move that many squares.\"",
+      "teacherActivities": [
+        "Explain the game: roll the dice, move your counter that many squares.",
+        "Let pairs play the game to square 20.",
+        "Ask each pair to say how many squares they moved and how they counted.",
+        "Say who reached 20 first and who was second."
+      ],
+      "learnerActivities": [
+        "Children listen to the rules.",
+        "Pair plays the game.",
+        "Child says how they counted.",
+        "Child says first and second."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the game: roll the dice, move your counter that many squares. Children: Children listen to the rules.",
+        "Step 2. Teacher: Let pairs play the game to square 20. Children: Pair plays the game.",
+        "Step 3. Teacher: Ask each pair to say how many squares they moved and how they counted. Children: Child says how they counted.",
+        "Step 4. Teacher: Say who reached 20 first and who was second. Children: Child says first and second."
+      ],
+      "practical": {
+        "title": "Race to twenty",
+        "steps": [
+          "Roll the dice.",
+          "Move your counter.",
+          "Say the square number."
+        ],
+        "safety": "Roll dice in a tray so they do not roll away and play at a table. Count all items back in and be kind about winning and losing."
+      },
+      "differentiation": {
+        "support": "Play with a helper moving the counter.",
+        "extension": "Ask the child to say how many squares are left to 20."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What number did you roll?",
+            "expected": "The dice number."
+          },
+          {
+            "question": "What square are you on?",
+            "expected": "Their square number."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts accurately in games",
+        "Plays by the rules"
+      ],
+      "conclusion": "Tidy the games and say goodbye.",
+      "homeConnection": "Play a dice game with your family.",
+      "teacherReflection": [
+        "Which children could show \"play counting games that need accurate counting and say how they counted\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DICE",
+          "GAME"
+        ],
+        "pictures": [
+          "A game board and dice"
+        ]
+      },
+      "activities": [
+        "Race to twenty"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W05-D02",
+      "title": "Comparing games",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Counting and comparing games",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will play card games that need comparing numbers and say which is greater."
+      ],
+      "successCriteria": [
+        "Compares numbers in a game",
+        "Says greater or less"
+      ],
+      "previousKnowledge": "Children can count, compare and add within 10.",
+      "vocabulary": [
+        "game",
+        "dice",
+        "card",
+        "score",
+        "turn",
+        "winner"
+      ],
+      "resources": [
+        "Number cards to 20",
+        "Counters",
+        "A crocodile puppet"
+      ],
+      "starter": "Say \"Let us play Greater Wins. Both players turn a card and the crocodile eats the greater.\"",
+      "teacherActivities": [
+        "Model the game with a child and a puppet.",
+        "Let pairs play with their own sets of cards.",
+        "Ask each pair to say which number was greater and by how many.",
+        "Switch to Less Wins and play again."
+      ],
+      "learnerActivities": [
+        "Children watch the model game.",
+        "Pair plays the game.",
+        "Child says which was greater.",
+        "Pair plays Less Wins."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model the game with a child and a puppet. Children: Children watch the model game.",
+        "Step 2. Teacher: Let pairs play with their own sets of cards. Children: Pair plays the game.",
+        "Step 3. Teacher: Ask each pair to say which number was greater and by how many. Children: Child says which was greater.",
+        "Step 4. Teacher: Switch to Less Wins and play again. Children: Pair plays Less Wins."
+      ],
+      "practical": {
+        "title": "Greater and less games",
+        "steps": [
+          "Turn over a card.",
+          "Compare the numbers.",
+          "Take a counter."
+        ],
+        "safety": "Play at a table and keep cards in a tray. Share fairly and count all cards and counters back in."
+      },
+      "differentiation": {
+        "support": "Use cards up to 10 with a helper.",
+        "extension": "Ask the child to find the difference between the two cards."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which number was greater?",
+            "expected": "The bigger number."
+          },
+          {
+            "question": "Who won the round?",
+            "expected": "The greater number."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares numbers in games",
+        "Uses greater and less"
+      ],
+      "conclusion": "Tidy the cards and say goodbye.",
+      "homeConnection": "Play Greater Wins with a family member.",
+      "teacherReflection": [
+        "Which children could show \"play card games that need comparing numbers and say which is greater\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WINS"
+        ],
+        "pictures": [
+          "Children playing a card game"
+        ]
+      },
+      "activities": [
+        "Greater and less games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W05-D03",
+      "title": "Adding games",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Adding games",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will add the numbers on two dice and say the total."
+      ],
+      "successCriteria": [
+        "Adds two dice numbers",
+        "Says the total"
+      ],
+      "previousKnowledge": "Children can count, compare and add within 10.",
+      "vocabulary": [
+        "game",
+        "dice",
+        "card",
+        "score",
+        "turn",
+        "winner"
+      ],
+      "resources": [
+        "Two dice",
+        "A number line to 12",
+        "Counters",
+        "Scoring sheets"
+      ],
+      "starter": "Say \"Roll both dice and add them. Who can find the total fastest?\"",
+      "teacherActivities": [
+        "Roll two dice and count all the dots or count on from the bigger.",
+        "Let pairs roll and add in turns and record the total.",
+        "Cover a number from 2 to 12 on a board when it is rolled as the total.",
+        "Talk about which totals are easy to roll and which are hard."
+      ],
+      "learnerActivities": [
+        "Children find the total.",
+        "Pair adds and records.",
+        "Child covers a total on the board.",
+        "Child says which totals come up often."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Roll two dice and count all the dots or count on from the bigger. Children: Children find the total.",
+        "Step 2. Teacher: Let pairs roll and add in turns and record the total. Children: Pair adds and records.",
+        "Step 3. Teacher: Cover a number from 2 to 12 on a board when it is rolled as the total. Children: Child covers a total on the board.",
+        "Step 4. Teacher: Talk about which totals are easy to roll and which are hard. Children: Child says which totals come up often."
+      ],
+      "practical": {
+        "title": "Dice adding",
+        "steps": [
+          "Roll two dice.",
+          "Add the numbers.",
+          "Cover the total."
+        ],
+        "safety": "Roll dice in a tray and play at a table. Count all dice and counters back in."
+      },
+      "differentiation": {
+        "support": "Roll one dice and add one more with a helper.",
+        "extension": "Ask the child to find two dice numbers that add to 9."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is 4 and 5?",
+            "expected": "Nine."
+          },
+          {
+            "question": "How did you add?",
+            "expected": "I counted on."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Adds two dice numbers",
+        "Records totals"
+      ],
+      "conclusion": "Tidy the dice and say goodbye.",
+      "homeConnection": "Roll two dice and add them at home.",
+      "teacherReflection": [
+        "Which children could show \"add the numbers on two dice and say the total\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TOTAL"
+        ],
+        "pictures": [
+          "Two dice"
+        ]
+      },
+      "activities": [
+        "Dice adding"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W05-D04",
+      "title": "Number game day",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Number card and dice games",
+      "dayType": "apply",
+      "objectives": [
+        "Children will choose and play number games and teach a game to a friend."
+      ],
+      "successCriteria": [
+        "Plays a game fairly",
+        "Explains the rules to a friend"
+      ],
+      "previousKnowledge": "Children can count, compare and add within 10.",
+      "vocabulary": [
+        "game",
+        "dice",
+        "card",
+        "score",
+        "turn",
+        "winner"
+      ],
+      "resources": [
+        "Game stations with dice, cards and boards",
+        "Counters",
+        "Rule cards",
+        "Stickers"
+      ],
+      "starter": "Say \"Today is Game Day. Choose a game, play fairly and teach a friend the rules.\"",
+      "teacherActivities": [
+        "Show the stations and read the rule cards.",
+        "Let children choose a station and play with a partner.",
+        "Rotate to a new game and teach a new friend.",
+        "Share which game was best and what maths they used."
+      ],
+      "learnerActivities": [
+        "Children listen to the rules.",
+        "Child plays a game.",
+        "Child teaches a friend the rules.",
+        "Child says what maths they used."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the stations and read the rule cards. Children: Children listen to the rules.",
+        "Step 2. Teacher: Let children choose a station and play with a partner. Children: Child plays a game.",
+        "Step 3. Teacher: Rotate to a new game and teach a new friend. Children: Child teaches a friend the rules.",
+        "Step 4. Teacher: Share which game was best and what maths they used. Children: Child says what maths they used."
+      ],
+      "practical": {
+        "title": "Game stations",
+        "steps": [
+          "Choose a game.",
+          "Play fairly.",
+          "Teach a friend."
+        ],
+        "safety": "Supervise every station and roll dice in trays. Count all game pieces back in and tidy at the signal."
+      },
+      "differentiation": {
+        "support": "Play with an adult at each station.",
+        "extension": "Ask the child to invent a rule for a new game."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What game did you play?",
+            "expected": "The game they chose."
+          },
+          {
+            "question": "What maths did you use?",
+            "expected": "Counting or adding."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays number games fairly",
+        "Explains rules to a friend"
+      ],
+      "conclusion": "Give stickers for fair play and say goodbye.",
+      "homeConnection": "Teach your family a number game.",
+      "teacherReflection": [
+        "Which children could show \"choose and play number games and teach a game to a friend\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLAY FAIR"
+        ],
+        "pictures": [
+          "Game stations"
+        ]
+      },
+      "activities": [
+        "Game stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W05-D05",
+      "title": "Number games check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Number card and dice games",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child counting, comparing and adding in games."
+      ],
+      "successCriteria": [
+        "Counts and compares in a game",
+        "Adds two numbers"
+      ],
+      "previousKnowledge": "Children can count, compare and add within 10.",
+      "vocabulary": [
+        "game",
+        "dice",
+        "card",
+        "score",
+        "turn",
+        "winner"
+      ],
+      "resources": [
+        "A dice",
+        "Number cards",
+        "Counters",
+        "Record sheet"
+      ],
+      "starter": "Say \"Play a game with me and show me your maths.\"",
+      "teacherActivities": [
+        "Play a counting game with the child and watch how they count.",
+        "Play a comparing game with two cards.",
+        "Ask the child to roll two dice and add them."
+      ],
+      "learnerActivities": [
+        "Child counts accurately.",
+        "Child says which is greater.",
+        "Child adds the dice."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Play a counting game with the child and watch how they count. Children: Child counts accurately.",
+        "Step 2. Teacher: Play a comparing game with two cards. Children: Child says which is greater.",
+        "Step 3. Teacher: Ask the child to roll two dice and add them. Children: Child adds the dice."
+      ],
+      "practical": {
+        "title": "Games check",
+        "steps": [
+          "Count a move.",
+          "Compare two cards.",
+          "Add two dice."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and roll dice in a tray."
+      },
+      "differentiation": {
+        "support": "Offer one dice and a helper.",
+        "extension": "Ask the child to explain a strategy to win a game."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: counts accurately in games; compares numbers; adds two dice numbers; plays fairly and explains rules.",
+        "questions": [
+          {
+            "question": "What is 3 plus 6?",
+            "expected": "Nine."
+          },
+          {
+            "question": "Which is greater, 7 or 11?",
+            "expected": "Eleven."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a number games record",
+        "Counts, compares and adds in games"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Play a number game at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child counting, comparing and adding in games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A dice game"
+        ]
+      },
+      "activities": [
+        "Games check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

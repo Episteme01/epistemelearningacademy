@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-REC-NUM-T1-W02",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 2,
+  "title": "Counting to 50",
+  "topic": "Counting",
+  "subtopics": [
+    "Counting to 30",
+    "Counting to 50 in tens and ones",
+    "Reading and writing numbers to 20"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will count to 30 and then to 50 using tens and ones.",
+    "Children will read and write numerals to 20."
+  ],
+  "vocabulary": [
+    "tens",
+    "ones",
+    "thirty",
+    "forty",
+    "fifty",
+    "numeral"
+  ],
+  "content": "Counting to 30, counting to 50 in tens and ones, and reading and writing numbers to 20.",
+  "teachingActivities": "Extend the counting sequence with a hundred square and a number track to 50; teach that after twenty-nine comes thirty, and that tens and ones help us count large numbers: three tens make thirty; use bundles of ten sticks tied with a band for tens and single sticks for ones; practise number formation with the finger in sand or on the table before writing; teach each digit starting at the top; use home languages for number names too.",
+  "learnerActivities": "Count to 50 and read and write numerals to 20.",
+  "resources": [
+    "A hundred square",
+    "Bundles of ten sticks",
+    "Single sticks",
+    "Sand trays",
+    "Number cards",
+    "Crayons and paper"
+  ],
+  "assessment": "Observe whether each child counts to 50 and writes numerals to 20 correctly.",
+  "expectedOutcomes": [
+    "Counts aloud to 50.",
+    "Writes numerals to 20."
+  ],
+  "crossCurricular": [
+    "Literacy: letters and numerals formation",
+    "Art: number pictures",
+    "Physical Development: writing in sand"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T1-W02-D01",
+      "title": "Counting to 30",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting to 30",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will count from 20 to 30 and see the pattern of the numbers."
+      ],
+      "successCriteria": [
+        "Counts to 30",
+        "Notices the twenty pattern"
+      ],
+      "previousKnowledge": "Children can count to 20 forwards and backwards and count objects accurately.",
+      "vocabulary": [
+        "tens",
+        "ones",
+        "thirty",
+        "forty",
+        "fifty",
+        "numeral"
+      ],
+      "resources": [
+        "A hundred square",
+        "A number track to 30",
+        "A puppet"
+      ],
+      "starter": "Say \"We know to twenty. What do you think comes after twenty-nine? Let us find out.\"",
+      "teacherActivities": [
+        "Point to the hundred square and count from 1 to 20 together.",
+        "Continue pointing and count twenty-one to twenty-nine and say thirty.",
+        "Notice the pattern: twenty-one, twenty-two, twenty-three.",
+        "Play a game where one child hides a number and the others say which is missing."
+      ],
+      "learnerActivities": [
+        "Children count to 20.",
+        "Children count to 30.",
+        "Child says the next number in the pattern.",
+        "Child says the missing number."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Point to the hundred square and count from 1 to 20 together. Children: Children count to 20.",
+        "Step 2. Teacher: Continue pointing and count twenty-one to twenty-nine and say thirty. Children: Children count to 30.",
+        "Step 3. Teacher: Notice the pattern: twenty-one, twenty-two, twenty-three. Children: Child says the next number in the pattern.",
+        "Step 4. Teacher: Play a game where one child hides a number and the others say which is missing. Children: Child says the missing number."
+      ],
+      "practical": {
+        "title": "Count to thirty",
+        "steps": [
+          "Point to each number.",
+          "Say it aloud.",
+          "Find the missing number."
+        ],
+        "safety": "Keep the hundred square on the wall or the floor and keep the floor clear. Take turns pointing."
+      },
+      "differentiation": {
+        "support": "Count 20 to 25 with an adult.",
+        "extension": "Ask the child to count from 17 to 30 without help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes after 29?",
+            "expected": "Thirty."
+          },
+          {
+            "question": "What comes after 24?",
+            "expected": "Twenty-five."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts to 30",
+        "Notices number patterns"
+      ],
+      "conclusion": "Count to thirty and wave goodbye.",
+      "homeConnection": "Count to 30 with your family.",
+      "teacherReflection": [
+        "Which children could show \"count from 20 to 30 and see the pattern of the numbers\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "THIRTY"
+        ],
+        "pictures": [
+          "A hundred square"
+        ]
+      },
+      "activities": [
+        "Count to thirty"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W02-D02",
+      "title": "Tens and ones to 50",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting to 50 in tens and ones",
+      "dayType": "explore",
+      "objectives": [
+        "Children will see that numbers to 50 are made of tens and ones and count them using bundles."
+      ],
+      "successCriteria": [
+        "Counts bundles of ten",
+        "Says how many tens and ones"
+      ],
+      "previousKnowledge": "Children can count to 20 forwards and backwards and count objects accurately.",
+      "vocabulary": [
+        "tens",
+        "ones",
+        "thirty",
+        "forty",
+        "fifty",
+        "numeral"
+      ],
+      "resources": [
+        "Bundles of ten sticks tied with a band",
+        "Single sticks",
+        "Number cards",
+        "A tray"
+      ],
+      "starter": "Say \"Counting one by one to fifty takes a long time. Is there a quicker way? Let us make tens.\"",
+      "teacherActivities": [
+        "Make a bundle of ten sticks and say this is one ten.",
+        "Show three bundles and say three tens is thirty.",
+        "Add four single sticks and say thirty-four: three tens and four ones.",
+        "Let children build numbers such as 27 or 43 with bundles and sticks."
+      ],
+      "learnerActivities": [
+        "Children say one ten is ten.",
+        "Children count in tens: ten, twenty, thirty.",
+        "Child says three tens and four ones.",
+        "Child builds a number with sticks."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Make a bundle of ten sticks and say this is one ten. Children: Children say one ten is ten.",
+        "Step 2. Teacher: Show three bundles and say three tens is thirty. Children: Children count in tens: ten, twenty, thirty.",
+        "Step 3. Teacher: Add four single sticks and say thirty-four: three tens and four ones. Children: Child says three tens and four ones.",
+        "Step 4. Teacher: Let children build numbers such as 27 or 43 with bundles and sticks. Children: Child builds a number with sticks."
+      ],
+      "practical": {
+        "title": "Build with tens",
+        "steps": [
+          "Make bundles of ten.",
+          "Add the single ones.",
+          "Say the number."
+        ],
+        "safety": "Use blunt, smooth sticks and tie bundles loosely with soft bands. Keep sticks away from eyes and count them all back in."
+      },
+      "differentiation": {
+        "support": "Build numbers to 20 with a helper.",
+        "extension": "Ask the child to build the number one more than 39."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many tens in 40?",
+            "expected": "Four tens."
+          },
+          {
+            "question": "What number is three tens and two ones?",
+            "expected": "Thirty-two."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts tens and ones",
+        "Builds numbers to 50"
+      ],
+      "conclusion": "Untie the bundles and say goodbye.",
+      "homeConnection": "Bundle pencils or spoons in tens at home.",
+      "teacherReflection": [
+        "Which children could show \"see that numbers to 50 are made of tens and ones and count them using bundles\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TENS",
+          "ONES"
+        ],
+        "pictures": [
+          "Bundles of ten sticks"
+        ]
+      },
+      "activities": [
+        "Build with tens"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W02-D03",
+      "title": "Writing numerals",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Reading and writing numbers to 20",
+      "dayType": "practise",
+      "objectives": [
+        "Children will read numerals to 20 and form each digit correctly."
+      ],
+      "successCriteria": [
+        "Reads numerals to 20",
+        "Forms digits correctly"
+      ],
+      "previousKnowledge": "Children can count to 20 forwards and backwards and count objects accurately.",
+      "vocabulary": [
+        "tens",
+        "ones",
+        "thirty",
+        "forty",
+        "fifty",
+        "numeral"
+      ],
+      "resources": [
+        "Sand trays",
+        "Number cards",
+        "Paper and pencils",
+        "A number formation chart"
+      ],
+      "starter": "Say \"Numbers have a home and a path. Let us trace the path in the sand.\"",
+      "teacherActivities": [
+        "Show how to form each digit on the formation chart and say the path aloud.",
+        "Let children trace digits with a finger in the sand tray.",
+        "Let children write the numbers they have traced on paper.",
+        "Match each written numeral to its number card."
+      ],
+      "learnerActivities": [
+        "Children say the path as you trace.",
+        "Child traces digits in sand.",
+        "Child writes digits on paper.",
+        "Child matches a written numeral to a card."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to form each digit on the formation chart and say the path aloud. Children: Children say the path as you trace.",
+        "Step 2. Teacher: Let children trace digits with a finger in the sand tray. Children: Child traces digits in sand.",
+        "Step 3. Teacher: Let children write the numbers they have traced on paper. Children: Child writes digits on paper.",
+        "Step 4. Teacher: Match each written numeral to its number card. Children: Child matches a written numeral to a card."
+      ],
+      "practical": {
+        "title": "Sand numerals",
+        "steps": [
+          "Trace in the sand.",
+          "Write on paper.",
+          "Match to a card."
+        ],
+        "safety": "Use clean fine sand in a tray and keep it from eyes and mouths. Wash hands afterwards and sweep spilled sand at once."
+      },
+      "differentiation": {
+        "support": "Trace numbers 1 to 5 with an adult.",
+        "extension": "Ask the child to write numbers 10 to 20 without the chart."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which number is this?",
+            "expected": "The number on the card."
+          },
+          {
+            "question": "Where do you start writing 7?",
+            "expected": "At the top."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads numerals to 20",
+        "Forms digits correctly"
+      ],
+      "conclusion": "Smooth the sand and say goodbye.",
+      "homeConnection": "Write your age and your house number at home.",
+      "teacherReflection": [
+        "Which children could show \"read numerals to 20 and form each digit correctly\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WRITE"
+        ],
+        "pictures": [
+          "A sand tray with numbers"
+        ]
+      },
+      "activities": [
+        "Sand numerals"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W02-D04",
+      "title": "Counting to fifty",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting to 50 in tens and ones",
+      "dayType": "apply",
+      "objectives": [
+        "Children will count a collection to 50 using tens and ones and write the total."
+      ],
+      "successCriteria": [
+        "Groups objects in tens",
+        "Writes the total"
+      ],
+      "previousKnowledge": "Children can count to 20 forwards and backwards and count objects accurately.",
+      "vocabulary": [
+        "tens",
+        "ones",
+        "thirty",
+        "forty",
+        "fifty",
+        "numeral"
+      ],
+      "resources": [
+        "A large collection of counters or sticks",
+        "Small bags for tens",
+        "A recording sheet"
+      ],
+      "starter": "Say \"There are lots of counters here. Let us find out how many by making tens.\"",
+      "teacherActivities": [
+        "Count out groups of ten counters into small bags.",
+        "Count the bags and the single counters left.",
+        "Say the total as tens and ones and write it.",
+        "Check with a partner by counting in tens."
+      ],
+      "learnerActivities": [
+        "Child counts ten counters into a bag.",
+        "Child counts bags and ones.",
+        "Child writes the total.",
+        "Partner counts in tens and agrees."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Count out groups of ten counters into small bags. Children: Child counts ten counters into a bag.",
+        "Step 2. Teacher: Count the bags and the single counters left. Children: Child counts bags and ones.",
+        "Step 3. Teacher: Say the total as tens and ones and write it. Children: Child writes the total.",
+        "Step 4. Teacher: Check with a partner by counting in tens. Children: Partner counts in tens and agrees."
+      ],
+      "practical": {
+        "title": "Count in tens",
+        "steps": [
+          "Fill the bags.",
+          "Count the bags.",
+          "Write the total."
+        ],
+        "safety": "Use large counters and small closed bags and count all items back in. Keep trays on the table to avoid spills."
+      },
+      "differentiation": {
+        "support": "Make two bags of ten with a helper.",
+        "extension": "Ask the child to make a collection of 50 exactly."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many bags of ten?",
+            "expected": "The number of bags."
+          },
+          {
+            "question": "What is the total?",
+            "expected": "The total number."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Groups into tens",
+        "Counts and writes a total"
+      ],
+      "conclusion": "Tidy the counters and say goodbye.",
+      "homeConnection": "Count a pile of spoons or pencils in tens.",
+      "teacherReflection": [
+        "Which children could show \"count a collection to 50 using tens and ones and write the total\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TOTAL"
+        ],
+        "pictures": [
+          "Counters in bags of ten"
+        ]
+      },
+      "activities": [
+        "Count in tens"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W02-D05",
+      "title": "Counting to 50 check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Reading and writing numbers to 20",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child counting to 50 and writing numerals to 20."
+      ],
+      "successCriteria": [
+        "Counts to 50",
+        "Writes numerals to 20"
+      ],
+      "previousKnowledge": "Children can count to 20 forwards and backwards and count objects accurately.",
+      "vocabulary": [
+        "tens",
+        "ones",
+        "thirty",
+        "forty",
+        "fifty",
+        "numeral"
+      ],
+      "resources": [
+        "A hundred square",
+        "Paper and pencils",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how far you can count and write.\"",
+      "teacherActivities": [
+        "Ask the child to count as far as they can up to 50.",
+        "Ask the child to write five numerals the teacher says.",
+        "Ask the child to say how many tens and ones in 34."
+      ],
+      "learnerActivities": [
+        "Child counts aloud.",
+        "Child writes the numerals.",
+        "Child says three tens and four ones."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to count as far as they can up to 50. Children: Child counts aloud.",
+        "Step 2. Teacher: Ask the child to write five numerals the teacher says. Children: Child writes the numerals.",
+        "Step 3. Teacher: Ask the child to say how many tens and ones in 34. Children: Child says three tens and four ones."
+      ],
+      "practical": {
+        "title": "Number check",
+        "steps": [
+          "Count aloud.",
+          "Write the numerals.",
+          "Say tens and ones."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep pencils in a pot."
+      },
+      "differentiation": {
+        "support": "Offer a hundred square and a helper.",
+        "extension": "Ask the child to count from any number up to 60."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: counts to 30; counts to 50; reads numerals to 20; writes numerals to 20; says tens and ones.",
+        "questions": [
+          {
+            "question": "What comes after 49?",
+            "expected": "Fifty."
+          },
+          {
+            "question": "How many tens in 30?",
+            "expected": "Three tens."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a counting to 50 record",
+        "Counts and writes numbers"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Count to 50 at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child counting to 50 and writing numerals to 20\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A hundred square"
+        ]
+      },
+      "activities": [
+        "Number check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

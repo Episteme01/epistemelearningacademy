@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-REC-NUM-T1-W06",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 6,
+  "title": "Taking away within 10",
+  "topic": "Subtraction",
+  "subtopics": [
+    "Taking away objects",
+    "Counting back",
+    "Writing subtraction sentences"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will take away from a group of up to 10 and say how many are left.",
+    "Children will write a simple subtraction sentence using minus and equals."
+  ],
+  "vocabulary": [
+    "take away",
+    "minus",
+    "left",
+    "count back",
+    "fewer",
+    "subtract"
+  ],
+  "content": "Taking away objects, counting back, and writing subtraction sentences.",
+  "teachingActivities": "Teach subtraction as taking away: start with real objects that children remove and count what is left; link to counting back on a number line with hops going left; introduce the minus symbol through stories such as 6 mangoes and the puppet eats 2; write the sentence only after children have acted the story; use part-whole mats and cover-up cloths; keep all numbers within 10.",
+  "learnerActivities": "Take away within 10 and write a subtraction sentence.",
+  "resources": [
+    "Counters or bean bags",
+    "A number line to 10",
+    "A cloth",
+    "Minus and equals cards",
+    "Story cards",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child takes away within 10 and writes the matching sentence.",
+  "expectedOutcomes": [
+    "Takes away within 10.",
+    "Writes a subtraction sentence."
+  ],
+  "crossCurricular": [
+    "Literacy: story language",
+    "Art: drawing take away stories",
+    "Social Habits: sharing and giving"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T1-W06-D01",
+      "title": "Taking away objects",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Subtraction",
+      "subtopic": "Taking away objects",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will take objects away from a group and say how many are left."
+      ],
+      "successCriteria": [
+        "Takes away objects",
+        "Says how many are left"
+      ],
+      "previousKnowledge": "Children can add within 10 and play number games.",
+      "vocabulary": [
+        "take away",
+        "minus",
+        "left",
+        "count back",
+        "fewer",
+        "subtract"
+      ],
+      "resources": [
+        "Counters",
+        "A tray",
+        "A cloth",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet had 6 mangoes and ate 2. How many mangoes are left for us?\"",
+      "teacherActivities": [
+        "Put 6 counters on a tray and count them aloud.",
+        "Take 2 away and move them to the cloth, then count what is left.",
+        "Say 6 take away 2 leaves 4.",
+        "Let pairs make their own take away and count what is left."
+      ],
+      "learnerActivities": [
+        "Children count six counters.",
+        "Children count four left.",
+        "Children say 6 take away 2 leaves 4.",
+        "Pair takes away and counts the rest."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put 6 counters on a tray and count them aloud. Children: Children count six counters.",
+        "Step 2. Teacher: Take 2 away and move them to the cloth, then count what is left. Children: Children count four left.",
+        "Step 3. Teacher: Say 6 take away 2 leaves 4. Children: Children say 6 take away 2 leaves 4.",
+        "Step 4. Teacher: Let pairs make their own take away and count what is left. Children: Pair takes away and counts the rest."
+      ],
+      "practical": {
+        "title": "Take away and count",
+        "steps": [
+          "Count the counters.",
+          "Take some away.",
+          "Count what is left."
+        ],
+        "safety": "Use large counters on a tray and count them all back in. Keep the table clear and share fairly."
+      },
+      "differentiation": {
+        "support": "Take away 1 or 2 from a group of 5 with a helper.",
+        "extension": "Ask the child to find how many were taken away when only the start and the rest are shown."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is 7 take away 3?",
+            "expected": "Four."
+          },
+          {
+            "question": "How did you find out?",
+            "expected": "I took 3 away and counted the rest."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Takes away objects",
+        "Finds how many are left"
+      ],
+      "conclusion": "Tidy the counters and say goodbye.",
+      "homeConnection": "Take away spoons from a pile at home and count what is left.",
+      "teacherReflection": [
+        "Which children could show \"take objects away from a group and say how many are left\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TAKE AWAY",
+          "LEFT"
+        ],
+        "pictures": [
+          "Counters taken away"
+        ]
+      },
+      "activities": [
+        "Take away and count"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W06-D02",
+      "title": "Counting back",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Subtraction",
+      "subtopic": "Counting back",
+      "dayType": "explore",
+      "objectives": [
+        "Children will take away by counting back along a number line."
+      ],
+      "successCriteria": [
+        "Starts at the bigger number",
+        "Counts back to find the answer"
+      ],
+      "previousKnowledge": "Children can add within 10 and play number games.",
+      "vocabulary": [
+        "take away",
+        "minus",
+        "left",
+        "count back",
+        "fewer",
+        "subtract"
+      ],
+      "resources": [
+        "A number line to 10",
+        "A toy frog",
+        "Number cards"
+      ],
+      "starter": "Say \"The frog starts on 8 and hops back 3 times. Where does he land?\"",
+      "teacherActivities": [
+        "Put the frog on 8 and hop back 3 saying seven, six, five.",
+        "Say that the number we land on is the answer.",
+        "Let children use their fingers to count back from a number.",
+        "Let pairs pick a card and a take away number and count back."
+      ],
+      "learnerActivities": [
+        "Children say each number as the frog hops back.",
+        "Children say the frog lands on five.",
+        "Child counts back with fingers.",
+        "Pair counts back on the line."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put the frog on 8 and hop back 3 saying seven, six, five. Children: Children say each number as the frog hops back.",
+        "Step 2. Teacher: Say that the number we land on is the answer. Children: Children say the frog lands on five.",
+        "Step 3. Teacher: Let children use their fingers to count back from a number. Children: Child counts back with fingers.",
+        "Step 4. Teacher: Let pairs pick a card and a take away number and count back. Children: Pair counts back on the line."
+      ],
+      "practical": {
+        "title": "Frog hops back",
+        "steps": [
+          "Put the frog on the number.",
+          "Hop back the take away number.",
+          "Say where it lands."
+        ],
+        "safety": "Keep the number line flat on the table and use a light toy frog. Take turns hopping."
+      },
+      "differentiation": {
+        "support": "Hop back 1 or 2 steps with an adult guiding.",
+        "extension": "Ask the child to count back from 10 by threes."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where do we start to take 2 from 9?",
+            "expected": "At nine."
+          },
+          {
+            "question": "What is 9 take away 2?",
+            "expected": "Seven."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts back to subtract",
+        "Starts at the bigger number"
+      ],
+      "conclusion": "Hop the frog goodbye.",
+      "homeConnection": "Count back from 10 on your fingers at home.",
+      "teacherReflection": [
+        "Which children could show \"take away by counting back along a number line\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "COUNT BACK"
+        ],
+        "pictures": [
+          "A frog hopping back"
+        ]
+      },
+      "activities": [
+        "Frog hops back"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W06-D03",
+      "title": "Writing subtraction sentences",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Subtraction",
+      "subtopic": "Writing subtraction sentences",
+      "dayType": "practise",
+      "objectives": [
+        "Children will write a subtraction sentence using minus and equals after acting the story."
+      ],
+      "successCriteria": [
+        "Writes a subtraction sentence",
+        "Reads it aloud"
+      ],
+      "previousKnowledge": "Children can add within 10 and play number games.",
+      "vocabulary": [
+        "take away",
+        "minus",
+        "left",
+        "count back",
+        "fewer",
+        "subtract"
+      ],
+      "resources": [
+        "Counters",
+        "Minus and equals cards",
+        "Number cards 0 to 10",
+        "Paper and pencils"
+      ],
+      "starter": "Say \"We know that 5 take away 2 leaves 3. Can we write it like a mathematician?\"",
+      "teacherActivities": [
+        "Show 5 counters, take 2 away and place the cards 5 - 2 = 3 below.",
+        "Say that minus means take away.",
+        "Let children act their own take away and build the sentence with cards.",
+        "Let children write the sentence on paper and read it aloud."
+      ],
+      "learnerActivities": [
+        "Children read 5 minus 2 equals 3.",
+        "Children say minus means take away.",
+        "Child builds a sentence with cards.",
+        "Child writes and reads a sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show 5 counters, take 2 away and place the cards 5 - 2 = 3 below. Children: Children read 5 minus 2 equals 3.",
+        "Step 2. Teacher: Say that minus means take away. Children: Children say minus means take away.",
+        "Step 3. Teacher: Let children act their own take away and build the sentence with cards. Children: Child builds a sentence with cards.",
+        "Step 4. Teacher: Let children write the sentence on paper and read it aloud. Children: Child writes and reads a sentence."
+      ],
+      "practical": {
+        "title": "Build and write",
+        "steps": [
+          "Make a group.",
+          "Take some away.",
+          "Write the sentence."
+        ],
+        "safety": "Use blunt pencils and keep paper on the table. Count all counters and cards back in at the end."
+      },
+      "differentiation": {
+        "support": "Build the sentence with an adult.",
+        "extension": "Ask the child to write a plus and a minus sentence using the same three numbers."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does minus mean?",
+            "expected": "Take away."
+          },
+          {
+            "question": "What is 6 minus 4?",
+            "expected": "Two."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Writes subtraction sentences",
+        "Reads them aloud"
+      ],
+      "conclusion": "Tidy the cards and say goodbye.",
+      "homeConnection": "Make up a minus sentence with your family.",
+      "teacherReflection": [
+        "Which children could show \"write a subtraction sentence using minus and equals after acting the story\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MINUS"
+        ],
+        "pictures": [
+          "A subtraction sentence"
+        ]
+      },
+      "activities": [
+        "Build and write"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W06-D04",
+      "title": "Take away stories",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Subtraction",
+      "subtopic": "Taking away objects",
+      "dayType": "apply",
+      "objectives": [
+        "Children will tell and solve take away stories using objects, drawings and sentences."
+      ],
+      "successCriteria": [
+        "Tells a take away story",
+        "Solves it and writes the sentence"
+      ],
+      "previousKnowledge": "Children can add within 10 and play number games.",
+      "vocabulary": [
+        "take away",
+        "minus",
+        "left",
+        "count back",
+        "fewer",
+        "subtract"
+      ],
+      "resources": [
+        "Story cards: birds flying away, sweets eaten, balloons burst",
+        "Counters",
+        "Paper and crayons"
+      ],
+      "starter": "Say \"There were 7 birds on a tree. 3 flew away. How many birds are left?\"",
+      "teacherActivities": [
+        "Model the story with counters and say the sentence 7 - 3 = 4.",
+        "Let pairs choose a story card and act it with counters.",
+        "Draw the story and write the sentence.",
+        "Let children tell their story to the class."
+      ],
+      "learnerActivities": [
+        "Children say the sentence.",
+        "Pair acts the story.",
+        "Child draws and writes the sentence.",
+        "Child tells a story to the class."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model the story with counters and say the sentence 7 - 3 = 4. Children: Children say the sentence.",
+        "Step 2. Teacher: Let pairs choose a story card and act it with counters. Children: Pair acts the story.",
+        "Step 3. Teacher: Draw the story and write the sentence. Children: Child draws and writes the sentence.",
+        "Step 4. Teacher: Let children tell their story to the class. Children: Child tells a story to the class."
+      ],
+      "practical": {
+        "title": "Take away stories",
+        "steps": [
+          "Choose a story card.",
+          "Act it with counters.",
+          "Write the sentence."
+        ],
+        "safety": "Use large counters and keep crayons in a tray. Take turns telling stories and keep paper off the floor."
+      },
+      "differentiation": {
+        "support": "Act a story with an adult.",
+        "extension": "Ask the child to make a story where nothing is left."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many are left?",
+            "expected": "The number left."
+          },
+          {
+            "question": "What is the sentence?",
+            "expected": "The number sentence."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells and solves take away stories",
+        "Writes the sentence"
+      ],
+      "conclusion": "Share a story and say goodbye.",
+      "homeConnection": "Tell a take away story about your family.",
+      "teacherReflection": [
+        "Which children could show \"tell and solve take away stories using objects, drawings and sentences\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STORY"
+        ],
+        "pictures": [
+          "Birds flying away"
+        ]
+      },
+      "activities": [
+        "Take away stories"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W06-D05",
+      "title": "Taking away check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Subtraction",
+      "subtopic": "Writing subtraction sentences",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child taking away within 10 and writing the sentence."
+      ],
+      "successCriteria": [
+        "Takes away within 10",
+        "Writes a sentence"
+      ],
+      "previousKnowledge": "Children can add within 10 and play number games.",
+      "vocabulary": [
+        "take away",
+        "minus",
+        "left",
+        "count back",
+        "fewer",
+        "subtract"
+      ],
+      "resources": [
+        "Counters",
+        "Number line",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you take away and how you write it down.\"",
+      "teacherActivities": [
+        "Give the child a group and ask them to take some away and say how many are left.",
+        "Ask the child to find 8 take away 3 by counting back.",
+        "Ask the child to write the sentence."
+      ],
+      "learnerActivities": [
+        "Child takes away and says the answer.",
+        "Child counts back.",
+        "Child writes the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child a group and ask them to take some away and say how many are left. Children: Child takes away and says the answer.",
+        "Step 2. Teacher: Ask the child to find 8 take away 3 by counting back. Children: Child counts back.",
+        "Step 3. Teacher: Ask the child to write the sentence. Children: Child writes the sentence."
+      ],
+      "practical": {
+        "title": "Taking away check",
+        "steps": [
+          "Take some away.",
+          "Count back.",
+          "Write the sentence."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count counters back in."
+      },
+      "differentiation": {
+        "support": "Offer groups up to 5 and a helper.",
+        "extension": "Ask the child to solve a take away story with a missing start."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: takes away objects; counts back; writes a subtraction sentence; tells a take away story.",
+        "questions": [
+          {
+            "question": "What is 9 minus 5?",
+            "expected": "Four."
+          },
+          {
+            "question": "What does minus mean?",
+            "expected": "Take away."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a taking away record",
+        "Takes away within 10"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Take away small numbers at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child taking away within 10 and writing the sentence\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Counters and sentences"
+        ]
+      },
+      "activities": [
+        "Taking away check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

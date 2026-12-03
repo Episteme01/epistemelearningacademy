@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-REC-NUM-T1-W10",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 10,
+  "title": "Show what we know",
+  "topic": "Revision and assessment",
+  "subtopics": [
+    "Revising counting, comparing and adding",
+    "Revising taking away, bonds and shapes",
+    "Term 1 celebration and record"
+  ],
+  "weekType": "revision-assessment",
+  "objectives": [
+    "Children will revisit this term's number ideas through games.",
+    "Children will celebrate what they have learned."
+  ],
+  "vocabulary": [
+    "count",
+    "add",
+    "take away",
+    "bond",
+    "shape",
+    "pattern"
+  ],
+  "content": "Revising counting, comparing and adding, revising taking away, bonds and shapes, and a Term 1 celebration and record.",
+  "teachingActivities": "Use games and stations to revise rather than testing: children rotate through counting, comparing, adding, taking away, bonds and shapes activities; teachers observe with the record sheets; celebrate progress with a maths fair and certificates for effort; keep the mood joyful and never compare children aloud; share a note with parents.",
+  "learnerActivities": "Show and record what we have learned this term.",
+  "resources": [
+    "Counters",
+    "Dice",
+    "Number cards",
+    "Ten frames",
+    "Shapes",
+    "Certificates",
+    "Record sheets"
+  ],
+  "assessment": "Use the Term 1 record to note each child's level for counting, comparing, adding, taking away, bonds and shapes.",
+  "expectedOutcomes": [
+    "Joins in number games with confidence.",
+    "Shows a maths skill they are proud of."
+  ],
+  "crossCurricular": [
+    "Social Habits: celebrating together",
+    "Literacy: sharing news",
+    "Art: certificates"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T1-W10-D01",
+      "title": "Revision: counting, comparing and adding",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 10,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising counting, comparing and adding",
+      "dayType": "revision",
+      "objectives": [
+        "Children will revise counting to 50, comparing numbers and adding within 10 through games."
+      ],
+      "successCriteria": [
+        "Counts to 50",
+        "Compares and adds numbers"
+      ],
+      "previousKnowledge": "Children have learned counting, comparing, adding, taking away, bonds, shapes and patterns this term.",
+      "vocabulary": [
+        "count",
+        "add",
+        "take away",
+        "bond",
+        "shape",
+        "pattern"
+      ],
+      "resources": [
+        "A hundred square",
+        "Number cards",
+        "Counters",
+        "Dice"
+      ],
+      "starter": "Say \"Let us warm up our brains. Count to 50 with me and clap on every tenth number.\"",
+      "teacherActivities": [
+        "Count to 50 together and clap on tens.",
+        "Play a quick Greater Wins game with two cards.",
+        "Roll two dice and add them together.",
+        "Ask what was easy and what was tricky."
+      ],
+      "learnerActivities": [
+        "Children count and clap.",
+        "Child says which is greater.",
+        "Child adds the dice numbers.",
+        "Child says what was easy or tricky."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Count to 50 together and clap on tens. Children: Children count and clap.",
+        "Step 2. Teacher: Play a quick Greater Wins game with two cards. Children: Child says which is greater.",
+        "Step 3. Teacher: Roll two dice and add them together. Children: Child adds the dice numbers.",
+        "Step 4. Teacher: Ask what was easy and what was tricky. Children: Child says what was easy or tricky."
+      ],
+      "practical": {
+        "title": "Quick revision games",
+        "steps": [
+          "Count and clap.",
+          "Compare two cards.",
+          "Add two dice."
+        ],
+        "safety": "Play at tables and roll dice in trays. Count all items back in and keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Use numbers to 20 with a helper.",
+        "extension": "Ask the child to make up their own adding question for a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes after 39?",
+            "expected": "Forty."
+          },
+          {
+            "question": "What is 6 plus 3?",
+            "expected": "Nine."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Revises counting, comparing and adding",
+        "Names what is tricky"
+      ],
+      "conclusion": "Count to 20 and say goodbye.",
+      "homeConnection": "Play a counting game at home.",
+      "teacherReflection": [
+        "Which children could show \"revise counting to 50, comparing numbers and adding within 10 through games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "REVISE"
+        ],
+        "pictures": [
+          "Number cards and dice"
+        ]
+      },
+      "activities": [
+        "Quick revision games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W10-D02",
+      "title": "Revision: taking away, bonds and shapes",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 10,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising taking away, bonds and shapes",
+      "dayType": "revision",
+      "objectives": [
+        "Children will revise taking away, number bonds to 10 and flat shapes through games."
+      ],
+      "successCriteria": [
+        "Takes away within 10",
+        "Knows bonds to 10 and shape names"
+      ],
+      "previousKnowledge": "Children have learned counting, comparing, adding, taking away, bonds, shapes and patterns this term.",
+      "vocabulary": [
+        "count",
+        "add",
+        "take away",
+        "bond",
+        "shape",
+        "pattern"
+      ],
+      "resources": [
+        "Counters",
+        "Ten frames",
+        "Shapes",
+        "Number cards"
+      ],
+      "starter": "Say \"Today we play three quick games: take away, partners to ten and shape names.\"",
+      "teacherActivities": [
+        "Act a take away story with counters.",
+        "Say a number and ask for its partner to make 10.",
+        "Show a shape and ask for its name and its sides.",
+        "Ask what we want to practise more."
+      ],
+      "learnerActivities": [
+        "Child says how many are left.",
+        "Child says the partner.",
+        "Child names the shape and sides.",
+        "Child says what to practise."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Act a take away story with counters. Children: Child says how many are left.",
+        "Step 2. Teacher: Say a number and ask for its partner to make 10. Children: Child says the partner.",
+        "Step 3. Teacher: Show a shape and ask for its name and its sides. Children: Child names the shape and sides.",
+        "Step 4. Teacher: Ask what we want to practise more. Children: Child says what to practise."
+      ],
+      "practical": {
+        "title": "Quick revision games",
+        "steps": [
+          "Take away objects.",
+          "Say a partner to ten.",
+          "Name a shape."
+        ],
+        "safety": "Play at tables and count all counters and shapes back in. Keep the floor clear."
+      },
+      "differentiation": {
+        "support": "Use pairs to 5 and two shapes with a helper.",
+        "extension": "Ask the child to write a take away sentence and a bond."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What goes with 4 to make 10?",
+            "expected": "Six."
+          },
+          {
+            "question": "What is 8 take away 3?",
+            "expected": "Five."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Revises taking away, bonds and shapes",
+        "Names what to practise"
+      ],
+      "conclusion": "Show a shape and say goodbye.",
+      "homeConnection": "Say partners to 10 at home.",
+      "teacherReflection": [
+        "Which children could show \"revise taking away, number bonds to 10 and flat shapes through games\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "REVISE"
+        ],
+        "pictures": [
+          "Ten frames and shapes"
+        ]
+      },
+      "activities": [
+        "Quick revision games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W10-D03",
+      "title": "Maths stations",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 10,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising taking away, bonds and shapes",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child at stations covering counting, adding, taking away, bonds and shapes."
+      ],
+      "successCriteria": [
+        "Completes five station tasks",
+        "Shows secure skills"
+      ],
+      "previousKnowledge": "Children have learned counting, comparing, adding, taking away, bonds, shapes and patterns this term.",
+      "vocabulary": [
+        "count",
+        "add",
+        "take away",
+        "bond",
+        "shape",
+        "pattern"
+      ],
+      "resources": [
+        "Station cards",
+        "Counters",
+        "Dice",
+        "Ten frames",
+        "Shapes",
+        "Record sheets"
+      ],
+      "starter": "Say \"Today you visit five maths stations. Do your best and enjoy each one.\"",
+      "teacherActivities": [
+        "Explain the five stations and show one task at each.",
+        "Let groups rotate every five minutes with a bell.",
+        "Watch and record while the children work.",
+        "Gather and say what we enjoyed most."
+      ],
+      "learnerActivities": [
+        "Children listen and look.",
+        "Children rotate to a new station.",
+        "Children complete the tasks.",
+        "Child says what they enjoyed."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the five stations and show one task at each. Children: Children listen and look.",
+        "Step 2. Teacher: Let groups rotate every five minutes with a bell. Children: Children rotate to a new station.",
+        "Step 3. Teacher: Watch and record while the children work. Children: Children complete the tasks.",
+        "Step 4. Teacher: Gather and say what we enjoyed most. Children: Child says what they enjoyed."
+      ],
+      "practical": {
+        "title": "Five stations",
+        "steps": [
+          "Count at station one.",
+          "Add and take away.",
+          "Bonds and shapes."
+        ],
+        "safety": "Place one adult at each station and roll dice in trays. Count all items back in and move calmly at the bell."
+      },
+      "differentiation": {
+        "support": "Walk with an adult around the stations.",
+        "extension": "Ask the child to create a new task for a station."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: counting to 50; comparing; adding within 10; taking away within 10; bonds to 10; naming shapes.",
+        "questions": [
+          {
+            "question": "What did you do at the shapes station?",
+            "expected": "Named and counted shapes."
+          },
+          {
+            "question": "What is 5 plus 5?",
+            "expected": "Ten."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a station record",
+        "Shows term skills"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about the stations.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child at stations covering counting, adding, taking away, bonds and shapes\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STATIONS"
+        ],
+        "pictures": [
+          "Children at maths stations"
+        ]
+      },
+      "activities": [
+        "Five stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W10-D04",
+      "title": "Term 1 maths celebration",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 10,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Term 1 celebration and record",
+      "dayType": "apply",
+      "objectives": [
+        "Children will celebrate what they have learned and share a favourite maths activity."
+      ],
+      "successCriteria": [
+        "Shares a favourite activity",
+        "Celebrates with others"
+      ],
+      "previousKnowledge": "Children have learned counting, comparing, adding, taking away, bonds, shapes and patterns this term.",
+      "vocabulary": [
+        "count",
+        "add",
+        "take away",
+        "bond",
+        "shape",
+        "pattern"
+      ],
+      "resources": [
+        "Certificates",
+        "Favourite activity pictures",
+        "Counters",
+        "Stickers"
+      ],
+      "starter": "Say \"Today we celebrate. Show us the maths activity you liked best this term.\"",
+      "teacherActivities": [
+        "Welcome the children and say how well they have counted and played.",
+        "Let each child share a favourite activity by showing or acting it.",
+        "Sing a counting rhyme together.",
+        "Give out certificates and stickers for effort."
+      ],
+      "learnerActivities": [
+        "Children listen and smile.",
+        "Child shows a favourite activity.",
+        "Children sing together.",
+        "Child receives a certificate kindly."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Welcome the children and say how well they have counted and played. Children: Children listen and smile.",
+        "Step 2. Teacher: Let each child share a favourite activity by showing or acting it. Children: Child shows a favourite activity.",
+        "Step 3. Teacher: Sing a counting rhyme together. Children: Children sing together.",
+        "Step 4. Teacher: Give out certificates and stickers for effort. Children: Child receives a certificate kindly."
+      ],
+      "practical": {
+        "title": "Maths celebration",
+        "steps": [
+          "Share a favourite.",
+          "Sing the rhyme.",
+          "Receive a certificate."
+        ],
+        "safety": "Keep the area clear and supervise movement. Give every child a certificate for effort."
+      },
+      "differentiation": {
+        "support": "Share with a friend beside you.",
+        "extension": "Ask the child to teach the class a game."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you like best?",
+            "expected": "Their favourite activity."
+          },
+          {
+            "question": "What did you learn?",
+            "expected": "A maths skill."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Celebrates learning",
+        "Shares a favourite activity"
+      ],
+      "conclusion": "Cheer together and say goodbye.",
+      "homeConnection": "Show your certificate and tell your family one thing you learned.",
+      "teacherReflection": [
+        "Which children could show \"celebrate what they have learned and share a favourite maths activity\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WELL DONE"
+        ],
+        "pictures": [
+          "A class celebration"
+        ]
+      },
+      "activities": [
+        "Maths celebration"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W10-D05",
+      "title": "Term 1 record",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 10,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Term 1 celebration and record",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will complete each child's Term 1 numeracy record while the children play freely."
+      ],
+      "successCriteria": [
+        "Plays and counts freely",
+        "Shows secure number skills"
+      ],
+      "previousKnowledge": "Children have learned counting, comparing, adding, taking away, bonds, shapes and patterns this term.",
+      "vocabulary": [
+        "count",
+        "add",
+        "take away",
+        "bond",
+        "shape",
+        "pattern"
+      ],
+      "resources": [
+        "Free-play maths corner with counters, dice, shapes and beads",
+        "Record sheets"
+      ],
+      "starter": "Say \"Choose any maths game you like from the corner. I will watch and enjoy it with you.\"",
+      "teacherActivities": [
+        "Open the maths corner and let children choose freely.",
+        "Watch and ask a question such as how many or what comes next.",
+        "Note the level for each skill on the record sheet."
+      ],
+      "learnerActivities": [
+        "Child chooses an activity.",
+        "Child answers the question.",
+        "Child plays on happily."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Open the maths corner and let children choose freely. Children: Child chooses an activity.",
+        "Step 2. Teacher: Watch and ask a question such as how many or what comes next. Children: Child answers the question.",
+        "Step 3. Teacher: Note the level for each skill on the record sheet. Children: Child plays on happily."
+      ],
+      "practical": {
+        "title": "Free play record",
+        "steps": [
+          "Choose an activity.",
+          "Play and count.",
+          "Answer a question."
+        ],
+        "safety": "Supervise the corner and keep small items counted. Roll dice in trays and tidy at the signal."
+      },
+      "differentiation": {
+        "support": "Play alongside an adult.",
+        "extension": "Ask the child to explain how they play their game."
+      },
+      "assessment": {
+        "method": "Record Emerging, Developing, Secure or Exceeding for each Term 1 skill: counting to 50; comparing; adding and taking away within 10; bonds to 10; naming shapes; sorting and patterns. Share a short note with parents.",
+        "questions": [
+          {
+            "question": "How many counters do you have?",
+            "expected": "The number they counted."
+          },
+          {
+            "question": "What game did you make?",
+            "expected": "Their game."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a Term 1 record",
+        "Shows number skills in play"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Count something at home every day during the break.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will complete each child's Term 1 numeracy record while the children play freely\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TERM 1",
+          "WELL DONE"
+        ],
+        "pictures": [
+          "A maths corner"
+        ]
+      },
+      "activities": [
+        "Free play record"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

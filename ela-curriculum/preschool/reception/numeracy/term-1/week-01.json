@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-NUM-T1-W01",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 1,
+  "title": "Counting to 20 and back",
+  "topic": "Counting",
+  "subtopics": [
+    "Counting forwards to 20",
+    "Counting backwards from 20",
+    "Counting objects accurately"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will count forwards and backwards within 20 with confidence.",
+    "Children will count a set of objects accurately by touching each one once."
+  ],
+  "vocabulary": [
+    "count",
+    "forwards",
+    "backwards",
+    "number",
+    "how many",
+    "altogether"
+  ],
+  "content": "Counting forwards to 20, counting backwards from 20, and counting objects accurately.",
+  "teachingActivities": "Begin by finding out what each child can already do: count a handful of objects, say numbers in order and match numerals; teach one-to-one counting by touching and moving each object once; teach the last number said tells how many; use rhymes and songs for forwards and backwards counting such as ten green bottles style rhymes made locally; use large safe objects such as bottle tops covered by a cloth bag, stones, bean bags, wooden blocks and counters and count everything in and out at the end; build a number track on the floor.",
+  "learnerActivities": "Count forwards and backwards within 20 and count objects accurately.",
+  "resources": [
+    "A floor number track 0 to 20",
+    "Large counters or bean bags",
+    "Number cards 0 to 20",
+    "A counting bag",
+    "A puppet",
+    "Bottle tops in a covered tray"
+  ],
+  "assessment": "Observe whether each child counts to 20 forwards and backwards and counts a set accurately.",
+  "expectedOutcomes": [
+    "Counts forwards and backwards within 20.",
+    "Counts up to 20 objects accurately."
+  ],
+  "crossCurricular": [
+    "Literacy: number words and rhymes",
+    "Physical Development: jumping along the track",
+    "Social Habits: taking turns"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T1-W01-D01",
+      "title": "Counting forwards to 20",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting forwards to 20",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will count forwards from 0 to 20 in order and say the number after any number to 20."
+      ],
+      "successCriteria": [
+        "Counts forwards to 20",
+        "Says the number that comes next"
+      ],
+      "previousKnowledge": "Children have joined Reception from Nursery 2 and can count to about 20 with objects.",
+      "vocabulary": [
+        "count",
+        "forwards",
+        "backwards",
+        "number",
+        "how many",
+        "altogether"
+      ],
+      "resources": [
+        "A floor number track 0 to 20",
+        "Number cards",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet is hopping along the number track. Let us count his hops from zero.\"",
+      "teacherActivities": [
+        "Hop the puppet along the track while the class counts each number aloud.",
+        "Stop on a number and ask what number comes next.",
+        "Let children take turns to jump along the track as the class counts.",
+        "Hide a number card on the track and ask which one is missing."
+      ],
+      "learnerActivities": [
+        "Children count each hop aloud together.",
+        "Child says the next number.",
+        "Child jumps and the class counts.",
+        "Child says the missing number."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Hop the puppet along the track while the class counts each number aloud. Children: Children count each hop aloud together.",
+        "Step 2. Teacher: Stop on a number and ask what number comes next. Children: Child says the next number.",
+        "Step 3. Teacher: Let children take turns to jump along the track as the class counts. Children: Child jumps and the class counts.",
+        "Step 4. Teacher: Hide a number card on the track and ask which one is missing. Children: Child says the missing number."
+      ],
+      "practical": {
+        "title": "Jump the track",
+        "steps": [
+          "Stand at zero.",
+          "Jump to each number.",
+          "Say the number aloud."
+        ],
+        "safety": "Place the track flat on a clear floor with a non-slip mat and jump one child at a time. Remove shoes if the floor is slippery."
+      },
+      "differentiation": {
+        "support": "Count to 10 beside a helper.",
+        "extension": "Ask the child to start from any number and count on to 20."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes after 14?",
+            "expected": "Fifteen."
+          },
+          {
+            "question": "What number is missing between 8 and 10?",
+            "expected": "Nine."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts forwards to 20",
+        "Says the next number"
+      ],
+      "conclusion": "Count to 20 once more and wave goodbye.",
+      "homeConnection": "Count the steps on your way home and tell us how many.",
+      "teacherReflection": [
+        "Which children could show \"count forwards from 0 to 20 in order and say the number after any number to 20\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "COUNT",
+          "Letter 20"
+        ],
+        "pictures": [
+          "A number track"
+        ]
+      },
+      "activities": [
+        "Jump the track"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W01-D02",
+      "title": "Counting backwards from 20",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting backwards from 20",
+      "dayType": "explore",
+      "objectives": [
+        "Children will count backwards from 20 to 0 and say the number before any number."
+      ],
+      "successCriteria": [
+        "Counts backwards from 20",
+        "Says the number before"
+      ],
+      "previousKnowledge": "Children have joined Reception from Nursery 2 and can count to about 20 with objects.",
+      "vocabulary": [
+        "count",
+        "forwards",
+        "backwards",
+        "number",
+        "how many",
+        "altogether"
+      ],
+      "resources": [
+        "The floor number track",
+        "A toy rocket",
+        "Number cards 20 to 0"
+      ],
+      "starter": "Say \"A rocket is waiting to blast off. We count down from twenty. Ready?\"",
+      "teacherActivities": [
+        "Count down from 20 together and let the rocket blast off at zero.",
+        "Walk backwards along the track one step at a time saying each number.",
+        "Say a number and ask what comes before it.",
+        "Play a game where the teacher stops the countdown and children say the next number down."
+      ],
+      "learnerActivities": [
+        "Children count down and shout blast off.",
+        "Child steps back and says each number.",
+        "Child says the number before.",
+        "Children say the next number down."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Count down from 20 together and let the rocket blast off at zero. Children: Children count down and shout blast off.",
+        "Step 2. Teacher: Walk backwards along the track one step at a time saying each number. Children: Child steps back and says each number.",
+        "Step 3. Teacher: Say a number and ask what comes before it. Children: Child says the number before.",
+        "Step 4. Teacher: Play a game where the teacher stops the countdown and children say the next number down. Children: Children say the next number down."
+      ],
+      "practical": {
+        "title": "Countdown walk",
+        "steps": [
+          "Stand at twenty.",
+          "Step back and say the number.",
+          "Blast off at zero."
+        ],
+        "safety": "Walk carefully backwards only beside the track with an adult guiding. Keep the track clear and do not run."
+      },
+      "differentiation": {
+        "support": "Count down from 10 with a helper.",
+        "extension": "Ask the child to count back from 20 in twos or by themselves with no help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What comes before 12?",
+            "expected": "Eleven."
+          },
+          {
+            "question": "What do we say at zero?",
+            "expected": "Blast off."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts backwards from 20",
+        "Says the number before"
+      ],
+      "conclusion": "Do a final countdown and wave goodbye.",
+      "homeConnection": "Count backwards from 10 at bedtime.",
+      "teacherReflection": [
+        "Which children could show \"count backwards from 20 to 0 and say the number before any number\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BACK",
+          "ROCKET"
+        ],
+        "pictures": [
+          "A rocket countdown"
+        ]
+      },
+      "activities": [
+        "Countdown walk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W01-D03",
+      "title": "Counting objects accurately",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting objects accurately",
+      "dayType": "practise",
+      "objectives": [
+        "Children will count a set of up to 20 objects by touching and moving each one once."
+      ],
+      "successCriteria": [
+        "Touches each object once",
+        "Says the last number is how many"
+      ],
+      "previousKnowledge": "Children have joined Reception from Nursery 2 and can count to about 20 with objects.",
+      "vocabulary": [
+        "count",
+        "forwards",
+        "backwards",
+        "number",
+        "how many",
+        "altogether"
+      ],
+      "resources": [
+        "Large counters or bean bags",
+        "Number cards",
+        "A bag and trays"
+      ],
+      "starter": "Say \"Counting is not just saying numbers. We must touch each thing once. Let me show you.\"",
+      "teacherActivities": [
+        "Count a line of objects, touching and moving each one to a new place.",
+        "Say that the last number we say tells us how many.",
+        "Let each child count a handful of objects onto a tray.",
+        "Check by counting again from the other end and say the answer is the same."
+      ],
+      "learnerActivities": [
+        "Children watch and count along.",
+        "Children say the last number is how many.",
+        "Child counts their own objects.",
+        "Child counts again and says it is the same."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Count a line of objects, touching and moving each one to a new place. Children: Children watch and count along.",
+        "Step 2. Teacher: Say that the last number we say tells us how many. Children: Children say the last number is how many.",
+        "Step 3. Teacher: Let each child count a handful of objects onto a tray. Children: Child counts their own objects.",
+        "Step 4. Teacher: Check by counting again from the other end and say the answer is the same. Children: Child counts again and says it is the same."
+      ],
+      "practical": {
+        "title": "Count the handful",
+        "steps": [
+          "Take a handful.",
+          "Touch and move each one.",
+          "Say how many."
+        ],
+        "safety": "Use large counters and bean bags and no small beads. Count all items back into the bag at the end."
+      },
+      "differentiation": {
+        "support": "Count up to 6 with an adult.",
+        "extension": "Ask the child to count a set of 20 and write the number."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many counters?",
+            "expected": "The number they counted."
+          },
+          {
+            "question": "Does the answer change if we count again?",
+            "expected": "No, it stays the same."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts objects accurately",
+        "Uses the last number as the total"
+      ],
+      "conclusion": "Count the counters back into the bag and say goodbye.",
+      "homeConnection": "Count the spoons or cups at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"count a set of up to 20 objects by touching and moving each one once\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HOW MANY"
+        ],
+        "pictures": [
+          "Counters on a tray"
+        ]
+      },
+      "activities": [
+        "Count the handful"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W01-D04",
+      "title": "Count and show",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting objects accurately",
+      "dayType": "apply",
+      "objectives": [
+        "Children will pick up a number card and count out that many objects."
+      ],
+      "successCriteria": [
+        "Counts out the number on a card",
+        "Checks by recounting"
+      ],
+      "previousKnowledge": "Children have joined Reception from Nursery 2 and can count to about 20 with objects.",
+      "vocabulary": [
+        "count",
+        "forwards",
+        "backwards",
+        "number",
+        "how many",
+        "altogether"
+      ],
+      "resources": [
+        "Number cards 1 to 20",
+        "Counters",
+        "Trays",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet needs the right number of things. Pick a card and count out that many.\"",
+      "teacherActivities": [
+        "Pick a number card and read the number aloud.",
+        "Count out that many counters onto a tray.",
+        "Show the tray to a partner who checks by counting.",
+        "Swap roles and use a new card."
+      ],
+      "learnerActivities": [
+        "Child reads the number.",
+        "Child counts out the counters.",
+        "Partner counts and agrees.",
+        "Child takes another card."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Pick a number card and read the number aloud. Children: Child reads the number.",
+        "Step 2. Teacher: Count out that many counters onto a tray. Children: Child counts out the counters.",
+        "Step 3. Teacher: Show the tray to a partner who checks by counting. Children: Partner counts and agrees.",
+        "Step 4. Teacher: Swap roles and use a new card. Children: Child takes another card."
+      ],
+      "practical": {
+        "title": "Count out",
+        "steps": [
+          "Pick a card.",
+          "Count out the counters.",
+          "Check with a partner."
+        ],
+        "safety": "Use large counters on a tray and share fairly. Count all counters back at the end."
+      },
+      "differentiation": {
+        "support": "Use cards up to 8 with an adult.",
+        "extension": "Ask the child to count out numbers over 15 and explain how they checked."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What number did you pick?",
+            "expected": "The number on the card."
+          },
+          {
+            "question": "How did you check?",
+            "expected": "I counted again."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts out a given number",
+        "Checks by counting again"
+      ],
+      "conclusion": "Tidy the counters and say goodbye.",
+      "homeConnection": "Ask a family member for a number and count out that many spoons.",
+      "teacherReflection": [
+        "Which children could show \"pick up a number card and count out that many objects\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "COUNT OUT"
+        ],
+        "pictures": [
+          "Number cards and counters"
+        ]
+      },
+      "activities": [
+        "Count out"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W01-D05",
+      "title": "Counting check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Counting",
+      "subtopic": "Counting forwards to 20",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child counting forwards and backwards and counting a set accurately."
+      ],
+      "successCriteria": [
+        "Counts forwards and backwards",
+        "Counts a set accurately"
+      ],
+      "previousKnowledge": "Children have joined Reception from Nursery 2 and can count to about 20 with objects.",
+      "vocabulary": [
+        "count",
+        "forwards",
+        "backwards",
+        "number",
+        "how many",
+        "altogether"
+      ],
+      "resources": [
+        "Counters",
+        "Number cards",
+        "A number track",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how well you count.\"",
+      "teacherActivities": [
+        "Ask the child to count forwards to 20 and backwards from 10.",
+        "Give the child a set of counters and ask how many.",
+        "Ask the child to count out a number from a card."
+      ],
+      "learnerActivities": [
+        "Child counts forwards and backwards.",
+        "Child counts the counters.",
+        "Child counts out the number."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to count forwards to 20 and backwards from 10. Children: Child counts forwards and backwards.",
+        "Step 2. Teacher: Give the child a set of counters and ask how many. Children: Child counts the counters.",
+        "Step 3. Teacher: Ask the child to count out a number from a card. Children: Child counts out the number."
+      ],
+      "practical": {
+        "title": "Counting check",
+        "steps": [
+          "Count forwards.",
+          "Count a set.",
+          "Count out from a card."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count all counters back in."
+      },
+      "differentiation": {
+        "support": "Offer smaller sets and a helper.",
+        "extension": "Ask the child to count in the middle of a line, starting from 7."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: counts forwards to 20; counts backwards from 20; touches each object once; counts out a given number.",
+        "questions": [
+          {
+            "question": "What comes after 19?",
+            "expected": "Twenty."
+          },
+          {
+            "question": "How many in this set?",
+            "expected": "The number they counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a counting record",
+        "Counts reliably to 20"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Count to 20 with your family.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child counting forwards and backwards and counting a set accurately\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A number track"
+        ]
+      },
+      "activities": [
+        "Counting check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

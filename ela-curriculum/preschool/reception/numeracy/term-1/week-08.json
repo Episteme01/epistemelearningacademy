@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-NUM-T1-W08",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 8,
+  "title": "Shapes and their features",
+  "topic": "Shape",
+  "subtopics": [
+    "Circle, square, rectangle and triangle",
+    "Sides and corners",
+    "Making pictures with shapes"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name and describe flat shapes by their sides and corners.",
+    "Children will make a picture from shapes and say which shapes they used."
+  ],
+  "vocabulary": [
+    "circle",
+    "square",
+    "rectangle",
+    "triangle",
+    "side",
+    "corner"
+  ],
+  "content": "Circle, square, rectangle and triangle, sides and corners, and making pictures with shapes.",
+  "teachingActivities": "Name and describe the four flat shapes using sides and corners; count sides and corners with a finger on cut-out shapes; sort shapes that look different but have the same properties, such as a long thin triangle; find shapes in the classroom and market, such as door rectangles, plate circles, roof triangles and tile squares; make pictures with paper shapes.",
+  "learnerActivities": "Name flat shapes and describe their sides and corners.",
+  "resources": [
+    "Cut-out shapes in several sizes",
+    "Paper and glue",
+    "Crayons",
+    "Shape cards",
+    "A feely bag",
+    "Safety scissors for the teacher"
+  ],
+  "assessment": "Observe whether each child names four shapes and counts their sides and corners.",
+  "expectedOutcomes": [
+    "Names four flat shapes.",
+    "Counts the sides and corners of a shape."
+  ],
+  "crossCurricular": [
+    "Art: shape pictures",
+    "Literacy: describing words",
+    "Science: shapes in the environment"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T1-W08-D01",
+      "title": "Four flat shapes",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Shape",
+      "subtopic": "Circle, square, rectangle and triangle",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name a circle, square, rectangle and triangle and find them around the room."
+      ],
+      "successCriteria": [
+        "Names the four shapes",
+        "Finds them in the room"
+      ],
+      "previousKnowledge": "Children can add, take away and know pairs to 10.",
+      "vocabulary": [
+        "circle",
+        "square",
+        "rectangle",
+        "triangle",
+        "side",
+        "corner"
+      ],
+      "resources": [
+        "Cut-out shapes",
+        "A feely bag",
+        "Shape cards",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet has lost his shapes. Can you find a shape that rolls like a wheel?\"",
+      "teacherActivities": [
+        "Show each shape and say its name clearly.",
+        "Pass the feely bag and let a child feel and name a shape before pulling it out.",
+        "Go on a shape hunt and point to shapes in the room.",
+        "Match shape cards to cut-out shapes."
+      ],
+      "learnerActivities": [
+        "Children repeat each name.",
+        "Child names a shape by feeling.",
+        "Children point to shapes they find.",
+        "Child matches a card to a shape."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each shape and say its name clearly. Children: Children repeat each name.",
+        "Step 2. Teacher: Pass the feely bag and let a child feel and name a shape before pulling it out. Children: Child names a shape by feeling.",
+        "Step 3. Teacher: Go on a shape hunt and point to shapes in the room. Children: Children point to shapes they find.",
+        "Step 4. Teacher: Match shape cards to cut-out shapes. Children: Child matches a card to a shape."
+      ],
+      "practical": {
+        "title": "Shape hunt",
+        "steps": [
+          "Walk around the room.",
+          "Point to a shape.",
+          "Say its name."
+        ],
+        "safety": "Walk, do not run, and keep the floor clear. Use paper shapes with no sharp corners."
+      },
+      "differentiation": {
+        "support": "Name a circle and a square with an adult.",
+        "extension": "Ask the child to find shapes that look different but have the same name."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What shape is a plate?",
+            "expected": "A circle."
+          },
+          {
+            "question": "What shape is a door?",
+            "expected": "A rectangle."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names four flat shapes",
+        "Finds shapes in the room"
+      ],
+      "conclusion": "Put the shapes in a basket and say goodbye.",
+      "homeConnection": "Find a circle, square, rectangle and triangle at home.",
+      "teacherReflection": [
+        "Which children could show \"name a circle, square, rectangle and triangle and find them around the room\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CIRCLE",
+          "SQUARE"
+        ],
+        "pictures": [
+          "Four flat shapes"
+        ]
+      },
+      "activities": [
+        "Shape hunt"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W08-D02",
+      "title": "Sides and corners",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Shape",
+      "subtopic": "Sides and corners",
+      "dayType": "explore",
+      "objectives": [
+        "Children will count the sides and corners of flat shapes and say how the shapes are the same and different."
+      ],
+      "successCriteria": [
+        "Counts sides and corners",
+        "Compares shapes"
+      ],
+      "previousKnowledge": "Children can add, take away and know pairs to 10.",
+      "vocabulary": [
+        "circle",
+        "square",
+        "rectangle",
+        "triangle",
+        "side",
+        "corner"
+      ],
+      "resources": [
+        "Cut-out shapes",
+        "Stickers for corners",
+        "A chart",
+        "Pencils"
+      ],
+      "starter": "Say \"Run your finger around the edge of this shape. How many straight edges did you feel?\"",
+      "teacherActivities": [
+        "Trace the edge of a triangle with a finger and count the sides.",
+        "Put a sticker on each corner and count them.",
+        "Repeat with the square and rectangle and record on a chart.",
+        "Explain that a circle has no sides and no corners."
+      ],
+      "learnerActivities": [
+        "Children count three sides.",
+        "Children count three corners.",
+        "Children say four sides and four corners.",
+        "Child says a circle has none."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Trace the edge of a triangle with a finger and count the sides. Children: Children count three sides.",
+        "Step 2. Teacher: Put a sticker on each corner and count them. Children: Children count three corners.",
+        "Step 3. Teacher: Repeat with the square and rectangle and record on a chart. Children: Children say four sides and four corners.",
+        "Step 4. Teacher: Explain that a circle has no sides and no corners. Children: Child says a circle has none."
+      ],
+      "practical": {
+        "title": "Count sides and corners",
+        "steps": [
+          "Trace the edge.",
+          "Count the sides.",
+          "Count the corners."
+        ],
+        "safety": "Use paper shapes with rounded safe edges and keep stickers off mouths. Count stickers back in."
+      },
+      "differentiation": {
+        "support": "Count the sides of a triangle with a helper.",
+        "extension": "Ask the child to say how a square and a rectangle are different."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many sides has a triangle?",
+            "expected": "Three."
+          },
+          {
+            "question": "How many corners has a square?",
+            "expected": "Four."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts sides and corners",
+        "Compares shapes"
+      ],
+      "conclusion": "Tidy the shapes and say goodbye.",
+      "homeConnection": "Count the sides of a book or plate at home.",
+      "teacherReflection": [
+        "Which children could show \"count the sides and corners of flat shapes and say how the shapes are the same and different\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SIDES",
+          "CORNERS"
+        ],
+        "pictures": [
+          "A triangle with corners"
+        ]
+      },
+      "activities": [
+        "Count sides and corners"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W08-D03",
+      "title": "Shape detectives",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Shape",
+      "subtopic": "Circle, square, rectangle and triangle",
+      "dayType": "practise",
+      "objectives": [
+        "Children will sort and name shapes of different sizes and positions."
+      ],
+      "successCriteria": [
+        "Sorts shapes by name",
+        "Names turned shapes correctly"
+      ],
+      "previousKnowledge": "Children can add, take away and know pairs to 10.",
+      "vocabulary": [
+        "circle",
+        "square",
+        "rectangle",
+        "triangle",
+        "side",
+        "corner"
+      ],
+      "resources": [
+        "Shapes in different sizes and colours",
+        "Four hoops",
+        "Shape cards"
+      ],
+      "starter": "Say \"A triangle is still a triangle even when it is turned upside down. Let us test.\"",
+      "teacherActivities": [
+        "Turn a triangle in different ways and ask if it is still a triangle.",
+        "Label four hoops with shape cards.",
+        "Let each child pick a shape and place it in the right hoop.",
+        "Check each hoop together and count the shapes in it."
+      ],
+      "learnerActivities": [
+        "Children say yes it is still a triangle.",
+        "Children read the shape names.",
+        "Child sorts a shape into a hoop.",
+        "Children count the shapes in a hoop."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Turn a triangle in different ways and ask if it is still a triangle. Children: Children say yes it is still a triangle.",
+        "Step 2. Teacher: Label four hoops with shape cards. Children: Children read the shape names.",
+        "Step 3. Teacher: Let each child pick a shape and place it in the right hoop. Children: Child sorts a shape into a hoop.",
+        "Step 4. Teacher: Check each hoop together and count the shapes in it. Children: Children count the shapes in a hoop."
+      ],
+      "practical": {
+        "title": "Sort the shapes",
+        "steps": [
+          "Pick a shape.",
+          "Say its name.",
+          "Put it in the right hoop."
+        ],
+        "safety": "Place hoops flat on the floor and walk carefully around them. Count all shapes back in."
+      },
+      "differentiation": {
+        "support": "Sort two shapes with an adult.",
+        "extension": "Ask the child to find a surprising shape such as a long thin triangle."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is this still a triangle when turned?",
+            "expected": "Yes."
+          },
+          {
+            "question": "Which hoop does a square go in?",
+            "expected": "The square hoop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts shapes by name",
+        "Recognises turned shapes"
+      ],
+      "conclusion": "Tidy the hoops and say goodbye.",
+      "homeConnection": "Sort shapes of plates and boxes at home.",
+      "teacherReflection": [
+        "Which children could show \"sort and name shapes of different sizes and positions\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SORT"
+        ],
+        "pictures": [
+          "Shapes in hoops"
+        ]
+      },
+      "activities": [
+        "Sort the shapes"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W08-D04",
+      "title": "Shape pictures",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Shape",
+      "subtopic": "Making pictures with shapes",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a picture from shapes and name the shapes they used."
+      ],
+      "successCriteria": [
+        "Makes a picture with shapes",
+        "Names the shapes used"
+      ],
+      "previousKnowledge": "Children can add, take away and know pairs to 10.",
+      "vocabulary": [
+        "circle",
+        "square",
+        "rectangle",
+        "triangle",
+        "side",
+        "corner"
+      ],
+      "resources": [
+        "Paper shapes in many sizes",
+        "Glue sticks",
+        "Paper",
+        "Crayons"
+      ],
+      "starter": "Say \"A house can be made from a square, a rectangle and a triangle. What will you make?\"",
+      "teacherActivities": [
+        "Show a picture of a house made from shapes.",
+        "Let children choose shapes and plan their picture.",
+        "Let children glue the shapes down to make the picture.",
+        "Ask children to tell how many of each shape they used."
+      ],
+      "learnerActivities": [
+        "Children name the shapes in the house.",
+        "Child plans a picture.",
+        "Child glues shapes into a picture.",
+        "Child counts and names the shapes."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture of a house made from shapes. Children: Children name the shapes in the house.",
+        "Step 2. Teacher: Let children choose shapes and plan their picture. Children: Child plans a picture.",
+        "Step 3. Teacher: Let children glue the shapes down to make the picture. Children: Child glues shapes into a picture.",
+        "Step 4. Teacher: Ask children to tell how many of each shape they used. Children: Child counts and names the shapes."
+      ],
+      "practical": {
+        "title": "Shape pictures",
+        "steps": [
+          "Choose the shapes.",
+          "Arrange them.",
+          "Glue them down."
+        ],
+        "safety": "Use glue sticks and wash hands afterwards. Keep scraps in a tray and sweep the floor."
+      },
+      "differentiation": {
+        "support": "Make a simple picture with 3 shapes.",
+        "extension": "Ask the child to make a picture using only triangles and say how many."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you make?",
+            "expected": "Their picture."
+          },
+          {
+            "question": "Which shapes did you use?",
+            "expected": "The names of the shapes."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes shape pictures",
+        "Names and counts shapes"
+      ],
+      "conclusion": "Display the pictures and say goodbye.",
+      "homeConnection": "Make a shape picture from paper at home.",
+      "teacherReflection": [
+        "Which children could show \"make a picture from shapes and name the shapes they used\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PICTURE"
+        ],
+        "pictures": [
+          "A house made from shapes"
+        ]
+      },
+      "activities": [
+        "Shape pictures"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W08-D05",
+      "title": "Shapes check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Shape",
+      "subtopic": "Sides and corners",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child naming shapes and counting sides and corners."
+      ],
+      "successCriteria": [
+        "Names four shapes",
+        "Counts sides and corners"
+      ],
+      "previousKnowledge": "Children can add, take away and know pairs to 10.",
+      "vocabulary": [
+        "circle",
+        "square",
+        "rectangle",
+        "triangle",
+        "side",
+        "corner"
+      ],
+      "resources": [
+        "Cut-out shapes",
+        "Shape cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me the shapes you know and tell me about them.\"",
+      "teacherActivities": [
+        "Show a shape and ask the child to name it.",
+        "Ask the child to count its sides and corners.",
+        "Ask the child to find a shape in the room and name it."
+      ],
+      "learnerActivities": [
+        "Child names the shape.",
+        "Child counts sides and corners.",
+        "Child finds and names a shape."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a shape and ask the child to name it. Children: Child names the shape.",
+        "Step 2. Teacher: Ask the child to count its sides and corners. Children: Child counts sides and corners.",
+        "Step 3. Teacher: Ask the child to find a shape in the room and name it. Children: Child finds and names a shape."
+      ],
+      "practical": {
+        "title": "Shapes check",
+        "steps": [
+          "Name the shape.",
+          "Count the sides.",
+          "Find one in the room."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count shapes back in."
+      },
+      "differentiation": {
+        "support": "Offer circle and square only and a helper.",
+        "extension": "Ask the child to describe how two shapes are different."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names four shapes; counts sides; counts corners; makes a picture.",
+        "questions": [
+          {
+            "question": "How many sides has a rectangle?",
+            "expected": "Four."
+          },
+          {
+            "question": "What shape has no corners?",
+            "expected": "A circle."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a shapes record",
+        "Names shapes and counts features"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family a triangle and a circle.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child naming shapes and counting sides and corners\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Four flat shapes"
+        ]
+      },
+      "activities": [
+        "Shapes check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-NUM-T1-W04",
+  "class": "Reception",
+  "subject": "Numeracy",
+  "term": 1,
+  "week": 4,
+  "title": "Adding within 10",
+  "topic": "Addition",
+  "subtopics": [
+    "Adding by combining two groups",
+    "Adding by counting on",
+    "Writing addition sentences"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will add two groups by combining and counting all and by counting on.",
+    "Children will write a simple addition sentence using plus and equals."
+  ],
+  "vocabulary": [
+    "add",
+    "plus",
+    "equals",
+    "altogether",
+    "count on",
+    "sum"
+  ],
+  "content": "Adding by combining two groups, adding by counting on, and writing addition sentences.",
+  "teachingActivities": "Teach addition as putting together: start with two groups of real objects and count all, then move to counting on from the bigger number; link to a number line with hops; introduce the symbols + and = through stories, and write the sentence only after the children have made the groups; use part-whole mats with two circles; tell stories from market and home life such as 3 mangoes and 2 more mangoes; every sentence is first said aloud.",
+  "learnerActivities": "Add two numbers within 10 and write an addition sentence.",
+  "resources": [
+    "Counters or bean bags",
+    "Part-whole mats",
+    "A number line to 10",
+    "Plus and equals cards",
+    "Story cards",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child adds two numbers within 10 and writes the matching sentence.",
+  "expectedOutcomes": [
+    "Adds two numbers within 10.",
+    "Writes an addition sentence."
+  ],
+  "crossCurricular": [
+    "Literacy: number stories",
+    "Art: drawing story pictures",
+    "Social Habits: working with a partner"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-NUM-T1-W04-D01",
+      "title": "Putting groups together",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Addition",
+      "subtopic": "Adding by combining two groups",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will combine two groups and count all to find how many altogether."
+      ],
+      "successCriteria": [
+        "Combines two groups",
+        "Says how many altogether"
+      ],
+      "previousKnowledge": "Children can compare and order numbers and count objects reliably.",
+      "vocabulary": [
+        "add",
+        "plus",
+        "equals",
+        "altogether",
+        "count on",
+        "sum"
+      ],
+      "resources": [
+        "Counters",
+        "A part-whole mat with two circles",
+        "A basket",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet has 3 mangoes in one basket and 2 in another. How many altogether?\"",
+      "teacherActivities": [
+        "Put 3 counters in one circle and 2 in the other on the mat.",
+        "Push the counters together into the big space and count them all.",
+        "Say 3 and 2 make 5 altogether.",
+        "Let pairs make their own two groups and find the total."
+      ],
+      "learnerActivities": [
+        "Children count each circle.",
+        "Children count all together.",
+        "Children say 3 and 2 make 5.",
+        "Pair combines groups and counts."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put 3 counters in one circle and 2 in the other on the mat. Children: Children count each circle.",
+        "Step 2. Teacher: Push the counters together into the big space and count them all. Children: Children count all together.",
+        "Step 3. Teacher: Say 3 and 2 make 5 altogether. Children: Children say 3 and 2 make 5.",
+        "Step 4. Teacher: Let pairs make their own two groups and find the total. Children: Pair combines groups and counts."
+      ],
+      "practical": {
+        "title": "Put together",
+        "steps": [
+          "Make two groups.",
+          "Push them together.",
+          "Count all."
+        ],
+        "safety": "Use large counters on a mat and count them back in. Keep the table clear and share fairly."
+      },
+      "differentiation": {
+        "support": "Combine groups of 1 to 3 with a helper.",
+        "extension": "Ask the child to make a total of 10 in different ways."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many is 4 and 3 together?",
+            "expected": "Seven."
+          },
+          {
+            "question": "How did you find out?",
+            "expected": "I counted them all."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Combines two groups",
+        "Finds the total"
+      ],
+      "conclusion": "Tidy the counters and say goodbye.",
+      "homeConnection": "Count two piles of spoons together at home.",
+      "teacherReflection": [
+        "Which children could show \"combine two groups and count all to find how many altogether\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ADD",
+          "ALTOGETHER"
+        ],
+        "pictures": [
+          "Two groups of counters"
+        ]
+      },
+      "activities": [
+        "Put together"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W04-D02",
+      "title": "Counting on",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Addition",
+      "subtopic": "Adding by counting on",
+      "dayType": "explore",
+      "objectives": [
+        "Children will add by starting at the bigger number and counting on."
+      ],
+      "successCriteria": [
+        "Starts with the bigger number",
+        "Counts on to find the total"
+      ],
+      "previousKnowledge": "Children can compare and order numbers and count objects reliably.",
+      "vocabulary": [
+        "add",
+        "plus",
+        "equals",
+        "altogether",
+        "count on",
+        "sum"
+      ],
+      "resources": [
+        "A number line to 10",
+        "A toy frog",
+        "Number cards"
+      ],
+      "starter": "Say \"The frog starts on 6 and hops 3 times. Where does he land?\"",
+      "teacherActivities": [
+        "Put the frog on 6 on the number line and hop 3 times saying seven, eight, nine.",
+        "Say that we start at the bigger number and count on the smaller one.",
+        "Let children use their fingers to count on from the bigger number.",
+        "Play a game where pairs pick two cards and use the number line to add."
+      ],
+      "learnerActivities": [
+        "Children say each number as the frog hops.",
+        "Children repeat start at the bigger.",
+        "Child counts on with fingers.",
+        "Pair adds using the number line."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Put the frog on 6 on the number line and hop 3 times saying seven, eight, nine. Children: Children say each number as the frog hops.",
+        "Step 2. Teacher: Say that we start at the bigger number and count on the smaller one. Children: Children repeat start at the bigger.",
+        "Step 3. Teacher: Let children use their fingers to count on from the bigger number. Children: Child counts on with fingers.",
+        "Step 4. Teacher: Play a game where pairs pick two cards and use the number line to add. Children: Pair adds using the number line."
+      ],
+      "practical": {
+        "title": "Frog hops",
+        "steps": [
+          "Put the frog on the bigger number.",
+          "Hop on the smaller number.",
+          "Say where it lands."
+        ],
+        "safety": "Keep the number line flat on the table and use a light toy frog. Take turns hopping."
+      },
+      "differentiation": {
+        "support": "Hop with an adult guiding.",
+        "extension": "Ask the child to add three numbers by counting on."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where do we start to add 2 and 7?",
+            "expected": "At seven."
+          },
+          {
+            "question": "What is 7 and 2?",
+            "expected": "Nine."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts on to add",
+        "Starts with the bigger number"
+      ],
+      "conclusion": "Hop the frog goodbye.",
+      "homeConnection": "Use your fingers to count on from 5 at home.",
+      "teacherReflection": [
+        "Which children could show \"add by starting at the bigger number and counting on\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "COUNT ON"
+        ],
+        "pictures": [
+          "A frog on a number line"
+        ]
+      },
+      "activities": [
+        "Frog hops"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W04-D03",
+      "title": "Writing addition sentences",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Addition",
+      "subtopic": "Writing addition sentences",
+      "dayType": "practise",
+      "objectives": [
+        "Children will write an addition sentence using plus and equals after making the groups."
+      ],
+      "successCriteria": [
+        "Writes an addition sentence",
+        "Reads it aloud"
+      ],
+      "previousKnowledge": "Children can compare and order numbers and count objects reliably.",
+      "vocabulary": [
+        "add",
+        "plus",
+        "equals",
+        "altogether",
+        "count on",
+        "sum"
+      ],
+      "resources": [
+        "Counters",
+        "Plus and equals cards",
+        "Number cards 0 to 10",
+        "Whiteboards or paper"
+      ],
+      "starter": "Say \"We know that 3 and 2 make 5. Can we write it like a mathematician?\"",
+      "teacherActivities": [
+        "Show 3 counters and 2 counters and place the cards 3 + 2 = 5 below them.",
+        "Say that plus means add and equals means the same as.",
+        "Let children make their own groups and build the sentence with cards.",
+        "Let children write the sentence on paper and read it."
+      ],
+      "learnerActivities": [
+        "Children read 3 plus 2 equals 5.",
+        "Children say plus and equals.",
+        "Child builds a sentence with cards.",
+        "Child writes and reads a sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show 3 counters and 2 counters and place the cards 3 + 2 = 5 below them. Children: Children read 3 plus 2 equals 5.",
+        "Step 2. Teacher: Say that plus means add and equals means the same as. Children: Children say plus and equals.",
+        "Step 3. Teacher: Let children make their own groups and build the sentence with cards. Children: Child builds a sentence with cards.",
+        "Step 4. Teacher: Let children write the sentence on paper and read it. Children: Child writes and reads a sentence."
+      ],
+      "practical": {
+        "title": "Build and write",
+        "steps": [
+          "Make two groups.",
+          "Build the sentence.",
+          "Write it down."
+        ],
+        "safety": "Use blunt pencils and keep paper on the table. Count all counters and cards back in at the end."
+      },
+      "differentiation": {
+        "support": "Build the sentence with an adult.",
+        "extension": "Ask the child to write three different sentences with the same total."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does plus mean?",
+            "expected": "Add."
+          },
+          {
+            "question": "What does equals mean?",
+            "expected": "The same as."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Writes addition sentences",
+        "Reads them aloud"
+      ],
+      "conclusion": "Tidy the cards and say goodbye.",
+      "homeConnection": "Make up a plus sentence with your family.",
+      "teacherReflection": [
+        "Which children could show \"write an addition sentence using plus and equals after making the groups\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLUS",
+          "EQUALS"
+        ],
+        "pictures": [
+          "An addition sentence"
+        ]
+      },
+      "activities": [
+        "Build and write"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W04-D04",
+      "title": "Addition stories",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Addition",
+      "subtopic": "Adding by combining two groups",
+      "dayType": "apply",
+      "objectives": [
+        "Children will tell and solve addition stories using objects, drawings and sentences."
+      ],
+      "successCriteria": [
+        "Tells an addition story",
+        "Solves it and writes the sentence"
+      ],
+      "previousKnowledge": "Children can compare and order numbers and count objects reliably.",
+      "vocabulary": [
+        "add",
+        "plus",
+        "equals",
+        "altogether",
+        "count on",
+        "sum"
+      ],
+      "resources": [
+        "Story cards: mangoes, children, birds",
+        "Counters",
+        "Paper and crayons",
+        "A puppet"
+      ],
+      "starter": "Say \"Let me tell you a story: 4 birds were on a tree and 3 more flew in. How many now?\"",
+      "teacherActivities": [
+        "Model the story with counters and say the sentence 4 + 3 = 7.",
+        "Let pairs choose a story card and act it with counters.",
+        "Draw the story and write the sentence.",
+        "Let children tell their story to the class."
+      ],
+      "learnerActivities": [
+        "Children say the sentence.",
+        "Pair acts the story.",
+        "Child draws and writes the sentence.",
+        "Child tells a story to the class."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model the story with counters and say the sentence 4 + 3 = 7. Children: Children say the sentence.",
+        "Step 2. Teacher: Let pairs choose a story card and act it with counters. Children: Pair acts the story.",
+        "Step 3. Teacher: Draw the story and write the sentence. Children: Child draws and writes the sentence.",
+        "Step 4. Teacher: Let children tell their story to the class. Children: Child tells a story to the class."
+      ],
+      "practical": {
+        "title": "Addition stories",
+        "steps": [
+          "Choose a story card.",
+          "Act it with counters.",
+          "Write the sentence."
+        ],
+        "safety": "Use large counters and keep crayons in a tray. Take turns telling stories and keep paper off the floor."
+      },
+      "differentiation": {
+        "support": "Act a story with an adult.",
+        "extension": "Ask the child to make a story with three groups."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many altogether?",
+            "expected": "The total."
+          },
+          {
+            "question": "What is the sentence?",
+            "expected": "The number sentence."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tells and solves addition stories",
+        "Writes the sentence"
+      ],
+      "conclusion": "Share a story and say goodbye.",
+      "homeConnection": "Tell an addition story about your family.",
+      "teacherReflection": [
+        "Which children could show \"tell and solve addition stories using objects, drawings and sentences\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STORY"
+        ],
+        "pictures": [
+          "Birds on a tree"
+        ]
+      },
+      "activities": [
+        "Addition stories"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-NUM-T1-W04-D05",
+      "title": "Adding check",
+      "class": "Reception",
+      "subject": "Numeracy",
+      "term": 1,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Addition",
+      "subtopic": "Writing addition sentences",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child adding within 10 and writing the sentence."
+      ],
+      "successCriteria": [
+        "Adds within 10",
+        "Writes a sentence"
+      ],
+      "previousKnowledge": "Children can compare and order numbers and count objects reliably.",
+      "vocabulary": [
+        "add",
+        "plus",
+        "equals",
+        "altogether",
+        "count on",
+        "sum"
+      ],
+      "resources": [
+        "Counters",
+        "Number cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Show me how you add two groups together.\"",
+      "teacherActivities": [
+        "Give the child two groups and ask how many altogether.",
+        "Ask the child to add 6 and 3 by counting on.",
+        "Ask the child to write the sentence."
+      ],
+      "learnerActivities": [
+        "Child finds the total.",
+        "Child counts on.",
+        "Child writes the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child two groups and ask how many altogether. Children: Child finds the total.",
+        "Step 2. Teacher: Ask the child to add 6 and 3 by counting on. Children: Child counts on.",
+        "Step 3. Teacher: Ask the child to write the sentence. Children: Child writes the sentence."
+      ],
+      "practical": {
+        "title": "Adding check",
+        "steps": [
+          "Find the total.",
+          "Count on from bigger.",
+          "Write the sentence."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count counters back in."
+      },
+      "differentiation": {
+        "support": "Offer groups up to 5 and a helper.",
+        "extension": "Ask the child to add numbers to make 10."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: combines two groups; counts on; writes an addition sentence; tells an addition story.",
+        "questions": [
+          {
+            "question": "What is 5 plus 4?",
+            "expected": "Nine."
+          },
+          {
+            "question": "What does plus mean?",
+            "expected": "Add."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has an adding record",
+        "Adds within 10"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Add two small numbers at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child adding within 10 and writing the sentence\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Counters and sentences"
+        ]
+      },
+      "activities": [
+        "Adding check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
