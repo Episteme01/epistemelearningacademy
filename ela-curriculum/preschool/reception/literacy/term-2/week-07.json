@@ -1,0 +1,594 @@
+{
+  "id": "ELA-PS-REC-LIT-T1-W07",
+  "class": "Reception",
+  "subject": "Literacy",
+  "term": 1,
+  "week": 7,
+  "title": "Reading sentences",
+  "topic": "Reading",
+  "subtopics": [
+    "Reading a sentence word by word",
+    "Reading sentences with tricky words",
+    "Reading a sentence fluently"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will read a short sentence by sounding and blending each word.",
+    "Children will read sentences with tricky words smoothly."
+  ],
+  "vocabulary": [
+    "sentence",
+    "word",
+    "read",
+    "finger",
+    "space",
+    "stop"
+  ],
+  "content": "Reading a sentence word by word, reading sentences with tricky words, and reading a sentence fluently.",
+  "teachingActivities": "Teach that a sentence is a group of words that says something and that we read it from left to right with a finger under each word; read word by word first, then read the whole sentence again smoothly; for tricky words read them quickly as whole words; teach full stop as a stop sign for the voice; build fluency by reading each sentence three times: sound it, blend it, say it smoothly; use only decodable words and taught tricky words including I, the, to, no, go, my, he, me, be, is, his, has, we, you, they, are, was, all, said, so, have and like.",
+  "learnerActivities": "Read short sentences accurately and then smoothly.",
+  "resources": [
+    "Sentence strips",
+    "A pointer",
+    "Word cards",
+    "Picture cards",
+    "A pocket chart",
+    "Whiteboards"
+  ],
+  "assessment": "Observe whether each child reads a short sentence word by word and then more smoothly.",
+  "expectedOutcomes": [
+    "Reads a short sentence by blending.",
+    "Reads sentences with tricky words."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting words in a sentence",
+    "Social Habits: reading to a friend",
+    "Creative Development: drawing a sentence"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-LIT-T1-W07-D01",
+      "title": "Reading a sentence word by word",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading a sentence word by word",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will read a short sentence by sounding and blending each word from left to right."
+      ],
+      "successCriteria": [
+        "Reads left to right",
+        "Blends each word in a sentence"
+      ],
+      "previousKnowledge": "Children know ai, ee, igh and oa and the tricky words said, so, have and like.",
+      "vocabulary": [
+        "sentence",
+        "word",
+        "read",
+        "finger",
+        "space",
+        "stop"
+      ],
+      "resources": [
+        "Sentence strips: The goat is in the rain. I see a green tree.",
+        "A pointer",
+        "Word cards"
+      ],
+      "starter": "Say \"A sentence is a row of words that tells us something. Let us read one with our fingers.\"",
+      "teacherActivities": [
+        "Show the sentence and point to the first word, then slide the pointer left to right.",
+        "Read each word by touching its sounds and blending it.",
+        "Say the full stop is where the voice stops.",
+        "Let pairs take turns reading a sentence strip with a finger under each word."
+      ],
+      "learnerActivities": [
+        "Children watch the pointer.",
+        "Children blend each word as you touch.",
+        "Children say stop at the full stop.",
+        "Pair reads a sentence strip."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the sentence and point to the first word, then slide the pointer left to right. Children: Children watch the pointer.",
+        "Step 2. Teacher: Read each word by touching its sounds and blending it. Children: Children blend each word as you touch.",
+        "Step 3. Teacher: Say the full stop is where the voice stops. Children: Children say stop at the full stop.",
+        "Step 4. Teacher: Let pairs take turns reading a sentence strip with a finger under each word. Children: Pair reads a sentence strip."
+      ],
+      "practical": {
+        "title": "Finger reading",
+        "steps": [
+          "Put a finger under the first word.",
+          "Blend each word.",
+          "Stop at the full stop."
+        ],
+        "safety": "Use strips on a table and count them in and out. Keep strips off the floor."
+      },
+      "differentiation": {
+        "support": "Read a three word sentence with a helper.",
+        "extension": "Ask the child to read a sentence of eight words."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where do we start reading?",
+            "expected": "At the first word on the left."
+          },
+          {
+            "question": "What do we do at the full stop?",
+            "expected": "We stop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads a sentence word by word",
+        "Follows left to right"
+      ],
+      "conclusion": "Pack the strips and say goodbye.",
+      "homeConnection": "Point to words and read a short sentence with an adult.",
+      "teacherReflection": [
+        "Which children could show \"read a short sentence by sounding and blending each word from left to right\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "I see a green tree."
+        ],
+        "pictures": [
+          "A green tree"
+        ]
+      },
+      "activities": [
+        "Finger reading"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T1-W07-D02",
+      "title": "Reading sentences with tricky words",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading sentences with tricky words",
+      "dayType": "explore",
+      "objectives": [
+        "Children will read sentences that have tricky words by reading the tricky words as whole words."
+      ],
+      "successCriteria": [
+        "Reads tricky words quickly",
+        "Blends the other words"
+      ],
+      "previousKnowledge": "Children know ai, ee, igh and oa and the tricky words said, so, have and like.",
+      "vocabulary": [
+        "sentence",
+        "word",
+        "read",
+        "finger",
+        "space",
+        "stop"
+      ],
+      "resources": [
+        "Sentence strips: I said hi to the goat. We like the boat. You have a coat.",
+        "Tricky word cards",
+        "A pointer"
+      ],
+      "starter": "Say \"In a sentence some words we blend and some we just know. Which are the tricky words?\"",
+      "teacherActivities": [
+        "Show the sentence I said hi to the goat and mark the tricky words with a dot.",
+        "Read the tricky words as whole words and blend the other words.",
+        "Let children find tricky words in other sentence strips.",
+        "Let pairs read a sentence strip each."
+      ],
+      "learnerActivities": [
+        "Children find the tricky words.",
+        "Children read with you.",
+        "Child finds and reads a tricky word.",
+        "Pair reads a sentence strip."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the sentence I said hi to the goat and mark the tricky words with a dot. Children: Children find the tricky words.",
+        "Step 2. Teacher: Read the tricky words as whole words and blend the other words. Children: Children read with you.",
+        "Step 3. Teacher: Let children find tricky words in other sentence strips. Children: Child finds and reads a tricky word.",
+        "Step 4. Teacher: Let pairs read a sentence strip each. Children: Pair reads a sentence strip."
+      ],
+      "practical": {
+        "title": "Tricky words in sentences",
+        "steps": [
+          "Find the tricky words.",
+          "Read them quickly.",
+          "Blend the rest."
+        ],
+        "safety": "Use strips and cards on a table and count them in and out. Keep them off the floor."
+      },
+      "differentiation": {
+        "support": "Read two tricky words in a sentence with a helper.",
+        "extension": "Ask the child to read a sentence with three tricky words."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which are the tricky words in We like the boat?",
+            "expected": "We, like and the."
+          },
+          {
+            "question": "What do we blend?",
+            "expected": "The word boat."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads sentences with tricky words",
+        "Reads tricky words as whole words"
+      ],
+      "conclusion": "Pack the strips and say goodbye.",
+      "homeConnection": "Find tricky words in a book at home.",
+      "teacherReflection": [
+        "Which children could show \"read sentences that have tricky words by reading the tricky words as whole words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "We like the boat."
+        ],
+        "pictures": [
+          "A boat on water"
+        ]
+      },
+      "activities": [
+        "Tricky words in sentences"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T1-W07-D03",
+      "title": "Reading smoothly",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading a sentence fluently",
+      "dayType": "practise",
+      "objectives": [
+        "Children will read a sentence three times and make it smoother each time."
+      ],
+      "successCriteria": [
+        "Reads a sentence three times",
+        "Reads more smoothly each time"
+      ],
+      "previousKnowledge": "Children know ai, ee, igh and oa and the tricky words said, so, have and like.",
+      "vocabulary": [
+        "sentence",
+        "word",
+        "read",
+        "finger",
+        "space",
+        "stop"
+      ],
+      "resources": [
+        "Sentence strips",
+        "A pointer",
+        "A tally chart for the readings"
+      ],
+      "starter": "Say \"First we sound it out. Then we blend it. Then we read it like we are talking.\"",
+      "teacherActivities": [
+        "Model the first reading by touching each sound and blending each word.",
+        "Model the second reading by blending and running a finger under the words.",
+        "Model the third reading like talking with a happy voice.",
+        "Let pairs read three times and give each other a thumbs up."
+      ],
+      "learnerActivities": [
+        "Children blend each word with you.",
+        "Children read it again.",
+        "Children read it smoothly.",
+        "Pair reads and gives a thumbs up."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model the first reading by touching each sound and blending each word. Children: Children blend each word with you.",
+        "Step 2. Teacher: Model the second reading by blending and running a finger under the words. Children: Children read it again.",
+        "Step 3. Teacher: Model the third reading like talking with a happy voice. Children: Children read it smoothly.",
+        "Step 4. Teacher: Let pairs read three times and give each other a thumbs up. Children: Pair reads and gives a thumbs up."
+      ],
+      "practical": {
+        "title": "Three times reading",
+        "steps": [
+          "Read it slowly.",
+          "Read it again faster.",
+          "Read it like talking."
+        ],
+        "safety": "Sit with a friend and keep voices gentle. Count the strips back in."
+      },
+      "differentiation": {
+        "support": "Read the sentence twice with a helper.",
+        "extension": "Ask the child to read a sentence of ten words in one go."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we read a sentence smoothly?",
+            "expected": "We practise it more than once."
+          },
+          {
+            "question": "What does a thumbs up mean?",
+            "expected": "You read it well."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads a sentence smoothly",
+        "Practises more than once"
+      ],
+      "conclusion": "Give a round of applause and say goodbye.",
+      "homeConnection": "Read a sentence three times to your family.",
+      "teacherReflection": [
+        "Which children could show \"read a sentence three times and make it smoother each time\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Read it 3 times"
+        ],
+        "pictures": [
+          "Children reading in pairs"
+        ]
+      },
+      "activities": [
+        "Three times reading"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T1-W07-D04",
+      "title": "Sentence detectives",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading sentences with tricky words",
+      "dayType": "apply",
+      "objectives": [
+        "Children will read a sentence and answer a question about it to show they understand."
+      ],
+      "successCriteria": [
+        "Reads a sentence",
+        "Answers a question about it"
+      ],
+      "previousKnowledge": "Children know ai, ee, igh and oa and the tricky words said, so, have and like.",
+      "vocabulary": [
+        "sentence",
+        "word",
+        "read",
+        "finger",
+        "space",
+        "stop"
+      ],
+      "resources": [
+        "Sentence strips with questions on the back",
+        "Picture cards",
+        "A pointer"
+      ],
+      "starter": "Say \"Good readers understand what they read. Read the sentence and find the answer.\"",
+      "teacherActivities": [
+        "Read The goat is on the road and ask where the goat is.",
+        "Let pairs read a strip and ask each other the question on the back.",
+        "Match each sentence to the picture that shows it.",
+        "Draw the sentence and write one word to label it."
+      ],
+      "learnerActivities": [
+        "Child says on the road.",
+        "Pair reads and answers.",
+        "Child matches a sentence to a picture.",
+        "Child draws and writes a label."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read The goat is on the road and ask where the goat is. Children: Child says on the road.",
+        "Step 2. Teacher: Let pairs read a strip and ask each other the question on the back. Children: Pair reads and answers.",
+        "Step 3. Teacher: Match each sentence to the picture that shows it. Children: Child matches a sentence to a picture.",
+        "Step 4. Teacher: Draw the sentence and write one word to label it. Children: Child draws and writes a label."
+      ],
+      "practical": {
+        "title": "Read and answer",
+        "steps": [
+          "Read the sentence.",
+          "Answer the question.",
+          "Draw the picture."
+        ],
+        "safety": "Keep strips and crayons on the table and count them back in. Sit with space between children."
+      },
+      "differentiation": {
+        "support": "Read a short sentence and point to the answer.",
+        "extension": "Ask the child to write their own question for a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where is the goat?",
+            "expected": "On the road."
+          },
+          {
+            "question": "Who has a coat?",
+            "expected": "You have a coat or I have a coat."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads and understands sentences",
+        "Answers a question"
+      ],
+      "conclusion": "Share a drawing and say goodbye.",
+      "homeConnection": "Read a sentence and ask your family a question about it.",
+      "teacherReflection": [
+        "Which children could show \"read a sentence and answer a question about it to show they understand\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Who? What? Where?"
+        ],
+        "pictures": [
+          "A goat on the road"
+        ]
+      },
+      "activities": [
+        "Read and answer"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T1-W07-D05",
+      "title": "Reading sentences check",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading a sentence fluently",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child reading short sentences accurately and smoothly."
+      ],
+      "successCriteria": [
+        "Reads a sentence accurately",
+        "Reads it more smoothly"
+      ],
+      "previousKnowledge": "Children know ai, ee, igh and oa and the tricky words said, so, have and like.",
+      "vocabulary": [
+        "sentence",
+        "word",
+        "read",
+        "finger",
+        "space",
+        "stop"
+      ],
+      "resources": [
+        "Sentence strips",
+        "A pointer",
+        "Record sheet"
+      ],
+      "starter": "Say \"Read me a sentence and show me your best reading.\"",
+      "teacherActivities": [
+        "Give the child a short sentence and ask them to read it word by word.",
+        "Ask the child to read it again more smoothly.",
+        "Ask the child one question about the sentence."
+      ],
+      "learnerActivities": [
+        "Child reads the sentence.",
+        "Child reads it again.",
+        "Child answers the question."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child a short sentence and ask them to read it word by word. Children: Child reads the sentence.",
+        "Step 2. Teacher: Ask the child to read it again more smoothly. Children: Child reads it again.",
+        "Step 3. Teacher: Ask the child one question about the sentence. Children: Child answers the question."
+      ],
+      "practical": {
+        "title": "Sentence reading check",
+        "steps": [
+          "Read the sentence.",
+          "Read it smoothly.",
+          "Answer a question."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count strips back in."
+      },
+      "differentiation": {
+        "support": "Offer a three word sentence and a helper.",
+        "extension": "Ask the child to read a longer unseen sentence."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: reads left to right; blends words in a sentence; reads tricky words; reads more smoothly; answers a question.",
+        "questions": [
+          {
+            "question": "What do we do at a full stop?",
+            "expected": "We stop."
+          },
+          {
+            "question": "What is the first word you read?",
+            "expected": "The word at the start."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a sentence reading record",
+        "Reads sentences accurately"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Read a sentence to your family.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child reading short sentences accurately and smoothly\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A sentence strip"
+        ]
+      },
+      "activities": [
+        "Sentence reading check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-REC-LIT-T1-W08",
+  "class": "Reception",
+  "subject": "Literacy",
+  "term": 1,
+  "week": 8,
+  "title": "Writing sentences",
+  "topic": "Writing",
+  "subtopics": [
+    "Saying a sentence before writing",
+    "Writing a sentence with a capital letter and full stop",
+    "Checking my sentence"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say a sentence aloud before they write it.",
+    "Children will write a sentence with a capital letter, spaces and a full stop and check it."
+  ],
+  "vocabulary": [
+    "write",
+    "capital letter",
+    "full stop",
+    "space",
+    "check",
+    "sentence"
+  ],
+  "content": "Saying a sentence before writing, writing a sentence with a capital letter and full stop, and checking my sentence.",
+  "teachingActivities": "Teach that every written sentence starts in the head: say the sentence, count the words on fingers, say it again, write one word at a time; teach a capital letter at the start, a finger space between words and a full stop at the end; use a sentence-writing routine of say it, count it, write it, read it; model writing on a large board and think aloud; use taught sounds and tricky words, and let children try sounds they have not been taught with the teacher helping; do not correct every spelling mistake, praise the sounds children have got right.",
+  "learnerActivities": "Say, write and check a simple sentence.",
+  "resources": [
+    "Whiteboards and pens",
+    "Paper with lines",
+    "Pencils",
+    "A large model board",
+    "Picture cards",
+    "Checklist cards with a capital, a space and a full stop"
+  ],
+  "assessment": "Observe whether each child says a sentence, writes it with a capital letter, spaces and a full stop and checks it.",
+  "expectedOutcomes": [
+    "Says a sentence before writing it.",
+    "Writes a simple sentence with a capital letter and a full stop."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting words on fingers",
+    "Social Habits: sharing writing",
+    "Creative Development: drawing a sentence picture"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-LIT-T1-W08-D01",
+      "title": "Say a sentence first",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Saying a sentence before writing",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say a sentence aloud, count its words on their fingers and hold it in their head."
+      ],
+      "successCriteria": [
+        "Says a sentence aloud",
+        "Counts the words on fingers"
+      ],
+      "previousKnowledge": "Children can read short sentences and write words with ai, ee, igh and oa.",
+      "vocabulary": [
+        "write",
+        "capital letter",
+        "full stop",
+        "space",
+        "check",
+        "sentence"
+      ],
+      "resources": [
+        "Picture cards: a goat, a boat, a coat, a tree",
+        "A puppet"
+      ],
+      "starter": "Say \"Before we write we say. The puppet will say a sentence about this goat and we will count the words.\"",
+      "teacherActivities": [
+        "Show a picture and say a sentence such as The goat is on the boat.",
+        "Count the words on fingers one at a time as you say them.",
+        "Say the sentence again and hold it in your head.",
+        "Let pairs choose a picture and say a sentence to each other."
+      ],
+      "learnerActivities": [
+        "Children say the sentence back.",
+        "Children count words on their fingers.",
+        "Children say it silently and then aloud.",
+        "Pair says and counts a sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture and say a sentence such as The goat is on the boat. Children: Children say the sentence back.",
+        "Step 2. Teacher: Count the words on fingers one at a time as you say them. Children: Children count words on their fingers.",
+        "Step 3. Teacher: Say the sentence again and hold it in your head. Children: Children say it silently and then aloud.",
+        "Step 4. Teacher: Let pairs choose a picture and say a sentence to each other. Children: Pair says and counts a sentence."
+      ],
+      "practical": {
+        "title": "Say and count",
+        "steps": [
+          "Look at the picture.",
+          "Say a sentence.",
+          "Count the words on fingers."
+        ],
+        "safety": "Sit with space between children and take turns to speak. Keep cards flat on the table."
+      },
+      "differentiation": {
+        "support": "Say a three word sentence with a helper.",
+        "extension": "Ask the child to say a sentence with six words."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many words in The goat is here?",
+            "expected": "Four."
+          },
+          {
+            "question": "Why do we say it first?",
+            "expected": "So we remember it."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says a sentence before writing",
+        "Counts the words"
+      ],
+      "conclusion": "Say a last sentence and say goodbye.",
+      "homeConnection": "Say a sentence about your home and count the words.",
+      "teacherReflection": [
+        "Which children could show \"say a sentence aloud, count its words on their fingers and hold it in their head\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Say it. Count it."
+        ],
+        "pictures": [
+          "A goat on a boat"
+        ]
+      },
+      "activities": [
+        "Say and count"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T1-W08-D02",
+      "title": "Writing a sentence",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Writing a sentence with a capital letter and full stop",
+      "dayType": "explore",
+      "objectives": [
+        "Children will write a sentence with a capital letter at the start, spaces between words and a full stop at the end."
+      ],
+      "successCriteria": [
+        "Starts with a capital letter",
+        "Ends with a full stop"
+      ],
+      "previousKnowledge": "Children can read short sentences and write words with ai, ee, igh and oa.",
+      "vocabulary": [
+        "write",
+        "capital letter",
+        "full stop",
+        "space",
+        "check",
+        "sentence"
+      ],
+      "resources": [
+        "Whiteboards and pens",
+        "Paper with lines",
+        "A large model board",
+        "Pencils"
+      ],
+      "starter": "Say \"A sentence has a big letter at the start and a dot at the end. Watch me write one.\"",
+      "teacherActivities": [
+        "Say a sentence, count the words and write it on the large board with think aloud.",
+        "Point out the capital letter, the finger spaces and the full stop.",
+        "Let children say their own sentence and write it on a whiteboard.",
+        "Read the sentence back with a finger under each word."
+      ],
+      "learnerActivities": [
+        "Children watch and say each word.",
+        "Children find each one.",
+        "Child writes a sentence.",
+        "Child reads their sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say a sentence, count the words and write it on the large board with think aloud. Children: Children watch and say each word.",
+        "Step 2. Teacher: Point out the capital letter, the finger spaces and the full stop. Children: Children find each one.",
+        "Step 3. Teacher: Let children say their own sentence and write it on a whiteboard. Children: Child writes a sentence.",
+        "Step 4. Teacher: Read the sentence back with a finger under each word. Children: Child reads their sentence."
+      ],
+      "practical": {
+        "title": "Write a sentence",
+        "steps": [
+          "Say the sentence.",
+          "Write it word by word.",
+          "Add a full stop."
+        ],
+        "safety": "Use dry-wipe pens with caps on and blunt pencils and wash hands after. Keep paper on the table."
+      },
+      "differentiation": {
+        "support": "Write a three word sentence with a helper.",
+        "extension": "Ask the child to write a sentence with a tricky word and a vowel digraph."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What goes at the start of a sentence?",
+            "expected": "A capital letter."
+          },
+          {
+            "question": "What goes at the end?",
+            "expected": "A full stop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Writes a sentence with a capital letter and a full stop",
+        "Leaves spaces"
+      ],
+      "conclusion": "Wipe the boards and say goodbye.",
+      "homeConnection": "Write a sentence about your day at home.",
+      "teacherReflection": [
+        "Which children could show \"write a sentence with a capital letter at the start, spaces between words and a full stop at the end\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "A sentence.",
+          "I see a goat."
+        ],
+        "pictures": [
+          "A child writing"
+        ]
+      },
+      "activities": [
+        "Write a sentence"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T1-W08-D03",
+      "title": "Checking my sentence",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Checking my sentence",
+      "dayType": "practise",
+      "objectives": [
+        "Children will check their sentence using a checklist and fix one thing."
+      ],
+      "successCriteria": [
+        "Uses a checklist",
+        "Fixes one thing"
+      ],
+      "previousKnowledge": "Children can read short sentences and write words with ai, ee, igh and oa.",
+      "vocabulary": [
+        "write",
+        "capital letter",
+        "full stop",
+        "space",
+        "check",
+        "sentence"
+      ],
+      "resources": [
+        "Checklist cards with a capital, a space and a full stop",
+        "Children's sentences",
+        "Pencils",
+        "A puppet"
+      ],
+      "starter": "Say \"Good writers check their writing. The puppet made a sentence. Can you find what is wrong?\"",
+      "teacherActivities": [
+        "Show a sentence with no capital letter and ask what is missing.",
+        "Use the checklist to tick capital, spaces and full stop.",
+        "Let children check their own sentence and fix one thing.",
+        "Read the sentence to a friend."
+      ],
+      "learnerActivities": [
+        "Children say the capital is missing.",
+        "Children tick the checklist.",
+        "Child checks and fixes one thing.",
+        "Child reads to a friend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sentence with no capital letter and ask what is missing. Children: Children say the capital is missing.",
+        "Step 2. Teacher: Use the checklist to tick capital, spaces and full stop. Children: Children tick the checklist.",
+        "Step 3. Teacher: Let children check their own sentence and fix one thing. Children: Child checks and fixes one thing.",
+        "Step 4. Teacher: Read the sentence to a friend. Children: Child reads to a friend."
+      ],
+      "practical": {
+        "title": "Check and fix",
+        "steps": [
+          "Read your sentence.",
+          "Tick the checklist.",
+          "Fix one thing."
+        ],
+        "safety": "Use blunt pencils and keep them in a pot. Sit with a friend and be kind about mistakes."
+      },
+      "differentiation": {
+        "support": "Check only the full stop with a helper.",
+        "extension": "Ask the child to find a sound they can improve in a word."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we check first?",
+            "expected": "The capital letter."
+          },
+          {
+            "question": "What did you fix?",
+            "expected": "The thing they fixed."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Checks a sentence",
+        "Fixes a mistake"
+      ],
+      "conclusion": "Tidy the pencils and say goodbye.",
+      "homeConnection": "Read your sentence to your family and check it.",
+      "teacherReflection": [
+        "Which children could show \"check their sentence using a checklist and fix one thing\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Check it"
+        ],
+        "pictures": [
+          "A checklist"
+        ]
+      },
+      "activities": [
+        "Check and fix"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T1-W08-D04",
+      "title": "Our sentence book",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Writing a sentence with a capital letter and full stop",
+      "dayType": "apply",
+      "objectives": [
+        "Children will write a sentence with a picture for a class sentence book."
+      ],
+      "successCriteria": [
+        "Writes a sentence with a picture",
+        "Shares it with the class"
+      ],
+      "previousKnowledge": "Children can read short sentences and write words with ai, ee, igh and oa.",
+      "vocabulary": [
+        "write",
+        "capital letter",
+        "full stop",
+        "space",
+        "check",
+        "sentence"
+      ],
+      "resources": [
+        "Paper with a picture box and lines",
+        "Pencils",
+        "Crayons",
+        "A stapler for the teacher only"
+      ],
+      "starter": "Say \"We are making a book of our sentences. Draw a picture and write a sentence about it.\"",
+      "teacherActivities": [
+        "Show a sample page with a picture and a sentence.",
+        "Let children draw their picture and say their sentence.",
+        "Let children write the sentence and check it with the checklist.",
+        "Collect the pages and share them with the class."
+      ],
+      "learnerActivities": [
+        "Children look at the page.",
+        "Child draws and says a sentence.",
+        "Child writes and checks.",
+        "Child reads their page."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sample page with a picture and a sentence. Children: Children look at the page.",
+        "Step 2. Teacher: Let children draw their picture and say their sentence. Children: Child draws and says a sentence.",
+        "Step 3. Teacher: Let children write the sentence and check it with the checklist. Children: Child writes and checks.",
+        "Step 4. Teacher: Collect the pages and share them with the class. Children: Child reads their page."
+      ],
+      "practical": {
+        "title": "Make a book page",
+        "steps": [
+          "Draw a picture.",
+          "Say your sentence.",
+          "Write it and check it."
+        ],
+        "safety": "Use blunt pencils and crayons in a tray and keep paper on the table. The teacher alone staples the book."
+      },
+      "differentiation": {
+        "support": "Write a short sentence with an adult.",
+        "extension": "Ask the child to write two sentences."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your sentence?",
+            "expected": "The sentence they wrote."
+          },
+          {
+            "question": "What did you draw?",
+            "expected": "A picture for the sentence."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Writes a sentence with a picture",
+        "Shares writing"
+      ],
+      "conclusion": "Show the book and say goodbye.",
+      "homeConnection": "Draw and write a sentence at home.",
+      "teacherReflection": [
+        "Which children could show \"write a sentence with a picture for a class sentence book\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "My sentence"
+        ],
+        "pictures": [
+          "A sentence book page"
+        ]
+      },
+      "activities": [
+        "Make a book page"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T1-W08-D05",
+      "title": "Writing sentences check",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 1,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Writing",
+      "subtopic": "Checking my sentence",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child writing a sentence with a capital letter, spaces and a full stop."
+      ],
+      "successCriteria": [
+        "Writes a sentence",
+        "Uses a capital letter and full stop"
+      ],
+      "previousKnowledge": "Children can read short sentences and write words with ai, ee, igh and oa.",
+      "vocabulary": [
+        "write",
+        "capital letter",
+        "full stop",
+        "space",
+        "check",
+        "sentence"
+      ],
+      "resources": [
+        "Whiteboard and pen",
+        "Picture cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Look at this picture and write me a sentence about it.\"",
+      "teacherActivities": [
+        "Show a picture and ask the child to say a sentence about it.",
+        "Ask the child to write the sentence.",
+        "Ask the child to check it with a checklist."
+      ],
+      "learnerActivities": [
+        "Child says a sentence.",
+        "Child writes the sentence.",
+        "Child checks the sentence."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture and ask the child to say a sentence about it. Children: Child says a sentence.",
+        "Step 2. Teacher: Ask the child to write the sentence. Children: Child writes the sentence.",
+        "Step 3. Teacher: Ask the child to check it with a checklist. Children: Child checks the sentence."
+      ],
+      "practical": {
+        "title": "Writing check",
+        "steps": [
+          "Say your sentence.",
+          "Write it carefully.",
+          "Check it with the list."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and keep pens in a pot."
+      },
+      "differentiation": {
+        "support": "Offer a three word sentence and a helper.",
+        "extension": "Ask the child to write two sentences."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says a sentence first; writes with a capital letter; leaves spaces; ends with a full stop; checks the sentence.",
+        "questions": [
+          {
+            "question": "What do you start a sentence with?",
+            "expected": "A capital letter."
+          },
+          {
+            "question": "What do you end it with?",
+            "expected": "A full stop."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a writing record",
+        "Writes a simple sentence"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Write a sentence at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child writing a sentence with a capital letter, spaces and a full stop\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A sentence on a board"
+        ]
+      },
+      "activities": [
+        "Writing check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
