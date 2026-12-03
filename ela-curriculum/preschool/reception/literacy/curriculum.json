@@ -1,0 +1,917 @@
+{
+  "id": "ELA-PS-REC-LIT",
+  "title": "Reception Literacy",
+  "class": "Reception",
+  "subject": "Literacy",
+  "level": "Early Years",
+  "philosophy": "Literacy in Reception turns the sounds children already know into fluent reading and confident writing. Children revise the 29 sounds and digraphs taught in Toddler to Nursery 2 (Sets 1 to 5 and sh, ch, th, ng), learn the vowel digraphs ai, ee, igh, oa and oo, read decodable words, sentences and simple books by sounding and blending, and write words and sentences by segmenting. Stories, rhymes, poems and non-fiction books keep language, imagination and love of books growing every day.",
+  "rationale": "Children arrive in Reception having met Sets 1 to 5 and the digraphs sh, ch, th and ng in Nursery 1 and Nursery 2. This programme follows the ELA phonics sequence (shared/phonics-sequence.md): the vowel digraphs ai, ee, igh and oa in Term 1, oo in Term 2 and consolidation, longer words, sentences and tricky words in Term 3. Reading and writing are taught together: every new sound is heard, said, read and written. By the end of the year children aim to read short decodable sentences and simple books, recognise common tricky words, and write simple sentences from sounds. Pronunciation of sounds and vowel digraphs should be checked with a phonics-trained teacher before teaching; the programme is a draft and not an approved scheme.",
+  "aims": [
+    "To listen and talk with growing confidence, using full sentences and new vocabulary.",
+    "To revise all earlier sounds and learn the vowel digraphs ai, ee, igh, oa and oo.",
+    "To read decodable words, sentences and short books by sounding and blending.",
+    "To write words and simple sentences by segmenting and with correct letter formation.",
+    "To read and write a growing group of tricky words as whole words.",
+    "To enjoy, retell and make stories, rhymes, poems and non-fiction books."
+  ],
+  "learningOutcomes": [
+    "Listens attentively, follows multi-part instructions and speaks in full sentences.",
+    "Says the sounds of Sets 1 to 5, the digraphs sh, ch, th and ng and the vowel digraphs ai, ee, igh, oa and oo, and matches them to letters.",
+    "Blends sounds to read words, captions and short sentences made of taught sounds.",
+    "Segments spoken words into sounds and writes them with the correct letters.",
+    "Writes a simple sentence with a capital letter, spaces and a full stop.",
+    "Reads and writes a group of tricky words as whole words.",
+    "Retells a story in order, learns a rhyme or poem, and talks about characters and facts in a book.",
+    "Reads a short decodable book to a friend and makes a simple book of their own."
+  ],
+  "developmentalExpectations": [
+    "Listening and talking remain the foundation of reading; keep oral blending and oral segmenting in daily routines.",
+    "New sounds are added only when earlier ones are secure; earlier sounds are revised every week.",
+    "Pure sounds matter: the teacher practises saying each sound without adding \"uh\" (see shared/phonics-sequence.md).",
+    "Fine motor control is still developing; children continue to write in sand, on boards and in large letters before small pencil writing, and speed is never a measure of literacy.",
+    "Concentration is growing but still short; each lesson has several brief activities, songs and movement."
+  ],
+  "keyCompetencies": [
+    "Listening and speaking.",
+    "Knowing sounds, digraphs and vowel digraphs.",
+    "Reading words, sentences and books.",
+    "Writing words and sentences.",
+    "Enjoying and making stories, poems and books."
+  ],
+  "strands": [
+    {
+      "id": "LS",
+      "title": "Listening and speaking",
+      "description": "Listening, instructions, rhymes, poems, talking in sentences and sharing news."
+    },
+    {
+      "id": "PH",
+      "title": "Phonics and reading",
+      "description": "Vowel digraphs, blending, reading words, sentences and books."
+    },
+    {
+      "id": "WR",
+      "title": "Writing",
+      "description": "Letter formation, segmenting, writing words, sentences, lists and messages."
+    },
+    {
+      "id": "ST",
+      "title": "Stories and books",
+      "description": "Story listening, retelling, characters, poems, non-fiction and making books."
+    },
+    {
+      "id": "TW",
+      "title": "Tricky words and vocabulary",
+      "description": "Whole-word reading and writing of common words and new spoken vocabulary."
+    }
+  ],
+  "priorKnowledge": "Children are expected to know the sounds of Sets 1 to 5 (s a t p i n m d g o c k ck e u r h b f l j v w x y z qu) and the digraphs sh, ch, th and ng, to read and write CVC words and simple captions, and to read the tricky words I, the, to, no, go, my, he, me, be, is, his, has, we, you, they, are, was and all. Observe in the first two weeks what each child can do and record it as the baseline. Do not assume that every child is secure; some will need earlier sounds revised for longer.",
+  "yearProgression": [
+    "Term 1 revises Sets 1 to 5 and the digraphs, teaches ai, ee, igh and oa, reads and writes words with them, reads and writes sentences, introduces the tricky words said, so, have and like, and enjoys stories and rhymes.",
+    "Term 2 teaches oo (long and short), reads and writes two-syllable words and words with s endings, reads longer sentences and short books, writes longer sentences, explores non-fiction books and poems, and introduces the tricky words some, come, were, there and little.",
+    "Term 3 revises all sounds, reads and spells longer words and words with two consonants together, reads and writes the tricky words one, do, when, out and what, makes stories, reads books, writes for real purposes, uses capital letters, full stops and question marks, and prepares children for Year 1."
+  ],
+  "assessmentPrinciples": [
+    "Assessment is by listening, watching and recording what children say, read and write. There are no written tests.",
+    "Levels Emerging, Developing, Secure and Exceeding follow the lesson success criteria (see ASSESSMENT_FRAMEWORK.md).",
+    "Check sounds by asking a child to point to a letter you say and to say a sound you point to; check blending by showing a word and asking for it; check segmenting by saying a word and asking for the sounds; check sentences by listening to a child read and by looking at what they write.",
+    "Share with parents in plain language, always with a strength, a next step and a home idea."
+  ],
+  "inclusion": [
+    "Every lesson has a support and an extension version.",
+    "Use home-language songs and stories alongside English and celebrate them.",
+    "Use large letter cards, sand trays and objects for children who need them and let children respond by pointing.",
+    "Offer movement and song for children who find sitting hard; keep teacher talk short.",
+    "Refer any child who seems not to hear well or has persistent speech or reading difficulty to the school's special needs lead."
+  ],
+  "crossCurricular": [
+    "Numeracy: counting sounds, syllables and words, number rhymes, reading number words.",
+    "Science: reading and writing facts from non-fiction books about nature and the body.",
+    "Social Habits: listening, taking turns, polite speech and sharing books.",
+    "EYFS mapping: Literacy and Communication and Language (see STANDARDS_ALIGNMENT.md)."
+  ],
+  "parentConnection": [
+    "Every lesson ends with a short home idea that uses talk, songs, reading or safe household items.",
+    "Parents are invited to say the pure sounds with their child (the school shares a sound guide) and to read or tell a story daily.",
+    "Families are invited to share home-language songs and stories."
+  ],
+  "scopeAndSequence": [
+    {
+      "term": 1,
+      "week": 1,
+      "weekId": "ELA-PS-REC-LIT-T1-W01",
+      "topic": "Revision",
+      "subtopics": [
+        "Revising Sets 1 to 5 and digraphs",
+        "Blending and reading words",
+        "Talking about our holiday"
+      ],
+      "objectives": [
+        "Children will revise the sounds of Sets 1 to 5 and the digraphs sh, ch, th and ng.",
+        "Children will blend sounds into words and talk about what they did in the holiday."
+      ],
+      "vocabulary": [
+        "sound",
+        "letter",
+        "blend",
+        "word",
+        "digraph",
+        "holiday"
+      ],
+      "expectedOutcomes": [
+        "Says the sounds taught so far.",
+        "Reads simple words and talks about the holiday."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 2,
+      "weekId": "ELA-PS-REC-LIT-T1-W02",
+      "topic": "Vowel digraphs",
+      "subtopics": [
+        "The sound /ai/ and the letters ai",
+        "Reading words with ai",
+        "Writing words with ai"
+      ],
+      "objectives": [
+        "Children will say and recognise the sound /ai/ and the letters ai.",
+        "Children will read and write words with ai."
+      ],
+      "vocabulary": [
+        "rain",
+        "tail",
+        "snail",
+        "train",
+        "mail",
+        "wait"
+      ],
+      "expectedOutcomes": [
+        "Says the sound /ai/ and matches it to ai.",
+        "Reads and writes simple ai words."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 3,
+      "weekId": "ELA-PS-REC-LIT-T1-W03",
+      "topic": "Vowel digraphs",
+      "subtopics": [
+        "The sound /ee/ and the letters ee",
+        "Reading words with ee",
+        "Writing words with ee"
+      ],
+      "objectives": [
+        "Children will say and recognise the sound /ee/ and the letters ee.",
+        "Children will read and write words with ee."
+      ],
+      "vocabulary": [
+        "see",
+        "tree",
+        "bee",
+        "feet",
+        "green",
+        "seed"
+      ],
+      "expectedOutcomes": [
+        "Says the sound /ee/ and matches it to ee.",
+        "Reads and writes simple ee words."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 4,
+      "weekId": "ELA-PS-REC-LIT-T1-W04",
+      "topic": "Vowel digraphs",
+      "subtopics": [
+        "The sound /igh/ and the letters igh",
+        "Reading words with igh",
+        "Writing words with igh"
+      ],
+      "objectives": [
+        "Children will say and recognise the sound /igh/ and the letters igh.",
+        "Children will read and write words with igh."
+      ],
+      "vocabulary": [
+        "high",
+        "night",
+        "light",
+        "right",
+        "sight",
+        "fight"
+      ],
+      "expectedOutcomes": [
+        "Says the sound /igh/ and matches it to igh.",
+        "Reads and writes simple igh words."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 5,
+      "weekId": "ELA-PS-REC-LIT-T1-W05",
+      "topic": "Consolidation",
+      "subtopics": [
+        "ai, ee and igh word games",
+        "Reading sentences with new sounds",
+        "Tricky words said, so, have and like"
+      ],
+      "objectives": [
+        "Children will use ai, ee and igh in word games and read sentences containing them.",
+        "Children will read and write the tricky words said, so, have and like."
+      ],
+      "vocabulary": [
+        "said",
+        "so",
+        "have",
+        "like",
+        "sentence",
+        "read"
+      ],
+      "expectedOutcomes": [
+        "Reads words with ai, ee and igh in games.",
+        "Reads the tricky words said, so, have and like."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 6,
+      "weekId": "ELA-PS-REC-LIT-T1-W06",
+      "topic": "Vowel digraphs",
+      "subtopics": [
+        "The sound /oa/ and the letters oa",
+        "Reading words with oa",
+        "Writing words with oa"
+      ],
+      "objectives": [
+        "Children will say and recognise the sound /oa/ and the letters oa.",
+        "Children will read and write words with oa."
+      ],
+      "vocabulary": [
+        "boat",
+        "coat",
+        "goat",
+        "road",
+        "soap",
+        "toad"
+      ],
+      "expectedOutcomes": [
+        "Says the sound /oa/ and matches it to oa.",
+        "Reads and writes simple oa words."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 7,
+      "weekId": "ELA-PS-REC-LIT-T1-W07",
+      "topic": "Reading",
+      "subtopics": [
+        "Reading a sentence word by word",
+        "Reading sentences with tricky words",
+        "Reading a sentence fluently"
+      ],
+      "objectives": [
+        "Children will read a short sentence by sounding and blending each word.",
+        "Children will read sentences with tricky words smoothly."
+      ],
+      "vocabulary": [
+        "sentence",
+        "word",
+        "read",
+        "finger",
+        "space",
+        "stop"
+      ],
+      "expectedOutcomes": [
+        "Reads a short sentence by blending.",
+        "Reads sentences with tricky words."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 8,
+      "weekId": "ELA-PS-REC-LIT-T1-W08",
+      "topic": "Writing",
+      "subtopics": [
+        "Saying a sentence before writing",
+        "Writing a sentence with a capital letter and full stop",
+        "Checking my sentence"
+      ],
+      "objectives": [
+        "Children will say a sentence aloud before they write it.",
+        "Children will write a sentence with a capital letter, spaces and a full stop and check it."
+      ],
+      "vocabulary": [
+        "write",
+        "capital letter",
+        "full stop",
+        "space",
+        "check",
+        "sentence"
+      ],
+      "expectedOutcomes": [
+        "Says a sentence before writing it.",
+        "Writes a simple sentence with a capital letter and a full stop."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 9,
+      "weekId": "ELA-PS-REC-LIT-T1-W09",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Listening to a story and retelling",
+        "Characters and what happens",
+        "Rhymes and poems"
+      ],
+      "objectives": [
+        "Children will listen to a story and retell it in order using pictures.",
+        "Children will talk about characters and join in with rhymes and poems."
+      ],
+      "vocabulary": [
+        "story",
+        "character",
+        "first",
+        "next",
+        "last",
+        "rhyme"
+      ],
+      "expectedOutcomes": [
+        "Retells a story in order.",
+        "Joins in with rhymes and poems."
+      ]
+    },
+    {
+      "term": 1,
+      "week": 10,
+      "weekId": "ELA-PS-REC-LIT-T1-W10",
+      "topic": "Revision and assessment",
+      "subtopics": [
+        "Revising sounds ai, ee, igh and oa",
+        "Revising reading and writing sentences",
+        "Term 1 celebration and record"
+      ],
+      "objectives": [
+        "Children will show what they know about the vowel digraphs and reading and writing sentences through games and stations.",
+        "Children will celebrate their learning and have a Term 1 record made."
+      ],
+      "vocabulary": [
+        "sound",
+        "word",
+        "sentence",
+        "read",
+        "write",
+        "celebrate"
+      ],
+      "expectedOutcomes": [
+        "Shows secure knowledge of ai, ee, igh and oa.",
+        "Reads and writes simple sentences."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 1,
+      "weekId": "ELA-PS-REC-LIT-T2-W01",
+      "topic": "Vowel digraphs",
+      "subtopics": [
+        "The long sound /oo/ as in moon",
+        "Reading words with long oo",
+        "Writing words with long oo"
+      ],
+      "objectives": [
+        "Children will say and recognise the long sound /oo/ as in moon.",
+        "Children will read and write words with long oo."
+      ],
+      "vocabulary": [
+        "moon",
+        "spoon",
+        "zoom",
+        "roof",
+        "food",
+        "pool"
+      ],
+      "expectedOutcomes": [
+        "Says the long sound /oo/ and matches it to oo.",
+        "Reads and writes simple long oo words."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 2,
+      "weekId": "ELA-PS-REC-LIT-T2-W02",
+      "topic": "Vowel digraphs",
+      "subtopics": [
+        "The short sound /oo/ as in book",
+        "Telling long and short oo apart",
+        "Reading and writing words with short oo"
+      ],
+      "objectives": [
+        "Children will say and recognise the short sound /oo/ as in book.",
+        "Children will tell long and short oo apart and read and write words with short oo."
+      ],
+      "vocabulary": [
+        "book",
+        "look",
+        "foot",
+        "cook",
+        "good",
+        "wood"
+      ],
+      "expectedOutcomes": [
+        "Says the short sound /oo/ and matches it to oo.",
+        "Tells long and short oo apart."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 3,
+      "weekId": "ELA-PS-REC-LIT-T2-W03",
+      "topic": "Reading and writing",
+      "subtopics": [
+        "Clapping syllables in words",
+        "Reading two-syllable words",
+        "Writing two-syllable words"
+      ],
+      "objectives": [
+        "Children will clap and count the syllables in spoken words.",
+        "Children will read and write two-syllable words made of taught sounds."
+      ],
+      "vocabulary": [
+        "syllable",
+        "clap",
+        "sunset",
+        "rabbit",
+        "picnic",
+        "helmet"
+      ],
+      "expectedOutcomes": [
+        "Claps the syllables in a word.",
+        "Reads and writes simple two-syllable words."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 4,
+      "weekId": "ELA-PS-REC-LIT-T2-W04",
+      "topic": "Reading and writing",
+      "subtopics": [
+        "Adding s to make more than one",
+        "Reading words ending in s",
+        "Writing words ending in s"
+      ],
+      "objectives": [
+        "Children will add s to a word to show more than one.",
+        "Children will read and write words ending in s."
+      ],
+      "vocabulary": [
+        "more",
+        "one",
+        "cats",
+        "dogs",
+        "books",
+        "trees"
+      ],
+      "expectedOutcomes": [
+        "Adds s to show more than one.",
+        "Reads and writes words ending in s."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 5,
+      "weekId": "ELA-PS-REC-LIT-T2-W05",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Digraph and vowel digraph games",
+        "Word building games",
+        "Tricky word games with some, come, were, there and little"
+      ],
+      "objectives": [
+        "Children will use digraphs and vowel digraphs in word building games.",
+        "Children will read and write the tricky words some, come, were, there and little."
+      ],
+      "vocabulary": [
+        "some",
+        "come",
+        "were",
+        "there",
+        "little",
+        "build"
+      ],
+      "expectedOutcomes": [
+        "Builds and reads words in games.",
+        "Reads the tricky words some, come, were, there and little."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 6,
+      "weekId": "ELA-PS-REC-LIT-T2-W06",
+      "topic": "Reading",
+      "subtopics": [
+        "Reading two sentences together",
+        "Answering questions about what I read",
+        "Reading a short book"
+      ],
+      "objectives": [
+        "Children will read two sentences together and answer questions about them.",
+        "Children will read a short decodable book with support."
+      ],
+      "vocabulary": [
+        "book",
+        "page",
+        "question",
+        "answer",
+        "read",
+        "story"
+      ],
+      "expectedOutcomes": [
+        "Reads two sentences with understanding.",
+        "Reads a short decodable book."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 7,
+      "weekId": "ELA-PS-REC-LIT-T2-W07",
+      "topic": "Writing",
+      "subtopics": [
+        "Planning what to write",
+        "Writing two sentences",
+        "Reading my writing to a friend"
+      ],
+      "objectives": [
+        "Children will plan what they will write by saying it aloud.",
+        "Children will write two sentences and read them to a friend."
+      ],
+      "vocabulary": [
+        "plan",
+        "write",
+        "first",
+        "then",
+        "sentence",
+        "read"
+      ],
+      "expectedOutcomes": [
+        "Plans and writes two sentences.",
+        "Reads their own writing aloud."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 8,
+      "weekId": "ELA-PS-REC-LIT-T2-W08",
+      "topic": "Stories and books",
+      "subtopics": [
+        "Looking at a non-fiction book",
+        "Finding facts",
+        "Writing a fact"
+      ],
+      "objectives": [
+        "Children will look at a non-fiction book and find out what it tells us.",
+        "Children will find a fact and write it down."
+      ],
+      "vocabulary": [
+        "fact",
+        "non-fiction",
+        "contents",
+        "picture",
+        "label",
+        "book"
+      ],
+      "expectedOutcomes": [
+        "Finds a fact in a non-fiction book.",
+        "Writes a simple fact."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 9,
+      "weekId": "ELA-PS-REC-LIT-T2-W09",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Learning a poem by heart",
+        "Rhyming words",
+        "Making our own rhyme"
+      ],
+      "objectives": [
+        "Children will learn a short poem by heart and say it with expression.",
+        "Children will find rhyming words and make a rhyme of their own."
+      ],
+      "vocabulary": [
+        "poem",
+        "rhyme",
+        "line",
+        "verse",
+        "voice",
+        "beat"
+      ],
+      "expectedOutcomes": [
+        "Says a short poem by heart.",
+        "Finds and makes rhyming words."
+      ]
+    },
+    {
+      "term": 2,
+      "week": 10,
+      "weekId": "ELA-PS-REC-LIT-T2-W10",
+      "topic": "Revision and assessment",
+      "subtopics": [
+        "Revising oo and two-syllable words",
+        "Revising reading and writing longer sentences",
+        "Term 2 celebration and record"
+      ],
+      "objectives": [
+        "Children will show what they know about oo, longer words and reading and writing through games and stations.",
+        "Children will celebrate their learning and have a Term 2 record made."
+      ],
+      "vocabulary": [
+        "sound",
+        "word",
+        "sentence",
+        "read",
+        "write",
+        "celebrate"
+      ],
+      "expectedOutcomes": [
+        "Shows secure knowledge of oo and longer words.",
+        "Reads and writes longer sentences."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 1,
+      "weekId": "ELA-PS-REC-LIT-T3-W01",
+      "topic": "Revision",
+      "subtopics": [
+        "Revising Sets 1 to 5 sounds",
+        "Revising the digraphs sh, ch, th and ng",
+        "Revising ai, ee, igh, oa and oo"
+      ],
+      "objectives": [
+        "Children will revise all the single sounds and the digraphs taught this year.",
+        "Children will use them to read and write words."
+      ],
+      "vocabulary": [
+        "sound",
+        "letter",
+        "digraph",
+        "blend",
+        "read",
+        "write"
+      ],
+      "expectedOutcomes": [
+        "Says all the sounds taught so far.",
+        "Reads and writes words with them."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 2,
+      "weekId": "ELA-PS-REC-LIT-T3-W02",
+      "topic": "Reading",
+      "subtopics": [
+        "Words with two digraphs",
+        "Words with two consonants together",
+        "Reading longer words"
+      ],
+      "objectives": [
+        "Children will read words with two digraphs and words with two consonants together.",
+        "Children will read longer words by sounding and blending."
+      ],
+      "vocabulary": [
+        "stop",
+        "frog",
+        "clap",
+        "sheep",
+        "train",
+        "green"
+      ],
+      "expectedOutcomes": [
+        "Reads words with consonant clusters.",
+        "Reads longer words by blending."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 3,
+      "weekId": "ELA-PS-REC-LIT-T3-W03",
+      "topic": "Writing",
+      "subtopics": [
+        "Writing words with two consonants together",
+        "Spelling by sounds",
+        "Using longer words in sentences"
+      ],
+      "objectives": [
+        "Children will segment longer words into sounds and write them.",
+        "Children will use longer words in sentences."
+      ],
+      "vocabulary": [
+        "spell",
+        "sound",
+        "frog",
+        "stop",
+        "clap",
+        "sentence"
+      ],
+      "expectedOutcomes": [
+        "Segments and writes longer words.",
+        "Uses longer words in sentences."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 4,
+      "weekId": "ELA-PS-REC-LIT-T3-W04",
+      "topic": "Tricky words",
+      "subtopics": [
+        "Reading the tricky words one, do and when",
+        "Reading the tricky words out and what",
+        "Writing tricky words"
+      ],
+      "objectives": [
+        "Children will read the tricky words one, do, when, out and what as whole words.",
+        "Children will write the tricky words from memory."
+      ],
+      "vocabulary": [
+        "one",
+        "do",
+        "when",
+        "out",
+        "what",
+        "tricky"
+      ],
+      "expectedOutcomes": [
+        "Reads the tricky words one, do, when, out and what.",
+        "Writes tricky words from memory."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 5,
+      "weekId": "ELA-PS-REC-LIT-T3-W05",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Planning a story",
+        "Telling our story",
+        "Drawing and writing our story"
+      ],
+      "objectives": [
+        "Children will plan a story with a beginning, a middle and an end.",
+        "Children will tell their story and draw and write it."
+      ],
+      "vocabulary": [
+        "story",
+        "beginning",
+        "middle",
+        "end",
+        "character",
+        "plan"
+      ],
+      "expectedOutcomes": [
+        "Plans and tells a story.",
+        "Draws and writes their story."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 6,
+      "weekId": "ELA-PS-REC-LIT-T3-W06",
+      "topic": "Reading",
+      "subtopics": [
+        "Choosing a book",
+        "Reading a book to a friend",
+        "Talking about the book"
+      ],
+      "objectives": [
+        "Children will choose a book they can read and read it to a friend.",
+        "Children will talk about the book and say what they liked."
+      ],
+      "vocabulary": [
+        "book",
+        "title",
+        "author",
+        "page",
+        "favourite",
+        "read"
+      ],
+      "expectedOutcomes": [
+        "Reads a book to a friend.",
+        "Talks about a book."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 7,
+      "weekId": "ELA-PS-REC-LIT-T3-W07",
+      "topic": "Writing",
+      "subtopics": [
+        "Writing a list",
+        "Writing a card or message",
+        "Writing a label and caption"
+      ],
+      "objectives": [
+        "Children will write a list and a short message for a real reason.",
+        "Children will write a label and a caption for a picture."
+      ],
+      "vocabulary": [
+        "list",
+        "message",
+        "card",
+        "label",
+        "caption",
+        "write"
+      ],
+      "expectedOutcomes": [
+        "Writes a list and a message.",
+        "Writes a label and a caption."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 8,
+      "weekId": "ELA-PS-REC-LIT-T3-W08",
+      "topic": "Writing",
+      "subtopics": [
+        "Capital letters and full stops",
+        "Question marks",
+        "Reading with expression"
+      ],
+      "objectives": [
+        "Children will use capital letters and full stops and recognise a question mark.",
+        "Children will read sentences with expression."
+      ],
+      "vocabulary": [
+        "capital letter",
+        "full stop",
+        "question mark",
+        "question",
+        "sentence",
+        "voice"
+      ],
+      "expectedOutcomes": [
+        "Uses capital letters and full stops.",
+        "Reads a question with expression."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 9,
+      "weekId": "ELA-PS-REC-LIT-T3-W09",
+      "topic": "Consolidation",
+      "subtopics": [
+        "Reading and spelling review",
+        "My reading and writing book",
+        "Sharing what I can do"
+      ],
+      "objectives": [
+        "Children will review their reading and spelling and make a personal reading and writing book.",
+        "Children will share what they can do with a friend or adult."
+      ],
+      "vocabulary": [
+        "read",
+        "write",
+        "book",
+        "proud",
+        "share",
+        "year"
+      ],
+      "expectedOutcomes": [
+        "Shows secure reading and spelling skills.",
+        "Shares their book with others."
+      ]
+    },
+    {
+      "term": 3,
+      "week": 10,
+      "weekId": "ELA-PS-REC-LIT-T3-W10",
+      "topic": "Revision and assessment",
+      "subtopics": [
+        "Revising sounds, words and sentences",
+        "Revising stories, books and writing",
+        "Celebration and end-of-year record"
+      ],
+      "objectives": [
+        "Children will show what they have learned this year through games and stations.",
+        "Children will celebrate their learning and have an end-of-year record made."
+      ],
+      "vocabulary": [
+        "sound",
+        "word",
+        "sentence",
+        "story",
+        "book",
+        "celebrate"
+      ],
+      "expectedOutcomes": [
+        "Shows year learning in reading and writing.",
+        "Celebrates with others."
+      ]
+    }
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft"
+}
