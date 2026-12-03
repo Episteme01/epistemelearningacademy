@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-REC-LIT-T2-W06",
+  "class": "Reception",
+  "subject": "Literacy",
+  "term": 2,
+  "week": 6,
+  "title": "Reading longer sentences",
+  "topic": "Reading",
+  "subtopics": [
+    "Reading two sentences together",
+    "Answering questions about what I read",
+    "Reading a short book"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will read two sentences together and answer questions about them.",
+    "Children will read a short decodable book with support."
+  ],
+  "vocabulary": [
+    "book",
+    "page",
+    "question",
+    "answer",
+    "read",
+    "story"
+  ],
+  "content": "Reading two sentences together, answering questions about what I read, and reading a short book.",
+  "teachingActivities": "Build reading stamina by moving from one sentence to two and then to a short book; read each page in three steps: sound out any hard words, read the sentence smoothly, then talk about it; ask who, what, where and why questions and ask children to find the answer in the words; use short teacher-made or school-supplied decodable books of about six pages with taught sounds and tricky words; praise careful reading and always give time to think.",
+  "learnerActivities": "Read two sentences together, answer questions about them and read a short decodable book.",
+  "resources": [
+    "Sentence strips in pairs",
+    "Question cards",
+    "Short decodable books or a teacher-made six-page book",
+    "A pointer",
+    "Picture cards",
+    "Sticky notes"
+  ],
+  "assessment": "Observe whether each child reads two sentences smoothly, answers questions and reads a short book with support.",
+  "expectedOutcomes": [
+    "Reads two sentences with understanding.",
+    "Reads a short decodable book."
+  ],
+  "crossCurricular": [
+    "Social Habits: reading to a friend",
+    "Numeracy: counting pages and words",
+    "Creative Development: drawing the story"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-LIT-T2-W06-D01",
+      "title": "Reading two sentences",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading two sentences together",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will read two sentences together and see that they tell us more than one sentence alone."
+      ],
+      "successCriteria": [
+        "Reads two sentences",
+        "Pauses at each full stop"
+      ],
+      "previousKnowledge": "Children know all vowel digraphs, two-syllable words, words ending in s and the tricky words taught so far.",
+      "vocabulary": [
+        "book",
+        "page",
+        "question",
+        "answer",
+        "read",
+        "story"
+      ],
+      "resources": [
+        "Sentence strips in pairs: The goat is on the road. It sees a boat.",
+        "A pointer",
+        "Picture cards"
+      ],
+      "starter": "Say \"One sentence tells a little. Two sentences tell a little more. Let us read two together.\"",
+      "teacherActivities": [
+        "Show two sentences and point to the first word, then read the first sentence by blending.",
+        "Say stop at the full stop, take a breath, then read the second sentence.",
+        "Read both sentences together smoothly.",
+        "Let pairs read two sentences to each other."
+      ],
+      "learnerActivities": [
+        "Children blend the first sentence.",
+        "Children read the second sentence.",
+        "Children read both sentences.",
+        "Pair reads two sentences."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show two sentences and point to the first word, then read the first sentence by blending. Children: Children blend the first sentence.",
+        "Step 2. Teacher: Say stop at the full stop, take a breath, then read the second sentence. Children: Children read the second sentence.",
+        "Step 3. Teacher: Read both sentences together smoothly. Children: Children read both sentences.",
+        "Step 4. Teacher: Let pairs read two sentences to each other. Children: Pair reads two sentences."
+      ],
+      "practical": {
+        "title": "Read two sentences",
+        "steps": [
+          "Read the first sentence.",
+          "Stop and take a breath.",
+          "Read the second sentence."
+        ],
+        "safety": "Use strips on a table and count them in and out. Keep strips off the floor."
+      },
+      "differentiation": {
+        "support": "Read two short sentences with a helper.",
+        "extension": "Ask the child to read three sentences in a row."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we do at a full stop?",
+            "expected": "We stop and take a breath."
+          },
+          {
+            "question": "What does the goat see?",
+            "expected": "A boat."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads two sentences together",
+        "Stops at full stops"
+      ],
+      "conclusion": "Pack the strips and say goodbye.",
+      "homeConnection": "Read two sentences to your family.",
+      "teacherReflection": [
+        "Which children could show \"read two sentences together and see that they tell us more than one sentence alone\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "The goat is on the road.",
+          "It sees a boat."
+        ],
+        "pictures": [
+          "A goat on a road"
+        ]
+      },
+      "activities": [
+        "Read two sentences"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T2-W06-D02",
+      "title": "Answering questions",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Answering questions about what I read",
+      "dayType": "explore",
+      "objectives": [
+        "Children will answer who, what and where questions by finding the answer in the sentences."
+      ],
+      "successCriteria": [
+        "Answers a question about a text",
+        "Finds the answer in the words"
+      ],
+      "previousKnowledge": "Children know all vowel digraphs, two-syllable words, words ending in s and the tricky words taught so far.",
+      "vocabulary": [
+        "book",
+        "page",
+        "question",
+        "answer",
+        "read",
+        "story"
+      ],
+      "resources": [
+        "Sentence strips in pairs",
+        "Question cards: Who? What? Where?",
+        "Sticky notes",
+        "A pointer"
+      ],
+      "starter": "Say \"A good reader finds answers in the words. Read the sentences and then I will ask a question.\"",
+      "teacherActivities": [
+        "Read two sentences together and ask who is in them.",
+        "Ask where something is and point to the words that tell us.",
+        "Let pairs take a question card and answer it from a text.",
+        "Stick a note on the answer in the text."
+      ],
+      "learnerActivities": [
+        "Child says who is in the sentences.",
+        "Child points to the answer in the words.",
+        "Pair answers a question.",
+        "Child sticks a note on the answer."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read two sentences together and ask who is in them. Children: Child says who is in the sentences.",
+        "Step 2. Teacher: Ask where something is and point to the words that tell us. Children: Child points to the answer in the words.",
+        "Step 3. Teacher: Let pairs take a question card and answer it from a text. Children: Pair answers a question.",
+        "Step 4. Teacher: Stick a note on the answer in the text. Children: Child sticks a note on the answer."
+      ],
+      "practical": {
+        "title": "Find the answer",
+        "steps": [
+          "Read the sentences.",
+          "Listen to the question.",
+          "Point to the answer."
+        ],
+        "safety": "Use sticky notes counted in and out and keep strips on the table. Keep small notes away from mouths."
+      },
+      "differentiation": {
+        "support": "Answer a who question with a helper.",
+        "extension": "Ask the child to make up a question for a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where is the goat?",
+            "expected": "On the road."
+          },
+          {
+            "question": "Who is on the road?",
+            "expected": "The goat."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Answers questions about a text",
+        "Finds answers in the words"
+      ],
+      "conclusion": "Tidy the notes and say goodbye.",
+      "homeConnection": "Read a sentence and ask your family a question about it.",
+      "teacherReflection": [
+        "Which children could show \"answer who, what and where questions by finding the answer in the sentences\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Who?",
+          "What?",
+          "Where?"
+        ],
+        "pictures": [
+          "Question cards"
+        ]
+      },
+      "activities": [
+        "Find the answer"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T2-W06-D03",
+      "title": "Reading a short book",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading a short book",
+      "dayType": "practise",
+      "objectives": [
+        "Children will read a short decodable book page by page and enjoy it."
+      ],
+      "successCriteria": [
+        "Reads a book page by page",
+        "Talks about the book"
+      ],
+      "previousKnowledge": "Children know all vowel digraphs, two-syllable words, words ending in s and the tricky words taught so far.",
+      "vocabulary": [
+        "book",
+        "page",
+        "question",
+        "answer",
+        "read",
+        "story"
+      ],
+      "resources": [
+        "Short decodable books or a six-page teacher-made book called The Goat on the Boat",
+        "A pointer",
+        "Picture cards"
+      ],
+      "starter": "Say \"Here is a book you can read. Hold it the right way up and find the first page.\"",
+      "teacherActivities": [
+        "Show the front cover, read the title and point to the author name.",
+        "Read the first page together by blending hard words.",
+        "Let each child read a page with a finger under the words.",
+        "Talk about the story: what happened and what did you like?"
+      ],
+      "learnerActivities": [
+        "Children read the title.",
+        "Children read the first page.",
+        "Child reads a page.",
+        "Child says what they liked."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the front cover, read the title and point to the author name. Children: Children read the title.",
+        "Step 2. Teacher: Read the first page together by blending hard words. Children: Children read the first page.",
+        "Step 3. Teacher: Let each child read a page with a finger under the words. Children: Child reads a page.",
+        "Step 4. Teacher: Talk about the story: what happened and what did you like? Children: Child says what they liked."
+      ],
+      "practical": {
+        "title": "Book reading",
+        "steps": [
+          "Hold the book carefully.",
+          "Read a page.",
+          "Say what you liked."
+        ],
+        "safety": "Handle books gently and sit with space between children. Put books back in the basket and count them."
+      },
+      "differentiation": {
+        "support": "Read one line a page with a helper.",
+        "extension": "Ask the child to read the whole book to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the title of the book?",
+            "expected": "The title on the cover."
+          },
+          {
+            "question": "What happened on the last page?",
+            "expected": "The end of the story."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reads a short book",
+        "Talks about a book"
+      ],
+      "conclusion": "Put the books away and say goodbye.",
+      "homeConnection": "Look at a book with your family and read a page.",
+      "teacherReflection": [
+        "Which children could show \"read a short decodable book page by page and enjoy it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "title",
+          "page"
+        ],
+        "pictures": [
+          "A book cover"
+        ]
+      },
+      "activities": [
+        "Book reading"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T2-W06-D04",
+      "title": "Book detectives",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Answering questions about what I read",
+      "dayType": "apply",
+      "objectives": [
+        "Children will read a page of a book, ask a question about it and answer a friend's question."
+      ],
+      "successCriteria": [
+        "Asks a question about a text",
+        "Answers a friend's question"
+      ],
+      "previousKnowledge": "Children know all vowel digraphs, two-syllable words, words ending in s and the tricky words taught so far.",
+      "vocabulary": [
+        "book",
+        "page",
+        "question",
+        "answer",
+        "read",
+        "story"
+      ],
+      "resources": [
+        "Short decodable books",
+        "Question starters: Who, What, Where",
+        "Sticky notes"
+      ],
+      "starter": "Say \"You are book detectives. Read a page, ask a question and see if your friend can answer.\"",
+      "teacherActivities": [
+        "Model reading a page and asking a who or where question.",
+        "Let pairs choose a page and each ask a question.",
+        "Use sticky notes to mark the answer in the book.",
+        "Share one good question with the class."
+      ],
+      "learnerActivities": [
+        "Children listen to the model.",
+        "Pair asks and answers questions.",
+        "Child marks the answer.",
+        "Child shares a question."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model reading a page and asking a who or where question. Children: Children listen to the model.",
+        "Step 2. Teacher: Let pairs choose a page and each ask a question. Children: Pair asks and answers questions.",
+        "Step 3. Teacher: Use sticky notes to mark the answer in the book. Children: Child marks the answer.",
+        "Step 4. Teacher: Share one good question with the class. Children: Child shares a question."
+      ],
+      "practical": {
+        "title": "Book detectives",
+        "steps": [
+          "Read a page.",
+          "Ask a question.",
+          "Find the answer."
+        ],
+        "safety": "Handle books gently and keep sticky notes counted in and out. Sit with space between pairs."
+      },
+      "differentiation": {
+        "support": "Answer a question with a helper.",
+        "extension": "Ask the child to ask a why question."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your question?",
+            "expected": "The question they asked."
+          },
+          {
+            "question": "Where is the answer?",
+            "expected": "In the words on the page."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Asks and answers questions about a book",
+        "Finds answers in the text"
+      ],
+      "conclusion": "Put the books away and say goodbye.",
+      "homeConnection": "Ask someone a question about a book.",
+      "teacherReflection": [
+        "Which children could show \"read a page of a book, ask a question about it and answer a friend's question\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Ask. Read. Answer."
+        ],
+        "pictures": [
+          "Children reading a book"
+        ]
+      },
+      "activities": [
+        "Book detectives"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-LIT-T2-W06-D05",
+      "title": "Reading longer sentences check",
+      "class": "Reception",
+      "subject": "Literacy",
+      "term": 2,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Reading",
+      "subtopic": "Reading a short book",
+      "dayType": "review-assess",
+      "objectives": [
+        "Teachers will observe each child reading two sentences, answering questions and reading a short book."
+      ],
+      "successCriteria": [
+        "Reads two sentences smoothly",
+        "Answers questions"
+      ],
+      "previousKnowledge": "Children know all vowel digraphs, two-syllable words, words ending in s and the tricky words taught so far.",
+      "vocabulary": [
+        "book",
+        "page",
+        "question",
+        "answer",
+        "read",
+        "story"
+      ],
+      "resources": [
+        "Sentence strips",
+        "A short decodable book",
+        "Question cards",
+        "Record sheet"
+      ],
+      "starter": "Say \"Read me a page and answer my question.\"",
+      "teacherActivities": [
+        "Give the child two sentences to read.",
+        "Ask one question about them.",
+        "Ask the child to read a page from a short book."
+      ],
+      "learnerActivities": [
+        "Child reads two sentences.",
+        "Child answers the question.",
+        "Child reads a page."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child two sentences to read. Children: Child reads two sentences.",
+        "Step 2. Teacher: Ask one question about them. Children: Child answers the question.",
+        "Step 3. Teacher: Ask the child to read a page from a short book. Children: Child reads a page."
+      ],
+      "practical": {
+        "title": "Reading check",
+        "steps": [
+          "Read two sentences.",
+          "Answer a question.",
+          "Read a book page."
+        ],
+        "safety": "Observe one by one at a table. Never compare children aloud and count books back in."
+      },
+      "differentiation": {
+        "support": "Offer shorter sentences and a helper.",
+        "extension": "Ask the child to read a longer page of an unseen book."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: reads two sentences together; stops at full stops; answers questions; reads a short book.",
+        "questions": [
+          {
+            "question": "What do we do at a full stop?",
+            "expected": "We stop and take a breath."
+          },
+          {
+            "question": "Where do we find the answer?",
+            "expected": "In the words."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Has a reading longer sentences record",
+        "Reads and answers questions"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Read a page of a book at home.",
+      "teacherReflection": [
+        "Which children could show \"Teachers will observe each child reading two sentences, answering questions and reading a short book\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A book"
+        ]
+      },
+      "activities": [
+        "Reading check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
