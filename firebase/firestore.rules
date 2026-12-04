@@ -393,15 +393,63 @@ service cloud.firestore {
             && courseOf(request.resource.data.courseId).status == 'published'
             && courseOf(request.resource.data.courseId).get('enrollmentMode', 'open') == 'open');
       allow update: if isAcademicStaff()
-        || (isOwnerOf(resource.data) && onlyChanges(['progressPct', 'completedLessons', 'totalLessons', 'status', 'completedAt', 'lastActivityAt', 'updatedAt']));
+        || (isOwnerOf(resource.data) && onlyChanges(['progressPct', 'completedLessons', 'totalLessons', 'status', 'completedAt', 'lastActivityAt', 'updatedAt', 'lastDoneDay', 'lastSeq']));
       allow delete: if isAcademicLeader();
     }
     // id convention: {uid}_{lessonId}
+    // Daily Library (drip) courses: completing a lesson needs its unlock record and is stamped with the SERVER time;
+    // a completion cannot be undone by the learner (staff can reset it).
+    function isDrip(cid) { return courseOf(cid).get('drip', false) == true; }
+    function unlockExists(lessonId) { return exists(/databases/$(database)/documents/lessonUnlocks/$(uid() + '_' + lessonId)); }
     match /lessonProgress/{id} {
       allow read: if isAcademicStaff() || isOwnerOf(resource.data) || isParentOf(resource.data);
       allow create: if isRole('student') && request.resource.data.uid == uid()
-                    && id == uid() + '_' + request.resource.data.lessonId;
-      allow update, delete: if isOwnerOf(resource.data) || isAcademicLeader();
+                    && id == uid() + '_' + request.resource.data.lessonId
+                    && (!isDrip(request.resource.data.courseId)
+                        || (request.resource.data.completedAt == request.time && unlockExists(request.resource.data.lessonId)));
+      allow update: if isOwnerOf(resource.data) || isAcademicLeader();
+      allow delete: if isAcademicLeader() || (isOwnerOf(resource.data) && !isDrip(resource.data.courseId));
+    }
+
+    // ---- Daily Library (see docs/PHASE_DAILY_LIBRARY.md)
+    // Lagos day number (UTC+1, no DST). MIRRORS src/lib/drip.ts: keep both in step.
+    function lagosDayNow() { return int((request.time.toMillis() + 3600000) / 86400000); }
+    function wdBefore(d) { return int((d + 3) / 7) * 5 + (((d + 3) % 7) < 5 ? ((d + 3) % 7) : 5); }
+    function dripCount(e) {
+      return lagosDayNow() < e.startDay ? 0
+        : (e.get('schoolDaysOnly', true) ? wdBefore(lagosDayNow() + 1) - wdBefore(e.startDay) : lagosDayNow() - e.startDay + 1);
+    }
+    function dripUnlockOk(d) {
+      let l = get(/databases/$(database)/documents/lessons/$(d.lessonId)).data;
+      let e = get(/databases/$(database)/documents/courseEnrollments/$(l.courseId + '_' + uid())).data;
+      return d.courseId == l.courseId && d.seq == l.seq && ('startDay' in e) && e.startDay is int
+        && e.status in ['active', 'completed']
+        && d.parentUids == e.get('parentUids', [])
+        && l.seq <= dripCount(e)
+        && (l.seq == 1 || exists(/databases/$(database)/documents/lessonProgress/$(uid() + '_' + l.prevLessonId)));
+    }
+    // id convention: {uid}_{lessonId}. The learner claims a lesson on its day; the rules check the server clock,
+    // the enrolment's start day and that the previous lesson is finished.
+    match /lessonUnlocks/{id} {
+      allow read: if isAcademicStaff() || isOwnerOf(resource.data) || isParentOf(resource.data);
+      allow create: if isRole('student') && request.resource.data.uid == uid()
+                    && request.resource.data.lessonId is string
+                    && id == uid() + '_' + request.resource.data.lessonId
+                    && request.resource.data.keys().hasOnly(['uid', 'courseId', 'lessonId', 'seq', 'unlockedAt', 'parentUids'])
+                    && request.resource.data.unlockedAt == request.time
+                    && dripUnlockOk(request.resource.data);
+      allow update: if false;
+      allow delete: if isAcademicLeader();
+    }
+    // Learner-safe lesson body: readable only after the lesson has been unlocked (or by staff).
+    match /lessonBodies/{id} {
+      allow read: if isAcademicStaff() || (isRole('student') && unlockExists(id));
+      allow write: if isAcademicLeader();
+    }
+    // Teacher guides (answers, differentiation, reflection): staff only, never learners.
+    match /libraryGuides/{id} {
+      allow read: if isAcademicStaff();
+      allow write: if isAcademicLeader();
     }
 
     match /assignments/{id} {
