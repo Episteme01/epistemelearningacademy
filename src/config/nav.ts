@@ -80,6 +80,7 @@ export const NAV: NavItem[] = [
   { label: 'Lessons', to: '/app/lms/lessons', icon: BookOpen, platform: 'lms', roles: [...ACADEMIC, 'director', 'student'], group: 'Teach' },
   { label: 'Presentations', to: '/app/lms/presentations', icon: FileText, platform: 'lms', roles: [...ACADEMIC, 'director', 'student', 'parent'], group: 'Teach' },
   { label: 'Learning monitor', to: '/app/lms/monitor', icon: LineChart, platform: 'lms', roles: [...ACADEMIC, 'parent'], group: 'Teach' },
+  { label: 'Daily Library', to: '/app/lms/library', icon: BookOpen, platform: 'lms', roles: ['super_admin', 'admin'], group: 'Teach' },
   { label: 'Courses', to: '/app/lms/courses', icon: BookOpen, platform: 'lms', roles: ACADEMIC, group: 'Teach' },
   { label: 'Notices', to: '/app/notices', icon: Bell, platform: 'home', roles: ['super_admin', 'admin', 'principal', 'director', 'teacher', 'parent', 'student'], group: 'Overview' },
   { label: 'Analytics', to: '/app/analytics', icon: LineChart, platform: 'home', roles: ['super_admin', 'admin', 'principal', 'director', 'teacher'], group: 'Overview' },

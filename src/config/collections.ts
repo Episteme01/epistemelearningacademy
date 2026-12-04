@@ -40,6 +40,10 @@ export const C = {
   lessons: 'lessons',
   courseEnrollments: 'courseEnrollments',
   lessonProgress: 'lessonProgress',
+  // Daily Library
+  lessonUnlocks: 'lessonUnlocks',
+  lessonBodies: 'lessonBodies',
+  libraryGuides: 'libraryGuides',
   assignments: 'assignments',
   submissions: 'submissions',
   quizzes: 'quizzes',
