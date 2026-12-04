@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-REC-SCI-T1-W06",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 1,
+  "week": 6,
+  "title": "Properties of materials",
+  "topic": "Materials",
+  "subtopics": [
+    "Hard and soft, rough and smooth",
+    "Waterproof and absorbent",
+    "Strong and weak"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will describe materials as hard or soft and rough or smooth.",
+    "Children will test whether materials let water through and whether they are strong."
+  ],
+  "vocabulary": [
+    "hard",
+    "soft",
+    "rough",
+    "smooth",
+    "waterproof",
+    "strong"
+  ],
+  "content": "Hard and soft, rough and smooth, waterproof and absorbent, and strong and weak materials.",
+  "teachingActivities": "Give children the words hard, soft, rough, smooth, waterproof, absorbent, strong and weak and use each with a real object; let children handle only clean, safe items; test materials with simple, repeatable actions such as dripping water and pulling gently; use a tray under all water activities and mop spills; accept every description and ask \"How do you know?\"",
+  "learnerActivities": "Describe materials with property words and test whether they are waterproof, absorbent, strong or weak.",
+  "resources": [
+    "A feely bag",
+    "Fabric, plastic, paper, foil and sponge",
+    "A dropper and water",
+    "Trays and towels",
+    "Cardboard strips",
+    "Counters",
+    "A puppet scientist"
+  ],
+  "assessment": "Observe whether each child uses at least four property words correctly and sorts materials by a property.",
+  "expectedOutcomes": [
+    "Describes materials by their properties.",
+    "Tests and sorts materials."
+  ],
+  "crossCurricular": [
+    "Literacy: describing words",
+    "Numeracy: sorting and comparing",
+    "Social Habits: careful sharing of materials"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T1-W06-D01",
+      "title": "Hard, soft, rough and smooth",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Hard and soft, rough and smooth",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will use the words hard, soft, rough and smooth to describe objects."
+      ],
+      "successCriteria": [
+        "Uses hard or soft correctly",
+        "Uses rough or smooth correctly"
+      ],
+      "previousKnowledge": "Children have explored materials by touch and sight in earlier classes and know how to look closely.",
+      "vocabulary": [
+        "hard",
+        "soft",
+        "rough",
+        "smooth",
+        "waterproof",
+        "strong"
+      ],
+      "resources": [
+        "A feely bag",
+        "A stone, a sponge, sandpaper and a plastic plate",
+        "Word cards"
+      ],
+      "starter": "Say \"Put your hand in the feely bag. Is it hard or soft, rough or smooth? Tell us what you feel.\"",
+      "teacherActivities": [
+        "Show the four words with an object for each one.",
+        "Let each child feel an item in the bag and describe it.",
+        "Sort items into hard and soft on two trays.",
+        "Sort items again into rough and smooth."
+      ],
+      "learnerActivities": [
+        "Children say each word with the object.",
+        "Child feels an item and says a property word.",
+        "Children sort the items into two groups.",
+        "Children sort again by rough or smooth."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the four words with an object for each one. Children: Children say each word with the object.",
+        "Step 2. Teacher: Let each child feel an item in the bag and describe it. Children: Child feels an item and says a property word.",
+        "Step 3. Teacher: Sort items into hard and soft on two trays. Children: Children sort the items into two groups.",
+        "Step 4. Teacher: Sort items again into rough and smooth. Children: Children sort again by rough or smooth."
+      ],
+      "practical": {
+        "title": "Feel and sort",
+        "steps": [
+          "Feel the object.",
+          "Say the word.",
+          "Put it on the tray."
+        ],
+        "safety": "Use only clean, safe items and cover the sandpaper edges. Nothing goes in mouths and hands are washed afterwards."
+      },
+      "differentiation": {
+        "support": "Say hard or soft for one object with a helper.",
+        "extension": "Ask the child to find an object that is hard and smooth."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name something soft.",
+            "expected": "A sponge or cloth."
+          },
+          {
+            "question": "What is the opposite of rough?",
+            "expected": "Smooth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes how things feel",
+        "Sorts by a property"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Find a hard thing and a soft thing at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"use the words hard, soft, rough and smooth to describe objects\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HARD SOFT",
+          "ROUGH SMOOTH"
+        ],
+        "pictures": [
+          "A hand feeling sandpaper"
+        ]
+      },
+      "activities": [
+        "Feel and sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W06-D02",
+      "title": "Does it let water through",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Waterproof and absorbent",
+      "dayType": "explore",
+      "objectives": [
+        "Children will test materials to find which are waterproof and which soak up water."
+      ],
+      "successCriteria": [
+        "Tests a material with water",
+        "Says waterproof or absorbent"
+      ],
+      "previousKnowledge": "Children have explored materials by touch and sight in earlier classes and know how to look closely.",
+      "vocabulary": [
+        "hard",
+        "soft",
+        "rough",
+        "smooth",
+        "waterproof",
+        "strong"
+      ],
+      "resources": [
+        "Droppers and a small cup of water",
+        "Pieces of plastic, foil, paper towel, cloth and sponge",
+        "Trays and towels"
+      ],
+      "starter": "Say \"It is raining. Which material would keep us dry? Let us test and find out.\"",
+      "teacherActivities": [
+        "Show the materials and ask which ones will keep water out.",
+        "Drip one drop of water on each material and watch.",
+        "Explain that waterproof means water does not go through and absorbent means it soaks in.",
+        "Make a chart of waterproof and absorbent materials."
+      ],
+      "learnerActivities": [
+        "Children make a prediction.",
+        "Children watch and say what happens.",
+        "Children say the two words.",
+        "Children place materials on the chart."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the materials and ask which ones will keep water out. Children: Children make a prediction.",
+        "Step 2. Teacher: Drip one drop of water on each material and watch. Children: Children watch and say what happens.",
+        "Step 3. Teacher: Explain that waterproof means water does not go through and absorbent means it soaks in. Children: Children say the two words.",
+        "Step 4. Teacher: Make a chart of waterproof and absorbent materials. Children: Children place materials on the chart."
+      ],
+      "practical": {
+        "title": "Drip test",
+        "steps": [
+          "Drip water on a material.",
+          "Watch what happens.",
+          "Sort it on the chart."
+        ],
+        "safety": "Work over a tray and mop spills at once to avoid slipping. Water is for the test only and not for drinking."
+      },
+      "differentiation": {
+        "support": "Drip water on one material with a helper.",
+        "extension": "Ask the child to choose the best material for an umbrella."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does waterproof mean?",
+            "expected": "Water does not go through."
+          },
+          {
+            "question": "Name an absorbent material.",
+            "expected": "A sponge or cloth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tests materials",
+        "Uses waterproof and absorbent"
+      ],
+      "conclusion": "Dry hands and say goodbye.",
+      "homeConnection": "Find something waterproof at home and something that soaks up water.",
+      "teacherReflection": [
+        "Which children could show \"test materials to find which are waterproof and which soak up water\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WATERPROOF",
+          "ABSORBENT"
+        ],
+        "pictures": [
+          "A drop on plastic and on cloth"
+        ]
+      },
+      "activities": [
+        "Drip test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W06-D03",
+      "title": "Strong or weak",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Strong and weak",
+      "dayType": "practise",
+      "objectives": [
+        "Children will test materials by gentle pulling and bending and say which are strong or weak."
+      ],
+      "successCriteria": [
+        "Tests a material gently",
+        "Says strong or weak"
+      ],
+      "previousKnowledge": "Children have explored materials by touch and sight in earlier classes and know how to look closely.",
+      "vocabulary": [
+        "hard",
+        "soft",
+        "rough",
+        "smooth",
+        "waterproof",
+        "strong"
+      ],
+      "resources": [
+        "Strips of paper, cloth, card and plastic",
+        "Counters",
+        "A tray"
+      ],
+      "starter": "Say \"A strong material does not break easily. Which of these strips do you think is strongest?\"",
+      "teacherActivities": [
+        "Show the strips and ask children to predict the strongest.",
+        "Ask children to pull each strip gently and see if it tears or stretches.",
+        "Hang a bag of counters on each strip and see which holds.",
+        "Record the strongest and weakest strips."
+      ],
+      "learnerActivities": [
+        "Children predict which strip is strongest.",
+        "Children pull each strip gently.",
+        "Children watch which strip holds the counters.",
+        "Children say which was strong and weak."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the strips and ask children to predict the strongest. Children: Children predict which strip is strongest.",
+        "Step 2. Teacher: Ask children to pull each strip gently and see if it tears or stretches. Children: Children pull each strip gently.",
+        "Step 3. Teacher: Hang a bag of counters on each strip and see which holds. Children: Children watch which strip holds the counters.",
+        "Step 4. Teacher: Record the strongest and weakest strips. Children: Children say which was strong and weak."
+      ],
+      "practical": {
+        "title": "Strong test",
+        "steps": [
+          "Pull the strip gently.",
+          "Add counters.",
+          "Say strong or weak."
+        ],
+        "safety": "Pull gently and keep hands and faces away from the strip. The teacher alone handles the hanging of counters."
+      },
+      "differentiation": {
+        "support": "Pull one strip gently with a helper.",
+        "extension": "Ask the child to explain why the test must be fair."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which strip was strongest?",
+            "expected": "The one that held the counters."
+          },
+          {
+            "question": "What does weak mean?",
+            "expected": "It breaks easily."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tests for strength",
+        "Says strong or weak"
+      ],
+      "conclusion": "Tidy the strips and say goodbye.",
+      "homeConnection": "Test two things at home and say which is stronger.",
+      "teacherReflection": [
+        "Which children could show \"test materials by gentle pulling and bending and say which are strong or weak\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STRONG",
+          "WEAK"
+        ],
+        "pictures": [
+          "A strong paper strip"
+        ]
+      },
+      "activities": [
+        "Strong test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W06-D04",
+      "title": "Which material is best",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Waterproof and absorbent",
+      "dayType": "apply",
+      "objectives": [
+        "Children will choose the best material for a job and give a reason."
+      ],
+      "successCriteria": [
+        "Chooses a material for a job",
+        "Gives a reason"
+      ],
+      "previousKnowledge": "Children have explored materials by touch and sight in earlier classes and know how to look closely.",
+      "vocabulary": [
+        "hard",
+        "soft",
+        "rough",
+        "smooth",
+        "waterproof",
+        "strong"
+      ],
+      "resources": [
+        "Pieces of plastic, cloth, foil, card and sponge",
+        "Picture cards of an umbrella, a mop, a window and a bag",
+        "A tray"
+      ],
+      "starter": "Say \"The puppet needs a mop, an umbrella and a strong bag. Which materials should we choose?\"",
+      "teacherActivities": [
+        "Show the job cards one at a time and ask what the material needs to do.",
+        "Let pairs test and choose a material for each job.",
+        "Ask pairs to give a reason using a property word.",
+        "Share the choices with the class."
+      ],
+      "learnerActivities": [
+        "Children say what the material needs to be.",
+        "Pairs test and choose a material.",
+        "Pairs say because it is absorbent.",
+        "Pairs show their choices to the class."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the job cards one at a time and ask what the material needs to do. Children: Children say what the material needs to be.",
+        "Step 2. Teacher: Let pairs test and choose a material for each job. Children: Pairs test and choose a material.",
+        "Step 3. Teacher: Ask pairs to give a reason using a property word. Children: Pairs say because it is absorbent.",
+        "Step 4. Teacher: Share the choices with the class. Children: Pairs show their choices to the class."
+      ],
+      "practical": {
+        "title": "Right for the job",
+        "steps": [
+          "Look at the job.",
+          "Test a material.",
+          "Say why it is best."
+        ],
+        "safety": "Work over a tray and mop spills. Use only clean safe materials and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Choose a material for one job with a helper.",
+        "extension": "Ask the child to suggest a material for a boat."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which material is best for a mop?",
+            "expected": "An absorbent one."
+          },
+          {
+            "question": "Why is plastic good for a raincoat?",
+            "expected": "It is waterproof."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses materials for a use",
+        "Gives a reason"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Tell someone at home what your shoes are made of and why.",
+      "teacherReflection": [
+        "Which children could show \"choose the best material for a job and give a reason\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BEST MATERIAL"
+        ],
+        "pictures": [
+          "An umbrella and a sponge"
+        ]
+      },
+      "activities": [
+        "Right for the job"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W06-D05",
+      "title": "Week 6 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Strong and weak",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show that they can use property words and test materials."
+      ],
+      "successCriteria": [
+        "Uses four property words",
+        "Tests a material"
+      ],
+      "previousKnowledge": "Children have explored materials by touch and sight in earlier classes and know how to look closely.",
+      "vocabulary": [
+        "hard",
+        "soft",
+        "rough",
+        "smooth",
+        "waterproof",
+        "strong"
+      ],
+      "resources": [
+        "Materials tray",
+        "Droppers and water",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we became material scientists. Choose something and tell me what it is like.\"",
+      "teacherActivities": [
+        "Ask the child to choose a material and describe it with two words.",
+        "Ask the child to test whether it is waterproof.",
+        "Ask the child to say whether it is strong or weak.",
+        "Record what they say on the checklist."
+      ],
+      "learnerActivities": [
+        "Child describes it with property words.",
+        "Child tests with a drop of water.",
+        "Child says strong or weak.",
+        "Child explains how they know."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to choose a material and describe it with two words. Children: Child describes it with property words.",
+        "Step 2. Teacher: Ask the child to test whether it is waterproof. Children: Child tests with a drop of water.",
+        "Step 3. Teacher: Ask the child to say whether it is strong or weak. Children: Child says strong or weak.",
+        "Step 4. Teacher: Record what they say on the checklist. Children: Child explains how they know."
+      ],
+      "practical": {
+        "title": "Material check",
+        "steps": [
+          "Choose a material.",
+          "Test it with water.",
+          "Say what it is like."
+        ],
+        "safety": "Work over a tray and mop spills. Use clean safe materials only."
+      },
+      "differentiation": {
+        "support": "Describe one material with a helper.",
+        "extension": "Ask the child to teach a friend how to test for waterproof."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: uses property words; tests a material for waterproof or strength; sorts materials; explains how they know.",
+        "questions": [
+          {
+            "question": "Name a hard material.",
+            "expected": "A stone or metal."
+          },
+          {
+            "question": "How do we test waterproof?",
+            "expected": "Drip water on it."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes materials",
+        "Tests materials"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about the materials around you.",
+      "teacherReflection": [
+        "Which children could show \"show that they can use property words and test materials\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Material samples"
+        ]
+      },
+      "activities": [
+        "Material check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

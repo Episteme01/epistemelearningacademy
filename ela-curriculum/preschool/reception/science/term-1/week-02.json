@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-REC-SCI-T1-W02",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 1,
+  "week": 2,
+  "title": "Our senses in detail",
+  "topic": "Senses",
+  "subtopics": [
+    "Sight and light",
+    "Hearing and smell",
+    "Taste and touch safely"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will use sight, hearing and smell to find out about things.",
+    "Children will use touch and, only with permission and after allergy checks, taste to explore safely."
+  ],
+  "vocabulary": [
+    "sight",
+    "hearing",
+    "smell",
+    "taste",
+    "touch",
+    "senses"
+  ],
+  "content": "Using sight, hearing, smell, taste and touch in more detail, and learning how to use each sense safely.",
+  "teachingActivities": "Link each sense to its body part and to a safe habit; never let children taste or smell anything unknown or strong, and check allergies and parent permission before any taste; use only familiar, teacher-prepared foods in small portions; never shine torches at faces; keep sound activities at a gentle volume; ask \"Which sense did you use?\" after every observation.",
+  "learnerActivities": "Use sight, hearing, smell, taste and touch safely and say what each one tells us.",
+  "resources": [
+    "A torch for the teacher",
+    "A bell, keys and a shaker",
+    "Safe fragrant leaves",
+    "Small tastes checked for allergies",
+    "A feely bag",
+    "Blindfold scarves",
+    "Magnifiers"
+  ],
+  "assessment": "Observe whether each child names the five senses with their body parts and says which sense helped in an observation.",
+  "expectedOutcomes": [
+    "Names each sense and the body part used.",
+    "Uses senses safely to describe things."
+  ],
+  "crossCurricular": [
+    "Literacy: describing words",
+    "Numeracy: sorting by sense",
+    "Social Habits: being gentle and kind"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T1-W02-D01",
+      "title": "Sight and light",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Senses",
+      "subtopic": "Sight and light",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that we see with our eyes and need light to see."
+      ],
+      "successCriteria": [
+        "Says we see with our eyes",
+        "Says light helps us see"
+      ],
+      "previousKnowledge": "Children can ask a question, look closely and record a finding.",
+      "vocabulary": [
+        "sight",
+        "hearing",
+        "smell",
+        "taste",
+        "touch",
+        "senses"
+      ],
+      "resources": [
+        "A dark box with a hole and a toy inside",
+        "A torch used by the teacher",
+        "Picture cards of eyes"
+      ],
+      "starter": "Say \"Close your eyes. What can you see? Now open them. What changed?\"",
+      "teacherActivities": [
+        "Ask children to close their eyes and then open them and say what changed.",
+        "Show the dark box and ask whether we can see the toy inside.",
+        "Shine the torch into the box from the side and ask what we can see now.",
+        "Say that we need light and eyes to see."
+      ],
+      "learnerActivities": [
+        "Children close and open their eyes and say what changed.",
+        "Children say they cannot see the toy.",
+        "Children say they can see the toy with light.",
+        "Children point to their eyes and say we see."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to close their eyes and then open them and say what changed. Children: Children close and open their eyes and say what changed.",
+        "Step 2. Teacher: Show the dark box and ask whether we can see the toy inside. Children: Children say they cannot see the toy.",
+        "Step 3. Teacher: Shine the torch into the box from the side and ask what we can see now. Children: Children say they can see the toy with light.",
+        "Step 4. Teacher: Say that we need light and eyes to see. Children: Children point to their eyes and say we see."
+      ],
+      "practical": {
+        "title": "Dark and light",
+        "steps": [
+          "Look into the dark box.",
+          "Look when the torch shines.",
+          "Say what changed."
+        ],
+        "safety": "Only the teacher holds the torch and never shines it at faces. Children keep hands off the torch."
+      },
+      "differentiation": {
+        "support": "Point to the toy when the light shines with a helper.",
+        "extension": "Ask the child to say why a room is hard to see in at night."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we see with?",
+            "expected": "Our eyes."
+          },
+          {
+            "question": "What helps us see in a dark place?",
+            "expected": "Light."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names eyes for seeing",
+        "Says light helps us see"
+      ],
+      "conclusion": "Cover your eyes and say goodbye.",
+      "homeConnection": "Notice what happens in a dark room at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"say that we see with our eyes and need light to see\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SEE",
+          "LIGHT"
+        ],
+        "pictures": [
+          "An eye and a torch beam"
+        ]
+      },
+      "activities": [
+        "Dark and light"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W02-D02",
+      "title": "Listening and smelling",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Senses",
+      "subtopic": "Hearing and smell",
+      "dayType": "explore",
+      "objectives": [
+        "Children will use hearing to identify sounds and smell to identify safe scents."
+      ],
+      "successCriteria": [
+        "Identifies a sound by listening",
+        "Names the sense of smell"
+      ],
+      "previousKnowledge": "Children can ask a question, look closely and record a finding.",
+      "vocabulary": [
+        "sight",
+        "hearing",
+        "smell",
+        "taste",
+        "touch",
+        "senses"
+      ],
+      "resources": [
+        "A bell, keys and a shaker behind a screen",
+        "Fresh mint and lemon grass leaves in small pots",
+        "Cards of ears and a nose"
+      ],
+      "starter": "Say \"Listen carefully with your ears. Can you tell what is making this sound behind the screen?\"",
+      "teacherActivities": [
+        "Make a sound behind the screen and ask what it could be.",
+        "Reveal the object and talk about how the ear helped.",
+        "Hold a pot of mint a safe distance away and invite children to sniff gently.",
+        "Say that the nose is for smell and ears are for hearing."
+      ],
+      "learnerActivities": [
+        "Children listen and guess the sound.",
+        "Children point to their ears.",
+        "Children sniff gently and say what they smell.",
+        "Children point to the correct body part."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Make a sound behind the screen and ask what it could be. Children: Children listen and guess the sound.",
+        "Step 2. Teacher: Reveal the object and talk about how the ear helped. Children: Children point to their ears.",
+        "Step 3. Teacher: Hold a pot of mint a safe distance away and invite children to sniff gently. Children: Children sniff gently and say what they smell.",
+        "Step 4. Teacher: Say that the nose is for smell and ears are for hearing. Children: Children point to the correct body part."
+      ],
+      "practical": {
+        "title": "Sound and smell",
+        "steps": [
+          "Listen to the sounds.",
+          "Sniff the leaf gently.",
+          "Say what you notice."
+        ],
+        "safety": "Offer only mild, familiar scents and never strong ones. Check for allergies or breathing problems first and never put items to the nose directly."
+      },
+      "differentiation": {
+        "support": "Choose a sound and point to the ear with a helper.",
+        "extension": "Ask the child to describe a smell in two words."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we hear with?",
+            "expected": "Our ears."
+          },
+          {
+            "question": "What do we smell with?",
+            "expected": "Our nose."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Identifies a sound",
+        "Names the nose for smell"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Listen to three sounds at home and smell a safe herb with an adult.",
+      "teacherReflection": [
+        "Which children could show \"use hearing to identify sounds and smell to identify safe scents\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HEAR",
+          "SMELL"
+        ],
+        "pictures": [
+          "An ear and a nose"
+        ]
+      },
+      "activities": [
+        "Sound and smell"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W02-D03",
+      "title": "Tasting and touching safely",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Senses",
+      "subtopic": "Taste and touch safely",
+      "dayType": "practise",
+      "objectives": [
+        "Children will name the tongue for taste and the skin for touch and follow the safety rules."
+      ],
+      "successCriteria": [
+        "Names the tongue for tasting",
+        "Describes how something feels"
+      ],
+      "previousKnowledge": "Children can ask a question, look closely and record a finding.",
+      "vocabulary": [
+        "sight",
+        "hearing",
+        "smell",
+        "taste",
+        "touch",
+        "senses"
+      ],
+      "resources": [
+        "A feely bag with soft and rough items",
+        "Small pieces of ripe banana and plain bread checked for allergies",
+        "Napkins"
+      ],
+      "starter": "Say \"Our skin can feel and our tongue can taste. We only taste food a grown-up gives us. Let us practise the rule.\"",
+      "teacherActivities": [
+        "Say the rule that we only taste what the teacher gives us.",
+        "Let each child feel one item in the feely bag and describe it.",
+        "Offer approved children one small tasting and ask what it tastes like.",
+        "Ask which sense was used for each one."
+      ],
+      "learnerActivities": [
+        "Children repeat the rule together.",
+        "Child feels the item and says soft or rough.",
+        "Child tastes and says sweet or plain.",
+        "Child says touch for skin and taste for tongue."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Say the rule that we only taste what the teacher gives us. Children: Children repeat the rule together.",
+        "Step 2. Teacher: Let each child feel one item in the feely bag and describe it. Children: Child feels the item and says soft or rough.",
+        "Step 3. Teacher: Offer approved children one small tasting and ask what it tastes like. Children: Child tastes and says sweet or plain.",
+        "Step 4. Teacher: Ask which sense was used for each one. Children: Child says touch for skin and taste for tongue."
+      ],
+      "practical": {
+        "title": "Feel and taste",
+        "steps": [
+          "Feel the item.",
+          "Say how it feels.",
+          "Taste only what the teacher gives."
+        ],
+        "safety": "Check allergies and parent permission first and offer only plain, soft, familiar foods in tiny pieces. Children sit down to taste and wash hands before and after."
+      },
+      "differentiation": {
+        "support": "Feel an item and say soft or rough with a helper.",
+        "extension": "Ask the child to tell the class how two things feel different."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we taste with?",
+            "expected": "Our tongue."
+          },
+          {
+            "question": "What is our safety rule for tasting?",
+            "expected": "Only taste what a grown-up gives us."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names tongue and skin",
+        "Follows the tasting rule"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Tell someone at home the safety rule about tasting.",
+      "teacherReflection": [
+        "Which children could show \"name the tongue for taste and the skin for touch and follow the safety rules\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TASTE",
+          "TOUCH"
+        ],
+        "pictures": [
+          "A tongue and a hand"
+        ]
+      },
+      "activities": [
+        "Feel and taste"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W02-D04",
+      "title": "Which sense did I use",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Senses",
+      "subtopic": "Sight and light",
+      "dayType": "apply",
+      "objectives": [
+        "Children will say which sense helped them in each mystery activity."
+      ],
+      "successCriteria": [
+        "Matches a sense to an activity",
+        "Explains how they know"
+      ],
+      "previousKnowledge": "Children can ask a question, look closely and record a finding.",
+      "vocabulary": [
+        "sight",
+        "hearing",
+        "smell",
+        "taste",
+        "touch",
+        "senses"
+      ],
+      "resources": [
+        "Five station cards",
+        "A bell",
+        "A feely bag",
+        "Picture cards of the five senses",
+        "Mint leaves"
+      ],
+      "starter": "Say \"Today there are five stations. At each one you must tell me which sense helped you.\"",
+      "teacherActivities": [
+        "Explain the five stations: look, listen, smell, feel and taste picture.",
+        "Let groups visit each station for a short time.",
+        "At the end, ask each group which sense helped at each station.",
+        "Ask them to explain how they know."
+      ],
+      "learnerActivities": [
+        "Children say the five sense names.",
+        "Groups try each station gently.",
+        "Groups match senses to the stations.",
+        "Children say because I used my eyes or ears."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the five stations: look, listen, smell, feel and taste picture. Children: Children say the five sense names.",
+        "Step 2. Teacher: Let groups visit each station for a short time. Children: Groups try each station gently.",
+        "Step 3. Teacher: At the end, ask each group which sense helped at each station. Children: Groups match senses to the stations.",
+        "Step 4. Teacher: Ask them to explain how they know. Children: Children say because I used my eyes or ears."
+      ],
+      "practical": {
+        "title": "Five senses stations",
+        "steps": [
+          "Try each station.",
+          "Choose the sense.",
+          "Say how you know."
+        ],
+        "safety": "Use only mild safe scents and objects. The taste station uses a picture only. Wash hands at the end."
+      },
+      "differentiation": {
+        "support": "Match one sense card to an activity with a helper.",
+        "extension": "Ask the child to make up a sense riddle for a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which sense do you use to hear a bell?",
+            "expected": "Hearing."
+          },
+          {
+            "question": "Which sense told you the leaf was smooth?",
+            "expected": "Touch."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Matches senses to activities",
+        "Explains how they know"
+      ],
+      "conclusion": "Wave goodbye with a smile.",
+      "homeConnection": "Play a senses riddle game with your family.",
+      "teacherReflection": [
+        "Which children could show \"say which sense helped them in each mystery activity\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FIVE SENSES"
+        ],
+        "pictures": [
+          "Five sense pictures"
+        ]
+      },
+      "activities": [
+        "Five senses stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W02-D05",
+      "title": "Week 2 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Senses",
+      "subtopic": "Taste and touch safely",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show that they can name each sense, its body part and one safe rule."
+      ],
+      "successCriteria": [
+        "Names the five senses",
+        "Says one safety rule"
+      ],
+      "previousKnowledge": "Children can ask a question, look closely and record a finding.",
+      "vocabulary": [
+        "sight",
+        "hearing",
+        "smell",
+        "taste",
+        "touch",
+        "senses"
+      ],
+      "resources": [
+        "Picture cards of eyes, ears, nose, tongue and hand",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about our senses. Show me which body part goes with each one.\"",
+      "teacherActivities": [
+        "Hold up each body part card and ask which sense it is.",
+        "Ask the child to say what each sense helps them find out.",
+        "Ask one safety rule about smelling or tasting.",
+        "Note what each child says on the checklist."
+      ],
+      "learnerActivities": [
+        "Child says the sense for each card.",
+        "Child says what each sense tells them.",
+        "Child says a safe rule.",
+        "Child answers calmly."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Hold up each body part card and ask which sense it is. Children: Child says the sense for each card.",
+        "Step 2. Teacher: Ask the child to say what each sense helps them find out. Children: Child says what each sense tells them.",
+        "Step 3. Teacher: Ask one safety rule about smelling or tasting. Children: Child says a safe rule.",
+        "Step 4. Teacher: Note what each child says on the checklist. Children: Child answers calmly."
+      ],
+      "practical": {
+        "title": "Senses match",
+        "steps": [
+          "Point to the eyes.",
+          "Say the sense.",
+          "Say one safety rule."
+        ],
+        "safety": "Use only picture cards today and no food or smells. Remind children of the tasting rule."
+      },
+      "differentiation": {
+        "support": "Point to the body part for one sense with a helper.",
+        "extension": "Ask the child to teach a friend the five senses."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names the five senses; links each sense to a body part; says one safety rule; explains which sense they used.",
+        "questions": [
+          {
+            "question": "Name the five senses.",
+            "expected": "Sight, hearing, smell, taste and touch."
+          },
+          {
+            "question": "Which sense do we use to see?",
+            "expected": "Sight with our eyes."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names five senses",
+        "Says a safety rule"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family the five senses and where they live.",
+      "teacherReflection": [
+        "Which children could show \"show that they can name each sense, its body part and one safe rule\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A face with five senses"
+        ]
+      },
+      "activities": [
+        "Senses match"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

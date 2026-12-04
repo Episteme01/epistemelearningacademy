@@ -1,0 +1,606 @@
+{
+  "id": "ELA-PS-REC-SCI-T1-W07",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 1,
+  "week": 7,
+  "title": "Changing materials",
+  "topic": "Materials",
+  "subtopics": [
+    "Melting and freezing",
+    "Mixing and dissolving",
+    "Squashing, bending and stretching"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will watch ice melt and say what happens.",
+    "Children will mix things in water and squash, bend or stretch some materials to see how they change."
+  ],
+  "vocabulary": [
+    "melt",
+    "freeze",
+    "mix",
+    "dissolve",
+    "squash",
+    "stretch"
+  ],
+  "content": "How materials change when melted, frozen, mixed, dissolved, squashed, bent and stretched.",
+  "teachingActivities": "Use only the teacher to handle ice, warm water and heat sources, and keep everything cool or at room temperature for children; let children observe, touch cool items and describe the change; use words melt, freeze, dissolve, squash, bend and stretch; check allergies before any food; accept predictions before each change and revisit them afterwards.",
+  "learnerActivities": "Say how materials change when they are melted, frozen, mixed, dissolved, squashed, bent or stretched.",
+  "resources": [
+    "Ice cubes in a bowl",
+    "Sugar, salt and sand",
+    "Clear cups and spoons",
+    "Playdough",
+    "Elastic bands",
+    "Sponges",
+    "Towels"
+  ],
+  "assessment": "Observe whether each child describes at least two changes and says whether the change can be undone.",
+  "expectedOutcomes": [
+    "Describes what happens when materials change.",
+    "Tests squashing, bending and mixing."
+  ],
+  "crossCurricular": [
+    "Literacy: action words",
+    "Numeracy: timing and counting",
+    "Social Habits: waiting and watching"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T1-W07-D01",
+      "title": "Ice melts and water freezes",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Melting and freezing",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that ice melts to water when it gets warm."
+      ],
+      "successCriteria": [
+        "Says ice melts when warm",
+        "Says what melting means"
+      ],
+      "previousKnowledge": "Children can describe materials and test whether they are waterproof, absorbent, strong or weak.",
+      "vocabulary": [
+        "melt",
+        "freeze",
+        "mix",
+        "dissolve",
+        "squash",
+        "stretch"
+      ],
+      "resources": [
+        "Ice cubes in a bowl",
+        "Two clear dishes",
+        "A towel",
+        "A puppet"
+      ],
+      "starter": "Say \"I have something very cold here. Touch the bowl gently. What is inside and what will happen if we wait?\"",
+      "teacherActivities": [
+        "Show an ice cube and let children touch the outside of the bowl.",
+        "Put an ice cube in a dish in the sun and one in the shade.",
+        "Watch the ice and note changes at times.",
+        "Explain that melting is when a solid turns into a liquid."
+      ],
+      "learnerActivities": [
+        "Children say the bowl is cold.",
+        "Children predict which will melt first.",
+        "Children say what they see happening.",
+        "Children say melt and point to the water."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show an ice cube and let children touch the outside of the bowl. Children: Children say the bowl is cold.",
+        "Step 2. Teacher: Put an ice cube in a dish in the sun and one in the shade. Children: Children predict which will melt first.",
+        "Step 3. Teacher: Watch the ice and note changes at times. Children: Children say what they see happening.",
+        "Step 4. Teacher: Explain that melting is when a solid turns into a liquid. Children: Children say melt and point to the water."
+      ],
+      "practical": {
+        "title": "Watch it melt",
+        "steps": [
+          "Look at the ice.",
+          "Watch it in the dish.",
+          "Say what changed."
+        ],
+        "safety": "Only the teacher handles ice and children touch only the outside of a cool bowl. Mop spills at once."
+      },
+      "differentiation": {
+        "support": "Watch the ice and say water with a helper.",
+        "extension": "Ask the child to say why ice melts quicker in the sun."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What happens to ice when it is warm?",
+            "expected": "It melts."
+          },
+          {
+            "question": "What does ice turn into?",
+            "expected": "Water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says ice melts",
+        "Watches and describes a change"
+      ],
+      "conclusion": "Wave goodbye to the ice.",
+      "homeConnection": "Notice ice melting in a drink at home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"say that ice melts to water when it gets warm\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MELT",
+          "FREEZE"
+        ],
+        "pictures": [
+          "An ice cube melting"
+        ]
+      },
+      "activities": [
+        "Watch it melt"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W07-D02",
+      "title": "Mixing and dissolving",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Mixing and dissolving",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find out which materials dissolve in water and which do not."
+      ],
+      "successCriteria": [
+        "Stirs and watches a mixture",
+        "Says dissolve or does not dissolve"
+      ],
+      "previousKnowledge": "Children can describe materials and test whether they are waterproof, absorbent, strong or weak.",
+      "vocabulary": [
+        "melt",
+        "freeze",
+        "mix",
+        "dissolve",
+        "squash",
+        "stretch"
+      ],
+      "resources": [
+        "Three clear cups of water",
+        "Sugar, salt and sand in small spoons",
+        "Stirring spoons",
+        "A tray"
+      ],
+      "starter": "Say \"I will put sugar in water and stir. Where do you think the sugar will go?\"",
+      "teacherActivities": [
+        "Stir sugar into one cup and ask what we notice.",
+        "Repeat with salt and with sand and compare.",
+        "Explain that when something mixes into the water and cannot be seen it has dissolved.",
+        "Sort the materials into dissolve and does not dissolve."
+      ],
+      "learnerActivities": [
+        "Children say the sugar disappears.",
+        "Children say what happened for each one.",
+        "Children say the word dissolve.",
+        "Children sort the three items."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Stir sugar into one cup and ask what we notice. Children: Children say the sugar disappears.",
+        "Step 2. Teacher: Repeat with salt and with sand and compare. Children: Children say what happened for each one.",
+        "Step 3. Teacher: Explain that when something mixes into the water and cannot be seen it has dissolved. Children: Children say the word dissolve.",
+        "Step 4. Teacher: Sort the materials into dissolve and does not dissolve. Children: Children sort the three items."
+      ],
+      "practical": {
+        "title": "Stir and see",
+        "steps": [
+          "Add one thing to water.",
+          "Stir it slowly.",
+          "Say what happens."
+        ],
+        "safety": "Nothing is tasted or drunk and the teacher checks allergies even for tasting nothing. Work over a tray and mop spills."
+      },
+      "differentiation": {
+        "support": "Stir sugar with a helper and say gone.",
+        "extension": "Ask the child to predict what will happen with flour."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What happened to the sugar?",
+            "expected": "It dissolved."
+          },
+          {
+            "question": "What did not dissolve?",
+            "expected": "The sand."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes dissolving",
+        "Sorts by what dissolves"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Watch sugar dissolve in a drink and tell someone.",
+      "teacherReflection": [
+        "Which children could show \"find out which materials dissolve in water and which do not\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DISSOLVE",
+          "MIX"
+        ],
+        "pictures": [
+          "A spoon in a cup"
+        ]
+      },
+      "activities": [
+        "Stir and see"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W07-D03",
+      "title": "Squash, bend and stretch",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Squashing, bending and stretching",
+      "dayType": "practise",
+      "objectives": [
+        "Children will change materials by squashing, bending and stretching and describe what happens."
+      ],
+      "successCriteria": [
+        "Changes a material by squashing",
+        "Says which materials stretch"
+      ],
+      "previousKnowledge": "Children can describe materials and test whether they are waterproof, absorbent, strong or weak.",
+      "vocabulary": [
+        "melt",
+        "freeze",
+        "mix",
+        "dissolve",
+        "squash",
+        "stretch"
+      ],
+      "resources": [
+        "Playdough",
+        "Sponges",
+        "Elastic bands",
+        "Pipe cleaners",
+        "A tray"
+      ],
+      "starter": "Say \"Some materials can change shape when we push or pull. Let us try with our hands.\"",
+      "teacherActivities": [
+        "Show playdough and squash it and then roll it back.",
+        "Pass round pipe cleaners to bend and ask what happens.",
+        "Let children gently stretch an elastic band held by the teacher.",
+        "Ask which materials went back to their shape and which did not."
+      ],
+      "learnerActivities": [
+        "Children squash and roll playdough.",
+        "Children bend and say it keeps its shape.",
+        "Children watch the band stretch and spring back.",
+        "Children sort the materials into two groups."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show playdough and squash it and then roll it back. Children: Children squash and roll playdough.",
+        "Step 2. Teacher: Pass round pipe cleaners to bend and ask what happens. Children: Children bend and say it keeps its shape.",
+        "Step 3. Teacher: Let children gently stretch an elastic band held by the teacher. Children: Children watch the band stretch and spring back.",
+        "Step 4. Teacher: Ask which materials went back to their shape and which did not. Children: Children sort the materials into two groups."
+      ],
+      "practical": {
+        "title": "Change the shape",
+        "steps": [
+          "Squash the dough.",
+          "Bend the pipe cleaner.",
+          "Say what changed."
+        ],
+        "safety": "The teacher alone holds and stretches elastic bands, and children keep faces away. Wash hands after playdough."
+      },
+      "differentiation": {
+        "support": "Squash the dough with a helper.",
+        "extension": "Ask the child to find a material that stretches and springs back."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What happens when we squash dough?",
+            "expected": "It changes shape."
+          },
+          {
+            "question": "Which material stretched?",
+            "expected": "The elastic band."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Changes materials",
+        "Describes the change"
+      ],
+      "conclusion": "Tidy up and say goodbye.",
+      "homeConnection": "Squash and stretch something at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"change materials by squashing, bending and stretching and describe what happens\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SQUASH",
+          "BEND",
+          "STRETCH"
+        ],
+        "pictures": [
+          "Squashing playdough"
+        ]
+      },
+      "activities": [
+        "Change the shape"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W07-D04",
+      "title": "Changes all around",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Melting and freezing",
+      "dayType": "apply",
+      "objectives": [
+        "Children will sort changes into those that can be undone and those that cannot."
+      ],
+      "successCriteria": [
+        "Sorts a change as undone or not",
+        "Explains with an example"
+      ],
+      "previousKnowledge": "Children can describe materials and test whether they are waterproof, absorbent, strong or weak.",
+      "vocabulary": [
+        "melt",
+        "freeze",
+        "mix",
+        "dissolve",
+        "squash",
+        "stretch"
+      ],
+      "resources": [
+        "Picture cards of ice melting, sugar dissolving, bending a straw and tearing paper",
+        "Two baskets"
+      ],
+      "starter": "Say \"Some changes can go back and some cannot. Think about ice and paper. Which can go back?\"",
+      "teacherActivities": [
+        "Show the picture cards and talk about each change.",
+        "Ask which changes can be undone, such as freezing water again.",
+        "Ask which changes cannot be undone, such as tearing paper.",
+        "Sort all cards into two baskets."
+      ],
+      "learnerActivities": [
+        "Children say what changed in each picture.",
+        "Children choose a change that can be undone.",
+        "Children choose a change that cannot be undone.",
+        "Children sort cards into two baskets."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the picture cards and talk about each change. Children: Children say what changed in each picture.",
+        "Step 2. Teacher: Ask which changes can be undone, such as freezing water again. Children: Children choose a change that can be undone.",
+        "Step 3. Teacher: Ask which changes cannot be undone, such as tearing paper. Children: Children choose a change that cannot be undone.",
+        "Step 4. Teacher: Sort all cards into two baskets. Children: Children sort cards into two baskets."
+      ],
+      "practical": {
+        "title": "Undo it",
+        "steps": [
+          "Look at the picture.",
+          "Say what changed.",
+          "Choose the basket."
+        ],
+        "safety": "Use picture cards only. Keep any real ice with the teacher and mop spills."
+      },
+      "differentiation": {
+        "support": "Sort two cards with a helper.",
+        "extension": "Ask the child to give a new example of each type of change."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Can ice melting be undone?",
+            "expected": "Yes if we freeze it again."
+          },
+          {
+            "question": "Can torn paper be mended?",
+            "expected": "No it cannot be undone."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts changes",
+        "Gives an example"
+      ],
+      "conclusion": "Wave goodbye like a scientist.",
+      "homeConnection": "Find a change that can be undone at home.",
+      "teacherReflection": [
+        "Which children could show \"sort changes into those that can be undone and those that cannot\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CHANGES"
+        ],
+        "pictures": [
+          "Melting ice and torn paper"
+        ]
+      },
+      "activities": [
+        "Undo it"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W07-D05",
+      "title": "Week 7 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Mixing and dissolving",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show that they can name changes to materials and describe what happens."
+      ],
+      "successCriteria": [
+        "Names two changes",
+        "Says if a change can be undone"
+      ],
+      "previousKnowledge": "Children can describe materials and test whether they are waterproof, absorbent, strong or weak.",
+      "vocabulary": [
+        "melt",
+        "freeze",
+        "mix",
+        "dissolve",
+        "squash",
+        "stretch"
+      ],
+      "resources": [
+        "Ice cube in a dish",
+        "Sugar and water",
+        "Playdough",
+        "A checklist"
+      ],
+      "starter": "Say \"We have been changing materials all week. Show me one change and tell me what happens.\"",
+      "teacherActivities": [
+        "Ask the child to show a change such as squashing playdough.",
+        "Ask what happened to the ice earlier.",
+        "Ask what dissolving means.",
+        "Record what the child says."
+      ],
+      "learnerActivities": [
+        "Child shows a change.",
+        "Child says it melted.",
+        "Child says the sugar mixes in and cannot be seen.",
+        "Child says if a change can be undone."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to show a change such as squashing playdough. Children: Child shows a change.",
+        "Step 2. Teacher: Ask what happened to the ice earlier. Children: Child says it melted.",
+        "Step 3. Teacher: Ask what dissolving means. Children: Child says the sugar mixes in and cannot be seen.",
+        "Step 4. Teacher: Record what the child says. Children: Child says if a change can be undone."
+      ],
+      "practical": {
+        "title": "Change check",
+        "steps": [
+          "Show a change.",
+          "Say what happened.",
+          "Say if it can go back."
+        ],
+        "safety": "Teacher handles the ice. Mop spills and wash hands after."
+      },
+      "differentiation": {
+        "support": "Show one change with a helper.",
+        "extension": "Ask the child to explain dissolving to a friend."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names changes such as melting and dissolving; describes what happens; says whether a change can be undone; makes a prediction.",
+        "questions": [
+          {
+            "question": "What is melting?",
+            "expected": "A solid turning to liquid."
+          },
+          {
+            "question": "Name something that dissolves.",
+            "expected": "Sugar or salt."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names changes",
+        "Says if a change can be undone"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how ice changes.",
+      "teacherReflection": [
+        "Which children could show \"show that they can name changes to materials and describe what happens\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Changing materials"
+        ]
+      },
+      "activities": [
+        "Change check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

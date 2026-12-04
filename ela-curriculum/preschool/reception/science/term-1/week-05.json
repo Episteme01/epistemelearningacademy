@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-REC-SCI-T1-W05",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 1,
+  "week": 5,
+  "title": "Healthy habits",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Washing hands properly",
+    "Teeth and rest",
+    "Staying safe at home and school"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will wash their hands properly and explain why.",
+    "Children will talk about caring for teeth, resting and staying safe."
+  ],
+  "vocabulary": [
+    "wash",
+    "soap",
+    "teeth",
+    "rest",
+    "safe",
+    "germs"
+  ],
+  "content": "Washing hands properly, caring for teeth and resting, and staying safe at home and school.",
+  "teachingActivities": "Use this consolidation week to practise real habits, not only talk about them; teach hand washing with the same steps every time and use clean water and soap safely with the floor mopped; use a toy tooth and brush for modelling rather than sharing real brushes; link rest to sleep and quiet time; keep safety messages positive and avoid frightening children; remind them to tell a trusted adult when they feel unsafe.",
+  "learnerActivities": "Wash hands properly, care for teeth and rest, and name safe habits at home and school.",
+  "resources": [
+    "Soap and clean water in a bowl",
+    "A towel",
+    "A large toy tooth and brush",
+    "Pictures of bedtime",
+    "Safety picture cards",
+    "A hand-washing steps poster",
+    "Mops"
+  ],
+  "assessment": "Observe whether each child follows the hand-washing steps, says one way to care for teeth and names a safe habit.",
+  "expectedOutcomes": [
+    "Washes hands properly.",
+    "Names healthy habits and safety rules."
+  ],
+  "crossCurricular": [
+    "Literacy: sequencing steps",
+    "Numeracy: counting twenty seconds",
+    "Social Habits: safe habits and helping adults"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T1-W05-D01",
+      "title": "Washing hands properly",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Washing hands properly",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will follow the steps to wash their hands properly and say why it matters."
+      ],
+      "successCriteria": [
+        "Follows the hand-washing steps",
+        "Says why we wash hands"
+      ],
+      "previousKnowledge": "Children know about the senses, the body and healthy food and water.",
+      "vocabulary": [
+        "wash",
+        "soap",
+        "teeth",
+        "rest",
+        "safe",
+        "germs"
+      ],
+      "resources": [
+        "Soap and clean water in a bowl",
+        "A clean towel",
+        "A hand-washing steps poster",
+        "A mop"
+      ],
+      "starter": "Say \"Show me your hands. Germs are too small to see, so we wash them to stay well. What are the steps?\"",
+      "teacherActivities": [
+        "Show the poster and say the steps: wet, soap, rub, rinse and dry.",
+        "Model the steps slowly and sing a short song for twenty seconds.",
+        "Let children wash in turns at the bowl while others rehearse.",
+        "Ask when we should wash hands, such as before eating and after the toilet."
+      ],
+      "learnerActivities": [
+        "Children say each step with actions.",
+        "Children copy the steps in the air.",
+        "Child washes hands with the steps.",
+        "Children name times to wash hands."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the poster and say the steps: wet, soap, rub, rinse and dry. Children: Children say each step with actions.",
+        "Step 2. Teacher: Model the steps slowly and sing a short song for twenty seconds. Children: Children copy the steps in the air.",
+        "Step 3. Teacher: Let children wash in turns at the bowl while others rehearse. Children: Child washes hands with the steps.",
+        "Step 4. Teacher: Ask when we should wash hands, such as before eating and after the toilet. Children: Children name times to wash hands."
+      ],
+      "practical": {
+        "title": "Wash well",
+        "steps": [
+          "Wet your hands.",
+          "Rub with soap.",
+          "Rinse and dry."
+        ],
+        "safety": "Use mild soap and clean water and mop spills at once to prevent slips. Keep soap away from eyes and mouths."
+      },
+      "differentiation": {
+        "support": "Rub hands with soap with a helper.",
+        "extension": "Ask the child to teach the steps to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do we wash hands?",
+            "expected": "To get rid of germs."
+          },
+          {
+            "question": "When do we wash hands?",
+            "expected": "Before eating and after the toilet."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Follows hand-washing steps",
+        "Says why we wash hands"
+      ],
+      "conclusion": "Dry hands and say goodbye.",
+      "homeConnection": "Wash your hands properly at home and teach someone the steps.",
+      "teacherReflection": [
+        "Which children could show \"follow the steps to wash their hands properly and say why it matters\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WASH",
+          "GERMS"
+        ],
+        "pictures": [
+          "A child washing hands"
+        ]
+      },
+      "activities": [
+        "Wash well"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W05-D02",
+      "title": "Teeth and rest",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Teeth and rest",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will say how to care for teeth and why rest and sleep are important."
+      ],
+      "successCriteria": [
+        "Says how to care for teeth",
+        "Says why we need sleep"
+      ],
+      "previousKnowledge": "Children know about the senses, the body and healthy food and water.",
+      "vocabulary": [
+        "wash",
+        "soap",
+        "teeth",
+        "rest",
+        "safe",
+        "germs"
+      ],
+      "resources": [
+        "A large toy tooth and a brush",
+        "Picture cards of sweets and fruit",
+        "A bedtime picture"
+      ],
+      "starter": "Say \"Open and show me your teeth. What do we use our teeth for? How can we look after them?\"",
+      "teacherActivities": [
+        "Show the toy tooth and demonstrate brushing in small circles.",
+        "Sort picture cards into foods that are kind to teeth and foods that need care.",
+        "Show the bedtime picture and ask why we need sleep.",
+        "Say the habits again: brush, eat well and sleep."
+      ],
+      "learnerActivities": [
+        "Children copy brushing in the air.",
+        "Children sort the pictures.",
+        "Children say sleep helps us grow and rest.",
+        "Children repeat the three habits with actions."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the toy tooth and demonstrate brushing in small circles. Children: Children copy brushing in the air.",
+        "Step 2. Teacher: Sort picture cards into foods that are kind to teeth and foods that need care. Children: Children sort the pictures.",
+        "Step 3. Teacher: Show the bedtime picture and ask why we need sleep. Children: Children say sleep helps us grow and rest.",
+        "Step 4. Teacher: Say the habits again: brush, eat well and sleep. Children: Children repeat the three habits with actions."
+      ],
+      "practical": {
+        "title": "Care for teeth",
+        "steps": [
+          "Brush the toy tooth.",
+          "Sort kind foods.",
+          "Say why sleep matters."
+        ],
+        "safety": "Never share toothbrushes and use only the toy brush. Keep sweet items as pictures only."
+      },
+      "differentiation": {
+        "support": "Brush the toy tooth with a helper.",
+        "extension": "Ask the child to plan a bedtime routine."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we care for our teeth?",
+            "expected": "Brush them and eat well."
+          },
+          {
+            "question": "Why do we sleep?",
+            "expected": "To rest and grow."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names ways to care for teeth",
+        "Says why sleep matters"
+      ],
+      "conclusion": "Yawn and say goodbye.",
+      "homeConnection": "Brush your teeth at home and tell us about your bedtime.",
+      "teacherReflection": [
+        "Which children could show \"say how to care for teeth and why rest and sleep are important\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEETH",
+          "SLEEP"
+        ],
+        "pictures": [
+          "A tooth and a toothbrush"
+        ]
+      },
+      "activities": [
+        "Care for teeth"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W05-D03",
+      "title": "Safe at home and school",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Staying safe at home and school",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will name safe habits and say who to tell when they feel unsafe."
+      ],
+      "successCriteria": [
+        "Names a safe habit",
+        "Says who they can tell"
+      ],
+      "previousKnowledge": "Children know about the senses, the body and healthy food and water.",
+      "vocabulary": [
+        "wash",
+        "soap",
+        "teeth",
+        "rest",
+        "safe",
+        "germs"
+      ],
+      "resources": [
+        "Picture cards of safe and unsafe situations",
+        "A puppet",
+        "A trusted adults poster"
+      ],
+      "starter": "Say \"Grown-ups help keep us safe and we can help too. Let us look at some pictures and decide what is safe.\"",
+      "teacherActivities": [
+        "Show a picture of a child walking calmly and one running with scissors.",
+        "Talk about safe habits such as holding hands near the road.",
+        "Ask who we can tell when we feel unsafe, such as a teacher or a parent.",
+        "Practise telling a grown-up with the puppet."
+      ],
+      "learnerActivities": [
+        "Children say which is safe.",
+        "Children name a safe habit.",
+        "Children say a trusted adult.",
+        "Child tells the puppet they need help."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture of a child walking calmly and one running with scissors. Children: Children say which is safe.",
+        "Step 2. Teacher: Talk about safe habits such as holding hands near the road. Children: Children name a safe habit.",
+        "Step 3. Teacher: Ask who we can tell when we feel unsafe, such as a teacher or a parent. Children: Children say a trusted adult.",
+        "Step 4. Teacher: Practise telling a grown-up with the puppet. Children: Child tells the puppet they need help."
+      ],
+      "practical": {
+        "title": "Safe or not",
+        "steps": [
+          "Look at the picture.",
+          "Say safe or unsafe.",
+          "Say who to tell."
+        ],
+        "safety": "Use only gentle pictures and avoid frightening ones. Remind children that telling a trusted adult is always right."
+      },
+      "differentiation": {
+        "support": "Say safe or unsafe for one picture with a helper.",
+        "extension": "Ask the child to make up a safety rule for the class."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name one safe habit.",
+            "expected": "Hold hands near the road."
+          },
+          {
+            "question": "Who do you tell when you feel unsafe?",
+            "expected": "A trusted adult."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names safe habits",
+        "Names trusted adults"
+      ],
+      "conclusion": "Say we are safe and wave goodbye.",
+      "homeConnection": "Talk with an adult about three safety rules at home.",
+      "teacherReflection": [
+        "Which children could show \"name safe habits and say who to tell when they feel unsafe\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SAFE",
+          "TELL"
+        ],
+        "pictures": [
+          "A child holding hands"
+        ]
+      },
+      "activities": [
+        "Safe or not"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W05-D04",
+      "title": "Healthy habits plan",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Washing hands properly",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a class plan of healthy habits using hand washing, teeth, rest and safety."
+      ],
+      "successCriteria": [
+        "Chooses healthy habits for a plan",
+        "Explains one habit"
+      ],
+      "previousKnowledge": "Children know about the senses, the body and healthy food and water.",
+      "vocabulary": [
+        "wash",
+        "soap",
+        "teeth",
+        "rest",
+        "safe",
+        "germs"
+      ],
+      "resources": [
+        "A large chart",
+        "Pictures of the habits",
+        "Glue",
+        "Crayons"
+      ],
+      "starter": "Say \"We have learnt lots of healthy habits. Let us make a plan for our class.\"",
+      "teacherActivities": [
+        "Show the habit pictures and ask which ones to put on the plan.",
+        "Ask groups to make one part of the plan with pictures and words.",
+        "Put the parts together on the chart.",
+        "Read the plan together and say we will follow it."
+      ],
+      "learnerActivities": [
+        "Children choose habits for the plan.",
+        "Groups make a plan part.",
+        "Children place their part on the chart.",
+        "Children say the plan together."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the habit pictures and ask which ones to put on the plan. Children: Children choose habits for the plan.",
+        "Step 2. Teacher: Ask groups to make one part of the plan with pictures and words. Children: Groups make a plan part.",
+        "Step 3. Teacher: Put the parts together on the chart. Children: Children place their part on the chart.",
+        "Step 4. Teacher: Read the plan together and say we will follow it. Children: Children say the plan together."
+      ],
+      "practical": {
+        "title": "Our habits plan",
+        "steps": [
+          "Choose a habit.",
+          "Draw it on paper.",
+          "Place it on the chart."
+        ],
+        "safety": "Use only paper, crayons and glue sticks. Keep sharp tools with the teacher and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Choose a habit picture with a helper.",
+        "extension": "Ask the child to write a label for a habit."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name one habit on the plan.",
+            "expected": "Wash hands or brush teeth."
+          },
+          {
+            "question": "Why do we have a plan?",
+            "expected": "To stay healthy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a habits plan",
+        "Explains a habit"
+      ],
+      "conclusion": "Say thank you and goodbye.",
+      "homeConnection": "Share our healthy habits plan with your family.",
+      "teacherReflection": [
+        "Which children could show \"make a class plan of healthy habits using hand washing, teeth, rest and safety\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "OUR PLAN"
+        ],
+        "pictures": [
+          "A healthy habits chart"
+        ]
+      },
+      "activities": [
+        "Our habits plan"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W05-D05",
+      "title": "Week 5 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Teeth and rest",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show healthy habits for hands, teeth, rest and safety."
+      ],
+      "successCriteria": [
+        "Follows the hand-washing steps",
+        "Names a safe habit"
+      ],
+      "previousKnowledge": "Children know about the senses, the body and healthy food and water.",
+      "vocabulary": [
+        "wash",
+        "soap",
+        "teeth",
+        "rest",
+        "safe",
+        "germs"
+      ],
+      "resources": [
+        "Soap and water",
+        "Toy tooth",
+        "Safety cards",
+        "A checklist"
+      ],
+      "starter": "Say \"We have a week of healthy habits behind us. Show me how you wash your hands and look after yourself.\"",
+      "teacherActivities": [
+        "Ask the child to show the hand-washing steps.",
+        "Ask how to look after teeth.",
+        "Ask why sleep is important.",
+        "Ask one way to be safe and note it."
+      ],
+      "learnerActivities": [
+        "Child shows the washing steps.",
+        "Child says brush and eat well.",
+        "Child says it helps us rest and grow.",
+        "Child names a safe habit."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to show the hand-washing steps. Children: Child shows the washing steps.",
+        "Step 2. Teacher: Ask how to look after teeth. Children: Child says brush and eat well.",
+        "Step 3. Teacher: Ask why sleep is important. Children: Child says it helps us rest and grow.",
+        "Step 4. Teacher: Ask one way to be safe and note it. Children: Child names a safe habit."
+      ],
+      "practical": {
+        "title": "Habits check",
+        "steps": [
+          "Wash your hands.",
+          "Say how to care for teeth.",
+          "Say a safe habit."
+        ],
+        "safety": "Use mild soap and mop spills. Stay near the child at the bowl."
+      },
+      "differentiation": {
+        "support": "Wash hands with a helper.",
+        "extension": "Ask the child to teach a friend to wash hands."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: follows the hand-washing steps; says how to care for teeth; says why we rest; names a safe habit.",
+        "questions": [
+          {
+            "question": "Name a step of hand washing.",
+            "expected": "Wet, soap, rub, rinse or dry."
+          },
+          {
+            "question": "Name a safe habit.",
+            "expected": "Hold hands near the road."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Follows healthy habits",
+        "Names a safe habit"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Practise your healthy habits at home every day.",
+      "teacherReflection": [
+        "Which children could show \"show healthy habits for hands, teeth, rest and safety\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A healthy child"
+        ]
+      },
+      "activities": [
+        "Habits check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

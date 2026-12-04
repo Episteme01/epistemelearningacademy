@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-REC-SCI-T1-W08",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 1,
+  "week": 8,
+  "title": "Floating and sinking",
+  "topic": "Materials",
+  "subtopics": [
+    "Predicting float or sink",
+    "Testing materials",
+    "Making a boat"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will predict and test whether objects float or sink.",
+    "Children will design and test a boat that floats and carries a load."
+  ],
+  "vocabulary": [
+    "float",
+    "sink",
+    "predict",
+    "test",
+    "boat",
+    "heavy"
+  ],
+  "content": "Predicting, testing and explaining why things float or sink, and making a simple boat.",
+  "teachingActivities": "Use water in shallow trays or basins with an adult always present and never leave children alone with water; keep the floor mopped and aprons on; ask children to predict first and record with a float or sink chart; avoid saying that heavy things sink and light things float because size and shape also matter; test fairly by using the same water and dropping gently; use only clean small items that cannot be swallowed.",
+  "learnerActivities": "Predict, test and sort things that float or sink and make a boat that floats.",
+  "resources": [
+    "A large basin of water",
+    "A cork, a stone, a coin-sized counter, a leaf, a plastic spoon and a sponge",
+    "Foil",
+    "Playdough",
+    "Paper cups",
+    "A prediction chart",
+    "Towels and a mop"
+  ],
+  "assessment": "Observe whether each child predicts before testing, sorts items into float and sink and explains what makes a boat float.",
+  "expectedOutcomes": [
+    "Predicts and tests float and sink.",
+    "Makes and tests a boat."
+  ],
+  "crossCurricular": [
+    "Literacy: prediction sentences",
+    "Numeracy: counting and sorting",
+    "Social Habits: sharing equipment"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T1-W08-D01",
+      "title": "Will it float",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Predicting float or sink",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will predict whether an object will float or sink before it is tested."
+      ],
+      "successCriteria": [
+        "Says I think it will float or sink",
+        "Gives a reason"
+      ],
+      "previousKnowledge": "Children have tested materials and observed changes.",
+      "vocabulary": [
+        "float",
+        "sink",
+        "predict",
+        "test",
+        "boat",
+        "heavy"
+      ],
+      "resources": [
+        "A basin of water",
+        "A cork, a stone and a leaf",
+        "A prediction chart",
+        "A puppet"
+      ],
+      "starter": "Say \"A prediction is a clever guess. I think the cork will float. What do you think? Why?\"",
+      "teacherActivities": [
+        "Show the cork, stone and leaf and ask for predictions.",
+        "Record each prediction on the chart with a tick.",
+        "Test each object gently in the basin.",
+        "Compare the results with the predictions."
+      ],
+      "learnerActivities": [
+        "Children predict float or sink.",
+        "Children vote with a tick.",
+        "Children watch and say what happens.",
+        "Children say which predictions were right."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the cork, stone and leaf and ask for predictions. Children: Children predict float or sink.",
+        "Step 2. Teacher: Record each prediction on the chart with a tick. Children: Children vote with a tick.",
+        "Step 3. Teacher: Test each object gently in the basin. Children: Children watch and say what happens.",
+        "Step 4. Teacher: Compare the results with the predictions. Children: Children say which predictions were right."
+      ],
+      "practical": {
+        "title": "Float or sink",
+        "steps": [
+          "Look at the object.",
+          "Say your prediction.",
+          "Watch the test."
+        ],
+        "safety": "An adult stays at the basin and the floor is mopped at once. Use only large clean items that cannot be swallowed."
+      },
+      "differentiation": {
+        "support": "Say float or sink for one object with a helper.",
+        "extension": "Ask the child to give a reason for a prediction."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a prediction?",
+            "expected": "A clever guess before a test."
+          },
+          {
+            "question": "Did the stone float?",
+            "expected": "No it sank."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a prediction",
+        "Checks the result"
+      ],
+      "conclusion": "Dry hands and say goodbye.",
+      "homeConnection": "Predict what floats in a bowl at home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"predict whether an object will float or sink before it is tested\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FLOAT",
+          "SINK"
+        ],
+        "pictures": [
+          "A cork floating and a stone sinking"
+        ]
+      },
+      "activities": [
+        "Float or sink"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W08-D02",
+      "title": "Testing materials in water",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Testing materials",
+      "dayType": "explore",
+      "objectives": [
+        "Children will test several objects and sort them into float and sink."
+      ],
+      "successCriteria": [
+        "Tests objects in water",
+        "Sorts into float and sink"
+      ],
+      "previousKnowledge": "Children have tested materials and observed changes.",
+      "vocabulary": [
+        "float",
+        "sink",
+        "predict",
+        "test",
+        "boat",
+        "heavy"
+      ],
+      "resources": [
+        "A basin of water",
+        "Six clean objects such as a sponge, spoon, key and leaf",
+        "Two hoops labelled float and sink",
+        "Towels"
+      ],
+      "starter": "Say \"Today you will test the objects in the water. Will it float or sink? Predict first and then test.\"",
+      "teacherActivities": [
+        "Explain the steps: predict, drop gently, watch and sort.",
+        "Let pairs test objects one at a time with an adult at the basin.",
+        "Ask pairs to place each object in the right hoop.",
+        "Look together at the groups and ask what we notice."
+      ],
+      "learnerActivities": [
+        "Children say the steps back.",
+        "Pairs predict and test each object.",
+        "Pairs sort the objects into the hoops.",
+        "Children say what the floating things are like."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the steps: predict, drop gently, watch and sort. Children: Children say the steps back.",
+        "Step 2. Teacher: Let pairs test objects one at a time with an adult at the basin. Children: Pairs predict and test each object.",
+        "Step 3. Teacher: Ask pairs to place each object in the right hoop. Children: Pairs sort the objects into the hoops.",
+        "Step 4. Teacher: Look together at the groups and ask what we notice. Children: Children say what the floating things are like."
+      ],
+      "practical": {
+        "title": "Water test",
+        "steps": [
+          "Predict first.",
+          "Drop it gently.",
+          "Sort it in the hoop."
+        ],
+        "safety": "An adult is always at the basin and the floor is mopped. Items are too big to swallow and hands are dried afterwards."
+      },
+      "differentiation": {
+        "support": "Test one object with a helper.",
+        "extension": "Ask the child to find a floating object that is heavy for its size."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name something that floats.",
+            "expected": "A cork or a sponge."
+          },
+          {
+            "question": "Name something that sinks.",
+            "expected": "A stone or a key."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tests objects",
+        "Sorts into groups"
+      ],
+      "conclusion": "Dry hands and say goodbye.",
+      "homeConnection": "Test something in a bucket at home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"test several objects and sort them into float and sink\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEST"
+        ],
+        "pictures": [
+          "Children testing in a basin"
+        ]
+      },
+      "activities": [
+        "Water test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W08-D03",
+      "title": "A foil boat",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Making a boat",
+      "dayType": "practise",
+      "objectives": [
+        "Children will shape foil into a boat and see how it floats."
+      ],
+      "successCriteria": [
+        "Shapes foil into a boat",
+        "Says why the boat floats"
+      ],
+      "previousKnowledge": "Children have tested materials and observed changes.",
+      "vocabulary": [
+        "float",
+        "sink",
+        "predict",
+        "test",
+        "boat",
+        "heavy"
+      ],
+      "resources": [
+        "Squares of foil",
+        "A basin of water",
+        "Counters",
+        "Towels"
+      ],
+      "starter": "Say \"A ball of foil sinks. Can we change its shape so that it floats? Let us try.\"",
+      "teacherActivities": [
+        "Show a foil ball sinking and ask what we can change.",
+        "Show how to fold the sides up to make a boat shape.",
+        "Float each boat and add counters one by one.",
+        "Explain that a wide shape holds the boat up on the water."
+      ],
+      "learnerActivities": [
+        "Children suggest changing the shape.",
+        "Children fold foil into a boat.",
+        "Children count how many counters it holds.",
+        "Children say the boat floats because of its shape."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a foil ball sinking and ask what we can change. Children: Children suggest changing the shape.",
+        "Step 2. Teacher: Show how to fold the sides up to make a boat shape. Children: Children fold foil into a boat.",
+        "Step 3. Teacher: Float each boat and add counters one by one. Children: Children count how many counters it holds.",
+        "Step 4. Teacher: Explain that a wide shape holds the boat up on the water. Children: Children say the boat floats because of its shape."
+      ],
+      "practical": {
+        "title": "Foil boat",
+        "steps": [
+          "Fold the sides up.",
+          "Float it on water.",
+          "Add counters."
+        ],
+        "safety": "An adult stays at the basin and foil edges are folded flat. Mop spills and use large counters only."
+      },
+      "differentiation": {
+        "support": "Fold the sides of a boat with a helper.",
+        "extension": "Ask the child to make a boat that holds more."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why does the foil boat float?",
+            "expected": "Its shape holds it up."
+          },
+          {
+            "question": "How many counters did it hold?",
+            "expected": "The number they counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a boat",
+        "Explains why it floats"
+      ],
+      "conclusion": "Dry hands and say goodbye.",
+      "homeConnection": "Make a paper boat at home and sail it in a bowl.",
+      "teacherReflection": [
+        "Which children could show \"shape foil into a boat and see how it floats\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BOAT",
+          "SHAPE"
+        ],
+        "pictures": [
+          "A foil boat"
+        ]
+      },
+      "activities": [
+        "Foil boat"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W08-D04",
+      "title": "Boat race and test",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Making a boat",
+      "dayType": "apply",
+      "objectives": [
+        "Children will improve a boat and test which design carries the most."
+      ],
+      "successCriteria": [
+        "Changes a boat to improve it",
+        "Tests the boat fairly"
+      ],
+      "previousKnowledge": "Children have tested materials and observed changes.",
+      "vocabulary": [
+        "float",
+        "sink",
+        "predict",
+        "test",
+        "boat",
+        "heavy"
+      ],
+      "resources": [
+        "Foil, paper cups and playdough",
+        "A basin of water",
+        "Counters",
+        "Towels"
+      ],
+      "starter": "Say \"Which boat will carry the most? Choose a boat shape to make and test it with counters.\"",
+      "teacherActivities": [
+        "Ask children to choose a material and design a boat.",
+        "Test each boat with counters added one at a time.",
+        "Compare how many each boat held.",
+        "Ask what we could change to improve it."
+      ],
+      "learnerActivities": [
+        "Children plan and make a boat.",
+        "Children add counters and count.",
+        "Children say which boat held the most.",
+        "Children suggest one change."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to choose a material and design a boat. Children: Children plan and make a boat.",
+        "Step 2. Teacher: Test each boat with counters added one at a time. Children: Children add counters and count.",
+        "Step 3. Teacher: Compare how many each boat held. Children: Children say which boat held the most.",
+        "Step 4. Teacher: Ask what we could change to improve it. Children: Children suggest one change."
+      ],
+      "practical": {
+        "title": "Boat test",
+        "steps": [
+          "Make a boat.",
+          "Add counters one by one.",
+          "Count when it sinks."
+        ],
+        "safety": "An adult stays at the basin, the floor is mopped and items are too big to swallow. Wash hands after."
+      },
+      "differentiation": {
+        "support": "Test a ready-made boat with a helper.",
+        "extension": "Ask the child to explain why one boat held more."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which boat held the most?",
+            "expected": "The widest boat."
+          },
+          {
+            "question": "What could we change?",
+            "expected": "The shape or the size."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Improves a design",
+        "Tests fairly"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Tell someone about the best boat you made.",
+      "teacherReflection": [
+        "Which children could show \"improve a boat and test which design carries the most\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BOAT TEST"
+        ],
+        "pictures": [
+          "Boats with counters"
+        ]
+      },
+      "activities": [
+        "Boat test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W08-D05",
+      "title": "Week 8 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Materials",
+      "subtopic": "Predicting float or sink",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they can predict, test and explain float and sink."
+      ],
+      "successCriteria": [
+        "Predicts before testing",
+        "Explains a result"
+      ],
+      "previousKnowledge": "Children have tested materials and observed changes.",
+      "vocabulary": [
+        "float",
+        "sink",
+        "predict",
+        "test",
+        "boat",
+        "heavy"
+      ],
+      "resources": [
+        "Basin of water",
+        "Six objects",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we tested floating and sinking. Show me how a scientist finds out.\"",
+      "teacherActivities": [
+        "Give the child an object and ask for a prediction.",
+        "Ask the child to test it with an adult at the basin.",
+        "Ask whether the prediction was right.",
+        "Ask how a boat can be made to float."
+      ],
+      "learnerActivities": [
+        "Child says float or sink.",
+        "Child tests the object.",
+        "Child says right or wrong.",
+        "Child says change the shape."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child an object and ask for a prediction. Children: Child says float or sink.",
+        "Step 2. Teacher: Ask the child to test it with an adult at the basin. Children: Child tests the object.",
+        "Step 3. Teacher: Ask whether the prediction was right. Children: Child says right or wrong.",
+        "Step 4. Teacher: Ask how a boat can be made to float. Children: Child says change the shape."
+      ],
+      "practical": {
+        "title": "Float check",
+        "steps": [
+          "Say a prediction.",
+          "Test the object.",
+          "Say what happened."
+        ],
+        "safety": "An adult is at the basin and spills are mopped. Use large clean objects."
+      },
+      "differentiation": {
+        "support": "Test an object with a helper.",
+        "extension": "Ask the child to teach a friend how to test."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: predicts before a test; tests an object; sorts into float and sink; explains why a boat floats.",
+        "questions": [
+          {
+            "question": "What do you do before the test?",
+            "expected": "Make a prediction."
+          },
+          {
+            "question": "How can foil float?",
+            "expected": "By making a boat shape."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Predicts and tests",
+        "Explains a result"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family what floats.",
+      "teacherReflection": [
+        "Which children could show \"show they can predict, test and explain float and sink\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A floating boat"
+        ]
+      },
+      "activities": [
+        "Float check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

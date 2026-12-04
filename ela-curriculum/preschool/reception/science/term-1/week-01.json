@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-REC-SCI-T1-W01",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 1,
+  "week": 1,
+  "title": "Being a scientist",
+  "topic": "Working scientifically",
+  "subtopics": [
+    "Asking questions",
+    "Observing carefully",
+    "Recording what we find"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will ask a question and use a magnifying glass to observe closely.",
+    "Children will record what they find with a drawing or tally."
+  ],
+  "vocabulary": [
+    "scientist",
+    "question",
+    "observe",
+    "predict",
+    "record",
+    "magnifier"
+  ],
+  "content": "Asking scientific questions, observing carefully with magnifiers and recording findings by drawing, counting and tallying.",
+  "teachingActivities": "Present the class as a team of scientists with three habits: ask a question, look closely, and record what we find; welcome every question and answer a few with \"Let us find out\"; model holding a magnifier low and never looking at the Sun; keep recording simple, using drawings, ticks and tallies; praise careful noticing more than correct answers.",
+  "learnerActivities": "Ask a question, look closely and record what we find.",
+  "resources": [
+    "Magnifiers",
+    "A puppet scientist",
+    "A tray of natural objects",
+    "Record sheets",
+    "Crayons",
+    "A class question board",
+    "Counters"
+  ],
+  "assessment": "Observe whether each child asks a question about an object, describes two things they notice and records a finding by drawing or tallying.",
+  "expectedOutcomes": [
+    "Asks a question about an object.",
+    "Observes and records what they find."
+  ],
+  "crossCurricular": [
+    "Literacy: question words",
+    "Numeracy: tallying and counting",
+    "Social Habits: taking turns to look"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T1-W01-D01",
+      "title": "We are scientists",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Working scientifically",
+      "subtopic": "Asking questions",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will ask a question about an object using the words what, why or how."
+      ],
+      "successCriteria": [
+        "Asks a question about an object",
+        "Listens to a friend question"
+      ],
+      "previousKnowledge": "Children have used their senses, made predictions and run a simple fair test in Nursery 2.",
+      "vocabulary": [
+        "scientist",
+        "question",
+        "observe",
+        "predict",
+        "record",
+        "magnifier"
+      ],
+      "resources": [
+        "A puppet scientist",
+        "A closed box with a shell inside",
+        "A class question board"
+      ],
+      "starter": "Show the puppet scientist and say \"Scientists ask questions. Here is a box. What question could we ask about it?\"",
+      "teacherActivities": [
+        "Shake the box and invite one question about what is inside.",
+        "Say the question starters what, why and how and clap each one.",
+        "Open the box and show the shell, then ask what question we can ask now.",
+        "Write two questions on the question board for later."
+      ],
+      "learnerActivities": [
+        "Children ask a question about the box.",
+        "Children repeat each question word and clap.",
+        "Children ask a question about the shell.",
+        "Children choose a question to put on the board."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Shake the box and invite one question about what is inside. Children: Children ask a question about the box.",
+        "Step 2. Teacher: Say the question starters what, why and how and clap each one. Children: Children repeat each question word and clap.",
+        "Step 3. Teacher: Open the box and show the shell, then ask what question we can ask now. Children: Children ask a question about the shell.",
+        "Step 4. Teacher: Write two questions on the question board for later. Children: Children choose a question to put on the board."
+      ],
+      "practical": {
+        "title": "Question time",
+        "steps": [
+          "Look at the shell.",
+          "Think of a question.",
+          "Ask your partner."
+        ],
+        "safety": "Use only a clean, smooth shell with no sharp edges. Nothing goes in mouths and hands are washed afterwards."
+      },
+      "differentiation": {
+        "support": "Choose a question starter from a card and ask it with a helper.",
+        "extension": "Ask the child to think of two different questions about the shell."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What are question words?",
+            "expected": "What, why and how."
+          },
+          {
+            "question": "What does a scientist do with a question?",
+            "expected": "Tries to find out the answer."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Asks a question",
+        "Uses a question word"
+      ],
+      "conclusion": "Wave goodbye like a scientist.",
+      "homeConnection": "Ask someone at home one question about an object and tell us the answer.",
+      "teacherReflection": [
+        "Which children could show \"ask a question about an object using the words what, why or how\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "QUESTIONS",
+          "WHAT WHY HOW"
+        ],
+        "pictures": [
+          "A child holding a shell"
+        ]
+      },
+      "activities": [
+        "Question time"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W01-D02",
+      "title": "Looking closely",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Working scientifically",
+      "subtopic": "Observing carefully",
+      "dayType": "explore",
+      "objectives": [
+        "Children will use a magnifier to look closely and say three things they notice."
+      ],
+      "successCriteria": [
+        "Holds a magnifier correctly",
+        "Says three things noticed"
+      ],
+      "previousKnowledge": "Children have used their senses, made predictions and run a simple fair test in Nursery 2.",
+      "vocabulary": [
+        "scientist",
+        "question",
+        "observe",
+        "predict",
+        "record",
+        "magnifier"
+      ],
+      "resources": [
+        "Magnifiers",
+        "Leaves, stones and feathers on trays",
+        "Crayons"
+      ],
+      "starter": "Say \"Scientists look very closely. Let us see what a magnifier can show us on this leaf.\"",
+      "teacherActivities": [
+        "Show how to hold the magnifier close to the object and bring the eye close to it.",
+        "Ask what we can see with the magnifier that we missed before.",
+        "Give pairs an object and ask them to find three things to notice.",
+        "Invite children to draw one thing they found."
+      ],
+      "learnerActivities": [
+        "Children copy how to hold the magnifier.",
+        "Children say what they can now see.",
+        "Pairs look and share three things noticed.",
+        "Child draws one thing they noticed."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to hold the magnifier close to the object and bring the eye close to it. Children: Children copy how to hold the magnifier.",
+        "Step 2. Teacher: Ask what we can see with the magnifier that we missed before. Children: Children say what they can now see.",
+        "Step 3. Teacher: Give pairs an object and ask them to find three things to notice. Children: Pairs look and share three things noticed.",
+        "Step 4. Teacher: Invite children to draw one thing they found. Children: Child draws one thing they noticed."
+      ],
+      "practical": {
+        "title": "Magnifier look",
+        "steps": [
+          "Hold the magnifier near.",
+          "Look at the object.",
+          "Say three things you see."
+        ],
+        "safety": "Hold magnifiers low and never look at the Sun with them. Use clean natural objects and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Look and say one thing with a helper.",
+        "extension": "Ask the child to compare two objects under the magnifier."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a magnifier do?",
+            "expected": "It makes small things look bigger."
+          },
+          {
+            "question": "Name one thing you noticed.",
+            "expected": "A thing about the object."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses a magnifier",
+        "Notices details"
+      ],
+      "conclusion": "Put the magnifiers in the box and say goodbye.",
+      "homeConnection": "Look closely at a leaf or a seed at home and tell us what you see.",
+      "teacherReflection": [
+        "Which children could show \"use a magnifier to look closely and say three things they notice\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LOOK CLOSELY",
+          "MAGNIFIER"
+        ],
+        "pictures": [
+          "A leaf under a magnifier"
+        ]
+      },
+      "activities": [
+        "Magnifier look"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W01-D03",
+      "title": "Drawing what we find",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Working scientifically",
+      "subtopic": "Recording what we find",
+      "dayType": "practise",
+      "objectives": [
+        "Children will record what they find by drawing and adding one label or number."
+      ],
+      "successCriteria": [
+        "Draws what they observed",
+        "Adds a label or a number"
+      ],
+      "previousKnowledge": "Children have used their senses, made predictions and run a simple fair test in Nursery 2.",
+      "vocabulary": [
+        "scientist",
+        "question",
+        "observe",
+        "predict",
+        "record",
+        "magnifier"
+      ],
+      "resources": [
+        "Paper",
+        "Crayons",
+        "Leaves of different sizes",
+        "Counters"
+      ],
+      "starter": "Say \"Scientists keep a record so they do not forget. Today we will draw what we find and count it.\"",
+      "teacherActivities": [
+        "Show a leaf and draw it slowly on the board with its veins.",
+        "Ask children to draw their own leaf as carefully as they can.",
+        "Ask how many leaves are on the table and put a counter by each.",
+        "Help children write the number next to their drawing."
+      ],
+      "learnerActivities": [
+        "Children watch and say what they see in the drawing.",
+        "Children draw their leaf carefully.",
+        "Children count the leaves and say the number.",
+        "Child writes or copies the number."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a leaf and draw it slowly on the board with its veins. Children: Children watch and say what they see in the drawing.",
+        "Step 2. Teacher: Ask children to draw their own leaf as carefully as they can. Children: Children draw their leaf carefully.",
+        "Step 3. Teacher: Ask how many leaves are on the table and put a counter by each. Children: Children count the leaves and say the number.",
+        "Step 4. Teacher: Help children write the number next to their drawing. Children: Child writes or copies the number."
+      ],
+      "practical": {
+        "title": "Record sheet",
+        "steps": [
+          "Draw the leaf.",
+          "Count the leaves.",
+          "Write the number."
+        ],
+        "safety": "Use only clean natural leaves and wash hands after handling them. Keep crayons off faces and mouths."
+      },
+      "differentiation": {
+        "support": "Draw one leaf with a helper and count to three.",
+        "extension": "Ask the child to draw a leaf with veins and write a label."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do scientists draw what they find?",
+            "expected": "So they remember it."
+          },
+          {
+            "question": "How many leaves did you draw?",
+            "expected": "The number they drew."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Records by drawing",
+        "Counts and labels"
+      ],
+      "conclusion": "Collect the drawings and say well done.",
+      "homeConnection": "Draw something you find at home and count it.",
+      "teacherReflection": [
+        "Which children could show \"record what they find by drawing and adding one label or number\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RECORD",
+          "DRAW COUNT"
+        ],
+        "pictures": [
+          "A child drawing a leaf"
+        ]
+      },
+      "activities": [
+        "Record sheet"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W01-D04",
+      "title": "A scientist at work",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Working scientifically",
+      "subtopic": "Asking questions",
+      "dayType": "apply",
+      "objectives": [
+        "Children will ask a question, look closely and record what they find in one short investigation."
+      ],
+      "successCriteria": [
+        "Asks a question first",
+        "Records what they found"
+      ],
+      "previousKnowledge": "Children have used their senses, made predictions and run a simple fair test in Nursery 2.",
+      "vocabulary": [
+        "scientist",
+        "question",
+        "observe",
+        "predict",
+        "record",
+        "magnifier"
+      ],
+      "resources": [
+        "Trays of stones, shells and seeds",
+        "Magnifiers",
+        "Record sheets",
+        "Crayons"
+      ],
+      "starter": "Say \"Today you are the scientists. Choose a tray, ask a question, look closely and record what you find.\"",
+      "teacherActivities": [
+        "Explain the three steps on the board: ask, look, record.",
+        "Let pairs choose a tray and ask a question about it.",
+        "Walk around and prompt pairs to look closely with the magnifier.",
+        "Invite pairs to show their record to another pair."
+      ],
+      "learnerActivities": [
+        "Children say the three steps back.",
+        "Pairs choose a tray and ask a question.",
+        "Pairs look closely and say what they notice.",
+        "Pairs show their drawing and say what they found."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the three steps on the board: ask, look, record. Children: Children say the three steps back.",
+        "Step 2. Teacher: Let pairs choose a tray and ask a question about it. Children: Pairs choose a tray and ask a question.",
+        "Step 3. Teacher: Walk around and prompt pairs to look closely with the magnifier. Children: Pairs look closely and say what they notice.",
+        "Step 4. Teacher: Invite pairs to show their record to another pair. Children: Pairs show their drawing and say what they found."
+      ],
+      "practical": {
+        "title": "Our investigation",
+        "steps": [
+          "Ask a question.",
+          "Look with a magnifier.",
+          "Draw what you find."
+        ],
+        "safety": "Use only clean stones and shells and check there are no sharp edges. Nothing is tasted and hands are washed after."
+      },
+      "differentiation": {
+        "support": "Look at one object and draw it with a helper.",
+        "extension": "Ask the child to write a short sentence about what they found."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What are the three steps of our investigation?",
+            "expected": "Ask, look and record."
+          },
+          {
+            "question": "What did you find out?",
+            "expected": "Something about their object."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Carries out a short investigation",
+        "Shares a finding"
+      ],
+      "conclusion": "Say thank you to your partner.",
+      "homeConnection": "Tell someone at home what a scientist does.",
+      "teacherReflection": [
+        "Which children could show \"ask a question, look closely and record what they find in one short investigation\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ASK LOOK RECORD"
+        ],
+        "pictures": [
+          "Two children with a magnifier"
+        ]
+      },
+      "activities": [
+        "Our investigation"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W01-D05",
+      "title": "Week 1 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Working scientifically",
+      "subtopic": "Recording what we find",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show that they can ask a question, observe closely and record a finding."
+      ],
+      "successCriteria": [
+        "Asks a question",
+        "Records a finding"
+      ],
+      "previousKnowledge": "Children have used their senses, made predictions and run a simple fair test in Nursery 2.",
+      "vocabulary": [
+        "scientist",
+        "question",
+        "observe",
+        "predict",
+        "record",
+        "magnifier"
+      ],
+      "resources": [
+        "Trays of objects",
+        "Magnifiers",
+        "Record sheets",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we became scientists. Show me how a scientist works with a new object.\"",
+      "teacherActivities": [
+        "Give each child an object and ask them to ask a question about it.",
+        "Ask the child to look closely and tell you two things they notice.",
+        "Ask the child to record the object by drawing and a number.",
+        "Ask what they found out and note what they say."
+      ],
+      "learnerActivities": [
+        "Child asks a question about the object.",
+        "Child names two things they notice.",
+        "Child draws the object and adds a number.",
+        "Child says one thing they found out."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give each child an object and ask them to ask a question about it. Children: Child asks a question about the object.",
+        "Step 2. Teacher: Ask the child to look closely and tell you two things they notice. Children: Child names two things they notice.",
+        "Step 3. Teacher: Ask the child to record the object by drawing and a number. Children: Child draws the object and adds a number.",
+        "Step 4. Teacher: Ask what they found out and note what they say. Children: Child says one thing they found out."
+      ],
+      "practical": {
+        "title": "Show me",
+        "steps": [
+          "Ask a question.",
+          "Look closely.",
+          "Record it."
+        ],
+        "safety": "Use only clean, safe objects and keep magnifiers low. Wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Choose between two objects and draw one with a helper.",
+        "extension": "Ask the child to explain a finding to the class."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: asks a question; observes with a magnifier; records a finding by drawing or counting; says what they found.",
+        "questions": [
+          {
+            "question": "What do scientists ask?",
+            "expected": "Questions."
+          },
+          {
+            "question": "How do you record what you find?",
+            "expected": "Draw it or count it."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Is a confident young scientist",
+        "Records a finding"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family how a scientist looks closely.",
+      "teacherReflection": [
+        "Which children could show \"show that they can ask a question, observe closely and record a finding\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A scientist drawing"
+        ]
+      },
+      "activities": [
+        "Show me"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

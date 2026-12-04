@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-REC-SCI-T1-W04",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 1,
+  "week": 4,
+  "title": "Healthy food and drink",
+  "topic": "Health",
+  "subtopics": [
+    "Food groups",
+    "Clean water",
+    "A healthy plate"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will sort foods into groups and say why we need each group.",
+    "Children will explain why clean water matters and make a healthy plate picture."
+  ],
+  "vocabulary": [
+    "healthy",
+    "food",
+    "water",
+    "fruit",
+    "vegetable",
+    "grain"
+  ],
+  "content": "The food groups, why clean water matters and building a healthy plate from familiar Nigerian foods.",
+  "teachingActivities": "Use familiar foods such as rice, beans, yam, fish, eggs, vegetables, fruits and groundnuts; treat food groups simply as foods that help us grow, give us energy and keep us well; check for allergies and cultural or religious food rules before any food is shown or tasted; use picture cards or real food only with permission; never shame any child for what they eat at home; make clear that clean, safe water matters.",
+  "learnerActivities": "Name groups of food, say why clean water matters and build a healthy plate.",
+  "resources": [
+    "Picture cards of foods",
+    "Paper plates",
+    "Play food or pictures",
+    "A bottle of clean water",
+    "A water filter picture",
+    "Magazines of food",
+    "Glue and crayons"
+  ],
+  "assessment": "Observe whether each child sorts foods into groups, says why we drink clean water and builds a healthy plate.",
+  "expectedOutcomes": [
+    "Sorts foods into groups.",
+    "Says why clean water and healthy food matter."
+  ],
+  "crossCurricular": [
+    "Literacy: food names",
+    "Numeracy: sorting and counting",
+    "Social Habits: sharing food manners"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T1-W04-D01",
+      "title": "Food that helps us grow",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Food groups",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will sort foods into groups that help us grow, give energy and keep us well."
+      ],
+      "successCriteria": [
+        "Sorts foods into three groups",
+        "Names a food in each group"
+      ],
+      "previousKnowledge": "Children know that food, water, exercise and sleep keep the body strong.",
+      "vocabulary": [
+        "healthy",
+        "food",
+        "water",
+        "fruit",
+        "vegetable",
+        "grain"
+      ],
+      "resources": [
+        "Picture cards of rice, yam, beans, fish, egg, orange and spinach",
+        "Three baskets with labels",
+        "A puppet"
+      ],
+      "starter": "Say \"Our bodies need different foods. Let us find which foods help us grow, give us energy or keep us well.\"",
+      "teacherActivities": [
+        "Show the three baskets and say what each food group does.",
+        "Hold up a food card such as beans and ask which basket it goes in.",
+        "Sort the remaining cards together and talk about each one.",
+        "Say we need foods from every group each day."
+      ],
+      "learnerActivities": [
+        "Children repeat grow, energy and well.",
+        "Child places the card in a basket.",
+        "Children sort cards into the baskets.",
+        "Children name one food from each basket."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the three baskets and say what each food group does. Children: Children repeat grow, energy and well.",
+        "Step 2. Teacher: Hold up a food card such as beans and ask which basket it goes in. Children: Child places the card in a basket.",
+        "Step 3. Teacher: Sort the remaining cards together and talk about each one. Children: Children sort cards into the baskets.",
+        "Step 4. Teacher: Say we need foods from every group each day. Children: Children name one food from each basket."
+      ],
+      "practical": {
+        "title": "Sort the foods",
+        "steps": [
+          "Pick a food card.",
+          "Choose the basket.",
+          "Say the food name."
+        ],
+        "safety": "Use only picture cards. Be sensitive to any foods children cannot eat and never judge what children have at home."
+      },
+      "differentiation": {
+        "support": "Sort two food cards with a helper.",
+        "extension": "Ask the child to name two foods for each group."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which foods help us grow?",
+            "expected": "Beans, fish and eggs."
+          },
+          {
+            "question": "Why do we eat different foods?",
+            "expected": "Our bodies need many things."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts food groups",
+        "Names foods"
+      ],
+      "conclusion": "Say a thank you for food and goodbye.",
+      "homeConnection": "Name the foods you eat at home and which group they are in.",
+      "teacherReflection": [
+        "Which children could show \"sort foods into groups that help us grow, give energy and keep us well\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GROW",
+          "ENERGY",
+          "WELL"
+        ],
+        "pictures": [
+          "A basket of foods"
+        ]
+      },
+      "activities": [
+        "Sort the foods"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W04-D02",
+      "title": "Clean water",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Clean water",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say that we need clean water and describe how to keep it safe."
+      ],
+      "successCriteria": [
+        "Says we need water to live",
+        "Says water must be clean"
+      ],
+      "previousKnowledge": "Children know that food, water, exercise and sleep keep the body strong.",
+      "vocabulary": [
+        "healthy",
+        "food",
+        "water",
+        "fruit",
+        "vegetable",
+        "grain"
+      ],
+      "resources": [
+        "A clear bottle of clean water",
+        "A bottle of muddy water for looking only",
+        "A cup",
+        "Pictures of a tap, a well and a filter"
+      ],
+      "starter": "Say \"Look at these two bottles. Which one would you like to drink and why?\"",
+      "teacherActivities": [
+        "Show the clear and the muddy bottle and ask which one is safe to drink.",
+        "Explain that dirty water can make us ill and that we must never drink it.",
+        "Show pictures of clean water from a tap or a covered container.",
+        "Ask how our bodies use water."
+      ],
+      "learnerActivities": [
+        "Children choose the clear water and say why.",
+        "Children say we should not drink dirty water.",
+        "Children point to safe sources of water.",
+        "Children say we drink it to be strong."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the clear and the muddy bottle and ask which one is safe to drink. Children: Children choose the clear water and say why.",
+        "Step 2. Teacher: Explain that dirty water can make us ill and that we must never drink it. Children: Children say we should not drink dirty water.",
+        "Step 3. Teacher: Show pictures of clean water from a tap or a covered container. Children: Children point to safe sources of water.",
+        "Step 4. Teacher: Ask how our bodies use water. Children: Children say we drink it to be strong."
+      ],
+      "practical": {
+        "title": "Water look",
+        "steps": [
+          "Look at the clear water.",
+          "Look at the muddy water.",
+          "Say which is safe."
+        ],
+        "safety": "Nobody drinks from the muddy bottle and it stays sealed. Wipe spills at once and wash hands."
+      },
+      "differentiation": {
+        "support": "Point to the clean water with a helper.",
+        "extension": "Ask the child to say three ways we use water."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do we need water?",
+            "expected": "To live and grow."
+          },
+          {
+            "question": "Which water is safe to drink?",
+            "expected": "Clean water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says water is needed",
+        "Knows to drink clean water"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Ask at home where your clean water comes from.",
+      "teacherReflection": [
+        "Which children could show \"say that we need clean water and describe how to keep it safe\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WATER",
+          "CLEAN"
+        ],
+        "pictures": [
+          "A glass of clean water"
+        ]
+      },
+      "activities": [
+        "Water look"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W04-D03",
+      "title": "My healthy plate",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "A healthy plate",
+      "dayType": "practise",
+      "objectives": [
+        "Children will build a healthy plate with foods from different groups."
+      ],
+      "successCriteria": [
+        "Puts foods from different groups on a plate",
+        "Says why the plate is healthy"
+      ],
+      "previousKnowledge": "Children know that food, water, exercise and sleep keep the body strong.",
+      "vocabulary": [
+        "healthy",
+        "food",
+        "water",
+        "fruit",
+        "vegetable",
+        "grain"
+      ],
+      "resources": [
+        "Paper plates",
+        "Picture cards or magazines of foods",
+        "Glue",
+        "Crayons"
+      ],
+      "starter": "Say \"Let us build a plate that helps our bodies. We want foods that help us grow, give energy and keep us well.\"",
+      "teacherActivities": [
+        "Show a plate with only one kind of food and ask what is missing.",
+        "Give each child a plate and food pictures to choose from.",
+        "Help children glue foods from at least three groups on their plate.",
+        "Ask each child to tell what is on their plate."
+      ],
+      "learnerActivities": [
+        "Children say what is missing.",
+        "Children choose foods for their plate.",
+        "Children glue their foods carefully.",
+        "Child names the foods on their plate."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a plate with only one kind of food and ask what is missing. Children: Children say what is missing.",
+        "Step 2. Teacher: Give each child a plate and food pictures to choose from. Children: Children choose foods for their plate.",
+        "Step 3. Teacher: Help children glue foods from at least three groups on their plate. Children: Children glue their foods carefully.",
+        "Step 4. Teacher: Ask each child to tell what is on their plate. Children: Child names the foods on their plate."
+      ],
+      "practical": {
+        "title": "Healthy plate",
+        "steps": [
+          "Choose three foods.",
+          "Glue them on the plate.",
+          "Tell us why it is healthy."
+        ],
+        "safety": "Use paper and picture food only. Keep scissors with the teacher and wash hands after glue."
+      },
+      "differentiation": {
+        "support": "Glue two foods with a helper.",
+        "extension": "Ask the child to make a plate for a friend who is tired."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What foods are on your plate?",
+            "expected": "The foods they chose."
+          },
+          {
+            "question": "Why do we eat different foods?",
+            "expected": "To stay healthy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Builds a healthy plate",
+        "Names foods"
+      ],
+      "conclusion": "Put the plates on the wall and say goodbye.",
+      "homeConnection": "Help to set a healthy plate with an adult at home.",
+      "teacherReflection": [
+        "Which children could show \"build a healthy plate with foods from different groups\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HEALTHY PLATE"
+        ],
+        "pictures": [
+          "A paper plate of foods"
+        ]
+      },
+      "activities": [
+        "Healthy plate"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W04-D04",
+      "title": "Eat well and drink well",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Food groups",
+      "dayType": "apply",
+      "objectives": [
+        "Children will plan a healthy meal and a drink using what they have learnt."
+      ],
+      "successCriteria": [
+        "Plans a meal with several groups",
+        "Chooses clean water"
+      ],
+      "previousKnowledge": "Children know that food, water, exercise and sleep keep the body strong.",
+      "vocabulary": [
+        "healthy",
+        "food",
+        "water",
+        "fruit",
+        "vegetable",
+        "grain"
+      ],
+      "resources": [
+        "A role-play kitchen with play food",
+        "Plates and cups",
+        "Picture cards",
+        "A puppet cook"
+      ],
+      "starter": "Say \"The puppet cook wants to make a healthy lunch for the class. Can you help plan it?\"",
+      "teacherActivities": [
+        "Explain that the cook needs a plate with foods from different groups and a drink.",
+        "Let pairs choose play food for the puppet cook.",
+        "Ask pairs to explain why their meal is healthy.",
+        "Thank the pairs and put the food away."
+      ],
+      "learnerActivities": [
+        "Children listen and say a food.",
+        "Pairs choose foods and a drink.",
+        "Pairs tell why the meal is healthy.",
+        "Children tidy the play food."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain that the cook needs a plate with foods from different groups and a drink. Children: Children listen and say a food.",
+        "Step 2. Teacher: Let pairs choose play food for the puppet cook. Children: Pairs choose foods and a drink.",
+        "Step 3. Teacher: Ask pairs to explain why their meal is healthy. Children: Pairs tell why the meal is healthy.",
+        "Step 4. Teacher: Thank the pairs and put the food away. Children: Children tidy the play food."
+      ],
+      "practical": {
+        "title": "Plan a lunch",
+        "steps": [
+          "Choose foods.",
+          "Choose a drink.",
+          "Say why it is healthy."
+        ],
+        "safety": "Use only play food and wipe all items after use. Wash hands after the activity."
+      },
+      "differentiation": {
+        "support": "Choose two foods and water with a helper.",
+        "extension": "Ask the child to plan a breakfast as well."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What drink is best?",
+            "expected": "Clean water."
+          },
+          {
+            "question": "Name a healthy lunch.",
+            "expected": "Foods from different groups."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plans a healthy meal",
+        "Chooses water"
+      ],
+      "conclusion": "Wave goodbye like a cook.",
+      "homeConnection": "Help plan a meal with your family and name the groups.",
+      "teacherReflection": [
+        "Which children could show \"plan a healthy meal and a drink using what they have learnt\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "EAT WELL"
+        ],
+        "pictures": [
+          "A healthy meal"
+        ]
+      },
+      "activities": [
+        "Plan a lunch"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W04-D05",
+      "title": "Week 4 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Clean water",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show that they know food groups, clean water and a healthy plate."
+      ],
+      "successCriteria": [
+        "Sorts foods into groups",
+        "Says why clean water matters"
+      ],
+      "previousKnowledge": "Children know that food, water, exercise and sleep keep the body strong.",
+      "vocabulary": [
+        "healthy",
+        "food",
+        "water",
+        "fruit",
+        "vegetable",
+        "grain"
+      ],
+      "resources": [
+        "Food picture cards",
+        "Plates",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about foods and water that keep us healthy. Show me what you know.\"",
+      "teacherActivities": [
+        "Give each child three food cards and ask them to sort them.",
+        "Ask what a healthy plate has on it.",
+        "Ask why clean water matters.",
+        "Record each child on the checklist."
+      ],
+      "learnerActivities": [
+        "Child sorts the cards into groups.",
+        "Child names foods from groups.",
+        "Child says it keeps us well.",
+        "Child answers in their own words."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give each child three food cards and ask them to sort them. Children: Child sorts the cards into groups.",
+        "Step 2. Teacher: Ask what a healthy plate has on it. Children: Child names foods from groups.",
+        "Step 3. Teacher: Ask why clean water matters. Children: Child says it keeps us well.",
+        "Step 4. Teacher: Record each child on the checklist. Children: Child answers in their own words."
+      ],
+      "practical": {
+        "title": "Food and water check",
+        "steps": [
+          "Sort the foods.",
+          "Make a healthy plate.",
+          "Say why clean water matters."
+        ],
+        "safety": "Use only picture cards and wash hands first."
+      },
+      "differentiation": {
+        "support": "Sort two cards with a helper.",
+        "extension": "Ask the child to explain a healthy plate to a friend."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: sorts foods into groups; builds a healthy plate; says why clean water matters; names a food from each group.",
+        "questions": [
+          {
+            "question": "Name one healthy food.",
+            "expected": "A fruit or vegetable."
+          },
+          {
+            "question": "Why drink clean water?",
+            "expected": "To stay well."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows food groups",
+        "Knows clean water matters"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about healthy food and clean water.",
+      "teacherReflection": [
+        "Which children could show \"show that they know food groups, clean water and a healthy plate\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A healthy plate"
+        ]
+      },
+      "activities": [
+        "Food and water check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

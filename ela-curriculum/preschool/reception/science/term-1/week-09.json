@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-REC-SCI-T1-W09",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 1,
+  "week": 9,
+  "title": "Fair testing",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Planning a fair test",
+    "Doing the test",
+    "Sharing what we found"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will plan a simple fair test and say what we change and what stays the same.",
+    "Children will do the test, record results and share what they found."
+  ],
+  "vocabulary": [
+    "fair",
+    "test",
+    "change",
+    "same",
+    "result",
+    "compare"
+  ],
+  "content": "Planning a fair test, doing it and sharing what we found.",
+  "teachingActivities": "Name the idea of a fair test as changing one thing and keeping everything else the same; use the same sentence frames every time such as \"We changed..., we kept the same..., we measured...\"; choose tests that are safe and easy such as how far a toy car rolls or how fast sugar dissolves; record with counters, tallies and drawings; praise careful fairness above getting the expected answer.",
+  "learnerActivities": "Plan a fair test by changing one thing, do it carefully and share what we found.",
+  "resources": [
+    "Toy cars and ramps",
+    "Rulers or paper strips for measuring",
+    "Counters",
+    "Record sheets",
+    "Crayons",
+    "A fair test frame on the board",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child says what is changed and what is kept the same and shares a result with a drawing or tally.",
+  "expectedOutcomes": [
+    "Plans a simple fair test with help.",
+    "Records results and shares findings."
+  ],
+  "crossCurricular": [
+    "Literacy: sentence frames",
+    "Numeracy: measuring and comparing",
+    "Social Habits: teamwork and fairness"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T1-W09-D01",
+      "title": "What is a fair test",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Planning a fair test",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will explain that a fair test changes one thing and keeps the rest the same."
+      ],
+      "successCriteria": [
+        "Says what we change",
+        "Says what stays the same"
+      ],
+      "previousKnowledge": "Children have predicted, tested and recorded results with floating and materials.",
+      "vocabulary": [
+        "fair",
+        "test",
+        "change",
+        "same",
+        "result",
+        "compare"
+      ],
+      "resources": [
+        "Two toy cars",
+        "A ramp",
+        "A puppet",
+        "A fair test frame on the board"
+      ],
+      "starter": "Say \"The puppet raced two cars but one started high and one started low. Was that fair? Why not?\"",
+      "teacherActivities": [
+        "Show the unfair race and ask what was not the same.",
+        "Explain that a fair test changes only one thing.",
+        "Show the frame: we changed, we kept the same, we measured.",
+        "Plan a fair test with two different cars on the same ramp."
+      ],
+      "learnerActivities": [
+        "Children say the start was not the same.",
+        "Children repeat change one thing.",
+        "Children say the frame with actions.",
+        "Children say what to change and keep the same."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the unfair race and ask what was not the same. Children: Children say the start was not the same.",
+        "Step 2. Teacher: Explain that a fair test changes only one thing. Children: Children repeat change one thing.",
+        "Step 3. Teacher: Show the frame: we changed, we kept the same, we measured. Children: Children say the frame with actions.",
+        "Step 4. Teacher: Plan a fair test with two different cars on the same ramp. Children: Children say what to change and keep the same."
+      ],
+      "practical": {
+        "title": "Fair or not",
+        "steps": [
+          "Look at the race.",
+          "Say what is not fair.",
+          "Say how to make it fair."
+        ],
+        "safety": "Keep ramps low and stable and keep fingers clear of the cars. Keep the floor clear of trip hazards."
+      },
+      "differentiation": {
+        "support": "Say fair or not fair with a helper.",
+        "extension": "Ask the child to say what could be changed in a new test."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a fair test?",
+            "expected": "Changing only one thing."
+          },
+          {
+            "question": "What must stay the same?",
+            "expected": "Everything else."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Explains a fair test",
+        "Says change and same"
+      ],
+      "conclusion": "Wave goodbye like a scientist.",
+      "homeConnection": "Tell someone at home what makes a test fair.",
+      "teacherReflection": [
+        "Which children could show \"explain that a fair test changes one thing and keeps the rest the same\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAIR TEST",
+          "CHANGE SAME"
+        ],
+        "pictures": [
+          "Two cars on a ramp"
+        ]
+      },
+      "activities": [
+        "Fair or not"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W09-D02",
+      "title": "Doing our fair test",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Doing the test",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will carry out a fair test about how far a car rolls and measure the result."
+      ],
+      "successCriteria": [
+        "Keeps the test fair",
+        "Measures how far the car rolls"
+      ],
+      "previousKnowledge": "Children have predicted, tested and recorded results with floating and materials.",
+      "vocabulary": [
+        "fair",
+        "test",
+        "change",
+        "same",
+        "result",
+        "compare"
+      ],
+      "resources": [
+        "Toy cars",
+        "A ramp",
+        "Strips of paper to measure",
+        "Counters",
+        "Record sheets"
+      ],
+      "starter": "Say \"Which car will roll the furthest? We must keep the ramp and start the same. Let us test.\"",
+      "teacherActivities": [
+        "Set the ramp and decide what to change, the car, and what to keep the same.",
+        "Roll each car from the same place and mark where it stops.",
+        "Measure with a paper strip and compare.",
+        "Record the result by drawing or counters."
+      ],
+      "learnerActivities": [
+        "Children say what we change and keep.",
+        "Children roll and mark the stop.",
+        "Children measure with a strip and compare.",
+        "Children record the result."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set the ramp and decide what to change, the car, and what to keep the same. Children: Children say what we change and keep.",
+        "Step 2. Teacher: Roll each car from the same place and mark where it stops. Children: Children roll and mark the stop.",
+        "Step 3. Teacher: Measure with a paper strip and compare. Children: Children measure with a strip and compare.",
+        "Step 4. Teacher: Record the result by drawing or counters. Children: Children record the result."
+      ],
+      "practical": {
+        "title": "Roll and measure",
+        "steps": [
+          "Start at the same place.",
+          "Mark where it stops.",
+          "Measure the distance."
+        ],
+        "safety": "Keep ramps low and stable and children stand to the side of the ramp. Clear the floor of trip hazards."
+      },
+      "differentiation": {
+        "support": "Roll one car and mark where it stops with a helper.",
+        "extension": "Ask the child to repeat the test to check it."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did we change?",
+            "expected": "The car."
+          },
+          {
+            "question": "Which car went furthest?",
+            "expected": "The one that rolled most."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Keeps a test fair",
+        "Measures and records"
+      ],
+      "conclusion": "Tidy the cars and say goodbye.",
+      "homeConnection": "Roll two toys at home and see which goes further.",
+      "teacherReflection": [
+        "Which children could show \"carry out a fair test about how far a car rolls and measure the result\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAIR",
+          "MEASURE"
+        ],
+        "pictures": [
+          "A car on a ramp with a ruler strip"
+        ]
+      },
+      "activities": [
+        "Roll and measure"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W09-D03",
+      "title": "Telling what we found",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sharing what we found",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will share their results using a sentence frame and a drawing."
+      ],
+      "successCriteria": [
+        "Uses a sentence to share a result",
+        "Draws or shows the result"
+      ],
+      "previousKnowledge": "Children have predicted, tested and recorded results with floating and materials.",
+      "vocabulary": [
+        "fair",
+        "test",
+        "change",
+        "same",
+        "result",
+        "compare"
+      ],
+      "resources": [
+        "Record sheets from the test",
+        "Crayons",
+        "A sentence frame"
+      ],
+      "starter": "Say \"Scientists tell others what they found. Let us use our frame to share our result.\"",
+      "teacherActivities": [
+        "Show the sentence frame: We found that.",
+        "Ask pairs to draw their result and add a number.",
+        "Let pairs share their result with another pair.",
+        "Ask the class what the results tell us."
+      ],
+      "learnerActivities": [
+        "Children read the frame with the teacher.",
+        "Pairs draw and add a number.",
+        "Pairs share what they found.",
+        "Children say which car went furthest and why."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the sentence frame: We found that. Children: Children read the frame with the teacher.",
+        "Step 2. Teacher: Ask pairs to draw their result and add a number. Children: Pairs draw and add a number.",
+        "Step 3. Teacher: Let pairs share their result with another pair. Children: Pairs share what they found.",
+        "Step 4. Teacher: Ask the class what the results tell us. Children: Children say which car went furthest and why."
+      ],
+      "practical": {
+        "title": "Share the result",
+        "steps": [
+          "Look at your drawing.",
+          "Say we found that.",
+          "Listen to your friend."
+        ],
+        "safety": "Use crayons only and keep them off faces. Wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Tell a friend the result with a helper.",
+        "extension": "Ask the child to write a short sentence about the result."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you find?",
+            "expected": "Which car went furthest."
+          },
+          {
+            "question": "Why do we share what we find?",
+            "expected": "So others can learn."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shares a result",
+        "Draws a result"
+      ],
+      "conclusion": "Wave goodbye and say well done.",
+      "homeConnection": "Tell someone at home what we found.",
+      "teacherReflection": [
+        "Which children could show \"share their results using a sentence frame and a drawing\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WE FOUND"
+        ],
+        "pictures": [
+          "Children sharing a drawing"
+        ]
+      },
+      "activities": [
+        "Share the result"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W09-D04",
+      "title": "A new fair test",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Planning a fair test",
+      "dayType": "apply",
+      "objectives": [
+        "Children will plan and carry out a new fair test of their own choice."
+      ],
+      "successCriteria": [
+        "Chooses what to change",
+        "Keeps other things the same"
+      ],
+      "previousKnowledge": "Children have predicted, tested and recorded results with floating and materials.",
+      "vocabulary": [
+        "fair",
+        "test",
+        "change",
+        "same",
+        "result",
+        "compare"
+      ],
+      "resources": [
+        "Toy cars",
+        "Ramps of different lengths",
+        "Paper strips",
+        "Record sheets"
+      ],
+      "starter": "Say \"Now it is your turn. Choose one thing to change and keep the rest the same.\"",
+      "teacherActivities": [
+        "Remind children of the frame: change, same, measure.",
+        "Let groups choose a test such as ramp height with the same car.",
+        "Walk round and prompt groups to keep things the same.",
+        "Ask groups to share the results."
+      ],
+      "learnerActivities": [
+        "Children say the frame.",
+        "Groups choose what to change.",
+        "Groups carry out their test.",
+        "Groups share what they found."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Remind children of the frame: change, same, measure. Children: Children say the frame.",
+        "Step 2. Teacher: Let groups choose a test such as ramp height with the same car. Children: Groups choose what to change.",
+        "Step 3. Teacher: Walk round and prompt groups to keep things the same. Children: Groups carry out their test.",
+        "Step 4. Teacher: Ask groups to share the results. Children: Groups share what they found."
+      ],
+      "practical": {
+        "title": "Our own test",
+        "steps": [
+          "Choose what to change.",
+          "Keep the rest the same.",
+          "Measure and record."
+        ],
+        "safety": "Keep ramps low and stable and floors clear. Children stand to the side and tidy up at the end."
+      },
+      "differentiation": {
+        "support": "Test a ready-made plan with a helper.",
+        "extension": "Ask the child to suggest another test."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did your group change?",
+            "expected": "The ramp or the car."
+          },
+          {
+            "question": "What stayed the same?",
+            "expected": "The rest of the test."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plans a fair test",
+        "Shares a result"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Try a fair test at home with a toy and a book as a ramp.",
+      "teacherReflection": [
+        "Which children could show \"plan and carry out a new fair test of their own choice\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "OUR TEST"
+        ],
+        "pictures": [
+          "Children with a ramp"
+        ]
+      },
+      "activities": [
+        "Our own test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T1-W09-D05",
+      "title": "Week 9 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 1,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Sharing what we found",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show that they understand a fair test and can share a result."
+      ],
+      "successCriteria": [
+        "Says what a fair test is",
+        "Shares a result"
+      ],
+      "previousKnowledge": "Children have predicted, tested and recorded results with floating and materials.",
+      "vocabulary": [
+        "fair",
+        "test",
+        "change",
+        "same",
+        "result",
+        "compare"
+      ],
+      "resources": [
+        "Toy cars and ramp",
+        "Record sheets",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about fair tests. Show me how you would make a test fair.\"",
+      "teacherActivities": [
+        "Ask the child what makes a test fair.",
+        "Ask the child to say what stays the same in the car test.",
+        "Ask the child to share a result in a sentence.",
+        "Record what the child says."
+      ],
+      "learnerActivities": [
+        "Child says change one thing.",
+        "Child names the ramp and the start.",
+        "Child says we found that.",
+        "Child draws or points to the result."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child what makes a test fair. Children: Child says change one thing.",
+        "Step 2. Teacher: Ask the child to say what stays the same in the car test. Children: Child names the ramp and the start.",
+        "Step 3. Teacher: Ask the child to share a result in a sentence. Children: Child says we found that.",
+        "Step 4. Teacher: Record what the child says. Children: Child draws or points to the result."
+      ],
+      "practical": {
+        "title": "Fair test check",
+        "steps": [
+          "Say what is fair.",
+          "Say what you found.",
+          "Show your drawing."
+        ],
+        "safety": "Keep ramps low and stable and floors clear."
+      },
+      "differentiation": {
+        "support": "Say fair with a helper.",
+        "extension": "Ask the child to teach a friend to make a test fair."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says what makes a test fair; keeps things the same; measures or compares; shares a result with a sentence or drawing.",
+        "questions": [
+          {
+            "question": "What is a fair test?",
+            "expected": "Changing one thing only."
+          },
+          {
+            "question": "What did you find out?",
+            "expected": "The result of the test."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Explains a fair test",
+        "Shares a result"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family a fair test.",
+      "teacherReflection": [
+        "Which children could show \"show that they understand a fair test and can share a result\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A fair test"
+        ]
+      },
+      "activities": [
+        "Fair test check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
