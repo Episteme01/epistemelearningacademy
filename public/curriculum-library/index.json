@@ -1,0 +1,150 @@
+{
+ "generated": "2026-12-04T09:44:22.515Z",
+ "note": "Draft curriculum. Import is an explicit admin action.",
+ "programmes": [
+  {
+   "courseId": "ela-tod-num",
+   "title": "Toddler Numeracy",
+   "class": "Toddler",
+   "subject": "Numeracy",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-tod-num.json"
+  },
+  {
+   "courseId": "ela-tod-lit",
+   "title": "Toddler Literacy",
+   "class": "Toddler",
+   "subject": "Literacy",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-tod-lit.json"
+  },
+  {
+   "courseId": "ela-tod-sci",
+   "title": "Toddler Science",
+   "class": "Toddler",
+   "subject": "Science",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-tod-sci.json"
+  },
+  {
+   "courseId": "ela-tod-soc",
+   "title": "Toddler Social Habits",
+   "class": "Toddler",
+   "subject": "Social Habits",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-tod-soc.json"
+  },
+  {
+   "courseId": "ela-n1-num",
+   "title": "Nursery 1 Numeracy",
+   "class": "Nursery 1",
+   "subject": "Numeracy",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-n1-num.json"
+  },
+  {
+   "courseId": "ela-n1-lit",
+   "title": "Nursery 1 Literacy",
+   "class": "Nursery 1",
+   "subject": "Literacy",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-n1-lit.json"
+  },
+  {
+   "courseId": "ela-n1-sci",
+   "title": "Nursery 1 Science",
+   "class": "Nursery 1",
+   "subject": "Science",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-n1-sci.json"
+  },
+  {
+   "courseId": "ela-n1-soc",
+   "title": "Nursery 1 Social Habits",
+   "class": "Nursery 1",
+   "subject": "Social Habits",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-n1-soc.json"
+  },
+  {
+   "courseId": "ela-n2-num",
+   "title": "Nursery 2 Numeracy",
+   "class": "Nursery 2",
+   "subject": "Numeracy",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-n2-num.json"
+  },
+  {
+   "courseId": "ela-n2-lit",
+   "title": "Nursery 2 Literacy",
+   "class": "Nursery 2",
+   "subject": "Literacy",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-n2-lit.json"
+  },
+  {
+   "courseId": "ela-n2-sci",
+   "title": "Nursery 2 Science",
+   "class": "Nursery 2",
+   "subject": "Science",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-n2-sci.json"
+  },
+  {
+   "courseId": "ela-n2-soc",
+   "title": "Nursery 2 Social Habits",
+   "class": "Nursery 2",
+   "subject": "Social Habits",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-n2-soc.json"
+  },
+  {
+   "courseId": "ela-rec-num",
+   "title": "Reception Numeracy",
+   "class": "Reception",
+   "subject": "Numeracy",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-rec-num.json"
+  },
+  {
+   "courseId": "ela-rec-lit",
+   "title": "Reception Literacy",
+   "class": "Reception",
+   "subject": "Literacy",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-rec-lit.json"
+  },
+  {
+   "courseId": "ela-rec-sci",
+   "title": "Reception Science",
+   "class": "Reception",
+   "subject": "Science",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-rec-sci.json"
+  },
+  {
+   "courseId": "ela-rec-soc",
+   "title": "Reception Social Habits",
+   "class": "Reception",
+   "subject": "Social Habits",
+   "lessons": 150,
+   "modules": 30,
+   "file": "ela-rec-soc.json"
+  }
+ ]
+}
