@@ -3,7 +3,7 @@ import { useMemo, useState } from 'react';
 import { where } from 'firebase/firestore';
 import { Download, UserPlus, Trash2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Card, CardBody, CardHeader, PageHeader } from '@/components/ui/card';
+import { Card, CardBody, PageHeader } from '@/components/ui/card';
 import { Checkbox, Field, Input, Select } from '@/components/ui/form';
 import { ConfirmDialog, Dialog, useToast } from '@/components/ui/overlay';
 import { Badge, EmptyState, Progress, Spinner, TableWrap, Td, Th, Tabs } from '@/components/ui/data';
@@ -153,8 +153,20 @@ function GrantDialog({ course, courses, classes, onClose }: { course: WithId<Cou
           <Checkbox label={`Everyone in the class (${eligible.length} with portal logins)`} checked={whole} onChange={(e) => setWhole(e.target.checked)} />
           {!whole && <div className="max-h-48 space-y-1 overflow-y-auto rounded border border-line p-2">{eligible.map((s) => <Checkbox key={s.id} label={`${s.firstName} ${s.lastName}`} checked={picked.has(s.id)} onChange={(e) => setPicked((p) => { const n = new Set(p); if (e.target.checked) n.add(s.id); else n.delete(s.id); return n; })} />)}{eligible.length === 0 && <p className="text-xs text-muted">No learners in this class have a portal login yet.</p>}</div>}
         </>)}
-        <Field label="First lesson opens on" hint="Lesson 1 opens on this date; each later lesson opens one day after."><Input type="date" value={start} onChange={(e) => setStart(e.target.value)} /></Field>
-        <Checkbox label="School days only (Monday to Friday)" checked={school} onChange={(e) => setSchool(e.target.checked)} />
+        <Field
+  label="First lesson opens on"
+  hint="Lesson 1 opens on this date; each later lesson opens one day after."
+>
+  {(a) => (
+    <Input
+      {...a}
+      type="date"
+      value={start}
+      onChange={(e) => setStart(e.target.value)}
+    />
+  )}
+</Field>        
+<Checkbox label="School days only (Monday to Friday)" checked={school} onChange={(e) => setSchool(e.target.checked)} />
         {siblings.length > 1 && <Checkbox label={`Also give the other imported subjects of this level (${siblings.length} programmes in all)`} checked={allFour} onChange={(e) => setAllFour(e.target.checked)} />}
         <p className="text-xs text-muted">Learners who already have access keep their own start date and progress.</p>
       </div>
