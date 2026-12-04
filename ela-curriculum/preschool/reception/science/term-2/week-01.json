@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-REC-SCI-T2-W01",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 2,
+  "week": 1,
+  "title": "Living and non-living things",
+  "topic": "Living things",
+  "subtopics": [
+    "Living and non-living things",
+    "Things that were alive",
+    "Sorting by what they need"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will sort things into living and non-living.",
+    "Children will say that living things need food, water and air and can grow and have young."
+  ],
+  "vocabulary": [
+    "living",
+    "non-living",
+    "grow",
+    "food",
+    "water",
+    "air"
+  ],
+  "content": "The difference between living, non-living and once-living things and sorting by what living things need.",
+  "teachingActivities": "Teach that living things move, grow, feed, breathe and make young, in words that suit young children; treat plants as living even though they do not move about; introduce things that were once alive such as dry leaves, wood and bones as a third group; use real, clean objects and photographs; never use live animals for sorting; wash hands after handling natural objects.",
+  "learnerActivities": "Say what is living, non-living or was once alive and what living things need.",
+  "resources": [
+    "Picture cards of living and non-living things",
+    "Real stones, leaves, dry sticks and a feather",
+    "Three hoops",
+    "A magnifier",
+    "Crayons",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child sorts items into living, non-living and once alive and gives one reason.",
+  "expectedOutcomes": [
+    "Sorts living and non-living things.",
+    "Says what living things need."
+  ],
+  "crossCurricular": [
+    "Literacy: sorting words",
+    "Numeracy: sorting and counting",
+    "Social Habits: caring for living things"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T2-W01-D01",
+      "title": "Alive or not alive",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Living things",
+      "subtopic": "Living and non-living things",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that living things grow, need food and water and can have young."
+      ],
+      "successCriteria": [
+        "Says living things grow",
+        "Names a living and a non-living thing"
+      ],
+      "previousKnowledge": "Children can ask questions, observe closely and test materials from Term 1.",
+      "vocabulary": [
+        "living",
+        "non-living",
+        "grow",
+        "food",
+        "water",
+        "air"
+      ],
+      "resources": [
+        "Picture cards of a dog, a tree, a stone, a ball and a bird",
+        "Two hoops",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet is not sure which things are alive. Can you help the puppet find out?\"",
+      "teacherActivities": [
+        "Show a stone and a plant and ask what is different about them.",
+        "Say that living things grow, need food and water and have young.",
+        "Show picture cards and ask if each one is living.",
+        "Sort the cards into two hoops."
+      ],
+      "learnerActivities": [
+        "Children say the plant grows and the stone does not.",
+        "Children say the words with actions.",
+        "Children say living or not living.",
+        "Children place cards in the correct hoop."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a stone and a plant and ask what is different about them. Children: Children say the plant grows and the stone does not.",
+        "Step 2. Teacher: Say that living things grow, need food and water and have young. Children: Children say the words with actions.",
+        "Step 3. Teacher: Show picture cards and ask if each one is living. Children: Children say living or not living.",
+        "Step 4. Teacher: Sort the cards into two hoops. Children: Children place cards in the correct hoop."
+      ],
+      "practical": {
+        "title": "Sort the cards",
+        "steps": [
+          "Look at the picture.",
+          "Say living or not living.",
+          "Place it in a hoop."
+        ],
+        "safety": "Use picture cards and clean natural items only. Wash hands after touching natural items."
+      },
+      "differentiation": {
+        "support": "Place two cards in the hoops with a helper.",
+        "extension": "Ask the child to explain why a tree is living."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Is a stone living?",
+            "expected": "No it is not living."
+          },
+          {
+            "question": "Name a living thing.",
+            "expected": "A plant or an animal."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names living things",
+        "Names non-living things"
+      ],
+      "conclusion": "Wave goodbye like a scientist.",
+      "homeConnection": "Find three living things and two non-living things at home.",
+      "teacherReflection": [
+        "Which children could show \"say that living things grow, need food and water and can have young\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LIVING",
+          "NOT LIVING"
+        ],
+        "pictures": [
+          "A tree and a stone"
+        ]
+      },
+      "activities": [
+        "Sort the cards"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W01-D02",
+      "title": "Things that were alive",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Living things",
+      "subtopic": "Things that were alive",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find that dry leaves, wood and bones were once alive."
+      ],
+      "successCriteria": [
+        "Finds something once alive",
+        "Says it is no longer living"
+      ],
+      "previousKnowledge": "Children can ask questions, observe closely and test materials from Term 1.",
+      "vocabulary": [
+        "living",
+        "non-living",
+        "grow",
+        "food",
+        "water",
+        "air"
+      ],
+      "resources": [
+        "Dry leaves",
+        "A stick",
+        "A cleaned shell",
+        "A picture of a skeleton",
+        "Magnifiers",
+        "A third hoop"
+      ],
+      "starter": "Say \"This dry leaf was once green on a tree. Is it alive now? Let us look closely with our magnifiers.\"",
+      "teacherActivities": [
+        "Hand out dry leaves and sticks to examine under magnifiers.",
+        "Ask whether the leaf grows or needs water any more.",
+        "Introduce the third group: things that were once alive.",
+        "Sort pictures and objects into three hoops."
+      ],
+      "learnerActivities": [
+        "Children look closely at the leaf and stick.",
+        "Children say it does not grow now.",
+        "Children say once alive.",
+        "Children sort into living, not living and once alive."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Hand out dry leaves and sticks to examine under magnifiers. Children: Children look closely at the leaf and stick.",
+        "Step 2. Teacher: Ask whether the leaf grows or needs water any more. Children: Children say it does not grow now.",
+        "Step 3. Teacher: Introduce the third group: things that were once alive. Children: Children say once alive.",
+        "Step 4. Teacher: Sort pictures and objects into three hoops. Children: Children sort into living, not living and once alive."
+      ],
+      "practical": {
+        "title": "Once alive",
+        "steps": [
+          "Look at the leaf.",
+          "Say if it grows now.",
+          "Put it in a hoop."
+        ],
+        "safety": "Use only clean, dry natural items and no sharp sticks. Wash hands after handling them."
+      },
+      "differentiation": {
+        "support": "Say once alive for a dry leaf with a helper.",
+        "extension": "Ask the child to find another once-alive thing in the room."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What was once alive?",
+            "expected": "A dry leaf or a stick."
+          },
+          {
+            "question": "Does a dry leaf grow?",
+            "expected": "No it does not."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names things once alive",
+        "Sorts into three groups"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Find something at home that was once alive.",
+      "teacherReflection": [
+        "Which children could show \"find that dry leaves, wood and bones were once alive\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ONCE ALIVE"
+        ],
+        "pictures": [
+          "A dry leaf"
+        ]
+      },
+      "activities": [
+        "Once alive"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W01-D03",
+      "title": "What living things need",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Living things",
+      "subtopic": "Sorting by what they need",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say that living things need food, water, air and a safe home."
+      ],
+      "successCriteria": [
+        "Names two needs",
+        "Matches a need to a living thing"
+      ],
+      "previousKnowledge": "Children can ask questions, observe closely and test materials from Term 1.",
+      "vocabulary": [
+        "living",
+        "non-living",
+        "grow",
+        "food",
+        "water",
+        "air"
+      ],
+      "resources": [
+        "Picture cards of a plant, a goat, a child and a fish",
+        "Need cards: food, water, air, home",
+        "A basket"
+      ],
+      "starter": "Say \"All living things have needs. What do you need to stay alive and well?\"",
+      "teacherActivities": [
+        "Ask children what they need each day and record on the board.",
+        "Show need cards and match them to a plant and an animal.",
+        "Ask what happens if a living thing has no water.",
+        "Make a class chart of what living things need."
+      ],
+      "learnerActivities": [
+        "Children say food, water and a home.",
+        "Children match needs to the pictures.",
+        "Children say it gets thirsty or dries.",
+        "Children place a need card on the chart."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children what they need each day and record on the board. Children: Children say food, water and a home.",
+        "Step 2. Teacher: Show need cards and match them to a plant and an animal. Children: Children match needs to the pictures.",
+        "Step 3. Teacher: Ask what happens if a living thing has no water. Children: Children say it gets thirsty or dries.",
+        "Step 4. Teacher: Make a class chart of what living things need. Children: Children place a need card on the chart."
+      ],
+      "practical": {
+        "title": "Match the needs",
+        "steps": [
+          "Look at the living thing.",
+          "Pick a need card.",
+          "Say why it needs it."
+        ],
+        "safety": "Use picture cards only and talk calmly about living things. Wash hands after the lesson."
+      },
+      "differentiation": {
+        "support": "Match one need card with a helper.",
+        "extension": "Ask the child to say what a plant needs that an animal does not."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name two things all living things need.",
+            "expected": "Food and water."
+          },
+          {
+            "question": "What does a plant need?",
+            "expected": "Water and light."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names needs of living things",
+        "Matches needs to pictures"
+      ],
+      "conclusion": "Say goodbye to the puppet.",
+      "homeConnection": "Name what your pet or a plant needs at home.",
+      "teacherReflection": [
+        "Which children could show \"say that living things need food, water, air and a safe home\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "NEEDS",
+          "WATER FOOD"
+        ],
+        "pictures": [
+          "A plant and a goat"
+        ]
+      },
+      "activities": [
+        "Match the needs"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W01-D04",
+      "title": "Living and non-living hunt",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Living things",
+      "subtopic": "Living and non-living things",
+      "dayType": "apply",
+      "objectives": [
+        "Children will find and sort living, non-living and once-alive things in the school grounds."
+      ],
+      "successCriteria": [
+        "Finds items to sort",
+        "Gives a reason for a group"
+      ],
+      "previousKnowledge": "Children can ask questions, observe closely and test materials from Term 1.",
+      "vocabulary": [
+        "living",
+        "non-living",
+        "grow",
+        "food",
+        "water",
+        "air"
+      ],
+      "resources": [
+        "Collecting bags",
+        "Three hoops",
+        "Magnifiers",
+        "Record sheets",
+        "Gloves for the teacher"
+      ],
+      "starter": "Say \"We are going on a hunt for living, not living and once alive things. We only look and collect safe items.\"",
+      "teacherActivities": [
+        "Explain the rules: look, ask a grown-up, do not touch live animals.",
+        "Take groups on a short supervised walk to find things.",
+        "Return and sort what we found into the three hoops.",
+        "Count how many are in each hoop."
+      ],
+      "learnerActivities": [
+        "Children say the rules back.",
+        "Groups look for living and non-living things.",
+        "Groups sort and explain.",
+        "Children count each group."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the rules: look, ask a grown-up, do not touch live animals. Children: Children say the rules back.",
+        "Step 2. Teacher: Take groups on a short supervised walk to find things. Children: Groups look for living and non-living things.",
+        "Step 3. Teacher: Return and sort what we found into the three hoops. Children: Groups sort and explain.",
+        "Step 4. Teacher: Count how many are in each hoop. Children: Children count each group."
+      ],
+      "practical": {
+        "title": "School hunt",
+        "steps": [
+          "Look and find.",
+          "Sort what you found.",
+          "Count each hoop."
+        ],
+        "safety": "Children stay with an adult and touch only items the adult approves. No live animals are picked up and hands are washed after."
+      },
+      "differentiation": {
+        "support": "Find two items with a helper.",
+        "extension": "Ask the child to record the count on a sheet."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name one thing you found that is living.",
+            "expected": "A plant or an insect."
+          },
+          {
+            "question": "How many things are once alive?",
+            "expected": "The number counted."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Hunts safely",
+        "Sorts into groups"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Hunt for living things in your compound with an adult.",
+      "teacherReflection": [
+        "Which children could show \"find and sort living, non-living and once-alive things in the school grounds\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HUNT"
+        ],
+        "pictures": [
+          "Children hunting outside"
+        ]
+      },
+      "activities": [
+        "School hunt"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W01-D05",
+      "title": "Week 1 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Living things",
+      "subtopic": "Sorting by what they need",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they can sort into living, non-living and once alive and say what living things need."
+      ],
+      "successCriteria": [
+        "Sorts items into three groups",
+        "Names two needs"
+      ],
+      "previousKnowledge": "Children can ask questions, observe closely and test materials from Term 1.",
+      "vocabulary": [
+        "living",
+        "non-living",
+        "grow",
+        "food",
+        "water",
+        "air"
+      ],
+      "resources": [
+        "Picture cards",
+        "Hoops",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about living things. Show me how to sort these and tell me what they need.\"",
+      "teacherActivities": [
+        "Give each child six cards and ask them to sort.",
+        "Ask why a dry leaf is in the once alive group.",
+        "Ask what living things need.",
+        "Record answers on the checklist."
+      ],
+      "learnerActivities": [
+        "Child sorts cards into three groups.",
+        "Child says it was alive but is not now.",
+        "Child names two needs.",
+        "Child explains their choices."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give each child six cards and ask them to sort. Children: Child sorts cards into three groups.",
+        "Step 2. Teacher: Ask why a dry leaf is in the once alive group. Children: Child says it was alive but is not now.",
+        "Step 3. Teacher: Ask what living things need. Children: Child names two needs.",
+        "Step 4. Teacher: Record answers on the checklist. Children: Child explains their choices."
+      ],
+      "practical": {
+        "title": "Sort and say",
+        "steps": [
+          "Sort the cards.",
+          "Say why you chose it.",
+          "Say what living things need."
+        ],
+        "safety": "Use picture cards and clean natural items only. Wash hands after."
+      },
+      "differentiation": {
+        "support": "Sort three cards with a helper.",
+        "extension": "Ask the child to teach a friend the three groups."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: sorts items into living, not living and once alive; names two needs of living things; explains a choice; uses a word such as grow.",
+        "questions": [
+          {
+            "question": "Name the three groups.",
+            "expected": "Living, not living and once alive."
+          },
+          {
+            "question": "What do living things need?",
+            "expected": "Food, water and air."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts and explains",
+        "Names needs"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about living and non-living things.",
+      "teacherReflection": [
+        "Which children could show \"show they can sort into living, non-living and once alive and say what living things need\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Three hoops of items"
+        ]
+      },
+      "activities": [
+        "Sort and say"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

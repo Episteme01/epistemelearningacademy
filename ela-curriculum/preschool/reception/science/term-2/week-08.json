@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-SCI-T2-W08",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 2,
+  "week": 8,
+  "title": "Trees and plants around us",
+  "topic": "Plants",
+  "subtopics": [
+    "Trees in our school",
+    "Plants that help us",
+    "Plants and animals together"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will look at and name trees in and near the school.",
+    "Children will say how plants help us and how plants and animals depend on each other."
+  ],
+  "vocabulary": [
+    "tree",
+    "shade",
+    "fruit",
+    "wood",
+    "oxygen",
+    "help"
+  ],
+  "content": "Trees in our school, plants that help us and how plants and animals live together.",
+  "teachingActivities": "Observe trees in the school grounds with an adult and never climb or pull from them; teach that trees give shade, fruit, wood and a home to animals; link plants to uses such as food, medicine given by adults, cloth and shelter, without suggesting that children pick or taste plants; show how animals and plants depend on each other, such as bees visiting flowers; keep close adult supervision outdoors and ask children to wash hands afterwards.",
+  "learnerActivities": "Name trees at school, say how plants help us and show how plants and animals help each other.",
+  "resources": [
+    "Picture cards of trees and plant uses",
+    "Clipboards",
+    "Crayons",
+    "Tape measures made of string",
+    "Picture cards of animals on plants",
+    "Large paper"
+  ],
+  "assessment": "Observe whether each child names a tree, says one way plants help us and describes a way animals and plants help each other.",
+  "expectedOutcomes": [
+    "Names trees near school.",
+    "Says how plants and animals help each other."
+  ],
+  "crossCurricular": [
+    "Literacy: tree names",
+    "Numeracy: measuring around a trunk",
+    "Social Habits: protecting trees"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T2-W08-D01",
+      "title": "Trees at our school",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Trees in our school",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will look at a tree and name its trunk, branches, leaves and roots."
+      ],
+      "successCriteria": [
+        "Names tree parts",
+        "Says one use of trees"
+      ],
+      "previousKnowledge": "Children have planted seeds and know what plants need.",
+      "vocabulary": [
+        "tree",
+        "shade",
+        "fruit",
+        "wood",
+        "oxygen",
+        "help"
+      ],
+      "resources": [
+        "Clipboards",
+        "Crayons",
+        "A string for measuring",
+        "A picture of a tree with labels"
+      ],
+      "starter": "Say \"Today we meet a tree in our school. We will look closely and never pull or climb.\"",
+      "teacherActivities": [
+        "Take the class with an adult to a tree and say the rules.",
+        "Look at the trunk, branches and leaves and name them.",
+        "Measure around the trunk with a string.",
+        "Ask what the tree gives us, such as shade."
+      ],
+      "learnerActivities": [
+        "Children say the rules.",
+        "Children point to each part.",
+        "Children help to hold the string.",
+        "Children say shade, fruit or wood."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Take the class with an adult to a tree and say the rules. Children: Children say the rules.",
+        "Step 2. Teacher: Look at the trunk, branches and leaves and name them. Children: Children point to each part.",
+        "Step 3. Teacher: Measure around the trunk with a string. Children: Children help to hold the string.",
+        "Step 4. Teacher: Ask what the tree gives us, such as shade. Children: Children say shade, fruit or wood."
+      ],
+      "practical": {
+        "title": "Meet a tree",
+        "steps": [
+          "Look at the tree.",
+          "Name its parts.",
+          "Say what it gives us."
+        ],
+        "safety": "An adult is with every group outdoors. Children never climb or pull on trees, and avoid fallen fruit and branches. Wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Point to the trunk with a helper.",
+        "extension": "Ask the child to draw the tree and label two parts."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a part of a tree.",
+            "expected": "Trunk or branch."
+          },
+          {
+            "question": "What does a tree give us?",
+            "expected": "Shade or fruit."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names tree parts",
+        "Says what trees give"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Find a tree near your home and look at it carefully.",
+      "teacherReflection": [
+        "Which children could show \"look at a tree and name its trunk, branches, leaves and roots\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TREE",
+          "TRUNK"
+        ],
+        "pictures": [
+          "A tree at school"
+        ]
+      },
+      "activities": [
+        "Meet a tree"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W08-D02",
+      "title": "Plants that help us",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Plants that help us",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say that plants give us food, shade, wood and cloth."
+      ],
+      "successCriteria": [
+        "Names two ways plants help",
+        "Matches a plant to a use"
+      ],
+      "previousKnowledge": "Children have planted seeds and know what plants need.",
+      "vocabulary": [
+        "tree",
+        "shade",
+        "fruit",
+        "wood",
+        "oxygen",
+        "help"
+      ],
+      "resources": [
+        "Picture cards of a mango tree, cotton, a cassava plant and a palm",
+        "Use cards: food, shade, cloth, wood"
+      ],
+      "starter": "Say \"Plants are our friends. How do plants help us? Think of what you ate and wore today.\"",
+      "teacherActivities": [
+        "Show plant pictures and name them.",
+        "Match plant pictures to use cards.",
+        "Ask what we would do without plants.",
+        "Make a class chart of ways plants help."
+      ],
+      "learnerActivities": [
+        "Children repeat the names.",
+        "Children match plants to uses.",
+        "Children say we would have no food.",
+        "Children add a use to the chart."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show plant pictures and name them. Children: Children repeat the names.",
+        "Step 2. Teacher: Match plant pictures to use cards. Children: Children match plants to uses.",
+        "Step 3. Teacher: Ask what we would do without plants. Children: Children say we would have no food.",
+        "Step 4. Teacher: Make a class chart of ways plants help. Children: Children add a use to the chart."
+      ],
+      "practical": {
+        "title": "Plant helpers",
+        "steps": [
+          "Look at the plant.",
+          "Pick a use card.",
+          "Say how it helps."
+        ],
+        "safety": "Use picture cards only. Never taste or pick plants unless a teacher says so and check allergies."
+      },
+      "differentiation": {
+        "support": "Match one plant to a use with a helper.",
+        "extension": "Ask the child to find something at home made from plants."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do plants help us?",
+            "expected": "They give food and shade."
+          },
+          {
+            "question": "What comes from cotton?",
+            "expected": "Cloth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names how plants help",
+        "Matches plants to uses"
+      ],
+      "conclusion": "Say thank you to plants and goodbye.",
+      "homeConnection": "Name something at home that comes from a plant.",
+      "teacherReflection": [
+        "Which children could show \"say that plants give us food, shade, wood and cloth\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLANTS HELP"
+        ],
+        "pictures": [
+          "A mango tree"
+        ]
+      },
+      "activities": [
+        "Plant helpers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W08-D03",
+      "title": "Plants and animals together",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Plants and animals together",
+      "dayType": "practise",
+      "objectives": [
+        "Children will describe how plants and animals help each other."
+      ],
+      "successCriteria": [
+        "Names an animal that uses a plant",
+        "Says how plants help animals"
+      ],
+      "previousKnowledge": "Children have planted seeds and know what plants need.",
+      "vocabulary": [
+        "tree",
+        "shade",
+        "fruit",
+        "wood",
+        "oxygen",
+        "help"
+      ],
+      "resources": [
+        "Picture cards of a bee on a flower, a bird in a tree and a goat eating grass",
+        "A puppet"
+      ],
+      "starter": "Say \"A bee visits a flower. What does the bee get and what does the flower get?\"",
+      "teacherActivities": [
+        "Show the bee and flower picture and talk about nectar.",
+        "Explain that bees also help flowers make seeds.",
+        "Show the bird in a tree and the goat on grass.",
+        "Match animals to what they get from plants."
+      ],
+      "learnerActivities": [
+        "Children say the bee gets food.",
+        "Children say the flower gets help.",
+        "Children say what the animal gets from the plant.",
+        "Children match animals to plant uses."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the bee and flower picture and talk about nectar. Children: Children say the bee gets food.",
+        "Step 2. Teacher: Explain that bees also help flowers make seeds. Children: Children say the flower gets help.",
+        "Step 3. Teacher: Show the bird in a tree and the goat on grass. Children: Children say what the animal gets from the plant.",
+        "Step 4. Teacher: Match animals to what they get from plants. Children: Children match animals to plant uses."
+      ],
+      "practical": {
+        "title": "Helping each other",
+        "steps": [
+          "Look at the picture.",
+          "Say what the animal gets.",
+          "Say what the plant gets."
+        ],
+        "safety": "Use pictures only and keep away from real bees. Talk calmly about animals and plants."
+      },
+      "differentiation": {
+        "support": "Match one animal to a plant with a helper.",
+        "extension": "Ask the child to give another example of animals and plants helping each other."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a bee get from a flower?",
+            "expected": "Food."
+          },
+          {
+            "question": "What does a bird get from a tree?",
+            "expected": "A home."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes plants and animals together",
+        "Matches animals to plants"
+      ],
+      "conclusion": "Wave goodbye like a bee.",
+      "homeConnection": "Watch an animal on a plant at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"describe how plants and animals help each other\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TOGETHER"
+        ],
+        "pictures": [
+          "A bee on a flower"
+        ]
+      },
+      "activities": [
+        "Helping each other"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W08-D04",
+      "title": "A tree and its visitors",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Trees in our school",
+      "dayType": "apply",
+      "objectives": [
+        "Children will draw a tree with the animals that visit and what plants give them."
+      ],
+      "successCriteria": [
+        "Draws a tree and visitors",
+        "Says what the tree gives"
+      ],
+      "previousKnowledge": "Children have planted seeds and know what plants need.",
+      "vocabulary": [
+        "tree",
+        "shade",
+        "fruit",
+        "wood",
+        "oxygen",
+        "help"
+      ],
+      "resources": [
+        "Paper",
+        "Crayons",
+        "Pictures of visiting animals",
+        "Glue"
+      ],
+      "starter": "Say \"Who visits our tree? Let us draw a tree and show all its visitors.\"",
+      "teacherActivities": [
+        "Show a sample tree drawing with visitors.",
+        "Ask children to draw a tree with its parts.",
+        "Add visiting animals by drawing or sticking pictures.",
+        "Share and say what the tree gives each visitor."
+      ],
+      "learnerActivities": [
+        "Children look at the sample.",
+        "Children draw a tree.",
+        "Children add visitors.",
+        "Pairs share and tell what the tree gives."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sample tree drawing with visitors. Children: Children look at the sample.",
+        "Step 2. Teacher: Ask children to draw a tree with its parts. Children: Children draw a tree.",
+        "Step 3. Teacher: Add visiting animals by drawing or sticking pictures. Children: Children add visitors.",
+        "Step 4. Teacher: Share and say what the tree gives each visitor. Children: Pairs share and tell what the tree gives."
+      ],
+      "practical": {
+        "title": "Tree visitors",
+        "steps": [
+          "Draw the tree.",
+          "Add its visitors.",
+          "Say what it gives."
+        ],
+        "safety": "Use crayons and glue sticks only. Keep scissors with the teacher and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Draw a tree and one visitor with a helper.",
+        "extension": "Ask the child to label the visitors."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who visits your tree?",
+            "expected": "A bird or insect."
+          },
+          {
+            "question": "What does the tree give?",
+            "expected": "Food or a home."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Draws a tree with visitors",
+        "Says what a tree gives"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Draw a tree and its visitors at home.",
+      "teacherReflection": [
+        "Which children could show \"draw a tree with the animals that visit and what plants give them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "VISITORS"
+        ],
+        "pictures": [
+          "A tree with birds"
+        ]
+      },
+      "activities": [
+        "Tree visitors"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W08-D05",
+      "title": "Week 8 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Plants that help us",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they know about trees and how plants help."
+      ],
+      "successCriteria": [
+        "Names tree parts",
+        "Says how plants help us"
+      ],
+      "previousKnowledge": "Children have planted seeds and know what plants need.",
+      "vocabulary": [
+        "tree",
+        "shade",
+        "fruit",
+        "wood",
+        "oxygen",
+        "help"
+      ],
+      "resources": [
+        "Tree pictures",
+        "Use cards",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about trees and plants that help us. Show me what you know.\"",
+      "teacherActivities": [
+        "Ask the child to name parts of a tree.",
+        "Ask how a plant helps people.",
+        "Ask how animals use plants.",
+        "Record the answers."
+      ],
+      "learnerActivities": [
+        "Child names tree parts.",
+        "Child names a use.",
+        "Child says a way animals use plants.",
+        "Child tells how they will care for plants."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to name parts of a tree. Children: Child names tree parts.",
+        "Step 2. Teacher: Ask how a plant helps people. Children: Child names a use.",
+        "Step 3. Teacher: Ask how animals use plants. Children: Child says a way animals use plants.",
+        "Step 4. Teacher: Record the answers. Children: Child tells how they will care for plants."
+      ],
+      "practical": {
+        "title": "Tree check",
+        "steps": [
+          "Name tree parts.",
+          "Say how plants help.",
+          "Say how animals use plants."
+        ],
+        "safety": "Use cards only. Wash hands after."
+      },
+      "differentiation": {
+        "support": "Name one tree part with a helper.",
+        "extension": "Ask the child to teach a friend how plants help us."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names tree parts; says how plants help us; describes how animals and plants help each other; draws a tree.",
+        "questions": [
+          {
+            "question": "Name a tree part.",
+            "expected": "Trunk, branch or leaf."
+          },
+          {
+            "question": "Name a way plants help us.",
+            "expected": "Food or shade."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows how plants help",
+        "Describes plants and animals"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how plants help us.",
+      "teacherReflection": [
+        "Which children could show \"show they know about trees and how plants help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Trees and plants"
+        ]
+      },
+      "activities": [
+        "Tree check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

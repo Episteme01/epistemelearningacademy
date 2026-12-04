@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-REC-SCI-T2-W05",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 2,
+  "week": 5,
+  "title": "Outdoor investigation",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Counting and sorting living things",
+    "Leaf and bark rubbings",
+    "Our outdoor report"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will count and sort living things outdoors.",
+    "Children will make rubbings and share a report of what they found."
+  ],
+  "vocabulary": [
+    "count",
+    "sort",
+    "leaf",
+    "bark",
+    "rubbing",
+    "report"
+  ],
+  "content": "Counting and sorting living things outdoors, making leaf and bark rubbings and presenting an outdoor report.",
+  "teachingActivities": "Use this consolidation week to bring together observing, counting, sorting and recording in the school grounds; plan a safe area with an adult for every small group; use only fallen leaves and clean bark; no tasting or picking from plants unless the teacher says so; rubbings need soft crayons and thin paper; make the outdoor report a shared presentation where every child contributes.",
+  "learnerActivities": "Count and sort living things outdoors, make rubbings and share an outdoor report.",
+  "resources": [
+    "Clipboards",
+    "Thin paper",
+    "Soft crayons",
+    "Hoops",
+    "Magnifiers",
+    "Tally sheets",
+    "Large paper for a class report"
+  ],
+  "assessment": "Observe whether each child counts and sorts living things, makes a rubbing and shares one finding.",
+  "expectedOutcomes": [
+    "Counts and sorts living things outdoors.",
+    "Shares what they found in a report."
+  ],
+  "crossCurricular": [
+    "Literacy: report sentences",
+    "Numeracy: counting and tallying",
+    "Social Habits: working in groups outdoors"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T2-W05-D01",
+      "title": "Counting living things",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Counting and sorting living things",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will count and sort the living things found in a small outdoor area."
+      ],
+      "successCriteria": [
+        "Counts living things",
+        "Sorts into plants and animals"
+      ],
+      "previousKnowledge": "Children have studied living things, habitats and minibeasts.",
+      "vocabulary": [
+        "count",
+        "sort",
+        "leaf",
+        "bark",
+        "rubbing",
+        "report"
+      ],
+      "resources": [
+        "Hoops",
+        "Tally sheets",
+        "Clipboards",
+        "Magnifiers"
+      ],
+      "starter": "Say \"Today we are going to count living things in the garden. Look carefully inside your hoop.\"",
+      "teacherActivities": [
+        "Place a hoop on the ground for each group and explain the task.",
+        "Ask groups to find the living things in the hoop.",
+        "Make a tally mark for each one found.",
+        "Share the counts and compare groups."
+      ],
+      "learnerActivities": [
+        "Children look inside their hoop.",
+        "Groups find plants and animals.",
+        "Children make tally marks.",
+        "Groups share and compare counts."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Place a hoop on the ground for each group and explain the task. Children: Children look inside their hoop.",
+        "Step 2. Teacher: Ask groups to find the living things in the hoop. Children: Groups find plants and animals.",
+        "Step 3. Teacher: Make a tally mark for each one found. Children: Children make tally marks.",
+        "Step 4. Teacher: Share the counts and compare groups. Children: Groups share and compare counts."
+      ],
+      "practical": {
+        "title": "Hoop count",
+        "steps": [
+          "Look in your hoop.",
+          "Count living things.",
+          "Make a tally mark."
+        ],
+        "safety": "An adult stays with each group and children touch nothing without permission. Wash hands after being outside."
+      },
+      "differentiation": {
+        "support": "Count two living things with a helper.",
+        "extension": "Ask the child to count and compare two hoops."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How many living things did you find?",
+            "expected": "The number found."
+          },
+          {
+            "question": "Which group has more?",
+            "expected": "The group with more tallies."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts living things",
+        "Uses a tally"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Count the plants in your compound with an adult.",
+      "teacherReflection": [
+        "Which children could show \"count and sort the living things found in a small outdoor area\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "COUNT",
+          "TALLY"
+        ],
+        "pictures": [
+          "A hoop on the grass"
+        ]
+      },
+      "activities": [
+        "Hoop count"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W05-D02",
+      "title": "Leaf and bark rubbings",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Leaf and bark rubbings",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will make rubbings of leaves and bark and say what patterns they see."
+      ],
+      "successCriteria": [
+        "Makes a rubbing",
+        "Describes the pattern"
+      ],
+      "previousKnowledge": "Children have studied living things, habitats and minibeasts.",
+      "vocabulary": [
+        "count",
+        "sort",
+        "leaf",
+        "bark",
+        "rubbing",
+        "report"
+      ],
+      "resources": [
+        "Fallen leaves",
+        "A clean piece of bark",
+        "Thin paper",
+        "Soft crayons"
+      ],
+      "starter": "Say \"Lay the paper over a leaf and rub gently. What do you think will happen?\"",
+      "teacherActivities": [
+        "Show how to place paper over a leaf and rub gently with a crayon side.",
+        "Give each child a leaf or bark to rub.",
+        "Compare the leaf and bark patterns.",
+        "Ask which tree each came from if known."
+      ],
+      "learnerActivities": [
+        "Children watch the pattern appear.",
+        "Children make a rubbing.",
+        "Children say a difference in the patterns.",
+        "Children say the leaf or the tree they used."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to place paper over a leaf and rub gently with a crayon side. Children: Children watch the pattern appear.",
+        "Step 2. Teacher: Give each child a leaf or bark to rub. Children: Children make a rubbing.",
+        "Step 3. Teacher: Compare the leaf and bark patterns. Children: Children say a difference in the patterns.",
+        "Step 4. Teacher: Ask which tree each came from if known. Children: Children say the leaf or the tree they used."
+      ],
+      "practical": {
+        "title": "Make a rubbing",
+        "steps": [
+          "Lay paper on the leaf.",
+          "Rub with a crayon.",
+          "Say what you see."
+        ],
+        "safety": "Use only fallen leaves and bark picked up by an adult. Do not pull from trees and wash hands after."
+      },
+      "differentiation": {
+        "support": "Rub a leaf with a helper.",
+        "extension": "Ask the child to sort the rubbings by shape."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you see in the rubbing?",
+            "expected": "Lines or veins."
+          },
+          {
+            "question": "How is bark different from a leaf?",
+            "expected": "It is rougher."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a rubbing",
+        "Describes patterns"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Make a rubbing of a leaf at home.",
+      "teacherReflection": [
+        "Which children could show \"make rubbings of leaves and bark and say what patterns they see\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RUBBING"
+        ],
+        "pictures": [
+          "A leaf rubbing"
+        ]
+      },
+      "activities": [
+        "Make a rubbing"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W05-D03",
+      "title": "Our outdoor report",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our outdoor report",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will put their counts and rubbings together in a class report."
+      ],
+      "successCriteria": [
+        "Adds to the class report",
+        "Says one finding"
+      ],
+      "previousKnowledge": "Children have studied living things, habitats and minibeasts.",
+      "vocabulary": [
+        "count",
+        "sort",
+        "leaf",
+        "bark",
+        "rubbing",
+        "report"
+      ],
+      "resources": [
+        "Large paper",
+        "Rubbings",
+        "Tally sheets",
+        "Glue",
+        "Crayons"
+      ],
+      "starter": "Say \"Scientists share what they find. Let us make a class report about our outdoor work.\"",
+      "teacherActivities": [
+        "Show the large paper and say each group will add a part.",
+        "Help groups stick their rubbings and tally sheets on the paper.",
+        "Write a title and a sentence together.",
+        "Read the report together."
+      ],
+      "learnerActivities": [
+        "Children say what part they will add.",
+        "Groups add their work.",
+        "Children help to say a sentence.",
+        "Children read the report with the teacher."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the large paper and say each group will add a part. Children: Children say what part they will add.",
+        "Step 2. Teacher: Help groups stick their rubbings and tally sheets on the paper. Children: Groups add their work.",
+        "Step 3. Teacher: Write a title and a sentence together. Children: Children help to say a sentence.",
+        "Step 4. Teacher: Read the report together. Children: Children read the report with the teacher."
+      ],
+      "practical": {
+        "title": "Class report",
+        "steps": [
+          "Stick your rubbing.",
+          "Add your tally.",
+          "Say what you found."
+        ],
+        "safety": "Use child-safe glue sticks. Keep scissors with the teacher and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Stick a rubbing with a helper.",
+        "extension": "Ask the child to write a sentence for the report."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did we find outdoors?",
+            "expected": "Living things."
+          },
+          {
+            "question": "What did you add to the report?",
+            "expected": "A rubbing or a tally."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Contributes to a report",
+        "Shares a finding"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Tell your family about our report.",
+      "teacherReflection": [
+        "Which children could show \"put their counts and rubbings together in a class report\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "OUR REPORT"
+        ],
+        "pictures": [
+          "A class report"
+        ]
+      },
+      "activities": [
+        "Class report"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W05-D04",
+      "title": "Teach a friend outdoors",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Counting and sorting living things",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use what they know to explain an outdoor finding to a partner."
+      ],
+      "successCriteria": [
+        "Explains a finding",
+        "Listens to a partner"
+      ],
+      "previousKnowledge": "Children have studied living things, habitats and minibeasts.",
+      "vocabulary": [
+        "count",
+        "sort",
+        "leaf",
+        "bark",
+        "rubbing",
+        "report"
+      ],
+      "resources": [
+        "The class report",
+        "Magnifiers",
+        "Clipboards"
+      ],
+      "starter": "Say \"Now you can be the teacher. Show your partner one thing we found and tell them about it.\"",
+      "teacherActivities": [
+        "Pair children and give each a chance to be the teacher.",
+        "Let each child point to something on the report and explain.",
+        "Ask partners to ask a question.",
+        "Ask a few pairs to share with the class."
+      ],
+      "learnerActivities": [
+        "Children find a partner.",
+        "Child explains a finding.",
+        "Partners ask a question.",
+        "Pairs share with the class."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Pair children and give each a chance to be the teacher. Children: Children find a partner.",
+        "Step 2. Teacher: Let each child point to something on the report and explain. Children: Child explains a finding.",
+        "Step 3. Teacher: Ask partners to ask a question. Children: Partners ask a question.",
+        "Step 4. Teacher: Ask a few pairs to share with the class. Children: Pairs share with the class."
+      ],
+      "practical": {
+        "title": "Teach a friend",
+        "steps": [
+          "Choose a finding.",
+          "Tell your partner.",
+          "Answer a question."
+        ],
+        "safety": "Walk calmly around the display and keep the area clear. Wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Show one finding with a helper.",
+        "extension": "Ask the child to answer two questions from the class."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you teach your partner?",
+            "expected": "A finding."
+          },
+          {
+            "question": "What question did your partner ask?",
+            "expected": "A question about the finding."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Explains a finding",
+        "Asks and answers a question"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Teach someone at home what you found.",
+      "teacherReflection": [
+        "Which children could show \"use what they know to explain an outdoor finding to a partner\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEACH"
+        ],
+        "pictures": [
+          "Two children talking"
+        ]
+      },
+      "activities": [
+        "Teach a friend"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W05-D05",
+      "title": "Week 5 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our outdoor report",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they can count, sort, record and report outdoor findings."
+      ],
+      "successCriteria": [
+        "Counts and sorts living things",
+        "Reports a finding"
+      ],
+      "previousKnowledge": "Children have studied living things, habitats and minibeasts.",
+      "vocabulary": [
+        "count",
+        "sort",
+        "leaf",
+        "bark",
+        "rubbing",
+        "report"
+      ],
+      "resources": [
+        "Pictures of living things",
+        "Tally sheet",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we worked outdoors like real scientists. Show me what you can do.\"",
+      "teacherActivities": [
+        "Ask the child to sort picture cards into plants and animals.",
+        "Ask the child to count and tally a set.",
+        "Ask the child to describe a rubbing.",
+        "Record what the child says."
+      ],
+      "learnerActivities": [
+        "Child sorts the cards.",
+        "Child counts and tallies.",
+        "Child describes a pattern.",
+        "Child shares a finding."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to sort picture cards into plants and animals. Children: Child sorts the cards.",
+        "Step 2. Teacher: Ask the child to count and tally a set. Children: Child counts and tallies.",
+        "Step 3. Teacher: Ask the child to describe a rubbing. Children: Child describes a pattern.",
+        "Step 4. Teacher: Record what the child says. Children: Child shares a finding."
+      ],
+      "practical": {
+        "title": "Outdoor check",
+        "steps": [
+          "Sort the cards.",
+          "Count and tally.",
+          "Share a finding."
+        ],
+        "safety": "Use picture cards and finished rubbings indoors. Wash hands after."
+      },
+      "differentiation": {
+        "support": "Sort three cards with a helper.",
+        "extension": "Ask the child to teach a friend to tally."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: counts and sorts living things; uses tallies; makes a rubbing; shares a finding in a report.",
+        "questions": [
+          {
+            "question": "How do we show a count?",
+            "expected": "With tally marks."
+          },
+          {
+            "question": "Name a living thing you found.",
+            "expected": "A plant or minibeast."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Counts and sorts",
+        "Shares findings"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family what we found outdoors.",
+      "teacherReflection": [
+        "Which children could show \"show they can count, sort, record and report outdoor findings\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Outdoor scientists"
+        ]
+      },
+      "activities": [
+        "Outdoor check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

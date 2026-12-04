@@ -1,0 +1,603 @@
+{
+  "id": "ELA-PS-REC-SCI-T2-W09",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 2,
+  "week": 9,
+  "title": "Caring for plants and animals",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Looking after our garden",
+    "Helping living things",
+    "Our care plan"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will take part in caring for the school garden.",
+    "Children will make a care plan for plants and animals and talk about why it matters."
+  ],
+  "vocabulary": [
+    "garden",
+    "water",
+    "care",
+    "kind",
+    "plan",
+    "help"
+  ],
+  "content": "Looking after the garden, helping living things and making a class care plan.",
+  "teachingActivities": "Use this consolidation week for real care: watering, tidying, and making simple signs; ensure all gardening is supervised, tools are child-sized and blunt or teacher-only, and children wash hands after soil; discuss kindness to animals and plants; let the class decide a care plan with roles for each child such as water helper or litter helper; keep the plan simple and posted where all can see it.",
+  "learnerActivities": "Care for plants and animals and make a class plan to look after living things.",
+  "resources": [
+    "Watering cans",
+    "Small blunt trowels",
+    "Pots and plants",
+    "Gloves for the teacher",
+    "Signs and crayons",
+    "A big plan chart",
+    "A bin for litter"
+  ],
+  "assessment": "Observe whether each child follows a care task safely, says how to help a living thing and contributes to the plan.",
+  "expectedOutcomes": [
+    "Takes part in caring for living things.",
+    "Makes and explains a care plan."
+  ],
+  "crossCurricular": [
+    "Literacy: signs and labels",
+    "Numeracy: counting pots and cans",
+    "Social Habits: responsibility and teamwork"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T2-W09-D01",
+      "title": "Looking after our garden",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Looking after our garden",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will water, tidy and care for plants in the class garden."
+      ],
+      "successCriteria": [
+        "Waters a plant gently",
+        "Tidies a garden area"
+      ],
+      "previousKnowledge": "Children know about plants, trees and animals and how they live together.",
+      "vocabulary": [
+        "garden",
+        "water",
+        "care",
+        "kind",
+        "plan",
+        "help"
+      ],
+      "resources": [
+        "Watering cans",
+        "Pots of plants",
+        "A bin",
+        "A mop"
+      ],
+      "starter": "Say \"Our plants need us. Today we are garden helpers. What jobs can we do?\"",
+      "teacherActivities": [
+        "Show the jobs: water gently, tidy litter, and check the plants.",
+        "Model how to water gently at the base of a plant.",
+        "Let groups do each job with an adult watching.",
+        "Ask what we noticed about the plants."
+      ],
+      "learnerActivities": [
+        "Children say the three jobs.",
+        "Children watch and copy the action.",
+        "Groups water and tidy the garden.",
+        "Children say what they noticed."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the jobs: water gently, tidy litter, and check the plants. Children: Children say the three jobs.",
+        "Step 2. Teacher: Model how to water gently at the base of a plant. Children: Children watch and copy the action.",
+        "Step 3. Teacher: Let groups do each job with an adult watching. Children: Groups water and tidy the garden.",
+        "Step 4. Teacher: Ask what we noticed about the plants. Children: Children say what they noticed."
+      ],
+      "practical": {
+        "title": "Garden helpers",
+        "steps": [
+          "Water the plant gently.",
+          "Tidy the litter.",
+          "Check each plant."
+        ],
+        "safety": "An adult supervises all garden work and children use light cans only. Mop spills, avoid thorns and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Water one plant with a helper.",
+        "extension": "Ask the child to check which plant needs the most water."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do plants need from us?",
+            "expected": "Water and care."
+          },
+          {
+            "question": "How do we water gently?",
+            "expected": "Slowly at the base."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Cares for plants",
+        "Works safely"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Water a plant at home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"water, tidy and care for plants in the class garden\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GARDEN",
+          "CARE"
+        ],
+        "pictures": [
+          "Children watering plants"
+        ]
+      },
+      "activities": [
+        "Garden helpers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W09-D02",
+      "title": "Helping living things",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Helping living things",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will say how to help plants, animals and minibeasts."
+      ],
+      "successCriteria": [
+        "Names a way to help animals",
+        "Names a way to help plants"
+      ],
+      "previousKnowledge": "Children know about plants, trees and animals and how they live together.",
+      "vocabulary": [
+        "garden",
+        "water",
+        "care",
+        "kind",
+        "plan",
+        "help"
+      ],
+      "resources": [
+        "Picture cards of helping and harming",
+        "A puppet",
+        "A basket"
+      ],
+      "starter": "Say \"All living things need our help. Look at these pictures. Is this helping or harming?\"",
+      "teacherActivities": [
+        "Show pictures and ask if each one helps or harms.",
+        "Ask how we can help animals, plants and minibeasts.",
+        "Sort picture cards into helping and harming.",
+        "Say a kind promise to living things."
+      ],
+      "learnerActivities": [
+        "Children say helps or harms.",
+        "Children name ways to help.",
+        "Children sort pictures.",
+        "Children say the promise together."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures and ask if each one helps or harms. Children: Children say helps or harms.",
+        "Step 2. Teacher: Ask how we can help animals, plants and minibeasts. Children: Children name ways to help.",
+        "Step 3. Teacher: Sort picture cards into helping and harming. Children: Children sort pictures.",
+        "Step 4. Teacher: Say a kind promise to living things. Children: Children say the promise together."
+      ],
+      "practical": {
+        "title": "Help or harm",
+        "steps": [
+          "Look at the picture.",
+          "Say help or harm.",
+          "Sort it into a basket."
+        ],
+        "safety": "Use gentle pictures only. Remind children not to touch strange animals and to tell an adult."
+      },
+      "differentiation": {
+        "support": "Sort one picture with a helper.",
+        "extension": "Ask the child to think of a new way to help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How can we help plants?",
+            "expected": "Water them and keep them safe."
+          },
+          {
+            "question": "How can we help animals?",
+            "expected": "Give them food and water."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names ways to help",
+        "Sorts helping and harming"
+      ],
+      "conclusion": "Say we will be kind and goodbye.",
+      "homeConnection": "Do one kind thing for a living thing at home.",
+      "teacherReflection": [
+        "Which children could show \"say how to help plants, animals and minibeasts\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HELP",
+          "KIND"
+        ],
+        "pictures": [
+          "A child helping a plant"
+        ]
+      },
+      "activities": [
+        "Help or harm"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W09-D03",
+      "title": "Our care plan",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our care plan",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will make a plan with jobs to look after the class plants."
+      ],
+      "successCriteria": [
+        "Chooses a job in the plan",
+        "Says why it matters"
+      ],
+      "previousKnowledge": "Children know about plants, trees and animals and how they live together.",
+      "vocabulary": [
+        "garden",
+        "water",
+        "care",
+        "kind",
+        "plan",
+        "help"
+      ],
+      "resources": [
+        "A large chart",
+        "Job cards: water, tidy, check",
+        "Crayons",
+        "Name cards"
+      ],
+      "starter": "Say \"We need a plan so that every plant is looked after. What jobs do we need?\"",
+      "teacherActivities": [
+        "Show the job cards and talk about each job.",
+        "Ask children to choose a job and put their name on it.",
+        "Draw a picture of the job on the plan.",
+        "Read the plan together."
+      ],
+      "learnerActivities": [
+        "Children say what each job is.",
+        "Children choose a job card.",
+        "Children draw their job.",
+        "Children read the plan with the teacher."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the job cards and talk about each job. Children: Children say what each job is.",
+        "Step 2. Teacher: Ask children to choose a job and put their name on it. Children: Children choose a job card.",
+        "Step 3. Teacher: Draw a picture of the job on the plan. Children: Children draw their job.",
+        "Step 4. Teacher: Read the plan together. Children: Children read the plan with the teacher."
+      ],
+      "practical": {
+        "title": "Care plan",
+        "steps": [
+          "Choose a job.",
+          "Draw it carefully.",
+          "Put it on the plan."
+        ],
+        "safety": "Use crayons and paper only. Keep tools with the teacher and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Choose a job with a helper.",
+        "extension": "Ask the child to write a label for the plan."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What job did you choose?",
+            "expected": "Water, tidy or check."
+          },
+          {
+            "question": "Why do we need a plan?",
+            "expected": "To look after plants."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a care plan",
+        "Chooses a role"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Make a care plan for a plant at home.",
+      "teacherReflection": [
+        "Which children could show \"make a plan with jobs to look after the class plants\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "OUR PLAN"
+        ],
+        "pictures": [
+          "A care plan chart"
+        ]
+      },
+      "activities": [
+        "Care plan"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W09-D04",
+      "title": "Garden signs",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Looking after our garden",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make signs to protect plants and animals in the garden."
+      ],
+      "successCriteria": [
+        "Makes a sign",
+        "Explains the sign"
+      ],
+      "previousKnowledge": "Children know about plants, trees and animals and how they live together.",
+      "vocabulary": [
+        "garden",
+        "water",
+        "care",
+        "kind",
+        "plan",
+        "help"
+      ],
+      "resources": [
+        "Card for signs",
+        "Crayons",
+        "Sticks held by the teacher",
+        "Pictures of signs"
+      ],
+      "starter": "Say \"Signs tell people what to do. Let us make signs for our garden.\"",
+      "teacherActivities": [
+        "Show example signs such as keep off the plants.",
+        "Ask children to make their own sign with a picture and a word.",
+        "Let children explain their sign to a friend.",
+        "Help to place the signs in the garden."
+      ],
+      "learnerActivities": [
+        "Children say what the signs mean.",
+        "Children make a sign.",
+        "Child explains their sign.",
+        "Children place signs with an adult."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show example signs such as keep off the plants. Children: Children say what the signs mean.",
+        "Step 2. Teacher: Ask children to make their own sign with a picture and a word. Children: Children make a sign.",
+        "Step 3. Teacher: Let children explain their sign to a friend. Children: Child explains their sign.",
+        "Step 4. Teacher: Help to place the signs in the garden. Children: Children place signs with an adult."
+      ],
+      "practical": {
+        "title": "Make a sign",
+        "steps": [
+          "Choose a message.",
+          "Draw the picture.",
+          "Add a word."
+        ],
+        "safety": "The teacher alone handles sticks and tape. Use crayons only and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Draw a sign with a helper.",
+        "extension": "Ask the child to write the sign by themselves."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does your sign say?",
+            "expected": "Their message."
+          },
+          {
+            "question": "Why do we need a sign?",
+            "expected": "To protect the plants."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a useful sign",
+        "Explains the sign"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Make a sign for something at home.",
+      "teacherReflection": [
+        "Which children could show \"make signs to protect plants and animals in the garden\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SIGNS"
+        ],
+        "pictures": [
+          "A sign in a garden"
+        ]
+      },
+      "activities": [
+        "Make a sign"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W09-D05",
+      "title": "Week 9 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our care plan",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they can care for living things and follow a plan."
+      ],
+      "successCriteria": [
+        "Names a way to care for living things",
+        "Follows the plan"
+      ],
+      "previousKnowledge": "Children know about plants, trees and animals and how they live together.",
+      "vocabulary": [
+        "garden",
+        "water",
+        "care",
+        "kind",
+        "plan",
+        "help"
+      ],
+      "resources": [
+        "Care plan",
+        "Job cards",
+        "A checklist"
+      ],
+      "starter": "Say \"We have learnt how to look after living things. Show me what you can do.\"",
+      "teacherActivities": [
+        "Ask the child to say a way to care for a plant.",
+        "Ask the child to say a way to care for an animal.",
+        "Ask the child to do their job from the plan.",
+        "Record what the child says and does."
+      ],
+      "learnerActivities": [
+        "Child says a way to care.",
+        "Child says a way to care.",
+        "Child does a job from the plan.",
+        "Child says why it matters."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say a way to care for a plant. Children: Child says a way to care.",
+        "Step 2. Teacher: Ask the child to say a way to care for an animal. Children: Child says a way to care.",
+        "Step 3. Teacher: Ask the child to do their job from the plan. Children: Child does a job from the plan.",
+        "Step 4. Teacher: Record what the child says and does. Children: Child says why it matters."
+      ],
+      "practical": {
+        "title": "Care check",
+        "steps": [
+          "Say a way to care.",
+          "Do your job.",
+          "Say why it matters."
+        ],
+        "safety": "Light tools only and an adult nearby. Wash hands after."
+      },
+      "differentiation": {
+        "support": "Do one job with a helper.",
+        "extension": "Ask the child to teach a friend a job."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says ways to care for plants and animals; follows a job in the plan; works safely; explains why it matters.",
+        "questions": [
+          {
+            "question": "How can we care for plants?",
+            "expected": "Water them."
+          },
+          {
+            "question": "Why do we care for living things?",
+            "expected": "They need us."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Cares for living things",
+        "Follows a plan"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how we look after plants.",
+      "teacherReflection": [
+        "Which children could show \"show they can care for living things and follow a plan\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A caring child"
+        ]
+      },
+      "activities": [
+        "Care check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

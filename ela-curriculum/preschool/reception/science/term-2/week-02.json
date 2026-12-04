@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-SCI-T2-W02",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 2,
+  "week": 2,
+  "title": "Animal groups and young",
+  "topic": "Animals",
+  "subtopics": [
+    "Groups of animals",
+    "Animals and their young",
+    "What animals need"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will sort animals into groups such as mammals, birds, fish and insects.",
+    "Children will match young animals to their parents and say what animals need."
+  ],
+  "vocabulary": [
+    "mammal",
+    "bird",
+    "fish",
+    "insect",
+    "young",
+    "parent"
+  ],
+  "content": "Groups of animals, animals and their young, and what animals need to live.",
+  "teachingActivities": "Use familiar local animals such as goats, hens, dogs, cats, fish, frogs, lizards and insects; group animals by simple features such as legs, wings, fur, feathers, scales and shells; name young animals such as chick, kid, puppy, kitten and tadpole; use pictures, videos or models rather than live animals; speak kindly about animals and stress safe distance and washing hands after any contact.",
+  "learnerActivities": "Group animals, match young animals to their parents and say what animals need.",
+  "resources": [
+    "Picture cards of animals",
+    "Cards of young animals",
+    "Hoops",
+    "Soft toys",
+    "Videos or posters of animals",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child groups animals by a feature, matches two young to parents and names animal needs.",
+  "expectedOutcomes": [
+    "Sorts animals into groups.",
+    "Matches young animals to parents."
+  ],
+  "crossCurricular": [
+    "Literacy: animal names",
+    "Numeracy: counting legs",
+    "Social Habits: kindness to animals"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T2-W02-D01",
+      "title": "Animal groups",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Groups of animals",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will sort animals by features such as feathers, fur, scales and legs."
+      ],
+      "successCriteria": [
+        "Sorts animals into groups",
+        "Names a feature"
+      ],
+      "previousKnowledge": "Children know what living things need and can sort things into living, not living and once alive.",
+      "vocabulary": [
+        "mammal",
+        "bird",
+        "fish",
+        "insect",
+        "young",
+        "parent"
+      ],
+      "resources": [
+        "Picture cards of a hen, a goat, a fish, a lizard and a butterfly",
+        "Hoops",
+        "A puppet"
+      ],
+      "starter": "Say \"Animals can be put into groups. Look at these pictures. How are some animals the same?\"",
+      "teacherActivities": [
+        "Show pictures and ask what covers each animal.",
+        "Put animals with feathers together and ask what else we can group.",
+        "Sort the cards into groups by legs.",
+        "Say why each animal is in its group."
+      ],
+      "learnerActivities": [
+        "Children say feathers, fur or scales.",
+        "Children suggest other groups.",
+        "Children sort cards by number of legs.",
+        "Children say the feature of each group."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures and ask what covers each animal. Children: Children say feathers, fur or scales.",
+        "Step 2. Teacher: Put animals with feathers together and ask what else we can group. Children: Children suggest other groups.",
+        "Step 3. Teacher: Sort the cards into groups by legs. Children: Children sort cards by number of legs.",
+        "Step 4. Teacher: Say why each animal is in its group. Children: Children say the feature of each group."
+      ],
+      "practical": {
+        "title": "Sort the animals",
+        "steps": [
+          "Look at the animal.",
+          "Say how it is covered.",
+          "Put it in a group."
+        ],
+        "safety": "Use picture cards only and no live animals. Wash hands after the lesson."
+      },
+      "differentiation": {
+        "support": "Place an animal card in a group with a helper.",
+        "extension": "Ask the child to make a new group of their own."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which animals have feathers?",
+            "expected": "Birds such as hens."
+          },
+          {
+            "question": "How are fish covered?",
+            "expected": "With scales."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Sorts animals by features",
+        "Names features"
+      ],
+      "conclusion": "Wave goodbye like an animal.",
+      "homeConnection": "Name animals at home and say how they are covered.",
+      "teacherReflection": [
+        "Which children could show \"sort animals by features such as feathers, fur, scales and legs\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GROUPS",
+          "FEATHERS FUR"
+        ],
+        "pictures": [
+          "Animals sorted in groups"
+        ]
+      },
+      "activities": [
+        "Sort the animals"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W02-D02",
+      "title": "Baby animals",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Animals and their young",
+      "dayType": "explore",
+      "objectives": [
+        "Children will match young animals to their parents and use the right names."
+      ],
+      "successCriteria": [
+        "Matches young to parents",
+        "Names two young animals"
+      ],
+      "previousKnowledge": "Children know what living things need and can sort things into living, not living and once alive.",
+      "vocabulary": [
+        "mammal",
+        "bird",
+        "fish",
+        "insect",
+        "young",
+        "parent"
+      ],
+      "resources": [
+        "Picture cards of hen and chick, goat and kid, dog and puppy, cat and kitten",
+        "A puppet"
+      ],
+      "starter": "Say \"A baby dog is called a puppy. What is a baby hen called? Let us find out about baby animals.\"",
+      "teacherActivities": [
+        "Show parent and young cards and say the names.",
+        "Mix the cards and ask children to find the pairs.",
+        "Talk about how young animals look different from adults.",
+        "Ask how parents look after their young."
+      ],
+      "learnerActivities": [
+        "Children repeat the names.",
+        "Children match each young animal to its parent.",
+        "Children say one way the young are different.",
+        "Children say they feed and keep them safe."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show parent and young cards and say the names. Children: Children repeat the names.",
+        "Step 2. Teacher: Mix the cards and ask children to find the pairs. Children: Children match each young animal to its parent.",
+        "Step 3. Teacher: Talk about how young animals look different from adults. Children: Children say one way the young are different.",
+        "Step 4. Teacher: Ask how parents look after their young. Children: Children say they feed and keep them safe."
+      ],
+      "practical": {
+        "title": "Match the pairs",
+        "steps": [
+          "Pick a parent card.",
+          "Find the young.",
+          "Say both names."
+        ],
+        "safety": "Use picture cards only and speak kindly about animals. Wash hands after the lesson."
+      },
+      "differentiation": {
+        "support": "Match one pair with a helper.",
+        "extension": "Ask the child to say how a tadpole becomes a frog."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a baby hen called?",
+            "expected": "A chick."
+          },
+          {
+            "question": "What is a baby goat called?",
+            "expected": "A kid."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Matches young to adults",
+        "Names young animals"
+      ],
+      "conclusion": "Say goodbye like a baby animal.",
+      "homeConnection": "Ask at home what the babies of animals are called.",
+      "teacherReflection": [
+        "Which children could show \"match young animals to their parents and use the right names\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CHICK",
+          "PUPPY",
+          "KID"
+        ],
+        "pictures": [
+          "A hen with chicks"
+        ]
+      },
+      "activities": [
+        "Match the pairs"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W02-D03",
+      "title": "What animals need",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "What animals need",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say that animals need food, water, air, shelter and care."
+      ],
+      "successCriteria": [
+        "Names animal needs",
+        "Gives one example"
+      ],
+      "previousKnowledge": "Children know what living things need and can sort things into living, not living and once alive.",
+      "vocabulary": [
+        "mammal",
+        "bird",
+        "fish",
+        "insect",
+        "young",
+        "parent"
+      ],
+      "resources": [
+        "Picture cards of a goat, a hen and a fish",
+        "Need cards: food, water, air, shelter",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet wants a pet. What would the pet need to stay well and happy?\"",
+      "teacherActivities": [
+        "Show the need cards and talk about each one.",
+        "Match needs to a goat, a hen and a fish.",
+        "Ask what happens if an animal has no water or shelter.",
+        "Make a class chart of animal needs."
+      ],
+      "learnerActivities": [
+        "Children say the needs.",
+        "Children match needs to animals.",
+        "Children say it would be ill.",
+        "Children add a need to the chart."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the need cards and talk about each one. Children: Children say the needs.",
+        "Step 2. Teacher: Match needs to a goat, a hen and a fish. Children: Children match needs to animals.",
+        "Step 3. Teacher: Ask what happens if an animal has no water or shelter. Children: Children say it would be ill.",
+        "Step 4. Teacher: Make a class chart of animal needs. Children: Children add a need to the chart."
+      ],
+      "practical": {
+        "title": "Pet needs",
+        "steps": [
+          "Pick a need card.",
+          "Say who needs it.",
+          "Add it to the chart."
+        ],
+        "safety": "Use picture cards only. Remind children not to touch strange animals and to wash hands after touching any pet."
+      },
+      "differentiation": {
+        "support": "Match a need to an animal with a helper.",
+        "extension": "Ask the child to plan how to look after a pet."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name two things animals need.",
+            "expected": "Food and water."
+          },
+          {
+            "question": "Why do animals need shelter?",
+            "expected": "To be safe and warm."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names what animals need",
+        "Links needs to care"
+      ],
+      "conclusion": "Wave goodbye like a pet.",
+      "homeConnection": "Tell someone at home how to care for an animal.",
+      "teacherReflection": [
+        "Which children could show \"say that animals need food, water, air, shelter and care\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ANIMAL NEEDS"
+        ],
+        "pictures": [
+          "A pet with food and water"
+        ]
+      },
+      "activities": [
+        "Pet needs"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W02-D04",
+      "title": "Animal fact files",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Groups of animals",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make an animal fact card with a group, a baby name and a need."
+      ],
+      "successCriteria": [
+        "Makes an animal fact card",
+        "Shares one fact"
+      ],
+      "previousKnowledge": "Children know what living things need and can sort things into living, not living and once alive.",
+      "vocabulary": [
+        "mammal",
+        "bird",
+        "fish",
+        "insect",
+        "young",
+        "parent"
+      ],
+      "resources": [
+        "Picture cards",
+        "Paper cards",
+        "Crayons",
+        "A fact frame: group, young, need"
+      ],
+      "starter": "Say \"Scientists share facts. You will make a fact card about an animal you like.\"",
+      "teacherActivities": [
+        "Show a sample fact card and read the frame.",
+        "Let each child choose an animal and draw it.",
+        "Help them add a fact about its group, its young and its needs.",
+        "Share the cards in pairs."
+      ],
+      "learnerActivities": [
+        "Children read the frame with the teacher.",
+        "Children draw their animal.",
+        "Children add a fact or a label.",
+        "Pairs share their fact cards."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sample fact card and read the frame. Children: Children read the frame with the teacher.",
+        "Step 2. Teacher: Let each child choose an animal and draw it. Children: Children draw their animal.",
+        "Step 3. Teacher: Help them add a fact about its group, its young and its needs. Children: Children add a fact or a label.",
+        "Step 4. Teacher: Share the cards in pairs. Children: Pairs share their fact cards."
+      ],
+      "practical": {
+        "title": "Fact cards",
+        "steps": [
+          "Choose an animal.",
+          "Draw it carefully.",
+          "Add one fact."
+        ],
+        "safety": "Use crayons and paper only. Keep crayons out of mouths and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Draw an animal and add one word with a helper.",
+        "extension": "Ask the child to write two facts."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What animal did you choose?",
+            "expected": "Their animal."
+          },
+          {
+            "question": "What is one fact about it?",
+            "expected": "A fact they learnt."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a fact card",
+        "Shares a fact"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Share your fact card with your family.",
+      "teacherReflection": [
+        "Which children could show \"make an animal fact card with a group, a baby name and a need\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FACT CARD"
+        ],
+        "pictures": [
+          "An animal fact card"
+        ]
+      },
+      "activities": [
+        "Fact cards"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W02-D05",
+      "title": "Week 2 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Animals",
+      "subtopic": "Animals and their young",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they can group animals, name young and say what animals need."
+      ],
+      "successCriteria": [
+        "Groups animals by a feature",
+        "Matches young to adults"
+      ],
+      "previousKnowledge": "Children know what living things need and can sort things into living, not living and once alive.",
+      "vocabulary": [
+        "mammal",
+        "bird",
+        "fish",
+        "insect",
+        "young",
+        "parent"
+      ],
+      "resources": [
+        "Picture cards of animals and young",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about animals and their babies. Show me what you know.\"",
+      "teacherActivities": [
+        "Give the child four animal cards and ask them to group them.",
+        "Ask the child to match two young to parents.",
+        "Ask what animals need to live.",
+        "Record answers on the checklist."
+      ],
+      "learnerActivities": [
+        "Child groups animals by a feature.",
+        "Child matches young to parents.",
+        "Child names two needs.",
+        "Child tells one fact."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the child four animal cards and ask them to group them. Children: Child groups animals by a feature.",
+        "Step 2. Teacher: Ask the child to match two young to parents. Children: Child matches young to parents.",
+        "Step 3. Teacher: Ask what animals need to live. Children: Child names two needs.",
+        "Step 4. Teacher: Record answers on the checklist. Children: Child tells one fact."
+      ],
+      "practical": {
+        "title": "Animal check",
+        "steps": [
+          "Group the animals.",
+          "Match the young.",
+          "Say what animals need."
+        ],
+        "safety": "Use picture cards only. Wash hands after."
+      },
+      "differentiation": {
+        "support": "Match one pair with a helper.",
+        "extension": "Ask the child to teach a friend about animal groups."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: groups animals by a feature; matches young to adults; names animal needs; shares a fact.",
+        "questions": [
+          {
+            "question": "Name a baby animal.",
+            "expected": "A chick or a puppy."
+          },
+          {
+            "question": "Name a need of animals.",
+            "expected": "Water or food."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Groups animals",
+        "Names young and needs"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about animal babies.",
+      "teacherReflection": [
+        "Which children could show \"show they can group animals, name young and say what animals need\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Animals and young"
+        ]
+      },
+      "activities": [
+        "Animal check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

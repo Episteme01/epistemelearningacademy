@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-REC-SCI-T2-W07",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 2,
+  "week": 7,
+  "title": "Seeds and growing",
+  "topic": "Plants",
+  "subtopics": [
+    "Seeds and what they do",
+    "Planting and caring for seeds",
+    "Measuring growth"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will look at seeds and say what a seed becomes.",
+    "Children will plant seeds, care for them and measure how they grow."
+  ],
+  "vocabulary": [
+    "seed",
+    "plant",
+    "grow",
+    "water",
+    "measure",
+    "shoot"
+  ],
+  "content": "What seeds are and do, planting and caring for seeds and measuring how plants grow.",
+  "teachingActivities": "Use large, easy seeds such as beans, maize and pumpkin and keep them away from any child who may put them in their mouth; the teacher plants a few extra seeds to compare; teach the stages seed, shoot, plant and show them with pictures; use cubes or paper strips to measure growth and record with drawings; check seeds are not treated with chemicals and wash hands after soil.",
+  "learnerActivities": "Say what seeds do, plant and care for seeds and measure how plants grow.",
+  "resources": [
+    "Bean and maize seeds",
+    "Small pots with soil",
+    "Water and a spray bottle",
+    "Cubes for measuring",
+    "Paper strips",
+    "Growth chart",
+    "Magnifiers"
+  ],
+  "assessment": "Observe whether each child plants a seed correctly, names what it needs and measures growth with cubes or strips.",
+  "expectedOutcomes": [
+    "Plants and cares for a seed.",
+    "Measures and records growth."
+  ],
+  "crossCurricular": [
+    "Literacy: sequencing the life of a plant",
+    "Numeracy: measuring with cubes",
+    "Social Habits: patience and care"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T2-W07-D01",
+      "title": "What is a seed",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Seeds and what they do",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that a seed can grow into a new plant."
+      ],
+      "successCriteria": [
+        "Says a seed can grow",
+        "Names two seeds"
+      ],
+      "previousKnowledge": "Children can name the parts of a plant and know what plants need.",
+      "vocabulary": [
+        "seed",
+        "plant",
+        "grow",
+        "water",
+        "measure",
+        "shoot"
+      ],
+      "resources": [
+        "Bean, maize and pumpkin seeds",
+        "Magnifiers",
+        "A picture of a seed becoming a plant"
+      ],
+      "starter": "Say \"Look at this tiny seed. Inside it is a new plant waiting to grow. What do you think it needs?\"",
+      "teacherActivities": [
+        "Show seeds and look at them with a magnifier.",
+        "Show the picture of a seed becoming a plant.",
+        "Say seeds need water and warmth to wake up.",
+        "Match seeds to their plants."
+      ],
+      "learnerActivities": [
+        "Children describe the seeds.",
+        "Children say what happens in the pictures.",
+        "Children say water and warmth.",
+        "Children match seeds to plant pictures."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show seeds and look at them with a magnifier. Children: Children describe the seeds.",
+        "Step 2. Teacher: Show the picture of a seed becoming a plant. Children: Children say what happens in the pictures.",
+        "Step 3. Teacher: Say seeds need water and warmth to wake up. Children: Children say water and warmth.",
+        "Step 4. Teacher: Match seeds to their plants. Children: Children match seeds to plant pictures."
+      ],
+      "practical": {
+        "title": "Look at seeds",
+        "steps": [
+          "Look at the seed.",
+          "Describe it.",
+          "Say what it will become."
+        ],
+        "safety": "Seeds stay on the tray and are never put in mouths or noses. The teacher handles the seeds and hands are washed afterwards."
+      },
+      "differentiation": {
+        "support": "Look at one seed with a helper.",
+        "extension": "Ask the child to compare two kinds of seeds."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What will a seed become?",
+            "expected": "A new plant."
+          },
+          {
+            "question": "What does a seed need?",
+            "expected": "Water and warmth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names seeds",
+        "Says seeds grow into plants"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Find a seed at home and tell us about it.",
+      "teacherReflection": [
+        "Which children could show \"say that a seed can grow into a new plant\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SEED"
+        ],
+        "pictures": [
+          "A seed and a plant"
+        ]
+      },
+      "activities": [
+        "Look at seeds"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W07-D02",
+      "title": "Planting seeds",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Planting and caring for seeds",
+      "dayType": "explore",
+      "objectives": [
+        "Children will plant a seed in soil and water it."
+      ],
+      "successCriteria": [
+        "Plants a seed",
+        "Says how to care for it"
+      ],
+      "previousKnowledge": "Children can name the parts of a plant and know what plants need.",
+      "vocabulary": [
+        "seed",
+        "plant",
+        "grow",
+        "water",
+        "measure",
+        "shoot"
+      ],
+      "resources": [
+        "Small pots",
+        "Soil",
+        "Bean seeds",
+        "A small jug of water",
+        "A tray"
+      ],
+      "starter": "Say \"Today we plant seeds. We will put soil in a pot, make a hole, add a seed and water it.\"",
+      "teacherActivities": [
+        "Show the four steps: soil, hole, seed, water.",
+        "Let children fill a pot with soil and make a hole with a finger.",
+        "Help each child place a seed in the hole and cover it.",
+        "Water gently and put the pots in a bright place."
+      ],
+      "learnerActivities": [
+        "Children say the four steps.",
+        "Children fill pots and make holes.",
+        "Children plant a seed and cover it.",
+        "Children water their pots gently."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the four steps: soil, hole, seed, water. Children: Children say the four steps.",
+        "Step 2. Teacher: Let children fill a pot with soil and make a hole with a finger. Children: Children fill pots and make holes.",
+        "Step 3. Teacher: Help each child place a seed in the hole and cover it. Children: Children plant a seed and cover it.",
+        "Step 4. Teacher: Water gently and put the pots in a bright place. Children: Children water their pots gently."
+      ],
+      "practical": {
+        "title": "Plant a seed",
+        "steps": [
+          "Fill the pot with soil.",
+          "Put in a seed.",
+          "Water it gently."
+        ],
+        "safety": "Wash hands before and after touching soil and keep soil off faces. Mop spills and use a small jug of water."
+      },
+      "differentiation": {
+        "support": "Plant a seed with a helper.",
+        "extension": "Ask the child to say why the pot goes in the light."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What steps did we use to plant?",
+            "expected": "Soil, seed and water."
+          },
+          {
+            "question": "Where do we put the pot?",
+            "expected": "In a bright place."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plants a seed",
+        "Says how to care for it"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Plant a seed in a tin at home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"plant a seed in soil and water it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLANT",
+          "WATER"
+        ],
+        "pictures": [
+          "A seed in a pot"
+        ]
+      },
+      "activities": [
+        "Plant a seed"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W07-D03",
+      "title": "Measuring how plants grow",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Measuring growth",
+      "dayType": "practise",
+      "objectives": [
+        "Children will measure a plant with cubes and record how tall it is."
+      ],
+      "successCriteria": [
+        "Measures with cubes",
+        "Records the height"
+      ],
+      "previousKnowledge": "Children can name the parts of a plant and know what plants need.",
+      "vocabulary": [
+        "seed",
+        "plant",
+        "grow",
+        "water",
+        "measure",
+        "shoot"
+      ],
+      "resources": [
+        "Plants or seedlings",
+        "Cubes",
+        "Paper strips",
+        "A growth chart"
+      ],
+      "starter": "Say \"Our plants are growing. How can we find out how tall they are? Let us use cubes.\"",
+      "teacherActivities": [
+        "Show how to place cubes beside the plant from the soil up.",
+        "Count the cubes together.",
+        "Record the number on the chart.",
+        "Compare two plants and say which is taller."
+      ],
+      "learnerActivities": [
+        "Children place cubes beside a plant.",
+        "Children count the cubes.",
+        "Children record the number.",
+        "Children say which is taller."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to place cubes beside the plant from the soil up. Children: Children place cubes beside a plant.",
+        "Step 2. Teacher: Count the cubes together. Children: Children count the cubes.",
+        "Step 3. Teacher: Record the number on the chart. Children: Children record the number.",
+        "Step 4. Teacher: Compare two plants and say which is taller. Children: Children say which is taller."
+      ],
+      "practical": {
+        "title": "Measure growth",
+        "steps": [
+          "Place cubes by the plant.",
+          "Count the cubes.",
+          "Write the number."
+        ],
+        "safety": "Handle plants gently and do not pull them. Wash hands after touching plants."
+      },
+      "differentiation": {
+        "support": "Count cubes beside a plant with a helper.",
+        "extension": "Ask the child to measure two plants and subtract the difference."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How tall is your plant?",
+            "expected": "The number of cubes."
+          },
+          {
+            "question": "Which plant is taller?",
+            "expected": "The one with more cubes."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Measures growth",
+        "Records numbers"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Measure something tall at home with cubes or hands.",
+      "teacherReflection": [
+        "Which children could show \"measure a plant with cubes and record how tall it is\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GROWTH",
+          "MEASURE"
+        ],
+        "pictures": [
+          "Cubes beside a plant"
+        ]
+      },
+      "activities": [
+        "Measure growth"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W07-D04",
+      "title": "Plant diary",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Measuring growth",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a plant diary with drawings and measurements."
+      ],
+      "successCriteria": [
+        "Draws their plant",
+        "Writes the height"
+      ],
+      "previousKnowledge": "Children can name the parts of a plant and know what plants need.",
+      "vocabulary": [
+        "seed",
+        "plant",
+        "grow",
+        "water",
+        "measure",
+        "shoot"
+      ],
+      "resources": [
+        "Plant pots",
+        "Diary pages",
+        "Crayons",
+        "Cubes"
+      ],
+      "starter": "Say \"Scientists keep a diary. Today we draw our plant and write how tall it is.\"",
+      "teacherActivities": [
+        "Show a sample diary page with a drawing and a number.",
+        "Ask children to look at their plant and draw it.",
+        "Measure with cubes and write the number.",
+        "Compare the diary with the plants of a friend."
+      ],
+      "learnerActivities": [
+        "Children look at the sample.",
+        "Children draw their plant.",
+        "Children measure and write the number.",
+        "Pairs compare their diaries."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a sample diary page with a drawing and a number. Children: Children look at the sample.",
+        "Step 2. Teacher: Ask children to look at their plant and draw it. Children: Children draw their plant.",
+        "Step 3. Teacher: Measure with cubes and write the number. Children: Children measure and write the number.",
+        "Step 4. Teacher: Compare the diary with the plants of a friend. Children: Pairs compare their diaries."
+      ],
+      "practical": {
+        "title": "Plant diary",
+        "steps": [
+          "Draw your plant.",
+          "Measure it with cubes.",
+          "Write the number."
+        ],
+        "safety": "Handle plants gently. Use crayons only and wash hands after touching soil."
+      },
+      "differentiation": {
+        "support": "Draw the plant with a helper.",
+        "extension": "Ask the child to write a sentence about their plant."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does the plant look like now?",
+            "expected": "A description of the plant."
+          },
+          {
+            "question": "How tall is it?",
+            "expected": "The number of cubes."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Keeps a plant diary",
+        "Compares growth"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Keep a plant diary at home.",
+      "teacherReflection": [
+        "Which children could show \"make a plant diary with drawings and measurements\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DIARY"
+        ],
+        "pictures": [
+          "A plant diary page"
+        ]
+      },
+      "activities": [
+        "Plant diary"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T2-W07-D05",
+      "title": "Week 7 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 2,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Plants",
+      "subtopic": "Seeds and what they do",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they know about seeds, planting and growth."
+      ],
+      "successCriteria": [
+        "Explains what a seed does",
+        "Measures a plant"
+      ],
+      "previousKnowledge": "Children can name the parts of a plant and know what plants need.",
+      "vocabulary": [
+        "seed",
+        "plant",
+        "grow",
+        "water",
+        "measure",
+        "shoot"
+      ],
+      "resources": [
+        "Seeds and pots",
+        "Cubes",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we planted seeds and watched them grow. Show me what you know.\"",
+      "teacherActivities": [
+        "Ask the child what a seed becomes.",
+        "Ask the child to name the steps to plant a seed.",
+        "Ask the child to measure a plant with cubes.",
+        "Record what the child says."
+      ],
+      "learnerActivities": [
+        "Child says a plant.",
+        "Child names the steps.",
+        "Child measures with cubes.",
+        "Child says what the plant needs."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child what a seed becomes. Children: Child says a plant.",
+        "Step 2. Teacher: Ask the child to name the steps to plant a seed. Children: Child names the steps.",
+        "Step 3. Teacher: Ask the child to measure a plant with cubes. Children: Child measures with cubes.",
+        "Step 4. Teacher: Record what the child says. Children: Child says what the plant needs."
+      ],
+      "practical": {
+        "title": "Seed check",
+        "steps": [
+          "Say what a seed does.",
+          "Say how to plant.",
+          "Measure a plant."
+        ],
+        "safety": "Handle plants and soil gently. Wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Say one step with a helper.",
+        "extension": "Ask the child to teach a friend to plant a seed."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says what a seed does; names planting steps; measures with cubes; names what the plant needs.",
+        "questions": [
+          {
+            "question": "What does a seed become?",
+            "expected": "A new plant."
+          },
+          {
+            "question": "What does a plant need to grow?",
+            "expected": "Water and light."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows seeds grow",
+        "Measures growth"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about our seeds.",
+      "teacherReflection": [
+        "Which children could show \"show they know about seeds, planting and growth\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A growing plant"
+        ]
+      },
+      "activities": [
+        "Seed check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
