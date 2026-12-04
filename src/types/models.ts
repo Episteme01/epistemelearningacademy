@@ -278,6 +278,10 @@ export interface Course {
   status: 'draft' | 'published';
   visibility: 'public' | 'students' | 'restricted';
   enrollmentMode: 'open' | 'assigned';
+  /** Daily Library: one lesson opens per day (see src/lib/drip.ts). */
+  drip?: boolean;
+  totalLessons?: number;
+  programmeId?: string;
   createdAt?: TS;
 }
 
@@ -301,7 +305,16 @@ export interface Lesson {
   resourceId?: string; resourceTitle?: string; slidesUrl?: string;
   /** 'watch' = needs tracked playback (direct video files only); default 'manual' */
   completionRule?: 'manual' | 'watch';
+  /** Daily Library: 1-based position in the programme, and the lesson that must be finished first. */
+  seq?: number;
+  prevLessonId?: string;
+  sourceId?: string;
 }
+
+/** Daily Library: learner-safe lesson body (readable only once unlocked). */
+export interface LessonBody { courseId: string; lessonId: string; seq: number; html: string }
+/** Daily Library: the learner's claim on a lesson, validated by the server clock in the rules. */
+export interface LessonUnlock { uid: string; courseId: string; lessonId: string; seq: number; unlockedAt?: TS; parentUids: string[] }
 
 export interface CourseEnrollment {
   courseId: string;
@@ -317,6 +330,12 @@ export interface CourseEnrollment {
   enrolledAt?: TS;
   completedAt?: TS;
   lastActivityAt?: TS;
+  /** Daily Library: Lagos day number the learner started on, and whether weekends are skipped. */
+  drip?: boolean;
+  startDay?: number;
+  schoolDaysOnly?: boolean;
+  lastDoneDay?: number;
+  lastSeq?: number;
 }
 
 export interface LiveClass {
