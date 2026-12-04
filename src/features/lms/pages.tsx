@@ -157,7 +157,7 @@ export function MyCoursesPage() {
       <PageHeader title="My learning" actions={<Link to="/app/lms/catalogue"><Button variant="outline">Browse catalogue</Button></Link>} />
       {loading ? <Spinner /> : data.length === 0 ? <Card><EmptyState title="You are not enrolled in any course" action={<Link to="/app/lms/catalogue"><Button>Browse courses</Button></Link>} /></Card> : (
         <div className="grid gap-4 md:grid-cols-2">{data.map((e) => (
-          <Link key={e.id} to={`/app/lms/course/${e.courseId}`}><Card className="p-5 transition-shadow hover:shadow-pop"><div className="flex items-start justify-between gap-3"><h3 className="font-semibold">{e.courseTitle}</h3><StatusBadge status={e.status} /></div>
+          <Link key={e.id} to={e.drip ? `/app/lms/daily/${e.courseId}` : `/app/lms/course/${e.courseId}`}><Card className="p-5 transition-shadow hover:shadow-pop"><div className="flex items-start justify-between gap-3"><h3 className="font-semibold">{e.courseTitle}</h3><StatusBadge status={e.status} /></div>
             <Progress className="mt-4" value={e.progressPct} /><p className="mt-2 text-xs text-muted">{e.completedLessons} of {e.totalLessons ?? '?'} lessons · {e.progressPct}%</p></Card></Link>))}</div>)}
     </>
   );
