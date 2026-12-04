@@ -9,12 +9,12 @@
     "lessons": 2400
   },
   "found": {
-    "programmesComplete": 14,
-    "weeks": 420,
-    "lessons": 2100
+    "programmesComplete": 16,
+    "weeks": 480,
+    "lessons": 2400
   },
   "errorCount": 0,
-  "warningCount": 624,
+  "warningCount": 684,
   "errors": [],
   "warnings": [
     {
@@ -1033,31 +1033,31 @@
       "id": "ELA-PS-REC-SCI",
       "class": "Reception",
       "subject": "Science",
-      "status": "not-started",
-      "frameworkJson": false,
+      "status": "complete",
+      "frameworkJson": true,
       "termWeeks": [
-        0,
-        0,
-        0
+        10,
+        10,
+        10
       ],
-      "weeks": 0,
-      "lessons": 0,
-      "missingWeeks": 30
+      "weeks": 30,
+      "lessons": 150,
+      "missingWeeks": 0
     },
     {
       "id": "ELA-PS-REC-SOC",
       "class": "Reception",
       "subject": "Social Habits",
-      "status": "not-started",
-      "frameworkJson": false,
+      "status": "complete",
+      "frameworkJson": true,
       "termWeeks": [
-        0,
-        0,
-        0
+        10,
+        10,
+        10
       ],
-      "weeks": 0,
-      "lessons": 0,
-      "missingWeeks": 30
+      "weeks": 30,
+      "lessons": 150,
+      "missingWeeks": 0
     }
   ]
 }
