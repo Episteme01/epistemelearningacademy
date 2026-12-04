@@ -39,6 +39,8 @@ import { PadPage } from '@/features/pad/PadPage';
 import { SpotlightPage } from '@/features/spotlight/Spotlight';
 import { PlayerProvider } from '@/features/Islamic/player';
 import { AlarmEngine } from '@/features/Islamic/alarms';
+import { DailyLibraryPage } from '@/features/library/DailyLibrary';
+import { DailyCoursePage } from '@/features/library/DailyCourse';
 import { StorageInventory } from '@/features/media/StorageInventory';
 
 // The classroom (and the LiveKit library) loads only when someone opens a live class, so the rest of the app stays light.
@@ -148,6 +150,8 @@ export function App() {
         <Route path="lms" element={guard('/app/lms', <LmsWork.LmsOverview />)} />
         <Route path="lms/courses" element={guard('/app/lms/courses', <Lms.CoursesPage />)} />
         <Route path="lms/courses/:id/build" element={guard('', <Lms.CourseBuilder />, STAFF_ACADEMIC)} />
+        <Route path="lms/library" element={guard('/app/lms/library', <DailyLibraryPage />)} />
+        <Route path="lms/daily/:id" element={guard('', <DailyCoursePage />, ['student'])} />
         <Route path="lms/catalogue" element={guard('/app/lms/catalogue', <Lms.CataloguePage />)} />
         <Route path="lms/my-courses" element={guard('/app/lms/my-courses', <Lms.MyCoursesPage />)} />
         <Route path="lms/course/:id" element={guard('', <Lms.CoursePlayer />, [...STAFF_ACADEMIC, 'student'])} />
