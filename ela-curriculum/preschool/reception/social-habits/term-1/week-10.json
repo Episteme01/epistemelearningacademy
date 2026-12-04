@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-REC-SOC-T1-W10",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 10,
+  "title": "Show what we know",
+  "topic": "Revision and assessment",
+  "subtopics": [
+    "Revising feelings and kindness",
+    "Revising rules, honesty and respect",
+    "Term 1 celebration and record"
+  ],
+  "weekType": "revision-assessment",
+  "objectives": [
+    "Children will show what they know about feelings, kindness, rules, honesty, respect and fair play.",
+    "Children will celebrate Term 1."
+  ],
+  "vocabulary": [
+    "feelings",
+    "kind",
+    "rules",
+    "honest",
+    "respect",
+    "celebrate"
+  ],
+  "content": "Revising feelings and kindness, revising rules, honesty and respect and celebrating Term 1.",
+  "teachingActivities": "Keep this week relaxed and joyful, with games and stations instead of tests; let children show what they know in their own way; note achievements on the record without comparing children; celebrate effort and kindness and never single out one child as the best; invite parents if the school wishes and check allergies for any food.",
+  "learnerActivities": "Remember and show the good habits we learnt in Term 1.",
+  "resources": [
+    "Feelings face cards",
+    "Puppets",
+    "Rule picture cards",
+    "Situation cards",
+    "Certificates",
+    "Crayons",
+    "Record sheets"
+  ],
+  "assessment": "Observe how each child shows their Term 1 habits at stations and record Emerging, Developing, Secure or Exceeding.",
+  "expectedOutcomes": [
+    "Shows good habits from Term 1.",
+    "Takes part in the celebration."
+  ],
+  "crossCurricular": [
+    "Literacy: telling what we learnt",
+    "Numeracy: counting at stations",
+    "Science: sharing what we found"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T1-W10-D01",
+      "title": "Feelings and kindness review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 10,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising feelings and kindness",
+      "dayType": "revision",
+      "objectives": [
+        "Children will remember feelings, kind actions and how to help a friend."
+      ],
+      "successCriteria": [
+        "Names feelings",
+        "Names a kind act"
+      ],
+      "previousKnowledge": "Children have learnt about feelings, kindness, rules, honesty, respect, fair play and solving problems in Term 1.",
+      "vocabulary": [
+        "feelings",
+        "kind",
+        "rules",
+        "honest",
+        "respect",
+        "celebrate"
+      ],
+      "resources": [
+        "Face cards",
+        "A puppet",
+        "Kindness jar"
+      ],
+      "starter": "Say \"The puppet forgot about feelings and kindness. Let us help the puppet remember.\"",
+      "teacherActivities": [
+        "Show face cards and ask children to show each feeling.",
+        "Ask what kind acts we can do for a sad friend.",
+        "Look at the kindness jar and remember kind acts.",
+        "Let children teach the puppet one thing."
+      ],
+      "learnerActivities": [
+        "Children show feelings.",
+        "Children name kind acts.",
+        "Children say a kind act they did.",
+        "Child teaches the puppet one thing."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show face cards and ask children to show each feeling. Children: Children show feelings.",
+        "Step 2. Teacher: Ask what kind acts we can do for a sad friend. Children: Children name kind acts.",
+        "Step 3. Teacher: Look at the kindness jar and remember kind acts. Children: Children say a kind act they did.",
+        "Step 4. Teacher: Let children teach the puppet one thing. Children: Child teaches the puppet one thing."
+      ],
+      "practical": {
+        "title": "Help the puppet",
+        "steps": [
+          "Show a feeling.",
+          "Name a kind act.",
+          "Teach the puppet."
+        ],
+        "safety": "Use cards and puppets only. Never ask a child to share a painful feeling and let any child pass."
+      },
+      "differentiation": {
+        "support": "Show a feeling with a helper.",
+        "extension": "Ask the child to teach a friend about kindness."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a feeling.",
+            "expected": "Happy or sad."
+          },
+          {
+            "question": "Name a kind act.",
+            "expected": "Sharing or helping."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Remembers feelings",
+        "Remembers kindness"
+      ],
+      "conclusion": "Wave goodbye to the puppet.",
+      "homeConnection": "Tell someone at home a kind act you did.",
+      "teacherReflection": [
+        "Which children could show \"remember feelings, kind actions and how to help a friend\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "REMEMBER"
+        ],
+        "pictures": [
+          "Feelings faces"
+        ]
+      },
+      "activities": [
+        "Help the puppet"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W10-D02",
+      "title": "Rules, honesty and respect review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 10,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising rules, honesty and respect",
+      "dayType": "revision",
+      "objectives": [
+        "Children will remember why we have rules and how honesty and respect help."
+      ],
+      "successCriteria": [
+        "Names a rule",
+        "Names an honest and respectful action"
+      ],
+      "previousKnowledge": "Children have learnt about feelings, kindness, rules, honesty, respect, fair play and solving problems in Term 1.",
+      "vocabulary": [
+        "feelings",
+        "kind",
+        "rules",
+        "honest",
+        "respect",
+        "celebrate"
+      ],
+      "resources": [
+        "Rule cards",
+        "Situation cards",
+        "A puppet"
+      ],
+      "starter": "Say \"Let us remember our rules, our honesty and our respect. Which one will you tell me about?\"",
+      "teacherActivities": [
+        "Show rule cards and ask why each one matters.",
+        "Show situation cards and ask for the honest choice.",
+        "Ask how we show respect to elders and friends.",
+        "Ask children to teach a friend one idea."
+      ],
+      "learnerActivities": [
+        "Children say why a rule matters.",
+        "Children say the honest choice.",
+        "Children say how to show respect.",
+        "Child teaches a friend one idea."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show rule cards and ask why each one matters. Children: Children say why a rule matters.",
+        "Step 2. Teacher: Show situation cards and ask for the honest choice. Children: Children say the honest choice.",
+        "Step 3. Teacher: Ask how we show respect to elders and friends. Children: Children say how to show respect.",
+        "Step 4. Teacher: Ask children to teach a friend one idea. Children: Child teaches a friend one idea."
+      ],
+      "practical": {
+        "title": "Remember habits",
+        "steps": [
+          "Pick a card.",
+          "Say the habit.",
+          "Show it to a friend."
+        ],
+        "safety": "Use made-up situations only and keep play calm."
+      },
+      "differentiation": {
+        "support": "Say a rule with a helper.",
+        "extension": "Ask the child to make up a new situation card."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why tell the truth?",
+            "expected": "So people trust us."
+          },
+          {
+            "question": "How do we show respect?",
+            "expected": "Greet politely."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Remembers habits",
+        "Explains why they matter"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Tell someone at home about honesty.",
+      "teacherReflection": [
+        "Which children could show \"remember why we have rules and how honesty and respect help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HABITS"
+        ],
+        "pictures": [
+          "Rule cards"
+        ]
+      },
+      "activities": [
+        "Remember habits"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W10-D03",
+      "title": "Good habits stations",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 10,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising feelings and kindness",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show good habits at stations on feelings, rules, honesty, respect and fair play."
+      ],
+      "successCriteria": [
+        "Visits all stations",
+        "Shows habits at each"
+      ],
+      "previousKnowledge": "Children have learnt about feelings, kindness, rules, honesty, respect, fair play and solving problems in Term 1.",
+      "vocabulary": [
+        "feelings",
+        "kind",
+        "rules",
+        "honest",
+        "respect",
+        "celebrate"
+      ],
+      "resources": [
+        "Five station cards",
+        "Face cards",
+        "Rule cards",
+        "A game",
+        "Puppets"
+      ],
+      "starter": "Say \"Today there are five habit stations. Show me what you know at each one.\"",
+      "teacherActivities": [
+        "Explain the five stations: feelings, kindness, rules, honesty and fair play.",
+        "Send groups to each station with an adult.",
+        "Observe and prompt at each station.",
+        "Gather and talk about favourite stations."
+      ],
+      "learnerActivities": [
+        "Children name the five stations.",
+        "Groups visit each station.",
+        "Children show habits at each station.",
+        "Children say what they liked."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the five stations: feelings, kindness, rules, honesty and fair play. Children: Children name the five stations.",
+        "Step 2. Teacher: Send groups to each station with an adult. Children: Groups visit each station.",
+        "Step 3. Teacher: Observe and prompt at each station. Children: Children show habits at each station.",
+        "Step 4. Teacher: Gather and talk about favourite stations. Children: Children say what they liked."
+      ],
+      "practical": {
+        "title": "Habit stations",
+        "steps": [
+          "Visit each station.",
+          "Do the challenge.",
+          "Tell what you know."
+        ],
+        "safety": "An adult is at each station and play stays gentle. Never force a child to share a personal feeling."
+      },
+      "differentiation": {
+        "support": "Visit a station with a helper.",
+        "extension": "Ask the child to lead a station."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names and manages feelings; is kind; follows rules; tells the truth; shows respect; plays fairly.",
+        "questions": [
+          {
+            "question": "Which station did you like?",
+            "expected": "Any station they name."
+          },
+          {
+            "question": "What habit did you show?",
+            "expected": "Kindness or fairness."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows habits at stations",
+        "Works with others"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Tell your family your favourite station.",
+      "teacherReflection": [
+        "Which children could show \"show good habits at stations on feelings, rules, honesty, respect and fair play\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STATIONS"
+        ],
+        "pictures": [
+          "Children at stations"
+        ]
+      },
+      "activities": [
+        "Habit stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W10-D04",
+      "title": "Term 1 celebration",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 10,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Term 1 celebration and record",
+      "dayType": "apply",
+      "objectives": [
+        "Children will celebrate Term 1 by showing kindness and sharing what they learnt."
+      ],
+      "successCriteria": [
+        "Shares what they learnt",
+        "Shows kindness"
+      ],
+      "previousKnowledge": "Children have learnt about feelings, kindness, rules, honesty, respect, fair play and solving problems in Term 1.",
+      "vocabulary": [
+        "feelings",
+        "kind",
+        "rules",
+        "honest",
+        "respect",
+        "celebrate"
+      ],
+      "resources": [
+        "Certificates",
+        "Children's drawings",
+        "A display table",
+        "Songs"
+      ],
+      "starter": "Say \"We have learnt so many good habits. Let us celebrate together and show what we learnt.\"",
+      "teacherActivities": [
+        "Set out the display of drawings and class promises.",
+        "Let children share a habit they are proud of.",
+        "Sing a song about friendship and kindness.",
+        "Give each child a certificate and say what they did well."
+      ],
+      "learnerActivities": [
+        "Children help set out the display.",
+        "Child shares a habit they are proud of.",
+        "Children sing together.",
+        "Child receives a certificate."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set out the display of drawings and class promises. Children: Children help set out the display.",
+        "Step 2. Teacher: Let children share a habit they are proud of. Children: Child shares a habit they are proud of.",
+        "Step 3. Teacher: Sing a song about friendship and kindness. Children: Children sing together.",
+        "Step 4. Teacher: Give each child a certificate and say what they did well. Children: Child receives a certificate."
+      ],
+      "practical": {
+        "title": "Celebrate",
+        "steps": [
+          "Choose a habit to share.",
+          "Show your work.",
+          "Clap for a friend."
+        ],
+        "safety": "Keep walkways clear and check allergies before any food. Every child gets a certificate and no one is ranked."
+      },
+      "differentiation": {
+        "support": "Share one habit with a helper.",
+        "extension": "Ask the child to thank a friend publicly."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What habit are you proud of?",
+            "expected": "A habit they chose."
+          },
+          {
+            "question": "How do we celebrate friends?",
+            "expected": "We clap and say well done."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shares learning",
+        "Celebrates others"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Show your family your certificate.",
+      "teacherReflection": [
+        "Which children could show \"celebrate Term 1 by showing kindness and sharing what they learnt\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WELL DONE"
+        ],
+        "pictures": [
+          "A celebration"
+        ]
+      },
+      "activities": [
+        "Celebrate"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W10-D05",
+      "title": "Term 1 record",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 10,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Term 1 celebration and record",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will choose freely and show a favourite good habit of Term 1."
+      ],
+      "successCriteria": [
+        "Chooses freely",
+        "Shows a good habit"
+      ],
+      "previousKnowledge": "Children have learnt about feelings, kindness, rules, honesty, respect, fair play and solving problems in Term 1.",
+      "vocabulary": [
+        "feelings",
+        "kind",
+        "rules",
+        "honest",
+        "respect",
+        "celebrate"
+      ],
+      "resources": [
+        "A free play area with puppets, dolls and games",
+        "A checklist",
+        "Record sheets"
+      ],
+      "starter": "Let children choose freely from the play area and watch what they choose and how they treat others.",
+      "teacherActivities": [
+        "Open the play area and let children choose.",
+        "Observe quietly for kindness, fairness and listening.",
+        "Ask each child to tell one good habit they like.",
+        "Record Term 1 achievement."
+      ],
+      "learnerActivities": [
+        "Children choose an activity.",
+        "Children play with others.",
+        "Child tells a habit they like.",
+        "Child tells the teacher something they enjoyed."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Open the play area and let children choose. Children: Children choose an activity.",
+        "Step 2. Teacher: Observe quietly for kindness, fairness and listening. Children: Children play with others.",
+        "Step 3. Teacher: Ask each child to tell one good habit they like. Children: Child tells a habit they like.",
+        "Step 4. Teacher: Record Term 1 achievement. Children: Child tells the teacher something they enjoyed."
+      ],
+      "practical": {
+        "title": "Choose and show",
+        "steps": [
+          "Choose an activity.",
+          "Play kindly.",
+          "Tell us about it."
+        ],
+        "safety": "Keep the play area tidy and safe. Observe without interrupting and keep a note without labelling any child."
+      },
+      "differentiation": {
+        "support": "Choose one thing and talk with a helper.",
+        "extension": "Ask the child to help another child."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: shows kindness; follows rules; tells the truth; shows respect; plays fairly; solves problems.",
+        "questions": [
+          {
+            "question": "What did you choose?",
+            "expected": "An activity they chose."
+          },
+          {
+            "question": "What good habit did you show?",
+            "expected": "Kindness or sharing."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows Term 1 habits",
+        "Explains in their own words"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Tell your family one thing you learnt this term.",
+      "teacherReflection": [
+        "Which children could show \"choose freely and show a favourite good habit of Term 1\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TERM 1 DONE"
+        ],
+        "pictures": [
+          "Children playing"
+        ]
+      },
+      "activities": [
+        "Choose and show"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-REC-SOC-T1-W03",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 3,
+  "title": "Listening and speaking well",
+  "topic": "Manners",
+  "subtopics": [
+    "Listening with the whole body",
+    "Taking turns to talk",
+    "Polite words in the right place"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will listen with eyes, ears and body and wait for a turn to speak.",
+    "Children will use polite words at the right time."
+  ],
+  "vocabulary": [
+    "listen",
+    "turn",
+    "wait",
+    "please",
+    "thank you",
+    "excuse me"
+  ],
+  "content": "Listening with the whole body, taking turns to talk and using polite words in the right places.",
+  "teachingActivities": "Teach the listening position of eyes on the speaker, ears open, mouth closed, body still and hands quiet; use a talking object to show whose turn it is; praise listening more than speaking; model polite words and give children real chances to use them; keep activities short and playful; support any child who has hearing or language difficulty.",
+  "learnerActivities": "Listen with the whole body, take turns to talk and use polite words at the right time.",
+  "resources": [
+    "A talking object",
+    "A listening puppet",
+    "Pictures of polite words",
+    "A story book",
+    "A bell",
+    "Cushions",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child listens to a speaker, waits for a turn and uses polite words without being reminded.",
+  "expectedOutcomes": [
+    "Listens without interrupting.",
+    "Uses polite words without being reminded."
+  ],
+  "crossCurricular": [
+    "Literacy: speaking and listening",
+    "Numeracy: counting turns",
+    "Science: our ears and hearing"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T1-W03-D01",
+      "title": "Listening with my whole body",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Listening with the whole body",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will show good listening with their eyes, ears and body."
+      ],
+      "successCriteria": [
+        "Shows a good listening position",
+        "Listens to a short story"
+      ],
+      "previousKnowledge": "Children have named feelings and practised kindness.",
+      "vocabulary": [
+        "listen",
+        "turn",
+        "wait",
+        "please",
+        "thank you",
+        "excuse me"
+      ],
+      "resources": [
+        "A listening puppet",
+        "A short story",
+        "A bell"
+      ],
+      "starter": "Say \"Our puppet is a good listener. Look at the puppet. What do you notice about its eyes, ears and body?\"",
+      "teacherActivities": [
+        "Show the listening position and name each part of the body.",
+        "Read a short story and ask children to listen carefully.",
+        "Ask a question about the story and see who listened.",
+        "Say why good listening helps us learn."
+      ],
+      "learnerActivities": [
+        "Children copy the listening position.",
+        "Children listen to the story.",
+        "Child answers a question about the story.",
+        "Children say listening helps us learn."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the listening position and name each part of the body. Children: Children copy the listening position.",
+        "Step 2. Teacher: Read a short story and ask children to listen carefully. Children: Children listen to the story.",
+        "Step 3. Teacher: Ask a question about the story and see who listened. Children: Child answers a question about the story.",
+        "Step 4. Teacher: Say why good listening helps us learn. Children: Children say listening helps us learn."
+      ],
+      "practical": {
+        "title": "Good listening",
+        "steps": [
+          "Look at the speaker.",
+          "Keep still and quiet.",
+          "Answer a question."
+        ],
+        "safety": "Sit with space between children and take a movement break if children are restless. Never punish a child who finds listening hard."
+      },
+      "differentiation": {
+        "support": "Show a listening body with a helper.",
+        "extension": "Ask the child to retell part of the story."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we do with our eyes when we listen?",
+            "expected": "Look at the speaker."
+          },
+          {
+            "question": "Why do we listen?",
+            "expected": "To learn and be kind."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Listens well",
+        "Shows a listening position"
+      ],
+      "conclusion": "Ring the bell and say goodbye.",
+      "homeConnection": "Listen carefully to a family member today and tell us what they said.",
+      "teacherReflection": [
+        "Which children could show \"show good listening with their eyes, ears and body\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LISTEN"
+        ],
+        "pictures": [
+          "A child listening"
+        ]
+      },
+      "activities": [
+        "Good listening"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W03-D02",
+      "title": "Taking turns to talk",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Taking turns to talk",
+      "dayType": "explore",
+      "objectives": [
+        "Children will take turns to speak using a talking object."
+      ],
+      "successCriteria": [
+        "Waits for a turn to speak",
+        "Listens when a friend speaks"
+      ],
+      "previousKnowledge": "Children have named feelings and practised kindness.",
+      "vocabulary": [
+        "listen",
+        "turn",
+        "wait",
+        "please",
+        "thank you",
+        "excuse me"
+      ],
+      "resources": [
+        "A talking object",
+        "Picture prompts"
+      ],
+      "starter": "Say \"I have a talking object. Only the person holding it speaks and everyone else listens. Let us try.\"",
+      "teacherActivities": [
+        "Pass the talking object round and ask each child to say their favourite food.",
+        "Ask children to listen and remember what a friend said.",
+        "Talk about how it feels when nobody listens to us.",
+        "Try again with a new question and see how waiting went."
+      ],
+      "learnerActivities": [
+        "Child says their favourite food.",
+        "Children say what a friend said.",
+        "Children say how it feels.",
+        "Children wait for their turn."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Pass the talking object round and ask each child to say their favourite food. Children: Child says their favourite food.",
+        "Step 2. Teacher: Ask children to listen and remember what a friend said. Children: Children say what a friend said.",
+        "Step 3. Teacher: Talk about how it feels when nobody listens to us. Children: Children say how it feels.",
+        "Step 4. Teacher: Try again with a new question and see how waiting went. Children: Children wait for their turn."
+      ],
+      "practical": {
+        "title": "Turn to talk",
+        "steps": [
+          "Wait for the object.",
+          "Say your idea.",
+          "Pass it on kindly."
+        ],
+        "safety": "Pass the object gently and keep it soft. Let any child pass without comment."
+      },
+      "differentiation": {
+        "support": "Hold the talking object with a helper.",
+        "extension": "Ask the child to remind a friend to wait."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who speaks when someone holds the talking object?",
+            "expected": "Only that person."
+          },
+          {
+            "question": "What do we do when others speak?",
+            "expected": "We listen and wait."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Takes turns to talk",
+        "Waits and listens"
+      ],
+      "conclusion": "Say goodbye in turn.",
+      "homeConnection": "Take turns to talk at mealtime at home.",
+      "teacherReflection": [
+        "Which children could show \"take turns to speak using a talking object\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TURNS"
+        ],
+        "pictures": [
+          "A talking circle"
+        ]
+      },
+      "activities": [
+        "Turn to talk"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W03-D03",
+      "title": "Polite words in the right place",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Polite words in the right place",
+      "dayType": "practise",
+      "objectives": [
+        "Children will use please, thank you, excuse me and sorry at the right time."
+      ],
+      "successCriteria": [
+        "Uses please and thank you",
+        "Uses excuse me and sorry"
+      ],
+      "previousKnowledge": "Children have named feelings and practised kindness.",
+      "vocabulary": [
+        "listen",
+        "turn",
+        "wait",
+        "please",
+        "thank you",
+        "excuse me"
+      ],
+      "resources": [
+        "Picture cards of situations",
+        "A puppet",
+        "A play shop with toy items"
+      ],
+      "starter": "Say \"Polite words are like magic. Which magic word do we say when we want something?\"",
+      "teacherActivities": [
+        "Show situation cards and ask which polite word fits each one.",
+        "Act out a play shop where children ask politely.",
+        "Show a rude way and a polite way and compare.",
+        "Make up a polite words song."
+      ],
+      "learnerActivities": [
+        "Children choose the polite word.",
+        "Children use polite words in the shop.",
+        "Children say which way is better.",
+        "Children sing the polite words."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show situation cards and ask which polite word fits each one. Children: Children choose the polite word.",
+        "Step 2. Teacher: Act out a play shop where children ask politely. Children: Children use polite words in the shop.",
+        "Step 3. Teacher: Show a rude way and a polite way and compare. Children: Children say which way is better.",
+        "Step 4. Teacher: Make up a polite words song. Children: Children sing the polite words."
+      ],
+      "practical": {
+        "title": "Magic words",
+        "steps": [
+          "Look at the situation.",
+          "Choose the polite word.",
+          "Say it in role play."
+        ],
+        "safety": "Use toy items only and keep play friendly. Never shame a child for forgetting a polite word and model it instead."
+      },
+      "differentiation": {
+        "support": "Say please with a helper.",
+        "extension": "Ask the child to teach a younger child a polite word."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say to ask for something?",
+            "expected": "Please."
+          },
+          {
+            "question": "What do we say when we bump into someone?",
+            "expected": "Sorry or excuse me."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses polite words",
+        "Chooses the right word"
+      ],
+      "conclusion": "Say thank you and goodbye.",
+      "homeConnection": "Use polite words at home all day.",
+      "teacherReflection": [
+        "Which children could show \"use please, thank you, excuse me and sorry at the right time\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PLEASE",
+          "THANK YOU"
+        ],
+        "pictures": [
+          "A child saying please"
+        ]
+      },
+      "activities": [
+        "Magic words"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W03-D04",
+      "title": "A polite day",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Polite words in the right place",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use listening and polite words in a role play of a school day."
+      ],
+      "successCriteria": [
+        "Uses polite words in role play",
+        "Listens and waits for a turn"
+      ],
+      "previousKnowledge": "Children have named feelings and practised kindness.",
+      "vocabulary": [
+        "listen",
+        "turn",
+        "wait",
+        "please",
+        "thank you",
+        "excuse me"
+      ],
+      "resources": [
+        "Role-play areas: shop, home, classroom",
+        "Picture cards",
+        "A bell"
+      ],
+      "starter": "Say \"Let us play a polite day at school. We will use our listening and our magic words.\"",
+      "teacherActivities": [
+        "Show three role-play areas and explain what to do in each.",
+        "Let groups move between areas and play with polite words.",
+        "Stop at the bell to notice polite moments.",
+        "Ask what felt good about a polite day."
+      ],
+      "learnerActivities": [
+        "Children say what they will do.",
+        "Groups play and use polite words.",
+        "Children notice good listening and polite words.",
+        "Children say what felt good."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show three role-play areas and explain what to do in each. Children: Children say what they will do.",
+        "Step 2. Teacher: Let groups move between areas and play with polite words. Children: Groups play and use polite words.",
+        "Step 3. Teacher: Stop at the bell to notice polite moments. Children: Children notice good listening and polite words.",
+        "Step 4. Teacher: Ask what felt good about a polite day. Children: Children say what felt good."
+      ],
+      "practical": {
+        "title": "Polite day",
+        "steps": [
+          "Choose a role.",
+          "Use polite words.",
+          "Listen to others."
+        ],
+        "safety": "Keep role-play props soft and clear. An adult watches all areas and any conflict is solved calmly."
+      },
+      "differentiation": {
+        "support": "Play in one area with a helper.",
+        "extension": "Ask the child to be the polite host."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which polite words did you use?",
+            "expected": "Please and thank you."
+          },
+          {
+            "question": "How did it feel?",
+            "expected": "Good and friendly."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses manners in play",
+        "Listens and takes turns"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Be polite for a whole day at home.",
+      "teacherReflection": [
+        "Which children could show \"use listening and polite words in a role play of a school day\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "POLITE"
+        ],
+        "pictures": [
+          "A role-play shop"
+        ]
+      },
+      "activities": [
+        "Polite day"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W03-D05",
+      "title": "Week 3 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Manners",
+      "subtopic": "Listening with the whole body",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they listen, wait and use polite words."
+      ],
+      "successCriteria": [
+        "Listens to a speaker",
+        "Uses polite words"
+      ],
+      "previousKnowledge": "Children have named feelings and practised kindness.",
+      "vocabulary": [
+        "listen",
+        "turn",
+        "wait",
+        "please",
+        "thank you",
+        "excuse me"
+      ],
+      "resources": [
+        "A talking object",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt to listen and speak politely. Show me how you listen.\"",
+      "teacherActivities": [
+        "Ask the child to show a good listening body.",
+        "Ask the child to wait for a turn and say something.",
+        "Ask the child to say a polite word for a situation.",
+        "Note what the child says and does."
+      ],
+      "learnerActivities": [
+        "Child shows a listening body.",
+        "Child waits and speaks.",
+        "Child says the polite word.",
+        "Child says why it matters."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to show a good listening body. Children: Child shows a listening body.",
+        "Step 2. Teacher: Ask the child to wait for a turn and say something. Children: Child waits and speaks.",
+        "Step 3. Teacher: Ask the child to say a polite word for a situation. Children: Child says the polite word.",
+        "Step 4. Teacher: Note what the child says and does. Children: Child says why it matters."
+      ],
+      "practical": {
+        "title": "Listening check",
+        "steps": [
+          "Show listening.",
+          "Wait for a turn.",
+          "Use polite words."
+        ],
+        "safety": "Keep it gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Show listening with a helper.",
+        "extension": "Ask the child to teach a friend the polite words."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: listens to a speaker; waits for a turn; uses polite words; remembers what was said.",
+        "questions": [
+          {
+            "question": "What do we do to listen well?",
+            "expected": "Eyes on the speaker."
+          },
+          {
+            "question": "Name a polite word.",
+            "expected": "Please or thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Listens and waits",
+        "Uses polite words"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Show your family your good listening.",
+      "teacherReflection": [
+        "Which children could show \"show they listen, wait and use polite words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A child listening"
+        ]
+      },
+      "activities": [
+        "Listening check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

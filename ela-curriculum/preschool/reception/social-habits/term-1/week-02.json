@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-SOC-T1-W02",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 2,
+  "title": "Understanding my feelings",
+  "topic": "Feelings",
+  "subtopics": [
+    "Feelings and why we have them",
+    "Showing feelings safely",
+    "Helping a friend who is sad"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name feelings and say what may cause them.",
+    "Children will show feelings in safe ways and help a sad friend."
+  ],
+  "vocabulary": [
+    "happy",
+    "sad",
+    "angry",
+    "worried",
+    "proud",
+    "feelings"
+  ],
+  "content": "Naming feelings and what may cause them, showing feelings safely and helping a friend who is sad.",
+  "teachingActivities": "Use a feelings chart with faces for happy, sad, angry, worried, proud and excited; say clearly that all feelings are normal and that it is what we do with them that matters; never ask a child to share a painful personal story and let any child pass; model your own feelings in simple words; use puppets and stories for hard feelings; watch for any child who seems very distressed and speak to the school lead privately.",
+  "learnerActivities": "Name feelings and what causes them, show feelings in safe ways and help a sad friend.",
+  "resources": [
+    "A feelings chart",
+    "A puppet",
+    "Feelings face cards",
+    "A soft toy",
+    "Paper plates for faces",
+    "Crayons",
+    "A story picture book about feelings"
+  ],
+  "assessment": "Observe whether each child names a feeling, says what might cause it and shows a kind action for a sad friend.",
+  "expectedOutcomes": [
+    "Names a feeling and a cause.",
+    "Shows a kind action to a sad friend."
+  ],
+  "crossCurricular": [
+    "Literacy: feelings words",
+    "Numeracy: counting feelings votes",
+    "Science: our body and feelings"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T1-W02-D01",
+      "title": "Feelings faces",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Feelings and why we have them",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name feelings and say that all feelings are normal."
+      ],
+      "successCriteria": [
+        "Names three feelings",
+        "Says feelings are normal"
+      ],
+      "previousKnowledge": "Children can name basic feelings and are learning to follow class rules.",
+      "vocabulary": [
+        "happy",
+        "sad",
+        "angry",
+        "worried",
+        "proud",
+        "feelings"
+      ],
+      "resources": [
+        "A feelings chart",
+        "Face cards",
+        "A puppet"
+      ],
+      "starter": "Say \"Show me a happy face. Now a sad face. Everybody has feelings. Let us learn their names.\"",
+      "teacherActivities": [
+        "Show each face card and say the feeling word with an action.",
+        "Ask what makes us feel happy, sad or worried.",
+        "Tell a short story of the puppet who feels sad and then happy.",
+        "Say all feelings are normal and welcome."
+      ],
+      "learnerActivities": [
+        "Children say the word and show the face.",
+        "Children say one thing for a feeling.",
+        "Children say how the puppet felt.",
+        "Children say all feelings are okay."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each face card and say the feeling word with an action. Children: Children say the word and show the face.",
+        "Step 2. Teacher: Ask what makes us feel happy, sad or worried. Children: Children say one thing for a feeling.",
+        "Step 3. Teacher: Tell a short story of the puppet who feels sad and then happy. Children: Children say how the puppet felt.",
+        "Step 4. Teacher: Say all feelings are normal and welcome. Children: Children say all feelings are okay."
+      ],
+      "practical": {
+        "title": "Feelings faces",
+        "steps": [
+          "Look at the face card.",
+          "Say the feeling.",
+          "Show it on your face."
+        ],
+        "safety": "Keep to simple examples and never press a child to share a painful memory. Offer a quiet space if a child is upset."
+      },
+      "differentiation": {
+        "support": "Point to a feeling face with a helper.",
+        "extension": "Ask the child to act a feeling for a friend to guess."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name three feelings.",
+            "expected": "Happy, sad and angry."
+          },
+          {
+            "question": "Is it wrong to feel sad?",
+            "expected": "No all feelings are normal."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names feelings",
+        "Knows feelings are normal"
+      ],
+      "conclusion": "Wave goodbye with a smile.",
+      "homeConnection": "Tell someone at home about a happy feeling today.",
+      "teacherReflection": [
+        "Which children could show \"name feelings and say that all feelings are normal\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FEELINGS"
+        ],
+        "pictures": [
+          "Faces showing feelings"
+        ]
+      },
+      "activities": [
+        "Feelings faces"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W02-D02",
+      "title": "What makes me feel this way",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Feelings and why we have them",
+      "dayType": "explore",
+      "objectives": [
+        "Children will link feelings to causes through stories and pictures."
+      ],
+      "successCriteria": [
+        "Links a feeling to a cause",
+        "Listens to a story about feelings"
+      ],
+      "previousKnowledge": "Children can name basic feelings and are learning to follow class rules.",
+      "vocabulary": [
+        "happy",
+        "sad",
+        "angry",
+        "worried",
+        "proud",
+        "feelings"
+      ],
+      "resources": [
+        "Story picture cards of a child who loses a toy, receives a gift, is left out and wins a game",
+        "Feelings face cards"
+      ],
+      "starter": "Say \"Look at this picture. How do you think the child feels? What happened?\"",
+      "teacherActivities": [
+        "Show the picture of a lost toy and ask how the child feels.",
+        "Show other pictures and match a feeling card to each one.",
+        "Ask if the same event could make two children feel differently.",
+        "Ask what each child could do to feel better."
+      ],
+      "learnerActivities": [
+        "Children say how the child feels and why.",
+        "Children match a feeling to each picture.",
+        "Children say that people feel differently.",
+        "Children suggest something to help."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the picture of a lost toy and ask how the child feels. Children: Children say how the child feels and why.",
+        "Step 2. Teacher: Show other pictures and match a feeling card to each one. Children: Children match a feeling to each picture.",
+        "Step 3. Teacher: Ask if the same event could make two children feel differently. Children: Children say that people feel differently.",
+        "Step 4. Teacher: Ask what each child could do to feel better. Children: Children suggest something to help."
+      ],
+      "practical": {
+        "title": "Feelings detective",
+        "steps": [
+          "Look at the picture.",
+          "Say what happened.",
+          "Choose the feeling."
+        ],
+        "safety": "Use made-up stories only and avoid pictures that may be upsetting. Let children pass at any time."
+      },
+      "differentiation": {
+        "support": "Match one picture with a helper.",
+        "extension": "Ask the child to make up a story about a feeling."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How would you feel if you lost a toy?",
+            "expected": "Sad or upset."
+          },
+          {
+            "question": "What can help a sad child?",
+            "expected": "A kind friend."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Links feelings to causes",
+        "Suggests ways to help"
+      ],
+      "conclusion": "Say a calm goodbye.",
+      "homeConnection": "Talk about a feeling today with an adult.",
+      "teacherReflection": [
+        "Which children could show \"link feelings to causes through stories and pictures\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WHY"
+        ],
+        "pictures": [
+          "A child with a lost toy"
+        ]
+      },
+      "activities": [
+        "Feelings detective"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W02-D03",
+      "title": "Showing feelings safely",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Showing feelings safely",
+      "dayType": "practise",
+      "objectives": [
+        "Children will practise safe ways to show feelings with words and actions."
+      ],
+      "successCriteria": [
+        "Shows a feeling safely",
+        "Uses words for a feeling"
+      ],
+      "previousKnowledge": "Children can name basic feelings and are learning to follow class rules.",
+      "vocabulary": [
+        "happy",
+        "sad",
+        "angry",
+        "worried",
+        "proud",
+        "feelings"
+      ],
+      "resources": [
+        "Paper plates",
+        "Crayons",
+        "A puppet",
+        "Cushions"
+      ],
+      "starter": "Say \"When I feel cross I do not hit. I can say I feel cross. What else can we do safely?\"",
+      "teacherActivities": [
+        "Show safe ways: say I feel, stomp my feet, squeeze a cushion, take a breath.",
+        "Show unsafe ways and ask what could happen.",
+        "Make a feelings face on a paper plate.",
+        "Act out a short scene using words for a feeling."
+      ],
+      "learnerActivities": [
+        "Children try each safe way.",
+        "Children say hitting hurts.",
+        "Children make a feelings face.",
+        "Children say I feel and the feeling."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show safe ways: say I feel, stomp my feet, squeeze a cushion, take a breath. Children: Children try each safe way.",
+        "Step 2. Teacher: Show unsafe ways and ask what could happen. Children: Children say hitting hurts.",
+        "Step 3. Teacher: Make a feelings face on a paper plate. Children: Children make a feelings face.",
+        "Step 4. Teacher: Act out a short scene using words for a feeling. Children: Children say I feel and the feeling."
+      ],
+      "practical": {
+        "title": "Safe feelings",
+        "steps": [
+          "Make a face.",
+          "Say I feel.",
+          "Try a safe way to show it."
+        ],
+        "safety": "Cushions are soft and the space is clear. No one is touched or pushed during the practice and a quiet space is always offered."
+      },
+      "differentiation": {
+        "support": "Say I feel happy with a helper.",
+        "extension": "Ask the child to teach a friend a safe way to show anger."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What can we say when we are cross?",
+            "expected": "I feel cross."
+          },
+          {
+            "question": "Name a safe way to show anger.",
+            "expected": "Take a breath or squeeze a cushion."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows feelings safely",
+        "Uses words for feelings"
+      ],
+      "conclusion": "Take a deep breath and goodbye.",
+      "homeConnection": "Show your family one calm way to show a feeling.",
+      "teacherReflection": [
+        "Which children could show \"practise safe ways to show feelings with words and actions\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "I FEEL"
+        ],
+        "pictures": [
+          "A child squeezing a cushion"
+        ]
+      },
+      "activities": [
+        "Safe feelings"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W02-D04",
+      "title": "Helping a sad friend",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Helping a friend who is sad",
+      "dayType": "apply",
+      "objectives": [
+        "Children will do a kind action to help a friend who is sad."
+      ],
+      "successCriteria": [
+        "Notices a sad friend",
+        "Does a kind action"
+      ],
+      "previousKnowledge": "Children can name basic feelings and are learning to follow class rules.",
+      "vocabulary": [
+        "happy",
+        "sad",
+        "angry",
+        "worried",
+        "proud",
+        "feelings"
+      ],
+      "resources": [
+        "A soft toy",
+        "A puppet who is sad",
+        "Cards of kind actions"
+      ],
+      "starter": "Say \"The puppet is sad because no one will play. What can we do to help?\"",
+      "teacherActivities": [
+        "Show the sad puppet and ask how we can tell it is sad.",
+        "Ask what kind words and actions could help.",
+        "Let pairs act out helping the sad puppet.",
+        "Ask how the puppet feels afterwards."
+      ],
+      "learnerActivities": [
+        "Children say what shows the puppet is sad.",
+        "Children suggest a kind action.",
+        "Pairs act out helping a sad friend.",
+        "Children say the puppet feels better."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the sad puppet and ask how we can tell it is sad. Children: Children say what shows the puppet is sad.",
+        "Step 2. Teacher: Ask what kind words and actions could help. Children: Children suggest a kind action.",
+        "Step 3. Teacher: Let pairs act out helping the sad puppet. Children: Pairs act out helping a sad friend.",
+        "Step 4. Teacher: Ask how the puppet feels afterwards. Children: Children say the puppet feels better."
+      ],
+      "practical": {
+        "title": "Kind helpers",
+        "steps": [
+          "Notice the sad puppet.",
+          "Say a kind word.",
+          "Do a kind action."
+        ],
+        "safety": "Use only the puppet and soft toy and never ask real children to describe their own sadness. Ask before offering a hug."
+      },
+      "differentiation": {
+        "support": "Say a kind word with a helper.",
+        "extension": "Ask the child to think of three ways to help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How can we tell a friend is sad?",
+            "expected": "Their face or they are quiet."
+          },
+          {
+            "question": "What can we do to help?",
+            "expected": "Say kind words or play with them."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Notices sad friends",
+        "Does kind actions"
+      ],
+      "conclusion": "Give a wave and goodbye.",
+      "homeConnection": "Do a kind act for someone at home today.",
+      "teacherReflection": [
+        "Which children could show \"do a kind action to help a friend who is sad\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HELP"
+        ],
+        "pictures": [
+          "Two children comforting a friend"
+        ]
+      },
+      "activities": [
+        "Kind helpers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W02-D05",
+      "title": "Week 2 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Showing feelings safely",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they know about feelings and how to help."
+      ],
+      "successCriteria": [
+        "Names feelings",
+        "Shows kind help"
+      ],
+      "previousKnowledge": "Children can name basic feelings and are learning to follow class rules.",
+      "vocabulary": [
+        "happy",
+        "sad",
+        "angry",
+        "worried",
+        "proud",
+        "feelings"
+      ],
+      "resources": [
+        "Face cards",
+        "A puppet",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about feelings. Show me a feeling and tell me what you can do about it.\"",
+      "teacherActivities": [
+        "Ask the child to name a feeling from the face cards.",
+        "Ask what might cause that feeling.",
+        "Ask a safe way to show the feeling.",
+        "Ask what they would do for a sad friend."
+      ],
+      "learnerActivities": [
+        "Child names a feeling.",
+        "Child says a cause.",
+        "Child names a safe way.",
+        "Child names a kind action."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to name a feeling from the face cards. Children: Child names a feeling.",
+        "Step 2. Teacher: Ask what might cause that feeling. Children: Child says a cause.",
+        "Step 3. Teacher: Ask a safe way to show the feeling. Children: Child names a safe way.",
+        "Step 4. Teacher: Ask what they would do for a sad friend. Children: Child names a kind action."
+      ],
+      "practical": {
+        "title": "Feelings check",
+        "steps": [
+          "Name a feeling.",
+          "Say a safe way.",
+          "Say how to help."
+        ],
+        "safety": "Keep it gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Name a feeling with a helper.",
+        "extension": "Ask the child to explain feelings to a friend."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names feelings; links a feeling to a cause; uses a safe way to show feelings; shows kindness to a sad friend.",
+        "questions": [
+          {
+            "question": "Name a feeling.",
+            "expected": "Happy or sad."
+          },
+          {
+            "question": "How can we help a sad friend?",
+            "expected": "Be kind."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names feelings",
+        "Helps a sad friend"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about feelings.",
+      "teacherReflection": [
+        "Which children could show \"show they know about feelings and how to help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Feelings faces"
+        ]
+      },
+      "activities": [
+        "Feelings check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

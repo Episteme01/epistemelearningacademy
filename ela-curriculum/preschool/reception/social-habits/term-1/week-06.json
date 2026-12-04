@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-SOC-T1-W06",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 6,
+  "title": "Telling the truth",
+  "topic": "Honesty",
+  "subtopics": [
+    "Telling the truth",
+    "Owning up to mistakes",
+    "Keeping promises"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say why telling the truth matters and own up to a small mistake.",
+    "Children will keep a simple promise."
+  ],
+  "vocabulary": [
+    "truth",
+    "honest",
+    "mistake",
+    "sorry",
+    "promise",
+    "trust"
+  ],
+  "content": "Telling the truth, owning up to mistakes and keeping promises.",
+  "teachingActivities": "Present honesty as a brave and trusted habit and respond warmly when children own up so that honesty feels safe; use stories and puppets for mistakes rather than real children's wrongdoing; never trap a child into a lie; teach that a promise is something we say we will do and that we try our best to keep it; stress that sorry and trying again matter more than blame.",
+  "learnerActivities": "Tell the truth, own up to a small mistake and keep a promise.",
+  "resources": [
+    "A story about a child who broke a cup",
+    "A puppet",
+    "Picture cards of truth and lies",
+    "A promise card",
+    "Crayons",
+    "A trust box"
+  ],
+  "assessment": "Observe whether each child says why the truth matters, owns up to a small mistake and keeps a simple promise.",
+  "expectedOutcomes": [
+    "Tells the truth about a small mistake.",
+    "Keeps a promise."
+  ],
+  "crossCurricular": [
+    "Literacy: story sequencing",
+    "Numeracy: counting promises kept",
+    "Science: fair testing and honest recording"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T1-W06-D01",
+      "title": "The truth is brave",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Honesty",
+      "subtopic": "Telling the truth",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that telling the truth is brave and builds trust."
+      ],
+      "successCriteria": [
+        "Says what the truth is",
+        "Says why it matters"
+      ],
+      "previousKnowledge": "Children have made class rules, practised kindness and learnt about feelings.",
+      "vocabulary": [
+        "truth",
+        "honest",
+        "mistake",
+        "sorry",
+        "promise",
+        "trust"
+      ],
+      "resources": [
+        "A story book about honesty",
+        "A puppet",
+        "Picture cards of truth and untruth"
+      ],
+      "starter": "Say \"The puppet broke a cup by accident. Should the puppet tell the truth? What would you do?\"",
+      "teacherActivities": [
+        "Tell the story of the puppet and the cup and pause before the ending.",
+        "Show the puppet telling the truth and the helper being kind.",
+        "Explain that honest people are trusted.",
+        "Sort picture cards into truth and not truth."
+      ],
+      "learnerActivities": [
+        "Children say what the puppet should do.",
+        "Children say how the puppet feels.",
+        "Children say honest people are trusted.",
+        "Children sort cards into two groups."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Tell the story of the puppet and the cup and pause before the ending. Children: Children say what the puppet should do.",
+        "Step 2. Teacher: Show the puppet telling the truth and the helper being kind. Children: Children say how the puppet feels.",
+        "Step 3. Teacher: Explain that honest people are trusted. Children: Children say honest people are trusted.",
+        "Step 4. Teacher: Sort picture cards into truth and not truth. Children: Children sort cards into two groups."
+      ],
+      "practical": {
+        "title": "Be brave and honest",
+        "steps": [
+          "Listen to the story.",
+          "Say what is true.",
+          "Say how it feels."
+        ],
+        "safety": "Use only a made-up story and never ask a real child to confess a real mistake. Respond kindly to any honesty so it feels safe."
+      },
+      "differentiation": {
+        "support": "Say tell the truth with a helper.",
+        "extension": "Ask the child to explain why honest people are trusted."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is the truth?",
+            "expected": "What really happened."
+          },
+          {
+            "question": "Why tell the truth?",
+            "expected": "So people can trust us."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says what truth means",
+        "Says why honesty matters"
+      ],
+      "conclusion": "Wave goodbye like the puppet.",
+      "homeConnection": "Tell someone at home about a time it is good to tell the truth.",
+      "teacherReflection": [
+        "Which children could show \"say that telling the truth is brave and builds trust\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TRUTH",
+          "TRUST"
+        ],
+        "pictures": [
+          "A puppet telling the truth"
+        ]
+      },
+      "activities": [
+        "Be brave and honest"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W06-D02",
+      "title": "Owning up",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Honesty",
+      "subtopic": "Owning up to mistakes",
+      "dayType": "explore",
+      "objectives": [
+        "Children will practise saying sorry and owning up to a small mistake."
+      ],
+      "successCriteria": [
+        "Says I made a mistake",
+        "Says sorry and offers to fix it"
+      ],
+      "previousKnowledge": "Children have made class rules, practised kindness and learnt about feelings.",
+      "vocabulary": [
+        "truth",
+        "honest",
+        "mistake",
+        "sorry",
+        "promise",
+        "trust"
+      ],
+      "resources": [
+        "A puppet",
+        "Picture cards of small mistakes: a spilled drink, a torn page",
+        "A cloth"
+      ],
+      "starter": "Say \"Everybody makes mistakes. What is a good thing to do when we make one?\"",
+      "teacherActivities": [
+        "Show pictures of small mistakes and ask what we can say.",
+        "Model owning up and saying sorry and how to fix it.",
+        "Let pairs act out a spilled drink and how to put it right.",
+        "Say that owning up makes things better quickly."
+      ],
+      "learnerActivities": [
+        "Children say I made a mistake.",
+        "Children repeat sorry and I will help.",
+        "Pairs act out saying sorry and fixing.",
+        "Children say we should own up."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of small mistakes and ask what we can say. Children: Children say I made a mistake.",
+        "Step 2. Teacher: Model owning up and saying sorry and how to fix it. Children: Children repeat sorry and I will help.",
+        "Step 3. Teacher: Let pairs act out a spilled drink and how to put it right. Children: Pairs act out saying sorry and fixing.",
+        "Step 4. Teacher: Say that owning up makes things better quickly. Children: Children say we should own up."
+      ],
+      "practical": {
+        "title": "Own up",
+        "steps": [
+          "Look at the mistake.",
+          "Say I made a mistake.",
+          "Say how to fix it."
+        ],
+        "safety": "Use a pretend spill with a dry cloth and no real water on the floor. Never shame a child who finds it hard to say sorry."
+      },
+      "differentiation": {
+        "support": "Say sorry with a helper.",
+        "extension": "Ask the child to think of a way to fix a mistake."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say when we make a mistake?",
+            "expected": "I am sorry."
+          },
+          {
+            "question": "How can we fix a spill?",
+            "expected": "Wipe it up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Owns up to mistakes",
+        "Says sorry and fixes"
+      ],
+      "conclusion": "Wave goodbye kindly.",
+      "homeConnection": "Own up to a small mistake at home and say sorry.",
+      "teacherReflection": [
+        "Which children could show \"practise saying sorry and owning up to a small mistake\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SORRY",
+          "OWN UP"
+        ],
+        "pictures": [
+          "A child wiping a spill"
+        ]
+      },
+      "activities": [
+        "Own up"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W06-D03",
+      "title": "Keeping promises",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Honesty",
+      "subtopic": "Keeping promises",
+      "dayType": "practise",
+      "objectives": [
+        "Children will make a simple promise and plan how to keep it."
+      ],
+      "successCriteria": [
+        "Makes a promise",
+        "Says how to keep it"
+      ],
+      "previousKnowledge": "Children have made class rules, practised kindness and learnt about feelings.",
+      "vocabulary": [
+        "truth",
+        "honest",
+        "mistake",
+        "sorry",
+        "promise",
+        "trust"
+      ],
+      "resources": [
+        "A promise card",
+        "Crayons",
+        "A puppet"
+      ],
+      "starter": "Say \"A promise is when we say we will do something. Let us make a small promise for today.\"",
+      "teacherActivities": [
+        "Explain that a promise is something we try our best to do.",
+        "Let each child choose a small promise such as I will tidy my place.",
+        "Draw the promise on a card.",
+        "Check at the end of the day who kept their promise."
+      ],
+      "learnerActivities": [
+        "Children say a promise is something we will do.",
+        "Child chooses a promise.",
+        "Children draw their promise.",
+        "Children say if they kept their promise."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain that a promise is something we try our best to do. Children: Children say a promise is something we will do.",
+        "Step 2. Teacher: Let each child choose a small promise such as I will tidy my place. Children: Child chooses a promise.",
+        "Step 3. Teacher: Draw the promise on a card. Children: Children draw their promise.",
+        "Step 4. Teacher: Check at the end of the day who kept their promise. Children: Children say if they kept their promise."
+      ],
+      "practical": {
+        "title": "My promise",
+        "steps": [
+          "Choose a promise.",
+          "Draw the promise.",
+          "Check if you kept it."
+        ],
+        "safety": "Choose promises that are small and doable so every child can succeed. If a promise is not kept, talk calmly and try again."
+      },
+      "differentiation": {
+        "support": "Choose a promise with a helper.",
+        "extension": "Ask the child to remind a friend of their promise."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a promise?",
+            "expected": "Saying we will do something."
+          },
+          {
+            "question": "What if you forget?",
+            "expected": "Say sorry and try again."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes and keeps a promise",
+        "Explains what a promise is"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Make a promise at home and keep it.",
+      "teacherReflection": [
+        "Which children could show \"make a simple promise and plan how to keep it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PROMISE"
+        ],
+        "pictures": [
+          "A promise card"
+        ]
+      },
+      "activities": [
+        "My promise"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W06-D04",
+      "title": "An honest day",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Honesty",
+      "subtopic": "Telling the truth",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use honesty in short role plays about lost things, mistakes and promises."
+      ],
+      "successCriteria": [
+        "Shows honesty in role play",
+        "Gives a reason for being honest"
+      ],
+      "previousKnowledge": "Children have made class rules, practised kindness and learnt about feelings.",
+      "vocabulary": [
+        "truth",
+        "honest",
+        "mistake",
+        "sorry",
+        "promise",
+        "trust"
+      ],
+      "resources": [
+        "A puppet",
+        "Role-play props",
+        "Situation cards: found a toy, broke a toy, forgot a promise"
+      ],
+      "starter": "Say \"Let us act out some honest choices. We will use the puppet and the cards.\"",
+      "teacherActivities": [
+        "Show each situation card and ask what the honest choice is.",
+        "Let pairs act out a situation with the honest choice.",
+        "Ask how people feel when someone is honest.",
+        "Share one honest idea each."
+      ],
+      "learnerActivities": [
+        "Children say the honest choice.",
+        "Pairs act out the honest choice.",
+        "Children say they feel safe and trusting.",
+        "Child shares an honest idea."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each situation card and ask what the honest choice is. Children: Children say the honest choice.",
+        "Step 2. Teacher: Let pairs act out a situation with the honest choice. Children: Pairs act out the honest choice.",
+        "Step 3. Teacher: Ask how people feel when someone is honest. Children: Children say they feel safe and trusting.",
+        "Step 4. Teacher: Share one honest idea each. Children: Child shares an honest idea."
+      ],
+      "practical": {
+        "title": "Honest choices",
+        "steps": [
+          "Pick a card.",
+          "Act the honest choice.",
+          "Say how it feels."
+        ],
+        "safety": "Use pretend props only and keep play gentle. Do not force anyone to act and watch for children who feel upset."
+      },
+      "differentiation": {
+        "support": "Act with a helper.",
+        "extension": "Ask the child to make up a new honest choice."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "A child finds a toy. What do they do?",
+            "expected": "Give it to the teacher."
+          },
+          {
+            "question": "How do people feel when you are honest?",
+            "expected": "They trust you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses honesty",
+        "Explains why it matters"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Practise honesty in a story at home.",
+      "teacherReflection": [
+        "Which children could show \"use honesty in short role plays about lost things, mistakes and promises\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HONEST"
+        ],
+        "pictures": [
+          "Children acting"
+        ]
+      },
+      "activities": [
+        "Honest choices"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W06-D05",
+      "title": "Week 6 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Honesty",
+      "subtopic": "Owning up to mistakes",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they understand honesty and promises."
+      ],
+      "successCriteria": [
+        "Says why the truth matters",
+        "Owns up in role play"
+      ],
+      "previousKnowledge": "Children have made class rules, practised kindness and learnt about feelings.",
+      "vocabulary": [
+        "truth",
+        "honest",
+        "mistake",
+        "sorry",
+        "promise",
+        "trust"
+      ],
+      "resources": [
+        "A puppet",
+        "Situation cards",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about honesty. Show me what you would do.\"",
+      "teacherActivities": [
+        "Ask the child to say what honesty is.",
+        "Give a situation card and ask what to do.",
+        "Ask the child what a promise is.",
+        "Note what the child says."
+      ],
+      "learnerActivities": [
+        "Child says honesty means telling the truth.",
+        "Child says the honest choice.",
+        "Child says what a promise is.",
+        "Child says how to own up."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say what honesty is. Children: Child says honesty means telling the truth.",
+        "Step 2. Teacher: Give a situation card and ask what to do. Children: Child says the honest choice.",
+        "Step 3. Teacher: Ask the child what a promise is. Children: Child says what a promise is.",
+        "Step 4. Teacher: Note what the child says. Children: Child says how to own up."
+      ],
+      "practical": {
+        "title": "Honesty check",
+        "steps": [
+          "Say what honesty is.",
+          "Say the honest choice.",
+          "Say what a promise is."
+        ],
+        "safety": "Keep this gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Say an honest choice with a helper.",
+        "extension": "Ask the child to teach a friend about honesty."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says why the truth matters; owns up to a small mistake; says sorry; keeps a promise.",
+        "questions": [
+          {
+            "question": "Why tell the truth?",
+            "expected": "So people trust us."
+          },
+          {
+            "question": "What do we say when we make a mistake?",
+            "expected": "Sorry."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Understands honesty",
+        "Keeps promises"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about honesty.",
+      "teacherReflection": [
+        "Which children could show \"show they understand honesty and promises\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "An honest child"
+        ]
+      },
+      "activities": [
+        "Honesty check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

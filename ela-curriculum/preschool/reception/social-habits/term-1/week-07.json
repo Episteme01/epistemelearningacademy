@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-SOC-T1-W07",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 7,
+  "title": "Showing respect",
+  "topic": "Respect",
+  "subtopics": [
+    "Respecting people who are different",
+    "Respecting elders and teachers",
+    "Respecting property"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will respect people who are different from them and greet elders and teachers politely.",
+    "Children will take care of other people's property."
+  ],
+  "vocabulary": [
+    "respect",
+    "elder",
+    "different",
+    "greet",
+    "property",
+    "borrow"
+  ],
+  "content": "Respecting people who are different, respecting elders and teachers and respecting property.",
+  "teachingActivities": "Respect is shown by how we speak, listen, greet and handle things; teach local ways of greeting elders in the families of the class (such as kneeling, bowing or greeting in Yoruba, Hausa or English) as a choice that families practise, never forcing any child; teach that people can be different in looks, language, ability and belief and are all valued; link respect for property to borrowing, asking and returning; celebrate each child's home language.",
+  "learnerActivities": "Respect people who are different, greet elders and teachers politely and look after property.",
+  "resources": [
+    "Picture cards of different children and families",
+    "A puppet",
+    "Items for borrowing",
+    "A story about greeting an elder",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child greets an adult politely, speaks kindly to a child who is different and looks after something borrowed.",
+  "expectedOutcomes": [
+    "Shows respect to an elder or teacher.",
+    "Takes care of borrowed things."
+  ],
+  "crossCurricular": [
+    "Literacy: greetings in home languages",
+    "Numeracy: counting borrowed items",
+    "Science: caring for living things"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T1-W07-D01",
+      "title": "We are all different",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Respect",
+      "subtopic": "Respecting people who are different",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that people are different and all deserve respect."
+      ],
+      "successCriteria": [
+        "Names a difference",
+        "Says all people deserve respect"
+      ],
+      "previousKnowledge": "Children know why the truth and promises matter.",
+      "vocabulary": [
+        "respect",
+        "elder",
+        "different",
+        "greet",
+        "property",
+        "borrow"
+      ],
+      "resources": [
+        "Picture cards of different children",
+        "A mirror",
+        "A puppet"
+      ],
+      "starter": "Say \"Look in the mirror. Are you exactly like your friend? We are all different and all special.\"",
+      "teacherActivities": [
+        "Show pictures of different children and ask what is different and what is the same.",
+        "Ask children to say one thing they like about being themselves.",
+        "Explain that respect is treating everyone kindly.",
+        "Draw a picture of a friend who is different."
+      ],
+      "learnerActivities": [
+        "Children name a difference and a likeness.",
+        "Child says one thing they like.",
+        "Children say we are kind to everyone.",
+        "Children draw a friend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of different children and ask what is different and what is the same. Children: Children name a difference and a likeness.",
+        "Step 2. Teacher: Ask children to say one thing they like about being themselves. Children: Child says one thing they like.",
+        "Step 3. Teacher: Explain that respect is treating everyone kindly. Children: Children say we are kind to everyone.",
+        "Step 4. Teacher: Draw a picture of a friend who is different. Children: Children draw a friend."
+      ],
+      "practical": {
+        "title": "Different and special",
+        "steps": [
+          "Look at the pictures.",
+          "Say what is different.",
+          "Say how we show respect."
+        ],
+        "safety": "Use positive pictures and never ask a child to point out another child. Praise every difference as special."
+      },
+      "differentiation": {
+        "support": "Name one difference with a helper.",
+        "extension": "Ask the child to say how to welcome someone who looks different."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Are all people the same?",
+            "expected": "No we are all different."
+          },
+          {
+            "question": "How do we treat everyone?",
+            "expected": "With respect."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Respects differences",
+        "Says everyone matters"
+      ],
+      "conclusion": "Wave goodbye kindly.",
+      "homeConnection": "Tell someone at home what makes you special.",
+      "teacherReflection": [
+        "Which children could show \"say that people are different and all deserve respect\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DIFFERENT",
+          "RESPECT"
+        ],
+        "pictures": [
+          "Children of different backgrounds"
+        ]
+      },
+      "activities": [
+        "Different and special"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W07-D02",
+      "title": "Greeting and respecting elders",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Respect",
+      "subtopic": "Respecting elders and teachers",
+      "dayType": "explore",
+      "objectives": [
+        "Children will greet elders and teachers politely in the ways their families use."
+      ],
+      "successCriteria": [
+        "Greets an adult politely",
+        "Says why elders deserve respect"
+      ],
+      "previousKnowledge": "Children know why the truth and promises matter.",
+      "vocabulary": [
+        "respect",
+        "elder",
+        "different",
+        "greet",
+        "property",
+        "borrow"
+      ],
+      "resources": [
+        "A puppet elder",
+        "Picture cards of greetings",
+        "A story"
+      ],
+      "starter": "Say \"In our families we greet older people with respect. How do you greet your grandmother or your teacher?\"",
+      "teacherActivities": [
+        "Ask children to share how they greet elders at home.",
+        "Show different greetings and say all are respectful.",
+        "Act out meeting the puppet elder and greeting politely.",
+        "Say why elders deserve respect: they have lived long and know much."
+      ],
+      "learnerActivities": [
+        "Children show how they greet an elder.",
+        "Children try a greeting they like.",
+        "Children greet the puppet elder.",
+        "Children say elders know many things."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to share how they greet elders at home. Children: Children show how they greet an elder.",
+        "Step 2. Teacher: Show different greetings and say all are respectful. Children: Children try a greeting they like.",
+        "Step 3. Teacher: Act out meeting the puppet elder and greeting politely. Children: Children greet the puppet elder.",
+        "Step 4. Teacher: Say why elders deserve respect: they have lived long and know much. Children: Children say elders know many things."
+      ],
+      "practical": {
+        "title": "Greet an elder",
+        "steps": [
+          "Choose a greeting.",
+          "Greet the puppet elder.",
+          "Listen to what is said."
+        ],
+        "safety": "Let each family's way of greeting be respected and never force a child to kneel or bow. Keep acting gentle and any child may use words only."
+      },
+      "differentiation": {
+        "support": "Say good morning with a helper.",
+        "extension": "Ask the child to greet a visitor politely."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we greet an elder?",
+            "expected": "With a polite greeting."
+          },
+          {
+            "question": "Why do we respect elders?",
+            "expected": "They know many things."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Greets elders politely",
+        "Respects teachers"
+      ],
+      "conclusion": "Say a polite goodbye.",
+      "homeConnection": "Greet an elder at home politely and tell us what they said.",
+      "teacherReflection": [
+        "Which children could show \"greet elders and teachers politely in the ways their families use\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "GREET",
+          "ELDERS"
+        ],
+        "pictures": [
+          "A child greeting an elder"
+        ]
+      },
+      "activities": [
+        "Greet an elder"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W07-D03",
+      "title": "Looking after things that are not mine",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Respect",
+      "subtopic": "Respecting property",
+      "dayType": "practise",
+      "objectives": [
+        "Children will practise asking, handling carefully and returning borrowed things."
+      ],
+      "successCriteria": [
+        "Asks before borrowing",
+        "Returns an item"
+      ],
+      "previousKnowledge": "Children know why the truth and promises matter.",
+      "vocabulary": [
+        "respect",
+        "elder",
+        "different",
+        "greet",
+        "property",
+        "borrow"
+      ],
+      "resources": [
+        "A basket of toys",
+        "Books",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet wants a friend's book. What should the puppet do? Ask, use it carefully and give it back.\"",
+      "teacherActivities": [
+        "Model asking, taking care and returning with words.",
+        "Let pairs practise borrowing a toy and returning it.",
+        "Ask what happens if we break something and what we do.",
+        "Sort items into ours and belongs to others."
+      ],
+      "learnerActivities": [
+        "Children say the three steps.",
+        "Pairs practise borrowing.",
+        "Children say we say sorry and tell the owner.",
+        "Children sort items into two groups."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Model asking, taking care and returning with words. Children: Children say the three steps.",
+        "Step 2. Teacher: Let pairs practise borrowing a toy and returning it. Children: Pairs practise borrowing.",
+        "Step 3. Teacher: Ask what happens if we break something and what we do. Children: Children say we say sorry and tell the owner.",
+        "Step 4. Teacher: Sort items into ours and belongs to others. Children: Children sort items into two groups."
+      ],
+      "practical": {
+        "title": "Borrow carefully",
+        "steps": [
+          "Ask can I use it.",
+          "Handle it carefully.",
+          "Return it with thanks."
+        ],
+        "safety": "Use sturdy toys and books and wipe items after use. Watch that no one pulls or grabs items."
+      },
+      "differentiation": {
+        "support": "Ask to borrow with a helper.",
+        "extension": "Ask the child to remind others to return items."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say before using something?",
+            "expected": "Can I use it please?"
+          },
+          {
+            "question": "What do we do after?",
+            "expected": "Return it with thanks."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Borrows politely",
+        "Returns things"
+      ],
+      "conclusion": "Say thank you and goodbye.",
+      "homeConnection": "Borrow and return something properly at home.",
+      "teacherReflection": [
+        "Which children could show \"practise asking, handling carefully and returning borrowed things\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BORROW"
+        ],
+        "pictures": [
+          "Children sharing books"
+        ]
+      },
+      "activities": [
+        "Borrow carefully"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W07-D04",
+      "title": "Respect in action",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Respect",
+      "subtopic": "Respecting people who are different",
+      "dayType": "apply",
+      "objectives": [
+        "Children will show respect to others in a role play at the school gate, in class and at play."
+      ],
+      "successCriteria": [
+        "Shows respect in role play",
+        "Says what respect looks like"
+      ],
+      "previousKnowledge": "Children know why the truth and promises matter.",
+      "vocabulary": [
+        "respect",
+        "elder",
+        "different",
+        "greet",
+        "property",
+        "borrow"
+      ],
+      "resources": [
+        "Role-play scene cards: gate, class, playground",
+        "A puppet",
+        "Picture cards"
+      ],
+      "starter": "Say \"Respect is something we show everywhere. Let us act out respect at the gate, in class and at play.\"",
+      "teacherActivities": [
+        "Show the three scenes and ask what respect looks like in each.",
+        "Let groups act out one scene.",
+        "Ask the audience what respectful words and actions they saw.",
+        "Talk about how respect makes school a happy place."
+      ],
+      "learnerActivities": [
+        "Children say what respect looks like.",
+        "Groups act out respect.",
+        "Children say what they saw.",
+        "Children say respect makes a happy school."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the three scenes and ask what respect looks like in each. Children: Children say what respect looks like.",
+        "Step 2. Teacher: Let groups act out one scene. Children: Groups act out respect.",
+        "Step 3. Teacher: Ask the audience what respectful words and actions they saw. Children: Children say what they saw.",
+        "Step 4. Teacher: Talk about how respect makes school a happy place. Children: Children say respect makes a happy school."
+      ],
+      "practical": {
+        "title": "Show respect",
+        "steps": [
+          "Pick a scene.",
+          "Act with respect.",
+          "Say what respect looks like."
+        ],
+        "safety": "Use calm role play and a clear space. Do not ask anyone to play an unkind character."
+      },
+      "differentiation": {
+        "support": "Act a scene with a helper.",
+        "extension": "Ask the child to make a respect poster."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does respect look like?",
+            "expected": "Kind words and listening."
+          },
+          {
+            "question": "Who do we respect?",
+            "expected": "Everyone."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows respect",
+        "Explains respect"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Show respect to everyone at home today.",
+      "teacherReflection": [
+        "Which children could show \"show respect to others in a role play at the school gate, in class and at play\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RESPECT"
+        ],
+        "pictures": [
+          "Children showing respect"
+        ]
+      },
+      "activities": [
+        "Show respect"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W07-D05",
+      "title": "Week 7 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Respect",
+      "subtopic": "Respecting elders and teachers",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they understand respect for people and property."
+      ],
+      "successCriteria": [
+        "Greets politely",
+        "Looks after borrowed things"
+      ],
+      "previousKnowledge": "Children know why the truth and promises matter.",
+      "vocabulary": [
+        "respect",
+        "elder",
+        "different",
+        "greet",
+        "property",
+        "borrow"
+      ],
+      "resources": [
+        "A puppet elder",
+        "Toys for borrowing",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about respect. Show me how you respect others.\"",
+      "teacherActivities": [
+        "Ask the child to greet the puppet elder.",
+        "Ask the child to borrow and return a toy.",
+        "Ask the child to say why we respect people who are different.",
+        "Note what the child says."
+      ],
+      "learnerActivities": [
+        "Child greets politely.",
+        "Child borrows and returns it.",
+        "Child says everyone matters.",
+        "Child says one way to show respect."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to greet the puppet elder. Children: Child greets politely.",
+        "Step 2. Teacher: Ask the child to borrow and return a toy. Children: Child borrows and returns it.",
+        "Step 3. Teacher: Ask the child to say why we respect people who are different. Children: Child says everyone matters.",
+        "Step 4. Teacher: Note what the child says. Children: Child says one way to show respect."
+      ],
+      "practical": {
+        "title": "Respect check",
+        "steps": [
+          "Greet the elder.",
+          "Borrow a toy.",
+          "Say one way to show respect."
+        ],
+        "safety": "Keep it gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Greet with a helper.",
+        "extension": "Ask the child to teach a friend to borrow politely."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: greets adults politely; speaks kindly to someone different; asks before borrowing; returns things.",
+        "questions": [
+          {
+            "question": "How do we greet elders?",
+            "expected": "Politely."
+          },
+          {
+            "question": "What do we do with borrowed things?",
+            "expected": "Return them."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows respect",
+        "Cares for property"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about respect.",
+      "teacherReflection": [
+        "Which children could show \"show they understand respect for people and property\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A respectful child"
+        ]
+      },
+      "activities": [
+        "Respect check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

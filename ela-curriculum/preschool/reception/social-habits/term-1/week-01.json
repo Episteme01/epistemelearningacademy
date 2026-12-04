@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-SOC-T1-W01",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 1,
+  "title": "Welcome to Reception",
+  "topic": "Belonging",
+  "subtopics": [
+    "Our class and our rules",
+    "Making new friends",
+    "Being a Reception child"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will help to make class rules and say why they matter.",
+    "Children will make friends and say what a Reception child can do."
+  ],
+  "vocabulary": [
+    "Reception",
+    "class",
+    "rule",
+    "friend",
+    "welcome",
+    "belong"
+  ],
+  "content": "Belonging to Reception, making class rules together, making new friends and knowing what a Reception child can do.",
+  "teachingActivities": "Welcome every child by name and make belonging the first message; let the children help to make three or four class rules in positive words such as \"We walk inside\" rather than \"No running\"; use pictures for each rule; model the habits you ask for; pair new children with a friendly partner and never force a shy child to speak; keep circle time short, with songs and movement.",
+  "learnerActivities": "Help to make class rules, make new friends and say what a Reception child can do.",
+  "resources": [
+    "A welcome banner",
+    "Large paper for the rules chart",
+    "Rule picture cards",
+    "A friendship ball",
+    "Name cards",
+    "A puppet called Tobi",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child follows the class rules, joins in with a friend and says one thing a Reception child can do.",
+  "expectedOutcomes": [
+    "Helps to make a class rule.",
+    "Says one thing a Reception child can do."
+  ],
+  "crossCurricular": [
+    "Literacy: names and greetings",
+    "Numeracy: counting the class",
+    "Science: our senses at school"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T1-W01-D01",
+      "title": "Welcome to our class",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Belonging",
+      "subtopic": "Our class and our rules",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will welcome each other and help to make class rules."
+      ],
+      "successCriteria": [
+        "Takes part in the welcome",
+        "Suggests a class rule"
+      ],
+      "previousKnowledge": "Children have practised greetings, manners, sharing and class rules in Nursery 2.",
+      "vocabulary": [
+        "Reception",
+        "class",
+        "rule",
+        "friend",
+        "welcome",
+        "belong"
+      ],
+      "resources": [
+        "A welcome banner",
+        "Name cards",
+        "A puppet called Tobi",
+        "Large paper for rules"
+      ],
+      "starter": "Say \"Tobi the puppet is new in Reception. How can we help Tobi feel welcome in our class?\"",
+      "teacherActivities": [
+        "Greet each child by name and let them greet a friend.",
+        "Ask Tobi how he feels in a new class and what would help.",
+        "Ask children for ideas for rules that keep us safe and kind.",
+        "Write the rules in positive words and add a picture to each one."
+      ],
+      "learnerActivities": [
+        "Children greet a friend by name.",
+        "Children say what would help someone new.",
+        "Children suggest a rule for the class.",
+        "Children choose a picture for a rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Greet each child by name and let them greet a friend. Children: Children greet a friend by name.",
+        "Step 2. Teacher: Ask Tobi how he feels in a new class and what would help. Children: Children say what would help someone new.",
+        "Step 3. Teacher: Ask children for ideas for rules that keep us safe and kind. Children: Children suggest a rule for the class.",
+        "Step 4. Teacher: Write the rules in positive words and add a picture to each one. Children: Children choose a picture for a rule."
+      ],
+      "practical": {
+        "title": "Our class rules",
+        "steps": [
+          "Think of a rule.",
+          "Say it in a kind way.",
+          "Add a picture to the chart."
+        ],
+        "safety": "Keep the rules short and positive and sit so every child can see and be seen. Children may pass if they prefer not to speak."
+      },
+      "differentiation": {
+        "support": "Choose a rule picture with a helper.",
+        "extension": "Ask the child to explain why one rule matters."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do we have class rules?",
+            "expected": "To keep us safe and kind."
+          },
+          {
+            "question": "Name one of our rules.",
+            "expected": "We walk inside or we listen."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Helps make class rules",
+        "Welcomes others"
+      ],
+      "conclusion": "Wave goodbye to Tobi.",
+      "homeConnection": "Tell someone at home one rule we made today.",
+      "teacherReflection": [
+        "Which children could show \"welcome each other and help to make class rules\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WELCOME",
+          "RULES"
+        ],
+        "pictures": [
+          "Children in a welcome circle"
+        ]
+      },
+      "activities": [
+        "Our class rules"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W01-D02",
+      "title": "Making new friends",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Belonging",
+      "subtopic": "Making new friends",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find out what to say and do to make a new friend."
+      ],
+      "successCriteria": [
+        "Says hello and asks a friend's name",
+        "Invites a friend to play"
+      ],
+      "previousKnowledge": "Children have practised greetings, manners, sharing and class rules in Nursery 2.",
+      "vocabulary": [
+        "Reception",
+        "class",
+        "rule",
+        "friend",
+        "welcome",
+        "belong"
+      ],
+      "resources": [
+        "A friendship ball",
+        "Puppets",
+        "A circle mat"
+      ],
+      "starter": "Say \"I have a friendship ball. When I roll it to you, say hello and say your name. Let us try.\"",
+      "teacherActivities": [
+        "Roll the ball to a child and model hello and my name is.",
+        "Let children roll the ball round the circle and greet each other.",
+        "Act out two puppets asking to play and ask what the puppets did well.",
+        "Ask children to find a new friend and ask what they like."
+      ],
+      "learnerActivities": [
+        "Child says hello and their name.",
+        "Children roll and greet a friend.",
+        "Children say what the puppets did well.",
+        "Children ask a new friend what they like."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Roll the ball to a child and model hello and my name is. Children: Child says hello and their name.",
+        "Step 2. Teacher: Let children roll the ball round the circle and greet each other. Children: Children roll and greet a friend.",
+        "Step 3. Teacher: Act out two puppets asking to play and ask what the puppets did well. Children: Children say what the puppets did well.",
+        "Step 4. Teacher: Ask children to find a new friend and ask what they like. Children: Children ask a new friend what they like."
+      ],
+      "practical": {
+        "title": "Meet a friend",
+        "steps": [
+          "Say hello.",
+          "Ask a name.",
+          "Ask to play together."
+        ],
+        "safety": "Pair shy children with a kind partner and never force anyone to join in. Keep the ball soft and rolled gently along the floor."
+      },
+      "differentiation": {
+        "support": "Say hello to one friend with a helper.",
+        "extension": "Ask the child to invite someone who is alone."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say to a new friend?",
+            "expected": "Hello, what is your name?"
+          },
+          {
+            "question": "How can we ask to play?",
+            "expected": "Can I play with you?"
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Greets new friends",
+        "Asks to play"
+      ],
+      "conclusion": "Wave goodbye to everyone.",
+      "homeConnection": "Ask a neighbour or cousin their favourite game.",
+      "teacherReflection": [
+        "Which children could show \"find out what to say and do to make a new friend\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FRIENDS",
+          "HELLO"
+        ],
+        "pictures": [
+          "Two children shaking hands"
+        ]
+      },
+      "activities": [
+        "Meet a friend"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W01-D03",
+      "title": "What I can do in Reception",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Belonging",
+      "subtopic": "Being a Reception child",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say and show things a Reception child can do."
+      ],
+      "successCriteria": [
+        "Names two things a Reception child can do",
+        "Shows independence in one task"
+      ],
+      "previousKnowledge": "Children have practised greetings, manners, sharing and class rules in Nursery 2.",
+      "vocabulary": [
+        "Reception",
+        "class",
+        "rule",
+        "friend",
+        "welcome",
+        "belong"
+      ],
+      "resources": [
+        "Picture cards: hang up a bag, wash hands, tidy up, put on shoes",
+        "A puppet"
+      ],
+      "starter": "Say \"You are in Reception now. You are growing up. What can you do by yourself?\"",
+      "teacherActivities": [
+        "Show picture cards of independent tasks and ask what each shows.",
+        "Let children act each task with a partner.",
+        "Ask children to choose one thing they can do for themselves.",
+        "Celebrate with a clap for each child's choice."
+      ],
+      "learnerActivities": [
+        "Children say what each picture shows.",
+        "Children act out a task.",
+        "Child names one thing they can do.",
+        "Children clap for each friend."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show picture cards of independent tasks and ask what each shows. Children: Children say what each picture shows.",
+        "Step 2. Teacher: Let children act each task with a partner. Children: Children act out a task.",
+        "Step 3. Teacher: Ask children to choose one thing they can do for themselves. Children: Child names one thing they can do.",
+        "Step 4. Teacher: Celebrate with a clap for each child's choice. Children: Children clap for each friend."
+      ],
+      "practical": {
+        "title": "I can do it",
+        "steps": [
+          "Choose a task.",
+          "Do the task.",
+          "Tell what you did."
+        ],
+        "safety": "Use real bags and shoes only, keep floors clear and give help only when needed."
+      },
+      "differentiation": {
+        "support": "Show one task with a helper.",
+        "extension": "Ask the child to teach a friend a task."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name something you can do by yourself.",
+            "expected": "Wash hands or hang a bag."
+          },
+          {
+            "question": "Why is it good to do things ourselves?",
+            "expected": "It helps us grow."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names tasks they can do",
+        "Shows independence"
+      ],
+      "conclusion": "Clap and say goodbye.",
+      "homeConnection": "Do one job by yourself at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"say and show things a Reception child can do\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "I CAN"
+        ],
+        "pictures": [
+          "A child hanging a bag"
+        ]
+      },
+      "activities": [
+        "I can do it"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W01-D04",
+      "title": "Our rules in action",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Belonging",
+      "subtopic": "Our class and our rules",
+      "dayType": "apply",
+      "objectives": [
+        "Children will follow the class rules in a game and a play session."
+      ],
+      "successCriteria": [
+        "Follows a class rule",
+        "Reminds a friend kindly"
+      ],
+      "previousKnowledge": "Children have practised greetings, manners, sharing and class rules in Nursery 2.",
+      "vocabulary": [
+        "Reception",
+        "class",
+        "rule",
+        "friend",
+        "welcome",
+        "belong"
+      ],
+      "resources": [
+        "The rules chart",
+        "A small hoop game",
+        "A play corner"
+      ],
+      "starter": "Say \"We made rules together. Now let us follow them in a game and in play.\"",
+      "teacherActivities": [
+        "Read the rules chart together and show actions for each one.",
+        "Play a simple game and stop to notice who is following the rules.",
+        "Ask a child to remind a friend of a rule kindly.",
+        "Say what happened when we followed the rules."
+      ],
+      "learnerActivities": [
+        "Children act out each rule.",
+        "Children follow the rules in the game.",
+        "Child reminds a friend kindly.",
+        "Children say the game was safe and fun."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read the rules chart together and show actions for each one. Children: Children act out each rule.",
+        "Step 2. Teacher: Play a simple game and stop to notice who is following the rules. Children: Children follow the rules in the game.",
+        "Step 3. Teacher: Ask a child to remind a friend of a rule kindly. Children: Child reminds a friend kindly.",
+        "Step 4. Teacher: Say what happened when we followed the rules. Children: Children say the game was safe and fun."
+      ],
+      "practical": {
+        "title": "Rules game",
+        "steps": [
+          "Play the game.",
+          "Follow the rules.",
+          "Remind a friend kindly."
+        ],
+        "safety": "Keep a clear space, use soft hoops and keep children apart so they do not bump. Stop the game if anyone is upset."
+      },
+      "differentiation": {
+        "support": "Follow one rule with a helper.",
+        "extension": "Ask the child to lead the rules game."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which rule did we follow?",
+            "expected": "A rule from the chart."
+          },
+          {
+            "question": "How do we remind a friend?",
+            "expected": "Kindly and quietly."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Follows class rules",
+        "Reminds a friend kindly"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Say a rule from school and show how you follow it at home.",
+      "teacherReflection": [
+        "Which children could show \"follow the class rules in a game and a play session\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FOLLOW"
+        ],
+        "pictures": [
+          "Children playing a rules game"
+        ]
+      },
+      "activities": [
+        "Rules game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W01-D05",
+      "title": "Week 1 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Belonging",
+      "subtopic": "Making new friends",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they know the class rules and how to make friends."
+      ],
+      "successCriteria": [
+        "Follows the class rules",
+        "Greets a friend"
+      ],
+      "previousKnowledge": "Children have practised greetings, manners, sharing and class rules in Nursery 2.",
+      "vocabulary": [
+        "Reception",
+        "class",
+        "rule",
+        "friend",
+        "welcome",
+        "belong"
+      ],
+      "resources": [
+        "The rules chart",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we welcomed each other and made rules. Show me how you greet a friend.\"",
+      "teacherActivities": [
+        "Ask the child to greet a friend by name.",
+        "Ask the child to say one class rule.",
+        "Ask the child to say one thing a Reception child can do.",
+        "Note what the child says or does."
+      ],
+      "learnerActivities": [
+        "Child greets a friend.",
+        "Child says a rule.",
+        "Child names something they can do.",
+        "Child says how they feel in Reception."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to greet a friend by name. Children: Child greets a friend.",
+        "Step 2. Teacher: Ask the child to say one class rule. Children: Child says a rule.",
+        "Step 3. Teacher: Ask the child to say one thing a Reception child can do. Children: Child names something they can do.",
+        "Step 4. Teacher: Note what the child says or does. Children: Child says how they feel in Reception."
+      ],
+      "practical": {
+        "title": "Welcome check",
+        "steps": [
+          "Say hello.",
+          "Say a rule.",
+          "Say what you can do."
+        ],
+        "safety": "Keep this a gentle chat and let any child pass."
+      },
+      "differentiation": {
+        "support": "Say a greeting with a helper.",
+        "extension": "Ask the child to show a new child around the class."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: follows class rules; greets a friend; joins in play; says what a Reception child can do.",
+        "questions": [
+          {
+            "question": "Name one class rule.",
+            "expected": "We listen or we walk inside."
+          },
+          {
+            "question": "How do we greet a friend?",
+            "expected": "We say hello."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Follows class rules",
+        "Greets and plays with friends"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about your new friends.",
+      "teacherReflection": [
+        "Which children could show \"show they know the class rules and how to make friends\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Happy children"
+        ]
+      },
+      "activities": [
+        "Welcome check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "id": "ELA-PS-REC-SOC-T1-W05",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 5,
+  "title": "Rules and routines",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Why we have rules",
+    "Class jobs and routines",
+    "Keeping our class tidy"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will explain why rules keep us safe and fair and follow class routines.",
+    "Children will do a class job and keep the class tidy."
+  ],
+  "vocabulary": [
+    "rule",
+    "routine",
+    "job",
+    "tidy",
+    "safe",
+    "fair"
+  ],
+  "content": "Why we have rules, class jobs and routines and keeping our class tidy.",
+  "teachingActivities": "Use this consolidation week to give children real responsibility: class jobs with pictures and a rota everyone can see, a tidy-up routine with a song and clear places for things; explain why rules exist in terms of safety and fairness; let children suggest what to do when rules are broken in a calm and kind way; keep jobs safe and simple and give every child a turn; praise effort not perfection.",
+  "learnerActivities": "Say why we have rules, do a class job and help to keep our class tidy.",
+  "resources": [
+    "A job chart with pictures",
+    "Rule picture cards",
+    "Baskets and labels",
+    "Cloths and small brooms",
+    "A tidy-up song",
+    "A puppet",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child follows class routines, explains a rule and does a class job responsibly.",
+  "expectedOutcomes": [
+    "Follows class rules and routines.",
+    "Does a class job responsibly."
+  ],
+  "crossCurricular": [
+    "Literacy: labels and signs",
+    "Numeracy: sorting and counting",
+    "Science: keeping things clean"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T1-W05-D01",
+      "title": "Why we have rules",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Why we have rules",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will explain that rules keep us safe and fair."
+      ],
+      "successCriteria": [
+        "Says why we have rules",
+        "Gives an example of a rule that keeps us safe"
+      ],
+      "previousKnowledge": "Children have learnt about feelings, listening, kindness and including others.",
+      "vocabulary": [
+        "rule",
+        "routine",
+        "job",
+        "tidy",
+        "safe",
+        "fair"
+      ],
+      "resources": [
+        "Rule picture cards",
+        "A puppet who breaks rules by accident",
+        "Two hoops"
+      ],
+      "starter": "Say \"Our puppet runs in the classroom and bumps into a friend. What rule did the puppet forget?\"",
+      "teacherActivities": [
+        "Act out the puppet running and ask what went wrong.",
+        "Ask what rule would help and why.",
+        "Sort rule cards into keeps us safe and keeps us fair.",
+        "Say that rules help everyone to be happy."
+      ],
+      "learnerActivities": [
+        "Children say what went wrong.",
+        "Children say a rule and a reason.",
+        "Children sort rule cards into two hoops.",
+        "Children say rules help everyone."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Act out the puppet running and ask what went wrong. Children: Children say what went wrong.",
+        "Step 2. Teacher: Ask what rule would help and why. Children: Children say a rule and a reason.",
+        "Step 3. Teacher: Sort rule cards into keeps us safe and keeps us fair. Children: Children sort rule cards into two hoops.",
+        "Step 4. Teacher: Say that rules help everyone to be happy. Children: Children say rules help everyone."
+      ],
+      "practical": {
+        "title": "Rules keep us safe",
+        "steps": [
+          "Look at the rule card.",
+          "Say why it helps.",
+          "Sort it into a hoop."
+        ],
+        "safety": "Act out the puppet gently and never use a real child to show a broken rule. Use calm language and no blame."
+      },
+      "differentiation": {
+        "support": "Sort one rule card with a helper.",
+        "extension": "Ask the child to make a new rule for the playground."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do we have rules?",
+            "expected": "To keep us safe and fair."
+          },
+          {
+            "question": "What happens if nobody follows rules?",
+            "expected": "People can get hurt."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Explains why rules matter",
+        "Links rules to safety"
+      ],
+      "conclusion": "Wave goodbye like the puppet.",
+      "homeConnection": "Talk about a rule at home and why it matters.",
+      "teacherReflection": [
+        "Which children could show \"explain that rules keep us safe and fair\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RULES",
+          "SAFE FAIR"
+        ],
+        "pictures": [
+          "Children following rules"
+        ]
+      },
+      "activities": [
+        "Rules keep us safe"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W05-D02",
+      "title": "Class jobs and routines",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Class jobs and routines",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will take a class job and follow a daily routine."
+      ],
+      "successCriteria": [
+        "Does a class job",
+        "Follows the daily routine"
+      ],
+      "previousKnowledge": "Children have learnt about feelings, listening, kindness and including others.",
+      "vocabulary": [
+        "rule",
+        "routine",
+        "job",
+        "tidy",
+        "safe",
+        "fair"
+      ],
+      "resources": [
+        "A job chart with pictures",
+        "Job badges",
+        "A daily routine picture strip"
+      ],
+      "starter": "Say \"Our class needs helpers. Look at the job chart. Which job would you like to try?\"",
+      "teacherActivities": [
+        "Show the job pictures and say what each job does.",
+        "Give each child a job for the week and put names on the chart.",
+        "Show the daily routine strip and put the day in order.",
+        "Practise doing a job and say thank you."
+      ],
+      "learnerActivities": [
+        "Children say what each job is.",
+        "Children choose or are given a job.",
+        "Children put the routine pictures in order.",
+        "Children do their job and thank each other."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the job pictures and say what each job does. Children: Children say what each job is.",
+        "Step 2. Teacher: Give each child a job for the week and put names on the chart. Children: Children choose or are given a job.",
+        "Step 3. Teacher: Show the daily routine strip and put the day in order. Children: Children put the routine pictures in order.",
+        "Step 4. Teacher: Practise doing a job and say thank you. Children: Children do their job and thank each other."
+      ],
+      "practical": {
+        "title": "Class jobs",
+        "steps": [
+          "Look at the job chart.",
+          "Do your job.",
+          "Say thank you."
+        ],
+        "safety": "Choose safe jobs such as handing out paper or tidying books and avoid anything hot, sharp or heavy. An adult supervises each job."
+      },
+      "differentiation": {
+        "support": "Do a simple job with a helper.",
+        "extension": "Ask the child to help a friend with their job."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your job?",
+            "expected": "The job they have."
+          },
+          {
+            "question": "Why do we have jobs?",
+            "expected": "To help the class."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Does a class job",
+        "Follows routines"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Do a job at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"take a class job and follow a daily routine\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "JOBS",
+          "ROUTINE"
+        ],
+        "pictures": [
+          "A job chart"
+        ]
+      },
+      "activities": [
+        "Class jobs"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W05-D03",
+      "title": "Keeping our class tidy",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Keeping our class tidy",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will tidy up and put things in the right places."
+      ],
+      "successCriteria": [
+        "Puts things in the right place",
+        "Takes part in tidy up"
+      ],
+      "previousKnowledge": "Children have learnt about feelings, listening, kindness and including others.",
+      "vocabulary": [
+        "rule",
+        "routine",
+        "job",
+        "tidy",
+        "safe",
+        "fair"
+      ],
+      "resources": [
+        "Baskets with labels",
+        "Toys and books",
+        "A tidy-up song",
+        "Cloths"
+      ],
+      "starter": "Say \"Tidy up time is here. Let us sing the tidy-up song and put each thing where it belongs.\"",
+      "teacherActivities": [
+        "Show the labelled baskets and say where things belong.",
+        "Play the tidy-up song and ask children to tidy a mess made by the teacher.",
+        "Check that the tidy-up is done and thank the helpers.",
+        "Talk about why a tidy class is safer and nicer."
+      ],
+      "learnerActivities": [
+        "Children say where things go.",
+        "Children tidy toys and books.",
+        "Children check and say thank you.",
+        "Children say a tidy class is safer."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the labelled baskets and say where things belong. Children: Children say where things go.",
+        "Step 2. Teacher: Play the tidy-up song and ask children to tidy a mess made by the teacher. Children: Children tidy toys and books.",
+        "Step 3. Teacher: Check that the tidy-up is done and thank the helpers. Children: Children check and say thank you.",
+        "Step 4. Teacher: Talk about why a tidy class is safer and nicer. Children: Children say a tidy class is safer."
+      ],
+      "practical": {
+        "title": "Tidy up",
+        "steps": [
+          "Look at the labels.",
+          "Put things away.",
+          "Check the floor is clear."
+        ],
+        "safety": "Check the floor for small items and spills and use only clean cloths. Lift nothing heavy and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Put away one toy with a helper.",
+        "extension": "Ask the child to organise a basket by sorting."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where does this toy go?",
+            "expected": "In its basket."
+          },
+          {
+            "question": "Why do we tidy up?",
+            "expected": "To keep the class safe."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tidies up the class",
+        "Puts things in the right place"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Tidy a space at home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"tidy up and put things in the right places\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TIDY"
+        ],
+        "pictures": [
+          "A tidy classroom"
+        ]
+      },
+      "activities": [
+        "Tidy up"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W05-D04",
+      "title": "Our class promise",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Why we have rules",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a class promise to follow rules, do jobs and keep tidy."
+      ],
+      "successCriteria": [
+        "Takes part in a class promise",
+        "Explains what they will do"
+      ],
+      "previousKnowledge": "Children have learnt about feelings, listening, kindness and including others.",
+      "vocabulary": [
+        "rule",
+        "routine",
+        "job",
+        "tidy",
+        "safe",
+        "fair"
+      ],
+      "resources": [
+        "Large paper",
+        "Crayons",
+        "Rule and job picture cards"
+      ],
+      "starter": "Say \"We have rules, jobs and tidy up. Let us make a class promise together.\"",
+      "teacherActivities": [
+        "Show the rule and job cards and ask what we will promise.",
+        "Write the promise in simple words and read it.",
+        "Let each child draw or sign the promise.",
+        "Display the promise and say we will try our best."
+      ],
+      "learnerActivities": [
+        "Children say what to promise.",
+        "Children read the promise together.",
+        "Child draws or signs the promise.",
+        "Children say we will try our best."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the rule and job cards and ask what we will promise. Children: Children say what to promise.",
+        "Step 2. Teacher: Write the promise in simple words and read it. Children: Children read the promise together.",
+        "Step 3. Teacher: Let each child draw or sign the promise. Children: Child draws or signs the promise.",
+        "Step 4. Teacher: Display the promise and say we will try our best. Children: Children say we will try our best."
+      ],
+      "practical": {
+        "title": "Class promise",
+        "steps": [
+          "Say the promise.",
+          "Draw your part.",
+          "Put it on the wall."
+        ],
+        "safety": "Use crayons only. Keep the promise positive and never use it to shame a child."
+      },
+      "differentiation": {
+        "support": "Draw a picture for the promise with a helper.",
+        "extension": "Ask the child to read a line of the promise."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did we promise?",
+            "expected": "To follow rules and help."
+          },
+          {
+            "question": "How will we keep it?",
+            "expected": "By trying every day."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a class promise",
+        "Explains what they will do"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Make a family promise at home.",
+      "teacherReflection": [
+        "Which children could show \"make a class promise to follow rules, do jobs and keep tidy\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "OUR PROMISE"
+        ],
+        "pictures": [
+          "A class promise chart"
+        ]
+      },
+      "activities": [
+        "Class promise"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W05-D05",
+      "title": "Week 5 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Class jobs and routines",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they follow rules, do jobs and tidy up."
+      ],
+      "successCriteria": [
+        "Follows routines",
+        "Does a job responsibly"
+      ],
+      "previousKnowledge": "Children have learnt about feelings, listening, kindness and including others.",
+      "vocabulary": [
+        "rule",
+        "routine",
+        "job",
+        "tidy",
+        "safe",
+        "fair"
+      ],
+      "resources": [
+        "The job chart",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we thought about rules, jobs and tidy up. Show me how you help our class.\"",
+      "teacherActivities": [
+        "Ask the child to explain a class rule.",
+        "Ask the child to do their class job.",
+        "Ask the child to tidy a small mess.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child explains a rule.",
+        "Child does their job.",
+        "Child tidies the mess.",
+        "Child says why we help."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to explain a class rule. Children: Child explains a rule.",
+        "Step 2. Teacher: Ask the child to do their class job. Children: Child does their job.",
+        "Step 3. Teacher: Ask the child to tidy a small mess. Children: Child tidies the mess.",
+        "Step 4. Teacher: Note what you see. Children: Child says why we help."
+      ],
+      "practical": {
+        "title": "Helping check",
+        "steps": [
+          "Say a rule.",
+          "Do your job.",
+          "Tidy up the class."
+        ],
+        "safety": "Observe during real class routines and let any child pass."
+      },
+      "differentiation": {
+        "support": "Do a job with a helper.",
+        "extension": "Ask the child to teach a friend a job."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: follows rules and routines; says why rules matter; does a class job; helps to tidy.",
+        "questions": [
+          {
+            "question": "Why do we have rules?",
+            "expected": "To be safe."
+          },
+          {
+            "question": "What is your job?",
+            "expected": "The job they chose."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Follows rules and routines",
+        "Does a job"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about your class job.",
+      "teacherReflection": [
+        "Which children could show \"show they follow rules, do jobs and tidy up\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A child tidying"
+        ]
+      },
+      "activities": [
+        "Helping check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

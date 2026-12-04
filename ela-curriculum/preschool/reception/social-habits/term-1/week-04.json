@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-REC-SOC-T1-W04",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 4,
+  "title": "Being kind",
+  "topic": "Kindness",
+  "subtopics": [
+    "Kind words and actions",
+    "Noticing who needs help",
+    "Including everyone in play"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say and do kind things and notice when someone needs help.",
+    "Children will invite others to join their play."
+  ],
+  "vocabulary": [
+    "kind",
+    "help",
+    "include",
+    "share",
+    "care",
+    "lonely"
+  ],
+  "content": "Kind words and actions, noticing who needs help and including everyone in play.",
+  "teachingActivities": "Show kindness as something we do as well as feel and give plenty of chances to practise it in the classroom; name kind acts when you see them using specific praise; teach children to notice a child who plays alone and to invite them in; tell stories about kindness from Nigerian culture such as helping a neighbour; keep reward charts simple and never single children out as the only kind one.",
+  "learnerActivities": "Do kind things, notice who needs help and include everyone in play.",
+  "resources": [
+    "A kindness jar",
+    "A story book about kindness",
+    "Picture cards of kind acts",
+    "A puppet",
+    "Counters",
+    "Crayons",
+    "Role-play toys"
+  ],
+  "assessment": "Observe whether each child does a kind act, notices someone who needs help and invites another child into play.",
+  "expectedOutcomes": [
+    "Does a kind act for someone.",
+    "Invites someone to join in."
+  ],
+  "crossCurricular": [
+    "Literacy: kind words",
+    "Numeracy: counting kind acts",
+    "Science: caring for living things"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T1-W04-D01",
+      "title": "Kind words and actions",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Kindness",
+      "subtopic": "Kind words and actions",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say kind words and do kind actions."
+      ],
+      "successCriteria": [
+        "Says a kind word",
+        "Does a kind action"
+      ],
+      "previousKnowledge": "Children listen, take turns and use polite words.",
+      "vocabulary": [
+        "kind",
+        "help",
+        "include",
+        "share",
+        "care",
+        "lonely"
+      ],
+      "resources": [
+        "A kindness jar and counters",
+        "Picture cards of kind acts",
+        "A puppet"
+      ],
+      "starter": "Say \"Kind words are like gifts. What kind word can you give to a friend today?\"",
+      "teacherActivities": [
+        "Show kind and unkind picture cards and ask which is which.",
+        "Ask children to say a kind word to a friend.",
+        "Act out a kind action such as sharing a pencil.",
+        "Put a counter in the kindness jar for each kind act we see."
+      ],
+      "learnerActivities": [
+        "Children sort cards into kind and unkind.",
+        "Child says a kind word to a friend.",
+        "Children act out a kind action.",
+        "Children add a counter for a kind act."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show kind and unkind picture cards and ask which is which. Children: Children sort cards into kind and unkind.",
+        "Step 2. Teacher: Ask children to say a kind word to a friend. Children: Child says a kind word to a friend.",
+        "Step 3. Teacher: Act out a kind action such as sharing a pencil. Children: Children act out a kind action.",
+        "Step 4. Teacher: Put a counter in the kindness jar for each kind act we see. Children: Children add a counter for a kind act."
+      ],
+      "practical": {
+        "title": "Kindness jar",
+        "steps": [
+          "Say a kind word.",
+          "Do a kind action.",
+          "Put a counter in the jar."
+        ],
+        "safety": "Use counters that are large and not for mouths. Keep the jar for kind acts only and never use it to compare children."
+      },
+      "differentiation": {
+        "support": "Say a kind word with a helper.",
+        "extension": "Ask the child to think of three kind words."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a kind word?",
+            "expected": "Thank you or well done."
+          },
+          {
+            "question": "What is a kind action?",
+            "expected": "Sharing or helping."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says kind words",
+        "Does kind acts"
+      ],
+      "conclusion": "Wave goodbye with kindness.",
+      "homeConnection": "Do a kind act at home and tell us.",
+      "teacherReflection": [
+        "Which children could show \"say kind words and do kind actions\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "KIND",
+          "HELP"
+        ],
+        "pictures": [
+          "A kindness jar"
+        ]
+      },
+      "activities": [
+        "Kindness jar"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W04-D02",
+      "title": "Who needs help",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Kindness",
+      "subtopic": "Noticing who needs help",
+      "dayType": "explore",
+      "objectives": [
+        "Children will notice when someone needs help and say what they could do."
+      ],
+      "successCriteria": [
+        "Notices someone who needs help",
+        "Says how to help"
+      ],
+      "previousKnowledge": "Children listen, take turns and use polite words.",
+      "vocabulary": [
+        "kind",
+        "help",
+        "include",
+        "share",
+        "care",
+        "lonely"
+      ],
+      "resources": [
+        "Story picture cards: a child who dropped books, a child who cannot reach, a child alone",
+        "A puppet"
+      ],
+      "starter": "Say \"Look at this picture. Does anyone need help? How can you tell?\"",
+      "teacherActivities": [
+        "Show each picture and ask who needs help and why.",
+        "Ask what we could say and do to help.",
+        "Act out helping in pairs.",
+        "Say that a good helper asks first."
+      ],
+      "learnerActivities": [
+        "Children say who needs help and why.",
+        "Children suggest ways to help.",
+        "Pairs act out helping.",
+        "Children say we ask can I help."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each picture and ask who needs help and why. Children: Children say who needs help and why.",
+        "Step 2. Teacher: Ask what we could say and do to help. Children: Children suggest ways to help.",
+        "Step 3. Teacher: Act out helping in pairs. Children: Pairs act out helping.",
+        "Step 4. Teacher: Say that a good helper asks first. Children: Children say we ask can I help."
+      ],
+      "practical": {
+        "title": "Helping eyes",
+        "steps": [
+          "Look at the picture.",
+          "Say who needs help.",
+          "Say how to help."
+        ],
+        "safety": "Use only made-up pictures and keep acting gentle. Remind children to ask before helping and to tell an adult when something is serious."
+      },
+      "differentiation": {
+        "support": "Say help with a helper.",
+        "extension": "Ask the child to notice a time at school when someone needed help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How can we tell someone needs help?",
+            "expected": "They look sad or struggle."
+          },
+          {
+            "question": "What do we ask first?",
+            "expected": "Can I help you?"
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Notices who needs help",
+        "Asks before helping"
+      ],
+      "conclusion": "Say goodbye kindly.",
+      "homeConnection": "Look for someone to help at home.",
+      "teacherReflection": [
+        "Which children could show \"notice when someone needs help and say what they could do\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "NOTICE"
+        ],
+        "pictures": [
+          "A child helping with books"
+        ]
+      },
+      "activities": [
+        "Helping eyes"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W04-D03",
+      "title": "Everyone can play",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Kindness",
+      "subtopic": "Including everyone in play",
+      "dayType": "practise",
+      "objectives": [
+        "Children will invite another child into play."
+      ],
+      "successCriteria": [
+        "Invites someone to play",
+        "Makes space for another child"
+      ],
+      "previousKnowledge": "Children listen, take turns and use polite words.",
+      "vocabulary": [
+        "kind",
+        "help",
+        "include",
+        "share",
+        "care",
+        "lonely"
+      ],
+      "resources": [
+        "Play blocks",
+        "A hoop game",
+        "A puppet who is alone"
+      ],
+      "starter": "Say \"The puppet is playing alone and looks lonely. What could we say to the puppet?\"",
+      "teacherActivities": [
+        "Show the puppet alone and ask what we could say.",
+        "Model the words: would you like to play with us?",
+        "Let groups play with blocks and invite one more child in.",
+        "Ask how it feels to be invited."
+      ],
+      "learnerActivities": [
+        "Children say a kind invitation.",
+        "Children repeat the invitation.",
+        "Groups invite another child to play.",
+        "Children say it feels happy."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the puppet alone and ask what we could say. Children: Children say a kind invitation.",
+        "Step 2. Teacher: Model the words: would you like to play with us? Children: Children repeat the invitation.",
+        "Step 3. Teacher: Let groups play with blocks and invite one more child in. Children: Groups invite another child to play.",
+        "Step 4. Teacher: Ask how it feels to be invited. Children: Children say it feels happy."
+      ],
+      "practical": {
+        "title": "Join in",
+        "steps": [
+          "Say come and play.",
+          "Make space.",
+          "Share the toys."
+        ],
+        "safety": "Make sure there are enough blocks and keep play calm. An adult watches that every child is included and nobody is made to join."
+      },
+      "differentiation": {
+        "support": "Invite one friend with a helper.",
+        "extension": "Ask the child to play a game with a new friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What can you say to invite someone?",
+            "expected": "Would you like to play?"
+          },
+          {
+            "question": "How does the friend feel?",
+            "expected": "Happy and included."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Includes others in play",
+        "Invites friends"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Invite someone to join your play at home.",
+      "teacherReflection": [
+        "Which children could show \"invite another child into play\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "INCLUDE"
+        ],
+        "pictures": [
+          "Children playing together"
+        ]
+      },
+      "activities": [
+        "Join in"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W04-D04",
+      "title": "Kindness in action",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Kindness",
+      "subtopic": "Kind words and actions",
+      "dayType": "apply",
+      "objectives": [
+        "Children will carry out kind acts around the school."
+      ],
+      "successCriteria": [
+        "Does a kind act",
+        "Says how it felt"
+      ],
+      "previousKnowledge": "Children listen, take turns and use polite words.",
+      "vocabulary": [
+        "kind",
+        "help",
+        "include",
+        "share",
+        "care",
+        "lonely"
+      ],
+      "resources": [
+        "Kindness cards",
+        "A kindness jar",
+        "Paper and crayons"
+      ],
+      "starter": "Say \"Today you are kindness detectives. Do a kind act for someone and see how they feel.\"",
+      "teacherActivities": [
+        "Give each child a kindness card with an idea.",
+        "Let children do a kind act for a friend or helper.",
+        "Draw a picture of the kind act.",
+        "Share and count acts in the jar."
+      ],
+      "learnerActivities": [
+        "Children choose a kindness card.",
+        "Children do a kind act.",
+        "Children draw their kind act.",
+        "Children share their kind acts."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give each child a kindness card with an idea. Children: Children choose a kindness card.",
+        "Step 2. Teacher: Let children do a kind act for a friend or helper. Children: Children do a kind act.",
+        "Step 3. Teacher: Draw a picture of the kind act. Children: Children draw their kind act.",
+        "Step 4. Teacher: Share and count acts in the jar. Children: Children share their kind acts."
+      ],
+      "practical": {
+        "title": "Kindness detective",
+        "steps": [
+          "Choose a card.",
+          "Do the kind act.",
+          "Draw it carefully."
+        ],
+        "safety": "Keep acts simple and safe such as saying thank you or tidying and no one leaves the room alone. Use crayons only and wash hands after."
+      },
+      "differentiation": {
+        "support": "Do a kind act with a helper.",
+        "extension": "Ask the child to do a kind act for a stranger with an adult."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What kind act did you do?",
+            "expected": "Their kind act."
+          },
+          {
+            "question": "How did it feel?",
+            "expected": "Good."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Does kind acts",
+        "Says how it feels"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Do three kind acts at home this week.",
+      "teacherReflection": [
+        "Which children could show \"carry out kind acts around the school\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "KINDNESS"
+        ],
+        "pictures": [
+          "A child drawing a kind act"
+        ]
+      },
+      "activities": [
+        "Kindness detective"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W04-D05",
+      "title": "Week 4 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Kindness",
+      "subtopic": "Including everyone in play",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they are kind, notice others and include them."
+      ],
+      "successCriteria": [
+        "Does a kind act",
+        "Includes someone in play"
+      ],
+      "previousKnowledge": "Children listen, take turns and use polite words.",
+      "vocabulary": [
+        "kind",
+        "help",
+        "include",
+        "share",
+        "care",
+        "lonely"
+      ],
+      "resources": [
+        "A kindness jar",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about kindness. Show me how you are kind.\"",
+      "teacherActivities": [
+        "Ask the child to say a kind word.",
+        "Ask how they would help someone who is sad or alone.",
+        "Ask the child to say how to invite someone to play.",
+        "Note what you see in play."
+      ],
+      "learnerActivities": [
+        "Child says a kind word.",
+        "Child says how they would help.",
+        "Child says an invitation.",
+        "Child says why kindness matters."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say a kind word. Children: Child says a kind word.",
+        "Step 2. Teacher: Ask how they would help someone who is sad or alone. Children: Child says how they would help.",
+        "Step 3. Teacher: Ask the child to say how to invite someone to play. Children: Child says an invitation.",
+        "Step 4. Teacher: Note what you see in play. Children: Child says why kindness matters."
+      ],
+      "practical": {
+        "title": "Kindness check",
+        "steps": [
+          "Say a kind word.",
+          "Say how to help.",
+          "Invite someone."
+        ],
+        "safety": "Keep it gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Say a kind word with a helper.",
+        "extension": "Ask the child to teach a friend to be kind."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says kind words; does a kind act; notices who needs help; includes others in play.",
+        "questions": [
+          {
+            "question": "Name a kind act.",
+            "expected": "Sharing or helping."
+          },
+          {
+            "question": "How do we include others?",
+            "expected": "Ask them to play."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Is kind to others",
+        "Includes others"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family one kind thing you did.",
+      "teacherReflection": [
+        "Which children could show \"show they are kind, notice others and include them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Kind children"
+        ]
+      },
+      "activities": [
+        "Kindness check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

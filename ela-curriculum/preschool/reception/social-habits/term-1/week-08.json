@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-SOC-T1-W08",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 1,
+  "week": 8,
+  "title": "Fair play",
+  "topic": "Fair play",
+  "subtopics": [
+    "Taking turns and sharing",
+    "Playing by the rules",
+    "Winning and losing well"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will take turns, share and play by the rules.",
+    "Children will say well done when they win or lose."
+  ],
+  "vocabulary": [
+    "fair",
+    "turn",
+    "share",
+    "win",
+    "lose",
+    "game"
+  ],
+  "content": "Taking turns and sharing, playing by the rules and winning and losing well.",
+  "teachingActivities": "Play real games and stop at key moments to notice fairness; use simple turn-taking games such as ball roll, hoop passing and pass the parcel and avoid knock-out games where children are left out; teach children to say well done to the winner and good try to themselves; support children who find losing hard with calm breathing and a short break; give everyone chances to win and to lead.",
+  "learnerActivities": "Take turns and share, play by the rules and win and lose well.",
+  "resources": [
+    "Balls and hoops",
+    "A parcel for passing",
+    "Counters",
+    "Picture cards of fair and unfair",
+    "A puppet",
+    "A sand timer"
+  ],
+  "assessment": "Observe whether each child takes turns, plays by the rules and says well done when a friend wins.",
+  "expectedOutcomes": [
+    "Takes turns and shares in a game.",
+    "Wins and loses with good manners."
+  ],
+  "crossCurricular": [
+    "Literacy: game instructions",
+    "Numeracy: counting turns and sharing equally",
+    "Science: fair testing"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T1-W08-D01",
+      "title": "Taking turns and sharing",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 8,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Fair play",
+      "subtopic": "Taking turns and sharing",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will take turns and share equipment in a game."
+      ],
+      "successCriteria": [
+        "Waits for a turn",
+        "Shares equipment"
+      ],
+      "previousKnowledge": "Children know about honesty and respect.",
+      "vocabulary": [
+        "fair",
+        "turn",
+        "share",
+        "win",
+        "lose",
+        "game"
+      ],
+      "resources": [
+        "Balls",
+        "A sand timer",
+        "Picture cards of fair and unfair",
+        "A puppet"
+      ],
+      "starter": "Say \"There is only one ball and many children. How can we all have a turn?\"",
+      "teacherActivities": [
+        "Show the ball and ask how we can be fair.",
+        "Use the sand timer to give each child a turn with the ball.",
+        "Show fair and unfair pictures and discuss.",
+        "Talk about how it feels to wait and then get a turn."
+      ],
+      "learnerActivities": [
+        "Children suggest taking turns.",
+        "Children take a turn and wait.",
+        "Children say which is fair.",
+        "Children say waiting is hard but fair."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the ball and ask how we can be fair. Children: Children suggest taking turns.",
+        "Step 2. Teacher: Use the sand timer to give each child a turn with the ball. Children: Children take a turn and wait.",
+        "Step 3. Teacher: Show fair and unfair pictures and discuss. Children: Children say which is fair.",
+        "Step 4. Teacher: Talk about how it feels to wait and then get a turn. Children: Children say waiting is hard but fair."
+      ],
+      "practical": {
+        "title": "Fair turns",
+        "steps": [
+          "Wait for your turn.",
+          "Use the ball kindly.",
+          "Pass it on."
+        ],
+        "safety": "Use soft balls and keep a clear space so no one is hit. Keep the timer short so waiting is easy."
+      },
+      "differentiation": {
+        "support": "Take a turn with a helper.",
+        "extension": "Ask the child to keep the timer for friends."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we share one ball?",
+            "expected": "We take turns."
+          },
+          {
+            "question": "How does waiting feel?",
+            "expected": "Hard but fair."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Takes turns",
+        "Shares equipment"
+      ],
+      "conclusion": "Pass goodbye round the circle.",
+      "homeConnection": "Take turns with a toy at home.",
+      "teacherReflection": [
+        "Which children could show \"take turns and share equipment in a game\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TURNS",
+          "SHARE"
+        ],
+        "pictures": [
+          "Children passing a ball"
+        ]
+      },
+      "activities": [
+        "Fair turns"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W08-D02",
+      "title": "Playing by the rules",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 8,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Fair play",
+      "subtopic": "Playing by the rules",
+      "dayType": "explore",
+      "objectives": [
+        "Children will play a game with simple rules and say why rules make a game fair."
+      ],
+      "successCriteria": [
+        "Follows the rules of a game",
+        "Says why rules help"
+      ],
+      "previousKnowledge": "Children know about honesty and respect.",
+      "vocabulary": [
+        "fair",
+        "turn",
+        "share",
+        "win",
+        "lose",
+        "game"
+      ],
+      "resources": [
+        "Hoops and bean bags",
+        "A rules picture card",
+        "A bell"
+      ],
+      "starter": "Say \"Games have rules. Let us play a hoop game and see what happens when we follow the rules.\"",
+      "teacherActivities": [
+        "Explain the rules of a simple hoop game using pictures.",
+        "Play the game and then play again with no rules and compare.",
+        "Stop at the bell to notice who followed the rules.",
+        "Say that rules make the game safe and fair."
+      ],
+      "learnerActivities": [
+        "Children say the rules back.",
+        "Children notice the game is better with rules.",
+        "Children say what fair play looks like.",
+        "Children say rules make games fair."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the rules of a simple hoop game using pictures. Children: Children say the rules back.",
+        "Step 2. Teacher: Play the game and then play again with no rules and compare. Children: Children notice the game is better with rules.",
+        "Step 3. Teacher: Stop at the bell to notice who followed the rules. Children: Children say what fair play looks like.",
+        "Step 4. Teacher: Say that rules make the game safe and fair. Children: Children say rules make games fair."
+      ],
+      "practical": {
+        "title": "Hoop game",
+        "steps": [
+          "Learn the rules.",
+          "Play fairly.",
+          "Say why rules help."
+        ],
+        "safety": "Use soft bean bags and keep the play area clear. Stop the game if play gets rough."
+      },
+      "differentiation": {
+        "support": "Play one round with a helper.",
+        "extension": "Ask the child to explain the rules to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do games have rules?",
+            "expected": "To be fair and safe."
+          },
+          {
+            "question": "What happens without rules?",
+            "expected": "Arguments and accidents."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays by the rules",
+        "Explains fairness"
+      ],
+      "conclusion": "Say goodbye in a line.",
+      "homeConnection": "Play a game with rules at home.",
+      "teacherReflection": [
+        "Which children could show \"play a game with simple rules and say why rules make a game fair\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAIR PLAY"
+        ],
+        "pictures": [
+          "Children playing a hoop game"
+        ]
+      },
+      "activities": [
+        "Hoop game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W08-D03",
+      "title": "Winning and losing well",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 8,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Fair play",
+      "subtopic": "Winning and losing well",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say well done when someone wins and cope with losing."
+      ],
+      "successCriteria": [
+        "Says well done to a winner",
+        "Uses a calm way to cope with losing"
+      ],
+      "previousKnowledge": "Children know about honesty and respect.",
+      "vocabulary": [
+        "fair",
+        "turn",
+        "share",
+        "win",
+        "lose",
+        "game"
+      ],
+      "resources": [
+        "A simple game of luck such as bean bag toss",
+        "Stickers or smiley cards for effort",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet lost the game and felt cross. What can we say to the puppet and what can the puppet do?\"",
+      "teacherActivities": [
+        "Show the puppet losing and ask how it feels.",
+        "Teach kind words for winners and for ourselves: well done and good try.",
+        "Play a quick game and practise using the words.",
+        "Practise a calm breath when we feel cross."
+      ],
+      "learnerActivities": [
+        "Children say the puppet feels cross.",
+        "Children say the kind words.",
+        "Children say well done and good try.",
+        "Children take a calm breath."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the puppet losing and ask how it feels. Children: Children say the puppet feels cross.",
+        "Step 2. Teacher: Teach kind words for winners and for ourselves: well done and good try. Children: Children say the kind words.",
+        "Step 3. Teacher: Play a quick game and practise using the words. Children: Children say well done and good try.",
+        "Step 4. Teacher: Practise a calm breath when we feel cross. Children: Children take a calm breath."
+      ],
+      "practical": {
+        "title": "Win and lose",
+        "steps": [
+          "Play the game.",
+          "Say well done.",
+          "Take a calm breath."
+        ],
+        "safety": "Keep the prizes small and for effort too, and avoid any elimination games. Offer a quiet break to a child who finds losing hard."
+      },
+      "differentiation": {
+        "support": "Say good try with a helper.",
+        "extension": "Ask the child to comfort a friend who loses."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say to a winner?",
+            "expected": "Well done."
+          },
+          {
+            "question": "What do we do if we lose?",
+            "expected": "Say good try and breathe."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Wins and loses well",
+        "Uses kind words"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Play a family game and practise saying well done.",
+      "teacherReflection": [
+        "Which children could show \"say well done when someone wins and cope with losing\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WELL DONE",
+          "GOOD TRY"
+        ],
+        "pictures": [
+          "Children shaking hands"
+        ]
+      },
+      "activities": [
+        "Win and lose"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W08-D04",
+      "title": "Fair play day",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 8,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Fair play",
+      "subtopic": "Playing by the rules",
+      "dayType": "apply",
+      "objectives": [
+        "Children will play a range of games using turns, rules and kind words."
+      ],
+      "successCriteria": [
+        "Uses turns and rules in play",
+        "Uses kind words after a game"
+      ],
+      "previousKnowledge": "Children know about honesty and respect.",
+      "vocabulary": [
+        "fair",
+        "turn",
+        "share",
+        "win",
+        "lose",
+        "game"
+      ],
+      "resources": [
+        "Games: ball roll, hoops, beanbag, parachute",
+        "A bell",
+        "A puppet"
+      ],
+      "starter": "Say \"Today is Fair Play Day. We will visit four games and show turn taking, rules and kind words.\"",
+      "teacherActivities": [
+        "Explain the four games and the fair play rules.",
+        "Let groups visit each game with an adult at each.",
+        "Stop at the bell to notice fair play and kind words.",
+        "Gather and share how it felt."
+      ],
+      "learnerActivities": [
+        "Children say the fair play rules.",
+        "Groups play fairly at each game.",
+        "Children say what fair play they saw.",
+        "Children say how it felt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the four games and the fair play rules. Children: Children say the fair play rules.",
+        "Step 2. Teacher: Let groups visit each game with an adult at each. Children: Groups play fairly at each game.",
+        "Step 3. Teacher: Stop at the bell to notice fair play and kind words. Children: Children say what fair play they saw.",
+        "Step 4. Teacher: Gather and share how it felt. Children: Children say how it felt."
+      ],
+      "practical": {
+        "title": "Fair play games",
+        "steps": [
+          "Visit a game.",
+          "Take turns.",
+          "Use kind words."
+        ],
+        "safety": "An adult is at each game and the equipment is soft and clear of hazards. Stop the game if anyone is hurt."
+      },
+      "differentiation": {
+        "support": "Play one game with a helper.",
+        "extension": "Ask the child to be the fair play helper."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you do to be fair?",
+            "expected": "Took turns."
+          },
+          {
+            "question": "What kind words did you say?",
+            "expected": "Well done."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays fairly",
+        "Uses kind words"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Teach a game to your family.",
+      "teacherReflection": [
+        "Which children could show \"play a range of games using turns, rules and kind words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAIR PLAY DAY"
+        ],
+        "pictures": [
+          "Children at fair play games"
+        ]
+      },
+      "activities": [
+        "Fair play games"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T1-W08-D05",
+      "title": "Week 8 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 1,
+      "week": 8,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Fair play",
+      "subtopic": "Winning and losing well",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show fair play, taking turns and kind words."
+      ],
+      "successCriteria": [
+        "Takes turns",
+        "Says well done or good try"
+      ],
+      "previousKnowledge": "Children know about honesty and respect.",
+      "vocabulary": [
+        "fair",
+        "turn",
+        "share",
+        "win",
+        "lose",
+        "game"
+      ],
+      "resources": [
+        "A game",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about fair play. Show me how you take turns and speak kindly.\"",
+      "teacherActivities": [
+        "Ask the child to take a turn in a short game.",
+        "Ask the child to say what a rule is for.",
+        "Ask what to say when a friend wins.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child takes a turn.",
+        "Child says rules keep games fair.",
+        "Child says well done.",
+        "Child says how to cope with losing."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to take a turn in a short game. Children: Child takes a turn.",
+        "Step 2. Teacher: Ask the child to say what a rule is for. Children: Child says rules keep games fair.",
+        "Step 3. Teacher: Ask what to say when a friend wins. Children: Child says well done.",
+        "Step 4. Teacher: Note what you see. Children: Child says how to cope with losing."
+      ],
+      "practical": {
+        "title": "Fair play check",
+        "steps": [
+          "Take a turn.",
+          "Say well done.",
+          "Say how to cope."
+        ],
+        "safety": "Keep the game gentle and soft. Let any child pass."
+      },
+      "differentiation": {
+        "support": "Take a turn with a helper.",
+        "extension": "Ask the child to teach a friend to take turns."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: takes turns; plays by the rules; says well done to a winner; copes with losing calmly.",
+        "questions": [
+          {
+            "question": "How do we show fair play?",
+            "expected": "Take turns and follow the rules."
+          },
+          {
+            "question": "What do we say to a winner?",
+            "expected": "Well done."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays fairly",
+        "Wins and loses well"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about fair play.",
+      "teacherReflection": [
+        "Which children could show \"show fair play, taking turns and kind words\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Fair play"
+        ]
+      },
+      "activities": [
+        "Fair play check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
