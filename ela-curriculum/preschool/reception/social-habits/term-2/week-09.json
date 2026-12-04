@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-SOC-T2-W09",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 9,
+  "title": "Caring for our things and environment",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Looking after belongings",
+    "Keeping our school clean",
+    "Reduce, reuse and recycle in class"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will look after their belongings and keep the school clean.",
+    "Children will reduce, reuse and recycle in the classroom."
+  ],
+  "vocabulary": [
+    "belongings",
+    "clean",
+    "litter",
+    "reuse",
+    "recycle",
+    "environment"
+  ],
+  "content": "Looking after belongings, keeping our school clean and reducing, reusing and recycling in class.",
+  "teachingActivities": "Use this consolidation week for real care: labelling belongings, tidying bags, keeping the school clean with litter pick-ups using gloves and tongs held by adults, and sorting clean classroom waste into reuse, recycle and bin; make a link between caring for things and caring for people; never let children touch rubbish that is dirty, sharp or wet and always wash hands; praise effort and make jobs fair.",
+  "learnerActivities": "Look after belongings, keep the school clean and reduce, reuse and recycle in class.",
+  "resources": [
+    "Name labels",
+    "Bags and lunch boxes",
+    "Sorting boxes: reuse, recycle, bin",
+    "Gloves and tongs for adults",
+    "Clean paper and boxes",
+    "Posters",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child looks after their belongings, helps to keep the school clean and sorts clean waste.",
+  "expectedOutcomes": [
+    "Looks after belongings.",
+    "Takes part in keeping the school clean."
+  ],
+  "crossCurricular": [
+    "Literacy: labels",
+    "Numeracy: sorting and counting",
+    "Science: caring for the environment"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T2-W09-D01",
+      "title": "My things",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 9,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Looking after belongings",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will label and look after their belongings."
+      ],
+      "successCriteria": [
+        "Looks after belongings",
+        "Says where things belong"
+      ],
+      "previousKnowledge": "Children have learnt about money, family, community and safety.",
+      "vocabulary": [
+        "belongings",
+        "clean",
+        "litter",
+        "reuse",
+        "recycle",
+        "environment"
+      ],
+      "resources": [
+        "Name labels",
+        "Bags and lunch boxes",
+        "Hooks",
+        "A puppet"
+      ],
+      "starter": "Say \"The puppet lost a bag because it was not looked after. How can we look after our things?\"",
+      "teacherActivities": [
+        "Show the puppet losing a bag and ask what went wrong.",
+        "Show how to hang a bag, label it and check it.",
+        "Let children put their name on a label and place it.",
+        "Ask how we feel when we lose things."
+      ],
+      "learnerActivities": [
+        "Children say what went wrong.",
+        "Children copy hanging a bag.",
+        "Child labels a belonging.",
+        "Children say how they feel."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the puppet losing a bag and ask what went wrong. Children: Children say what went wrong.",
+        "Step 2. Teacher: Show how to hang a bag, label it and check it. Children: Children copy hanging a bag.",
+        "Step 3. Teacher: Let children put their name on a label and place it. Children: Child labels a belonging.",
+        "Step 4. Teacher: Ask how we feel when we lose things. Children: Children say how they feel."
+      ],
+      "practical": {
+        "title": "Look after things",
+        "steps": [
+          "Find your name.",
+          "Hang up your bag.",
+          "Check your things."
+        ],
+        "safety": "Use soft labels and keep hooks low. Check floors for trip hazards and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Hang up a bag with a helper.",
+        "extension": "Ask the child to help a friend find their things."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do we label things?",
+            "expected": "So we know whose they are."
+          },
+          {
+            "question": "How do we look after things?",
+            "expected": "Put them in the right place."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Looks after belongings",
+        "Labels belongings"
+      ],
+      "conclusion": "Wave goodbye and check your bag.",
+      "homeConnection": "Help to look after a belonging at home.",
+      "teacherReflection": [
+        "Which children could show \"label and look after their belongings\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BELONGINGS"
+        ],
+        "pictures": [
+          "A child hanging a bag"
+        ]
+      },
+      "activities": [
+        "Look after things"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W09-D02",
+      "title": "A clean school",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 9,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Keeping our school clean",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will help to keep the school tidy and clean."
+      ],
+      "successCriteria": [
+        "Puts litter in the bin",
+        "Says why a clean school matters"
+      ],
+      "previousKnowledge": "Children have learnt about money, family, community and safety.",
+      "vocabulary": [
+        "belongings",
+        "clean",
+        "litter",
+        "reuse",
+        "recycle",
+        "environment"
+      ],
+      "resources": [
+        "A bin",
+        "Gloves and tongs used by an adult",
+        "Pictures of clean and dirty places"
+      ],
+      "starter": "Say \"A clean school is healthy and happy. Look at these two pictures. Which place would you like to play in?\"",
+      "teacherActivities": [
+        "Show clean and dirty pictures and ask which is healthier.",
+        "Walk with an adult to the playground to look for litter.",
+        "An adult picks up litter with tongs and children put clean paper in the bin.",
+        "Talk about how we stop litter happening."
+      ],
+      "learnerActivities": [
+        "Children choose the clean place.",
+        "Children point to litter.",
+        "Children put paper in the bin.",
+        "Children say how to stop litter."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show clean and dirty pictures and ask which is healthier. Children: Children choose the clean place.",
+        "Step 2. Teacher: Walk with an adult to the playground to look for litter. Children: Children point to litter.",
+        "Step 3. Teacher: An adult picks up litter with tongs and children put clean paper in the bin. Children: Children put paper in the bin.",
+        "Step 4. Teacher: Talk about how we stop litter happening. Children: Children say how to stop litter."
+      ],
+      "practical": {
+        "title": "Clean school",
+        "steps": [
+          "Look for litter.",
+          "Show the adult.",
+          "Put paper in the bin."
+        ],
+        "safety": "Children never pick up litter themselves and adults use gloves and tongs. Wash hands well afterwards."
+      },
+      "differentiation": {
+        "support": "Put paper in a bin with a helper.",
+        "extension": "Ask the child to make a no litter sign."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where does litter go?",
+            "expected": "In the bin."
+          },
+          {
+            "question": "Why keep school clean?",
+            "expected": "To stay healthy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Keeps the school clean",
+        "Uses a bin"
+      ],
+      "conclusion": "Wash hands and say goodbye.",
+      "homeConnection": "Help keep your home clean.",
+      "teacherReflection": [
+        "Which children could show \"help to keep the school tidy and clean\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CLEAN SCHOOL"
+        ],
+        "pictures": [
+          "A clean playground"
+        ]
+      },
+      "activities": [
+        "Clean school"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W09-D03",
+      "title": "Reduce, reuse and recycle",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 9,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Reduce, reuse and recycle in class",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will sort clean classroom waste and say how to reduce, reuse and recycle."
+      ],
+      "successCriteria": [
+        "Sorts clean items",
+        "Says reduce, reuse or recycle"
+      ],
+      "previousKnowledge": "Children have learnt about money, family, community and safety.",
+      "vocabulary": [
+        "belongings",
+        "clean",
+        "litter",
+        "reuse",
+        "recycle",
+        "environment"
+      ],
+      "resources": [
+        "Clean paper, cardboard and plastic containers",
+        "Three labelled boxes",
+        "Pictures"
+      ],
+      "starter": "Say \"We can use less, use again or recycle. Let us sort our classroom rubbish into three boxes.\"",
+      "teacherActivities": [
+        "Show the three boxes: reduce, reuse and recycle.",
+        "Hold up clean items and ask which box they go in.",
+        "Make something new from a clean box.",
+        "Say how reducing waste helps our world."
+      ],
+      "learnerActivities": [
+        "Children say the three words.",
+        "Children choose a box.",
+        "Children reuse a box.",
+        "Children say how it helps."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the three boxes: reduce, reuse and recycle. Children: Children say the three words.",
+        "Step 2. Teacher: Hold up clean items and ask which box they go in. Children: Children choose a box.",
+        "Step 3. Teacher: Make something new from a clean box. Children: Children reuse a box.",
+        "Step 4. Teacher: Say how reducing waste helps our world. Children: Children say how it helps."
+      ],
+      "practical": {
+        "title": "Reduce, reuse, recycle",
+        "steps": [
+          "Look at the item.",
+          "Choose a box.",
+          "Reuse a box."
+        ],
+        "safety": "Use only clean, safe items with no sharp edges. An adult handles any cutting and children wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Sort one item with a helper.",
+        "extension": "Ask the child to think of three ways to reuse a bottle."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does reuse mean?",
+            "expected": "Use it again."
+          },
+          {
+            "question": "What can we recycle?",
+            "expected": "Paper and plastic."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Reduces, reuses and recycles",
+        "Sorts clean waste"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Reuse something at home.",
+      "teacherReflection": [
+        "Which children could show \"sort clean classroom waste and say how to reduce, reuse and recycle\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "REUSE",
+          "RECYCLE"
+        ],
+        "pictures": [
+          "Sorting boxes"
+        ]
+      },
+      "activities": [
+        "Reduce, reuse, recycle"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W09-D04",
+      "title": "Caring poster",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 9,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Keeping our school clean",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a poster to encourage care for belongings and the school."
+      ],
+      "successCriteria": [
+        "Makes a caring poster",
+        "Explains the message"
+      ],
+      "previousKnowledge": "Children have learnt about money, family, community and safety.",
+      "vocabulary": [
+        "belongings",
+        "clean",
+        "litter",
+        "reuse",
+        "recycle",
+        "environment"
+      ],
+      "resources": [
+        "Paper",
+        "Crayons",
+        "Examples of posters"
+      ],
+      "starter": "Say \"Posters tell people what to do. Let us make posters that say how we care for our things and our school.\"",
+      "teacherActivities": [
+        "Show example posters and ask what they say.",
+        "Help children choose a message and draw.",
+        "Add a word or short phrase.",
+        "Display the posters and say what each one means."
+      ],
+      "learnerActivities": [
+        "Children say what the posters say.",
+        "Children draw their poster.",
+        "Children add a word.",
+        "Child explains their poster."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show example posters and ask what they say. Children: Children say what the posters say.",
+        "Step 2. Teacher: Help children choose a message and draw. Children: Children draw their poster.",
+        "Step 3. Teacher: Add a word or short phrase. Children: Children add a word.",
+        "Step 4. Teacher: Display the posters and say what each one means. Children: Child explains their poster."
+      ],
+      "practical": {
+        "title": "Care poster",
+        "steps": [
+          "Choose a message.",
+          "Draw a picture.",
+          "Add a word."
+        ],
+        "safety": "Use crayons only. Keep posters low and out of the way of walkways. Wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Draw a picture with a helper.",
+        "extension": "Ask the child to write a short sentence."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does your poster say?",
+            "expected": "Keep the school clean."
+          },
+          {
+            "question": "Why does it matter?",
+            "expected": "It keeps us healthy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a caring poster",
+        "Explains the message"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Put a poster up at home.",
+      "teacherReflection": [
+        "Which children could show \"make a poster to encourage care for belongings and the school\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "POSTERS"
+        ],
+        "pictures": [
+          "A care poster"
+        ]
+      },
+      "activities": [
+        "Care poster"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W09-D05",
+      "title": "Week 9 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 9,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Looking after belongings",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they care for belongings and the school."
+      ],
+      "successCriteria": [
+        "Looks after belongings",
+        "Sorts waste"
+      ],
+      "previousKnowledge": "Children have learnt about money, family, community and safety.",
+      "vocabulary": [
+        "belongings",
+        "clean",
+        "litter",
+        "reuse",
+        "recycle",
+        "environment"
+      ],
+      "resources": [
+        "Sorting boxes",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt to look after our things and our school. Show me what you do.\"",
+      "teacherActivities": [
+        "Ask the child to put their things away.",
+        "Ask the child to sort three clean items.",
+        "Ask why a clean school matters.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child tidies their belongings.",
+        "Child sorts three items.",
+        "Child says it keeps us healthy.",
+        "Child says how they help."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to put their things away. Children: Child tidies their belongings.",
+        "Step 2. Teacher: Ask the child to sort three clean items. Children: Child sorts three items.",
+        "Step 3. Teacher: Ask why a clean school matters. Children: Child says it keeps us healthy.",
+        "Step 4. Teacher: Note what you see. Children: Child says how they help."
+      ],
+      "practical": {
+        "title": "Care check",
+        "steps": [
+          "Put things away.",
+          "Sort items.",
+          "Say why it matters."
+        ],
+        "safety": "Use clean items only and let any child pass."
+      },
+      "differentiation": {
+        "support": "Put away one thing with a helper.",
+        "extension": "Ask the child to teach a friend to recycle."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: looks after belongings; helps to keep school clean; sorts clean waste; says why caring matters.",
+        "questions": [
+          {
+            "question": "How do we look after things?",
+            "expected": "Put them away."
+          },
+          {
+            "question": "What can we reuse?",
+            "expected": "A box."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Cares for belongings",
+        "Cares for the school"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family how we care for our school.",
+      "teacherReflection": [
+        "Which children could show \"show they care for belongings and the school\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Caring children"
+        ]
+      },
+      "activities": [
+        "Care check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

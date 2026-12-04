@@ -1,0 +1,595 @@
+{
+  "id": "ELA-PS-REC-SOC-T2-W06",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 6,
+  "title": "My family and home",
+  "topic": "Family",
+  "subtopics": [
+    "My family and home jobs",
+    "Different kinds of families",
+    "Caring for our family"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will describe their family and do jobs at home.",
+    "Children will respect that families are different and say how to care for family."
+  ],
+  "vocabulary": [
+    "family",
+    "home",
+    "job",
+    "parent",
+    "grandparent",
+    "care"
+  ],
+  "content": "My family and the jobs I do at home, different kinds of families and caring for our family.",
+  "teachingActivities": "Speak of families in a wide and warm way: children may live with parents, grandparents, aunts, uncles, siblings, guardians or others, and all are real families; never ask a child to explain why a person is absent and let any child pass; welcome stories of family traditions and home languages; teach that every family member can help at home with simple age-appropriate jobs; avoid pictures that show only one kind of family.",
+  "learnerActivities": "Describe my family, name jobs I do at home and say how we care for each other.",
+  "resources": [
+    "Family picture cards showing different families",
+    "A puppet",
+    "Paper and crayons",
+    "Role-play home corner",
+    "A job picture strip"
+  ],
+  "assessment": "Observe whether each child describes their family, names a job they do at home and shows a caring action.",
+  "expectedOutcomes": [
+    "Describes their family.",
+    "Names a job they do at home."
+  ],
+  "crossCurricular": [
+    "Literacy: family words",
+    "Numeracy: counting family members",
+    "Science: living things need care"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T2-W06-D01",
+      "title": "My family",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Family",
+      "subtopic": "My family and home jobs",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will talk about the people in their family and what they do together."
+      ],
+      "successCriteria": [
+        "Names people in their family",
+        "Says something they do together"
+      ],
+      "previousKnowledge": "Children know healthy habits and safety rules at home, school and on the road.",
+      "vocabulary": [
+        "family",
+        "home",
+        "job",
+        "parent",
+        "grandparent",
+        "care"
+      ],
+      "resources": [
+        "Family picture cards",
+        "Paper and crayons",
+        "A puppet"
+      ],
+      "starter": "Say \"Everyone has a family. Our puppet lives with Mama and a big brother. Who is in your family?\"",
+      "teacherActivities": [
+        "Show different family pictures and talk about who lives together.",
+        "Ask children who is in their family and what they do together.",
+        "Help children draw their family.",
+        "Share family pictures with a friend."
+      ],
+      "learnerActivities": [
+        "Children say who they see in the pictures.",
+        "Child tells about their family.",
+        "Children draw their family.",
+        "Pairs share their pictures."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show different family pictures and talk about who lives together. Children: Children say who they see in the pictures.",
+        "Step 2. Teacher: Ask children who is in their family and what they do together. Children: Child tells about their family.",
+        "Step 3. Teacher: Help children draw their family. Children: Children draw their family.",
+        "Step 4. Teacher: Share family pictures with a friend. Children: Pairs share their pictures."
+      ],
+      "practical": {
+        "title": "My family picture",
+        "steps": [
+          "Think of your family.",
+          "Draw the people.",
+          "Tell a friend."
+        ],
+        "safety": "Let children draw any people they choose and never ask why someone is missing. Use crayons only and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Draw one family member with a helper.",
+        "extension": "Ask the child to tell a family story."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who is in your family?",
+            "expected": "Their family members."
+          },
+          {
+            "question": "What do you do together?",
+            "expected": "Eat or play."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Describes their family",
+        "Respects other families"
+      ],
+      "conclusion": "Wave goodbye like a family.",
+      "homeConnection": "Ask a family member to tell you a story.",
+      "teacherReflection": [
+        "Which children could show \"talk about the people in their family and what they do together\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAMILY"
+        ],
+        "pictures": [
+          "A child drawing a family"
+        ]
+      },
+      "activities": [
+        "My family picture"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W06-D02",
+      "title": "Different families",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Family",
+      "subtopic": "Different kinds of families",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find that families can be different and all families matter."
+      ],
+      "successCriteria": [
+        "Says families are different",
+        "Says all families matter"
+      ],
+      "previousKnowledge": "Children know healthy habits and safety rules at home, school and on the road.",
+      "vocabulary": [
+        "family",
+        "home",
+        "job",
+        "parent",
+        "grandparent",
+        "care"
+      ],
+      "resources": [
+        "Picture cards of different families",
+        "A puppet"
+      ],
+      "starter": "Say \"Some families are big and some are small. Some children live with a grandmother. All families matter.\"",
+      "teacherActivities": [
+        "Show pictures of different families and ask what is the same.",
+        "Ask what is different and say that is okay.",
+        "Say that love and care make a family.",
+        "Make a class chart saying all families are special."
+      ],
+      "learnerActivities": [
+        "Children say they all care for each other.",
+        "Children say what is different.",
+        "Children say love makes a family.",
+        "Children add a picture to the chart."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of different families and ask what is the same. Children: Children say they all care for each other.",
+        "Step 2. Teacher: Ask what is different and say that is okay. Children: Children say what is different.",
+        "Step 3. Teacher: Say that love and care make a family. Children: Children say love makes a family.",
+        "Step 4. Teacher: Make a class chart saying all families are special. Children: Children add a picture to the chart."
+      ],
+      "practical": {
+        "title": "All families matter",
+        "steps": [
+          "Look at the pictures.",
+          "Say what is different.",
+          "Say what is the same."
+        ],
+        "safety": "Use inclusive pictures and avoid comparing children's families. Never ask why someone is missing and let any child pass."
+      },
+      "differentiation": {
+        "support": "Point to a family with a helper.",
+        "extension": "Ask the child to say one thing every family does."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Are all families the same?",
+            "expected": "No they are all different."
+          },
+          {
+            "question": "What makes a family?",
+            "expected": "People who care for each other."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Respects different families",
+        "Says what makes a family"
+      ],
+      "conclusion": "Say a warm goodbye.",
+      "homeConnection": "Tell a family member why your family is special.",
+      "teacherReflection": [
+        "Which children could show \"find that families can be different and all families matter\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ALL FAMILIES"
+        ],
+        "pictures": [
+          "Different families"
+        ]
+      },
+      "activities": [
+        "All families matter"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W06-D03",
+      "title": "Jobs at home",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Family",
+      "subtopic": "My family and home jobs",
+      "dayType": "practise",
+      "objectives": [
+        "Children will name jobs they can do at home and practise one."
+      ],
+      "successCriteria": [
+        "Names a job at home",
+        "Practises a home job safely"
+      ],
+      "previousKnowledge": "Children know healthy habits and safety rules at home, school and on the road.",
+      "vocabulary": [
+        "family",
+        "home",
+        "job",
+        "parent",
+        "grandparent",
+        "care"
+      ],
+      "resources": [
+        "A job picture strip",
+        "A role-play home corner with clean cloths and plastic dishes",
+        "A puppet"
+      ],
+      "starter": "Say \"Everyone helps at home. What can a Reception child do to help?\"",
+      "teacherActivities": [
+        "Show job pictures and ask which are safe for children.",
+        "Model a job such as folding a cloth or setting a plastic plate.",
+        "Let children practise a job in the home corner.",
+        "Say that helping makes our family happy."
+      ],
+      "learnerActivities": [
+        "Children choose safe jobs.",
+        "Children watch the job.",
+        "Children practise a job.",
+        "Children say helping makes family happy."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show job pictures and ask which are safe for children. Children: Children choose safe jobs.",
+        "Step 2. Teacher: Model a job such as folding a cloth or setting a plastic plate. Children: Children watch the job.",
+        "Step 3. Teacher: Let children practise a job in the home corner. Children: Children practise a job.",
+        "Step 4. Teacher: Say that helping makes our family happy. Children: Children say helping makes family happy."
+      ],
+      "practical": {
+        "title": "Home jobs",
+        "steps": [
+          "Choose a job.",
+          "Do the job carefully.",
+          "Say thank you."
+        ],
+        "safety": "Use clean cloths and plastic items only and no real hot water, knives or cleaners. Say that children do not use cookers or sharp items."
+      },
+      "differentiation": {
+        "support": "Do one job with a helper.",
+        "extension": "Ask the child to plan a home job chart."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a job you can do.",
+            "expected": "Fold clothes or set a plate."
+          },
+          {
+            "question": "Why do we help at home?",
+            "expected": "It makes family happy."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Helps at home",
+        "Knows safe jobs"
+      ],
+      "conclusion": "Wave goodbye and thank everyone.",
+      "homeConnection": "Do one safe job at home today.",
+      "teacherReflection": [
+        "Which children could show \"name jobs they can do at home and practise one\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HOME JOBS"
+        ],
+        "pictures": [
+          "A child setting a plate"
+        ]
+      },
+      "activities": [
+        "Home jobs"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W06-D04",
+      "title": "Caring for each other",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Family",
+      "subtopic": "Caring for our family",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a card or a caring action for a family member."
+      ],
+      "successCriteria": [
+        "Makes a caring card",
+        "Says how they care"
+      ],
+      "previousKnowledge": "Children know healthy habits and safety rules at home, school and on the road.",
+      "vocabulary": [
+        "family",
+        "home",
+        "job",
+        "parent",
+        "grandparent",
+        "care"
+      ],
+      "resources": [
+        "Card",
+        "Crayons",
+        "Stickers",
+        "A puppet"
+      ],
+      "starter": "Say \"Show your family you care. We will make a card to say thank you or I love you.\"",
+      "teacherActivities": [
+        "Show an example card and talk about caring words.",
+        "Help children draw a picture for a family member.",
+        "Write a caring message or help to say it.",
+        "Share what they will say when they give the card."
+      ],
+      "learnerActivities": [
+        "Children say a caring word.",
+        "Children draw a card.",
+        "Child writes or says a message.",
+        "Child says what they will say."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show an example card and talk about caring words. Children: Children say a caring word.",
+        "Step 2. Teacher: Help children draw a picture for a family member. Children: Children draw a card.",
+        "Step 3. Teacher: Write a caring message or help to say it. Children: Child writes or says a message.",
+        "Step 4. Teacher: Share what they will say when they give the card. Children: Child says what they will say."
+      ],
+      "practical": {
+        "title": "Caring card",
+        "steps": [
+          "Draw a picture.",
+          "Add a caring word.",
+          "Plan how to give it."
+        ],
+        "safety": "Use crayons only. Let children choose any family member or carer and do not require a mother or father."
+      },
+      "differentiation": {
+        "support": "Draw a picture with a helper.",
+        "extension": "Ask the child to write a caring message."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who is the card for?",
+            "expected": "A family member."
+          },
+          {
+            "question": "What caring word did you add?",
+            "expected": "Thank you or love."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows care for family",
+        "Makes a caring card"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Give your card and say thank you.",
+      "teacherReflection": [
+        "Which children could show \"make a card or a caring action for a family member\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CARING"
+        ],
+        "pictures": [
+          "A thank you card"
+        ]
+      },
+      "activities": [
+        "Caring card"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W06-D05",
+      "title": "Week 6 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Family",
+      "subtopic": "Caring for our family",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they can describe their family and say how to help."
+      ],
+      "successCriteria": [
+        "Describes their family",
+        "Names a home job"
+      ],
+      "previousKnowledge": "Children know healthy habits and safety rules at home, school and on the road.",
+      "vocabulary": [
+        "family",
+        "home",
+        "job",
+        "parent",
+        "grandparent",
+        "care"
+      ],
+      "resources": [
+        "Family pictures",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about families. Tell me about your family and how you help.\"",
+      "teacherActivities": [
+        "Ask the child to say who is in their family.",
+        "Ask the child to name a job at home.",
+        "Ask how they show care.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child names family members.",
+        "Child names a job.",
+        "Child says a caring action.",
+        "Child says why families matter."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say who is in their family. Children: Child names family members.",
+        "Step 2. Teacher: Ask the child to name a job at home. Children: Child names a job.",
+        "Step 3. Teacher: Ask how they show care. Children: Child says a caring action.",
+        "Step 4. Teacher: Note what you see. Children: Child says why families matter."
+      ],
+      "practical": {
+        "title": "Family check",
+        "steps": [
+          "Name your family.",
+          "Name a home job.",
+          "Say how you care."
+        ],
+        "safety": "Keep it gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Name one person with a helper.",
+        "extension": "Ask the child to teach a friend about families."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: describes their family; names a home job; respects different families; shows care.",
+        "questions": [
+          {
+            "question": "Name a family job.",
+            "expected": "Folding clothes."
+          },
+          {
+            "question": "How do we care for family?",
+            "expected": "Help and say thank you."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows about family",
+        "Helps at home"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family thank you.",
+      "teacherReflection": [
+        "Which children could show \"show they can describe their family and say how to help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A happy family"
+        ]
+      },
+      "activities": [
+        "Family check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

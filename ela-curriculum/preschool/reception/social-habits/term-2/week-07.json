@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-REC-SOC-T2-W07",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 7,
+  "title": "Our school and community",
+  "topic": "Community",
+  "subtopics": [
+    "People who help us",
+    "Places in our town Ilorin",
+    "Being a good neighbour"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name people who help us in school and the community and places in Ilorin.",
+    "Children will say how to be a good neighbour."
+  ],
+  "vocabulary": [
+    "community",
+    "teacher",
+    "nurse",
+    "neighbour",
+    "market",
+    "helper"
+  ],
+  "content": "People who help us, places in our town of Ilorin and being a good neighbour.",
+  "teachingActivities": "Use the community the children know: teachers, nurses, drivers, traders, farmers, police officers, firefighters, tailors, builders and others who help, with pictures or visitors; name real places such as the market, the school, the clinic, the mosque and the church as places where people meet, in a respectful way for all faiths; teach good neighbour habits such as greeting, helping and keeping noise and rubbish down; never single out any occupation as better than another; ask a parent or community helper to visit if the school wishes.",
+  "learnerActivities": "Name people who help us, name places in Ilorin and say how to be a good neighbour.",
+  "resources": [
+    "Helper picture cards",
+    "Place picture cards from Ilorin",
+    "A puppet",
+    "Dressing-up items",
+    "A town floor map",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child names two community helpers and what they do, names a place and gives one way to be a good neighbour.",
+  "expectedOutcomes": [
+    "Names a community helper and what they do.",
+    "Says one way to be a good neighbour."
+  ],
+  "crossCurricular": [
+    "Literacy: occupation words",
+    "Numeracy: counting on a map",
+    "Science: caring for the environment"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T2-W07-D01",
+      "title": "People who help us",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Community",
+      "subtopic": "People who help us",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name community helpers and say how they help us."
+      ],
+      "successCriteria": [
+        "Names a helper",
+        "Says how they help"
+      ],
+      "previousKnowledge": "Children know about family and home jobs.",
+      "vocabulary": [
+        "community",
+        "teacher",
+        "nurse",
+        "neighbour",
+        "market",
+        "helper"
+      ],
+      "resources": [
+        "Helper picture cards: teacher, nurse, farmer, driver, trader",
+        "Dressing-up items",
+        "A puppet"
+      ],
+      "starter": "Say \"Who helps us stay well, learn, travel and eat? Let us look at some helpers.\"",
+      "teacherActivities": [
+        "Show each helper card and ask what they do.",
+        "Match helpers to what we need such as a nurse for health.",
+        "Let children act out one helper.",
+        "Say thank you to helpers in our school."
+      ],
+      "learnerActivities": [
+        "Children say what each helper does.",
+        "Children match helpers to needs.",
+        "Children act a helper.",
+        "Children say thank you to a helper."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each helper card and ask what they do. Children: Children say what each helper does.",
+        "Step 2. Teacher: Match helpers to what we need such as a nurse for health. Children: Children match helpers to needs.",
+        "Step 3. Teacher: Let children act out one helper. Children: Children act a helper.",
+        "Step 4. Teacher: Say thank you to helpers in our school. Children: Children say thank you to a helper."
+      ],
+      "practical": {
+        "title": "Helpers",
+        "steps": [
+          "Look at the card.",
+          "Say what they do.",
+          "Act the helper."
+        ],
+        "safety": "Use clean dressing-up items only and do not share hats if there is a risk of head lice. Treat every job as important."
+      },
+      "differentiation": {
+        "support": "Match one helper with a helper card.",
+        "extension": "Ask the child to say how a helper helps the family."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a nurse do?",
+            "expected": "Helps us when we are ill."
+          },
+          {
+            "question": "What does a farmer do?",
+            "expected": "Grows our food."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names helpers",
+        "Says how they help"
+      ],
+      "conclusion": "Wave goodbye like a helper.",
+      "homeConnection": "Thank a helper in your community today.",
+      "teacherReflection": [
+        "Which children could show \"name community helpers and say how they help us\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HELPERS"
+        ],
+        "pictures": [
+          "A nurse and a farmer"
+        ]
+      },
+      "activities": [
+        "Helpers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W07-D02",
+      "title": "Our town Ilorin",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Community",
+      "subtopic": "Places in our town Ilorin",
+      "dayType": "explore",
+      "objectives": [
+        "Children will name places in Ilorin and what happens in them."
+      ],
+      "successCriteria": [
+        "Names two places in Ilorin",
+        "Says what happens there"
+      ],
+      "previousKnowledge": "Children know about family and home jobs.",
+      "vocabulary": [
+        "community",
+        "teacher",
+        "nurse",
+        "neighbour",
+        "market",
+        "helper"
+      ],
+      "resources": [
+        "Place picture cards: market, school, clinic, mosque, church, park",
+        "A floor map",
+        "Toy figures"
+      ],
+      "starter": "Say \"Our town is Ilorin. It has many special places. Where do you go with your family?\"",
+      "teacherActivities": [
+        "Show place cards and ask what we do in each place.",
+        "Place the cards on the floor map.",
+        "Move a toy figure to a place and say what it does there.",
+        "Say that people of different faiths and jobs share our town."
+      ],
+      "learnerActivities": [
+        "Children say what happens at each place.",
+        "Children place cards on the map.",
+        "Children move a figure and tell.",
+        "Children say we share our town."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show place cards and ask what we do in each place. Children: Children say what happens at each place.",
+        "Step 2. Teacher: Place the cards on the floor map. Children: Children place cards on the map.",
+        "Step 3. Teacher: Move a toy figure to a place and say what it does there. Children: Children move a figure and tell.",
+        "Step 4. Teacher: Say that people of different faiths and jobs share our town. Children: Children say we share our town."
+      ],
+      "practical": {
+        "title": "Places in Ilorin",
+        "steps": [
+          "Look at the place card.",
+          "Say what happens there.",
+          "Place it on the map."
+        ],
+        "safety": "Use pictures and a floor map only and no trip. If a trip is planned, an adult supervises with a risk assessment and permission slips."
+      },
+      "differentiation": {
+        "support": "Place one card with a helper.",
+        "extension": "Ask the child to draw their favourite place."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a place in Ilorin.",
+            "expected": "The market or school."
+          },
+          {
+            "question": "What do we do at a clinic?",
+            "expected": "Get help for our health."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names places",
+        "Says what happens there"
+      ],
+      "conclusion": "Say goodbye like a traveller.",
+      "homeConnection": "Tell a family member your favourite place in our town.",
+      "teacherReflection": [
+        "Which children could show \"name places in Ilorin and what happens in them\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ILORIN"
+        ],
+        "pictures": [
+          "A town map"
+        ]
+      },
+      "activities": [
+        "Places in Ilorin"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W07-D03",
+      "title": "Being a good neighbour",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Community",
+      "subtopic": "Being a good neighbour",
+      "dayType": "practise",
+      "objectives": [
+        "Children will practise kind greetings and helping actions for neighbours."
+      ],
+      "successCriteria": [
+        "Greets a neighbour",
+        "Says how to help a neighbour"
+      ],
+      "previousKnowledge": "Children know about family and home jobs.",
+      "vocabulary": [
+        "community",
+        "teacher",
+        "nurse",
+        "neighbour",
+        "market",
+        "helper"
+      ],
+      "resources": [
+        "Picture cards of neighbours",
+        "A puppet neighbour",
+        "A role-play street"
+      ],
+      "starter": "Say \"A neighbour is someone who lives near us. How can we be a good neighbour?\"",
+      "teacherActivities": [
+        "Show neighbour pictures and ask what a good neighbour does.",
+        "Act out greeting and helping a neighbour with the puppet.",
+        "Talk about keeping the street clean and quiet.",
+        "Make a good neighbour list."
+      ],
+      "learnerActivities": [
+        "Children say a good neighbour action.",
+        "Children greet and help the puppet.",
+        "Children say how to keep it clean.",
+        "Children add an idea to the list."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show neighbour pictures and ask what a good neighbour does. Children: Children say a good neighbour action.",
+        "Step 2. Teacher: Act out greeting and helping a neighbour with the puppet. Children: Children greet and help the puppet.",
+        "Step 3. Teacher: Talk about keeping the street clean and quiet. Children: Children say how to keep it clean.",
+        "Step 4. Teacher: Make a good neighbour list. Children: Children add an idea to the list."
+      ],
+      "practical": {
+        "title": "Good neighbours",
+        "steps": [
+          "Greet the neighbour.",
+          "Offer to help.",
+          "Say thank you."
+        ],
+        "safety": "Use pretend streets and puppets. Tell children never to go into a neighbour's house alone and to ask a parent first."
+      },
+      "differentiation": {
+        "support": "Greet the puppet with a helper.",
+        "extension": "Ask the child to think of three ways to help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we greet a neighbour?",
+            "expected": "Good morning."
+          },
+          {
+            "question": "How can we help a neighbour?",
+            "expected": "Carry or share something."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Greets neighbours",
+        "Helps others"
+      ],
+      "conclusion": "Wave goodbye like a neighbour.",
+      "homeConnection": "Greet a neighbour with an adult.",
+      "teacherReflection": [
+        "Which children could show \"practise kind greetings and helping actions for neighbours\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "NEIGHBOUR"
+        ],
+        "pictures": [
+          "Neighbours talking"
+        ]
+      },
+      "activities": [
+        "Good neighbours"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W07-D04",
+      "title": "Our town helpers",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Community",
+      "subtopic": "People who help us",
+      "dayType": "apply",
+      "objectives": [
+        "Children will role-play helpers and places in a town."
+      ],
+      "successCriteria": [
+        "Plays a helper role",
+        "Uses polite words"
+      ],
+      "previousKnowledge": "Children know about family and home jobs.",
+      "vocabulary": [
+        "community",
+        "teacher",
+        "nurse",
+        "neighbour",
+        "market",
+        "helper"
+      ],
+      "resources": [
+        "A role-play market, clinic and school",
+        "Dressing-up items",
+        "Play money"
+      ],
+      "starter": "Say \"Today our classroom is a town. Choose a place and a helper and show how they help.\"",
+      "teacherActivities": [
+        "Set up three areas: market, clinic and school.",
+        "Let groups play in each area with a helper role.",
+        "Stop to notice polite words and kindness.",
+        "Swap roles and play again."
+      ],
+      "learnerActivities": [
+        "Children name each area.",
+        "Groups play helper roles.",
+        "Children say what they noticed.",
+        "Children swap roles."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up three areas: market, clinic and school. Children: Children name each area.",
+        "Step 2. Teacher: Let groups play in each area with a helper role. Children: Groups play helper roles.",
+        "Step 3. Teacher: Stop to notice polite words and kindness. Children: Children say what they noticed.",
+        "Step 4. Teacher: Swap roles and play again. Children: Children swap roles."
+      ],
+      "practical": {
+        "title": "Town role play",
+        "steps": [
+          "Choose a role.",
+          "Help the customer.",
+          "Use polite words."
+        ],
+        "safety": "Use play items and play money only. An adult watches every area and no real medicines are used."
+      },
+      "differentiation": {
+        "support": "Play a role with a helper.",
+        "extension": "Ask the child to be the town helper leader."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What was your role?",
+            "expected": "Their helper role."
+          },
+          {
+            "question": "How did you help?",
+            "expected": "They helped people in the town."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plays helper roles",
+        "Uses polite words"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Play helpers with your family.",
+      "teacherReflection": [
+        "Which children could show \"role-play helpers and places in a town\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TOWN"
+        ],
+        "pictures": [
+          "Children in a play town"
+        ]
+      },
+      "activities": [
+        "Town role play"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W07-D05",
+      "title": "Week 7 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Community",
+      "subtopic": "Being a good neighbour",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they know helpers, places in Ilorin and good neighbour habits."
+      ],
+      "successCriteria": [
+        "Names a helper",
+        "Names a place"
+      ],
+      "previousKnowledge": "Children know about family and home jobs.",
+      "vocabulary": [
+        "community",
+        "teacher",
+        "nurse",
+        "neighbour",
+        "market",
+        "helper"
+      ],
+      "resources": [
+        "Cards",
+        "A map",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about our town and helpers. Show me what you know.\"",
+      "teacherActivities": [
+        "Ask the child to name a helper and what they do.",
+        "Ask the child to name a place in Ilorin.",
+        "Ask how to be a good neighbour.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child names a helper.",
+        "Child names a place.",
+        "Child says a good neighbour action.",
+        "Child says why helpers matter."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to name a helper and what they do. Children: Child names a helper.",
+        "Step 2. Teacher: Ask the child to name a place in Ilorin. Children: Child names a place.",
+        "Step 3. Teacher: Ask how to be a good neighbour. Children: Child says a good neighbour action.",
+        "Step 4. Teacher: Note what you see. Children: Child says why helpers matter."
+      ],
+      "practical": {
+        "title": "Town check",
+        "steps": [
+          "Name a helper.",
+          "Name a place.",
+          "Say how to be a good neighbour."
+        ],
+        "safety": "Keep it gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Name a helper with a helper.",
+        "extension": "Ask the child to teach a friend about our town."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names community helpers; names places in Ilorin; says how to be a good neighbour; uses polite words in role play.",
+        "questions": [
+          {
+            "question": "Name a community helper.",
+            "expected": "A nurse or farmer."
+          },
+          {
+            "question": "How can we be good neighbours?",
+            "expected": "Greet and help."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows helpers and places",
+        "Is a good neighbour"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about helpers.",
+      "teacherReflection": [
+        "Which children could show \"show they know helpers, places in Ilorin and good neighbour habits\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Our town"
+        ]
+      },
+      "activities": [
+        "Town check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

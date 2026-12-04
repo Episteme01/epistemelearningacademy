@@ -1,0 +1,595 @@
+{
+  "id": "ELA-PS-REC-SOC-T2-W02",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 2,
+  "title": "Staying safe at home and school",
+  "topic": "Safety",
+  "subtopics": [
+    "Safe at home",
+    "Safe at school",
+    "Safe grown-ups"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say rules for staying safe at home and at school.",
+    "Children will name safe grown-ups and say what to do if they feel unsafe."
+  ],
+  "vocabulary": [
+    "safe",
+    "danger",
+    "rule",
+    "trusted",
+    "adult",
+    "tell"
+  ],
+  "content": "Being safe at home, being safe at school and knowing safe grown-ups.",
+  "teachingActivities": "Teach safety in a calm and positive way without frightening children; use picture cards of safe and unsafe situations and short role plays; the main messages are: never touch medicines, matches, hot items, sharp tools or electrical things; stay with your group at school; never go anywhere with someone you do not know; know your name, your parent's name and your school; and always tell a trusted adult if something worries you; remind parents to supervise.",
+  "learnerActivities": "Say rules for staying safe at home and school and name safe grown-ups to tell.",
+  "resources": [
+    "Safe and unsafe picture cards",
+    "A puppet",
+    "A safe grown-ups hand poster",
+    "A role-play house",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child names two safety rules and a safe grown-up they can tell.",
+  "expectedOutcomes": [
+    "Names two safety rules.",
+    "Names a safe grown-up to tell."
+  ],
+  "crossCurricular": [
+    "Literacy: safety words and signs",
+    "Numeracy: sorting safe and unsafe",
+    "Science: hot, sharp and electrical dangers"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T2-W02-D01",
+      "title": "Safe at home",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Safety",
+      "subtopic": "Safe at home",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name things that are not safe to touch at home and say what to do."
+      ],
+      "successCriteria": [
+        "Names things not to touch",
+        "Says to ask an adult"
+      ],
+      "previousKnowledge": "Children know healthy habits and some safety rules.",
+      "vocabulary": [
+        "safe",
+        "danger",
+        "rule",
+        "trusted",
+        "adult",
+        "tell"
+      ],
+      "resources": [
+        "Picture cards of medicines, matches, hot pots, sharp knives, sockets",
+        "A puppet",
+        "Two hoops"
+      ],
+      "starter": "Say \"At home some things are only for grown-ups. Look at these pictures. Which ones are not for children?\"",
+      "teacherActivities": [
+        "Show each picture and ask if children may touch it.",
+        "Sort pictures into safe and ask a grown-up.",
+        "Say the rule: if we are not sure, we ask a grown-up.",
+        "Act out asking a grown-up with the puppet."
+      ],
+      "learnerActivities": [
+        "Children say yes or no for each picture.",
+        "Children sort pictures into two hoops.",
+        "Children repeat the rule.",
+        "Child asks the puppet adult."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each picture and ask if children may touch it. Children: Children say yes or no for each picture.",
+        "Step 2. Teacher: Sort pictures into safe and ask a grown-up. Children: Children sort pictures into two hoops.",
+        "Step 3. Teacher: Say the rule: if we are not sure, we ask a grown-up. Children: Children repeat the rule.",
+        "Step 4. Teacher: Act out asking a grown-up with the puppet. Children: Child asks the puppet adult."
+      ],
+      "practical": {
+        "title": "Ask a grown-up",
+        "steps": [
+          "Look at the picture.",
+          "Say safe or not safe.",
+          "Ask a grown-up."
+        ],
+        "safety": "Use picture cards only and no real dangerous items. Keep the tone calm so children are not frightened."
+      },
+      "differentiation": {
+        "support": "Sort one card with a helper.",
+        "extension": "Ask the child to name another thing that is not safe."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we do if we are not sure?",
+            "expected": "Ask a grown-up."
+          },
+          {
+            "question": "Name something we do not touch.",
+            "expected": "Medicines or matches."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows home safety",
+        "Asks an adult"
+      ],
+      "conclusion": "Wave goodbye safely.",
+      "homeConnection": "Ask an adult to show you what is safe to touch at home.",
+      "teacherReflection": [
+        "Which children could show \"name things that are not safe to touch at home and say what to do\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SAFE HOME"
+        ],
+        "pictures": [
+          "A safe home"
+        ]
+      },
+      "activities": [
+        "Ask a grown-up"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W02-D02",
+      "title": "Safe at school",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Safety",
+      "subtopic": "Safe at school",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say how to stay safe at school, in the playground and on the way home."
+      ],
+      "successCriteria": [
+        "Names a school safety rule",
+        "Says to stay with the group"
+      ],
+      "previousKnowledge": "Children know healthy habits and some safety rules.",
+      "vocabulary": [
+        "safe",
+        "danger",
+        "rule",
+        "trusted",
+        "adult",
+        "tell"
+      ],
+      "resources": [
+        "Picture cards of school scenes",
+        "A school map picture",
+        "A puppet"
+      ],
+      "starter": "Say \"At school we stay safe with our teachers. Where are the safe places and what rules help us?\"",
+      "teacherActivities": [
+        "Show the school map and talk about safe places.",
+        "Talk about rules: stay with the group, walk in corridors, ask to go to the toilet.",
+        "Act out going home with an adult and not with a stranger.",
+        "Make a poster of a safe school day."
+      ],
+      "learnerActivities": [
+        "Children point to safe places.",
+        "Children say the school rules.",
+        "Children act out waiting for a known adult.",
+        "Children draw a safe school scene."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the school map and talk about safe places. Children: Children point to safe places.",
+        "Step 2. Teacher: Talk about rules: stay with the group, walk in corridors, ask to go to the toilet. Children: Children say the school rules.",
+        "Step 3. Teacher: Act out going home with an adult and not with a stranger. Children: Children act out waiting for a known adult.",
+        "Step 4. Teacher: Make a poster of a safe school day. Children: Children draw a safe school scene."
+      ],
+      "practical": {
+        "title": "Safe at school",
+        "steps": [
+          "Look at the map.",
+          "Say a rule.",
+          "Draw a safe place."
+        ],
+        "safety": "Use calm role play and picture cards. Remind children who will collect them and talk to parents about collection rules."
+      },
+      "differentiation": {
+        "support": "Point to a safe place with a helper.",
+        "extension": "Ask the child to explain the school rules to a new child."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who collects you from school?",
+            "expected": "A parent or a known adult."
+          },
+          {
+            "question": "Should you go with a stranger?",
+            "expected": "No never."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows school safety",
+        "Stays with the group"
+      ],
+      "conclusion": "Say a safe goodbye.",
+      "homeConnection": "Tell your family who collects you from school.",
+      "teacherReflection": [
+        "Which children could show \"say how to stay safe at school, in the playground and on the way home\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SAFE SCHOOL"
+        ],
+        "pictures": [
+          "A school playground"
+        ]
+      },
+      "activities": [
+        "Safe at school"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W02-D03",
+      "title": "Safe grown-ups",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Safety",
+      "subtopic": "Safe grown-ups",
+      "dayType": "practise",
+      "objectives": [
+        "Children will name five safe grown-ups they can tell if they are worried."
+      ],
+      "successCriteria": [
+        "Names safe grown-ups",
+        "Says what to tell"
+      ],
+      "previousKnowledge": "Children know healthy habits and some safety rules.",
+      "vocabulary": [
+        "safe",
+        "danger",
+        "rule",
+        "trusted",
+        "adult",
+        "tell"
+      ],
+      "resources": [
+        "A hand poster with five fingers for five grown-ups",
+        "Crayons",
+        "A puppet"
+      ],
+      "starter": "Say \"Think of five grown-ups who keep you safe. Put one on each finger of your hand.\"",
+      "teacherActivities": [
+        "Show the hand poster and help each child draw their five safe grown-ups.",
+        "Ask what we would say to a safe grown-up if we felt worried.",
+        "Practise with the puppet saying I feel worried.",
+        "Say we keep telling until someone listens."
+      ],
+      "learnerActivities": [
+        "Children draw safe grown-ups on a hand.",
+        "Children say I need help.",
+        "Child says I feel worried to the puppet.",
+        "Children say keep telling."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the hand poster and help each child draw their five safe grown-ups. Children: Children draw safe grown-ups on a hand.",
+        "Step 2. Teacher: Ask what we would say to a safe grown-up if we felt worried. Children: Children say I need help.",
+        "Step 3. Teacher: Practise with the puppet saying I feel worried. Children: Child says I feel worried to the puppet.",
+        "Step 4. Teacher: Say we keep telling until someone listens. Children: Children say keep telling."
+      ],
+      "practical": {
+        "title": "My safe hand",
+        "steps": [
+          "Draw five grown-ups.",
+          "Say I feel worried.",
+          "Keep telling."
+        ],
+        "safety": "Never ask for personal family details and let children choose who to draw. Notice any child who cannot name an adult and speak privately with the school lead."
+      },
+      "differentiation": {
+        "support": "Draw two grown-ups with a helper.",
+        "extension": "Ask the child to explain who to tell at school."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Who can you tell?",
+            "expected": "A parent or teacher."
+          },
+          {
+            "question": "What if the first one does not listen?",
+            "expected": "Tell another grown-up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names safe grown-ups",
+        "Knows to keep telling"
+      ],
+      "conclusion": "Wave goodbye with five fingers.",
+      "homeConnection": "Show your family your safe hand.",
+      "teacherReflection": [
+        "Which children could show \"name five safe grown-ups they can tell if they are worried\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SAFE HAND"
+        ],
+        "pictures": [
+          "A hand with five grown-ups"
+        ]
+      },
+      "activities": [
+        "My safe hand"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W02-D04",
+      "title": "What should I do",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Safety",
+      "subtopic": "Safe at home",
+      "dayType": "apply",
+      "objectives": [
+        "Children will choose the safe action in short role plays."
+      ],
+      "successCriteria": [
+        "Chooses the safe action",
+        "Gives a reason"
+      ],
+      "previousKnowledge": "Children know healthy habits and some safety rules.",
+      "vocabulary": [
+        "safe",
+        "danger",
+        "rule",
+        "trusted",
+        "adult",
+        "tell"
+      ],
+      "resources": [
+        "Situation cards",
+        "A puppet",
+        "A role-play house"
+      ],
+      "starter": "Say \"I will read a situation and you choose the safe thing to do. Ready?\"",
+      "teacherActivities": [
+        "Read a situation such as finding a bottle of medicine.",
+        "Let pairs act out the safe choice.",
+        "Ask why the safe choice is best.",
+        "Share one safe rule each."
+      ],
+      "learnerActivities": [
+        "Children say what to do.",
+        "Pairs act out the safe choice.",
+        "Children give a reason.",
+        "Child shares a safe rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read a situation such as finding a bottle of medicine. Children: Children say what to do.",
+        "Step 2. Teacher: Let pairs act out the safe choice. Children: Pairs act out the safe choice.",
+        "Step 3. Teacher: Ask why the safe choice is best. Children: Children give a reason.",
+        "Step 4. Teacher: Share one safe rule each. Children: Child shares a safe rule."
+      ],
+      "practical": {
+        "title": "Safe choices",
+        "steps": [
+          "Listen to the situation.",
+          "Act the safe choice.",
+          "Say why you chose it."
+        ],
+        "safety": "Use pretend props and calm situations. Do not use frightening stories and let children pass."
+      },
+      "differentiation": {
+        "support": "Choose safe or unsafe with a helper.",
+        "extension": "Ask the child to invent a safe choice."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you do if you find medicine?",
+            "expected": "Tell a grown-up."
+          },
+          {
+            "question": "Why is that safe?",
+            "expected": "It could hurt us."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses safe actions",
+        "Explains why"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Talk about a safety choice at home.",
+      "teacherReflection": [
+        "Which children could show \"choose the safe action in short role plays\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SAFE CHOICE"
+        ],
+        "pictures": [
+          "Children acting safe choices"
+        ]
+      },
+      "activities": [
+        "Safe choices"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W02-D05",
+      "title": "Week 2 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Safety",
+      "subtopic": "Safe grown-ups",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they know safety rules and safe grown-ups."
+      ],
+      "successCriteria": [
+        "Names two safety rules",
+        "Names a safe grown-up"
+      ],
+      "previousKnowledge": "Children know healthy habits and some safety rules.",
+      "vocabulary": [
+        "safe",
+        "danger",
+        "rule",
+        "trusted",
+        "adult",
+        "tell"
+      ],
+      "resources": [
+        "Situation cards",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt to stay safe. Show me what you know.\"",
+      "teacherActivities": [
+        "Ask the child to say a rule for home.",
+        "Ask the child to say a rule for school.",
+        "Ask who they can tell if worried.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child says a home rule.",
+        "Child says a school rule.",
+        "Child names a safe grown-up.",
+        "Child says what to say to a grown-up."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say a rule for home. Children: Child says a home rule.",
+        "Step 2. Teacher: Ask the child to say a rule for school. Children: Child says a school rule.",
+        "Step 3. Teacher: Ask who they can tell if worried. Children: Child names a safe grown-up.",
+        "Step 4. Teacher: Note what you see. Children: Child says what to say to a grown-up."
+      ],
+      "practical": {
+        "title": "Safety check",
+        "steps": [
+          "Say a home rule.",
+          "Say a school rule.",
+          "Name a safe grown-up."
+        ],
+        "safety": "Keep the tone gentle and let any child pass. Speak privately with the school lead about any worry."
+      },
+      "differentiation": {
+        "support": "Say one rule with a helper.",
+        "extension": "Ask the child to teach a friend a safety rule."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names safety rules; names safe grown-ups; says to tell an adult; chooses safe actions.",
+        "questions": [
+          {
+            "question": "Who can you tell?",
+            "expected": "A teacher or a parent."
+          },
+          {
+            "question": "What do you do if unsure?",
+            "expected": "Ask a grown-up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows safety rules",
+        "Names safe adults"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family the safety rules.",
+      "teacherReflection": [
+        "Which children could show \"show they know safety rules and safe grown-ups\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Safe children"
+        ]
+      },
+      "activities": [
+        "Safety check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

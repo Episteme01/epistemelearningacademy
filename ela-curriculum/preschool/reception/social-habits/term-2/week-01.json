@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-REC-SOC-T2-W01",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 1,
+  "title": "Healthy and clean habits",
+  "topic": "Health",
+  "subtopics": [
+    "Hand washing and toilet habits",
+    "Healthy food and exercise",
+    "Rest and cleanliness"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will wash their hands properly and use the toilet hygienically.",
+    "Children will say how food, exercise, rest and cleanliness keep us well."
+  ],
+  "vocabulary": [
+    "clean",
+    "wash",
+    "germs",
+    "healthy",
+    "exercise",
+    "rest"
+  ],
+  "content": "Hand washing and toilet habits, healthy food and exercise, and rest and cleanliness.",
+  "teachingActivities": "Teach hygiene through real routines: wash hands before eating and after the toilet, use the toilet independently and flush, and tell an adult if anything hurts or feels wrong; use clean water and mild soap, mop spills and avoid sharing towels or cups; link healthy food, play and sleep to growing strong without shaming any child about food, weight or home; use picture cards for toilet steps and respect each child's privacy and dignity.",
+  "learnerActivities": "Wash hands properly, use the toilet hygienically and say how food, exercise and rest keep us well.",
+  "resources": [
+    "Soap and a bowl of clean water",
+    "A clean towel",
+    "Toilet routine picture cards",
+    "Food and exercise picture cards",
+    "A bedtime picture",
+    "Mops",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child follows the hand-washing steps, uses the toilet routine and names two healthy habits.",
+  "expectedOutcomes": [
+    "Washes hands properly.",
+    "Names a healthy habit and says why."
+  ],
+  "crossCurricular": [
+    "Literacy: sequencing steps",
+    "Numeracy: counting twenty seconds",
+    "Science: germs and health"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T2-W01-D01",
+      "title": "Clean hands, clean toilet habits",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Hand washing and toilet habits",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will follow the steps to wash their hands and the toilet routine."
+      ],
+      "successCriteria": [
+        "Follows hand-washing steps",
+        "Says when to wash hands"
+      ],
+      "previousKnowledge": "Children have practised kindness, honesty, respect, fair play and solving problems in Term 1.",
+      "vocabulary": [
+        "clean",
+        "wash",
+        "germs",
+        "healthy",
+        "exercise",
+        "rest"
+      ],
+      "resources": [
+        "Soap and clean water in a bowl",
+        "A towel",
+        "Toilet routine picture cards",
+        "A mop"
+      ],
+      "starter": "Say \"Germs are too small to see but hands can carry them. When must we wash our hands?\"",
+      "teacherActivities": [
+        "Show the picture cards for the toilet routine: go, flush, wash, dry.",
+        "Model washing hands for twenty seconds with a short song.",
+        "Let children wash at the bowl in turns while others rehearse.",
+        "Ask when we wash hands, such as before eating and after the toilet."
+      ],
+      "learnerActivities": [
+        "Children say each step.",
+        "Children copy the steps in the air.",
+        "Child washes hands with the steps.",
+        "Children name times to wash hands."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the picture cards for the toilet routine: go, flush, wash, dry. Children: Children say each step.",
+        "Step 2. Teacher: Model washing hands for twenty seconds with a short song. Children: Children copy the steps in the air.",
+        "Step 3. Teacher: Let children wash at the bowl in turns while others rehearse. Children: Child washes hands with the steps.",
+        "Step 4. Teacher: Ask when we wash hands, such as before eating and after the toilet. Children: Children name times to wash hands."
+      ],
+      "practical": {
+        "title": "Wash well",
+        "steps": [
+          "Wet your hands.",
+          "Rub with soap.",
+          "Rinse and dry well."
+        ],
+        "safety": "Use mild soap and clean water and mop spills at once. Never share towels and keep soap away from eyes and mouths. Support children privately with toilet routines."
+      },
+      "differentiation": {
+        "support": "Rub hands with soap with a helper.",
+        "extension": "Ask the child to teach the steps to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "When do we wash our hands?",
+            "expected": "Before eating and after the toilet."
+          },
+          {
+            "question": "Why do we wash?",
+            "expected": "To get rid of germs."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Washes hands properly",
+        "Knows the toilet routine"
+      ],
+      "conclusion": "Dry hands and say goodbye.",
+      "homeConnection": "Wash your hands properly at home and teach someone the steps.",
+      "teacherReflection": [
+        "Which children could show \"follow the steps to wash their hands and the toilet routine\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CLEAN HANDS"
+        ],
+        "pictures": [
+          "A child washing hands"
+        ]
+      },
+      "activities": [
+        "Wash well"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W01-D02",
+      "title": "Food and exercise",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Healthy food and exercise",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say how healthy food and exercise help us grow strong."
+      ],
+      "successCriteria": [
+        "Names a healthy food",
+        "Names a kind of exercise"
+      ],
+      "previousKnowledge": "Children have practised kindness, honesty, respect, fair play and solving problems in Term 1.",
+      "vocabulary": [
+        "clean",
+        "wash",
+        "germs",
+        "healthy",
+        "exercise",
+        "rest"
+      ],
+      "resources": [
+        "Picture cards of foods and exercises",
+        "A big plate drawing",
+        "A puppet"
+      ],
+      "starter": "Say \"Our bodies grow and play every day. What helps us to be strong?\"",
+      "teacherActivities": [
+        "Show food cards and ask which foods help us grow.",
+        "Show exercise cards and let children try some gentle actions.",
+        "Ask how we feel after exercise and a good meal.",
+        "Make a class chart of strong habits."
+      ],
+      "learnerActivities": [
+        "Children name foods that help us grow.",
+        "Children try gentle exercises.",
+        "Children say they feel strong.",
+        "Children add a habit to the chart."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show food cards and ask which foods help us grow. Children: Children name foods that help us grow.",
+        "Step 2. Teacher: Show exercise cards and let children try some gentle actions. Children: Children try gentle exercises.",
+        "Step 3. Teacher: Ask how we feel after exercise and a good meal. Children: Children say they feel strong.",
+        "Step 4. Teacher: Make a class chart of strong habits. Children: Children add a habit to the chart."
+      ],
+      "practical": {
+        "title": "Strong habits",
+        "steps": [
+          "Look at the cards.",
+          "Choose a healthy habit.",
+          "Try an exercise."
+        ],
+        "safety": "Use picture cards only for food and never judge what children eat at home. Keep exercise gentle with space and water ready."
+      },
+      "differentiation": {
+        "support": "Choose a card with a helper.",
+        "extension": "Ask the child to plan a strong day."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a healthy food.",
+            "expected": "A fruit or vegetable."
+          },
+          {
+            "question": "Name an exercise.",
+            "expected": "Running or jumping."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows healthy habits",
+        "Moves safely"
+      ],
+      "conclusion": "Take a deep breath and say goodbye.",
+      "homeConnection": "Do an exercise with your family.",
+      "teacherReflection": [
+        "Which children could show \"say how healthy food and exercise help us grow strong\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FOOD",
+          "EXERCISE"
+        ],
+        "pictures": [
+          "Children exercising"
+        ]
+      },
+      "activities": [
+        "Strong habits"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W01-D03",
+      "title": "Rest and cleanliness",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Rest and cleanliness",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say why we need rest and how to keep our bodies and clothes clean."
+      ],
+      "successCriteria": [
+        "Says why we need rest",
+        "Names a way to keep clean"
+      ],
+      "previousKnowledge": "Children have practised kindness, honesty, respect, fair play and solving problems in Term 1.",
+      "vocabulary": [
+        "clean",
+        "wash",
+        "germs",
+        "healthy",
+        "exercise",
+        "rest"
+      ],
+      "resources": [
+        "A bedtime picture",
+        "Bath and brush picture cards",
+        "A puppet"
+      ],
+      "starter": "Say \"Our bodies need sleep and a clean body. What do you do before bed?\"",
+      "teacherActivities": [
+        "Ask children to describe their bedtime and put picture cards in order.",
+        "Talk about why sleep helps us grow and learn.",
+        "Show bath, brush and clean clothes cards and talk about each.",
+        "Act out a bedtime routine."
+      ],
+      "learnerActivities": [
+        "Children order the bedtime pictures.",
+        "Children say sleep helps us grow.",
+        "Children say how to keep clean.",
+        "Children act out a routine."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to describe their bedtime and put picture cards in order. Children: Children order the bedtime pictures.",
+        "Step 2. Teacher: Talk about why sleep helps us grow and learn. Children: Children say sleep helps us grow.",
+        "Step 3. Teacher: Show bath, brush and clean clothes cards and talk about each. Children: Children say how to keep clean.",
+        "Step 4. Teacher: Act out a bedtime routine. Children: Children act out a routine."
+      ],
+      "practical": {
+        "title": "Bedtime and clean",
+        "steps": [
+          "Order the cards.",
+          "Say why sleep helps.",
+          "Act the routine."
+        ],
+        "safety": "Use picture cards only and respect families whose routines differ. Never ask for personal home details."
+      },
+      "differentiation": {
+        "support": "Order two cards with a helper.",
+        "extension": "Ask the child to make up a bedtime song."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do we sleep?",
+            "expected": "To rest and grow."
+          },
+          {
+            "question": "How do we keep clean?",
+            "expected": "Wash and brush teeth."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows rest matters",
+        "Keeps clean"
+      ],
+      "conclusion": "Yawn and say goodbye.",
+      "homeConnection": "Tell your family about your bedtime routine.",
+      "teacherReflection": [
+        "Which children could show \"say why we need rest and how to keep our bodies and clothes clean\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "REST",
+          "CLEAN"
+        ],
+        "pictures": [
+          "A child asleep"
+        ]
+      },
+      "activities": [
+        "Bedtime and clean"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W01-D04",
+      "title": "Healthy habits plan",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Healthy food and exercise",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a healthy habits plan for the week."
+      ],
+      "successCriteria": [
+        "Chooses healthy habits",
+        "Explains one habit"
+      ],
+      "previousKnowledge": "Children have practised kindness, honesty, respect, fair play and solving problems in Term 1.",
+      "vocabulary": [
+        "clean",
+        "wash",
+        "germs",
+        "healthy",
+        "exercise",
+        "rest"
+      ],
+      "resources": [
+        "A weekly chart",
+        "Pictures of habits",
+        "Crayons"
+      ],
+      "starter": "Say \"We know about handwashing, food, exercise and rest. Let us plan our week of healthy habits.\"",
+      "teacherActivities": [
+        "Show the weekly chart and the habit pictures.",
+        "Ask each child to choose a habit for the week and draw it.",
+        "Put the pictures on the chart.",
+        "Read the plan together."
+      ],
+      "learnerActivities": [
+        "Children name the habits.",
+        "Children choose and draw a habit.",
+        "Children place their pictures on the chart.",
+        "Children read the plan with the teacher."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the weekly chart and the habit pictures. Children: Children name the habits.",
+        "Step 2. Teacher: Ask each child to choose a habit for the week and draw it. Children: Children choose and draw a habit.",
+        "Step 3. Teacher: Put the pictures on the chart. Children: Children place their pictures on the chart.",
+        "Step 4. Teacher: Read the plan together. Children: Children read the plan with the teacher."
+      ],
+      "practical": {
+        "title": "Habits plan",
+        "steps": [
+          "Choose a habit.",
+          "Draw the habit.",
+          "Place it on the chart."
+        ],
+        "safety": "Use crayons only and keep the plan positive. Wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Draw a habit with a helper.",
+        "extension": "Ask the child to explain why the habit matters."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which habit did you choose?",
+            "expected": "Washing hands or exercise."
+          },
+          {
+            "question": "Why does it matter?",
+            "expected": "It keeps us well."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plans healthy habits",
+        "Explains a habit"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Follow our plan at home.",
+      "teacherReflection": [
+        "Which children could show \"make a healthy habits plan for the week\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MY PLAN"
+        ],
+        "pictures": [
+          "A weekly habits chart"
+        ]
+      },
+      "activities": [
+        "Habits plan"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W01-D05",
+      "title": "Week 1 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Health",
+      "subtopic": "Hand washing and toilet habits",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show healthy habits for hands, food, exercise and rest."
+      ],
+      "successCriteria": [
+        "Washes hands properly",
+        "Names healthy habits"
+      ],
+      "previousKnowledge": "Children have practised kindness, honesty, respect, fair play and solving problems in Term 1.",
+      "vocabulary": [
+        "clean",
+        "wash",
+        "germs",
+        "healthy",
+        "exercise",
+        "rest"
+      ],
+      "resources": [
+        "Soap and water",
+        "Picture cards",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt healthy and clean habits. Show me how you wash your hands.\"",
+      "teacherActivities": [
+        "Ask the child to show the hand-washing steps.",
+        "Ask the child to name two healthy habits.",
+        "Ask why we need rest.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child shows washing steps.",
+        "Child names two habits.",
+        "Child says to rest and grow.",
+        "Child tells what they will do at home."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to show the hand-washing steps. Children: Child shows washing steps.",
+        "Step 2. Teacher: Ask the child to name two healthy habits. Children: Child names two habits.",
+        "Step 3. Teacher: Ask why we need rest. Children: Child says to rest and grow.",
+        "Step 4. Teacher: Note what you see. Children: Child tells what they will do at home."
+      ],
+      "practical": {
+        "title": "Habits check",
+        "steps": [
+          "Wash your hands.",
+          "Name two habits.",
+          "Say why rest matters."
+        ],
+        "safety": "Use mild soap and mop spills. Stay near the child at the bowl."
+      },
+      "differentiation": {
+        "support": "Wash hands with a helper.",
+        "extension": "Ask the child to teach a friend to wash hands."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: washes hands properly; follows the toilet routine; names healthy habits; says why rest and exercise matter.",
+        "questions": [
+          {
+            "question": "Name a step of hand washing.",
+            "expected": "Wet, soap, rub, rinse or dry."
+          },
+          {
+            "question": "Name a healthy habit.",
+            "expected": "Exercise or sleep."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Follows healthy habits",
+        "Says why they matter"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Practise your healthy habits at home every day.",
+      "teacherReflection": [
+        "Which children could show \"show healthy habits for hands, food, exercise and rest\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A healthy child"
+        ]
+      },
+      "activities": [
+        "Habits check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

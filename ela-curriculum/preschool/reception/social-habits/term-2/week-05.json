@@ -1,0 +1,597 @@
+{
+  "id": "ELA-PS-REC-SOC-T2-W05",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 5,
+  "title": "Keeping safe",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Safety rules we know",
+    "Role-playing what to do",
+    "Our safety plan"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will remember safety rules and act out what to do in safe and unsafe situations.",
+    "Children will make a class safety plan."
+  ],
+  "vocabulary": [
+    "safety",
+    "plan",
+    "rule",
+    "help",
+    "tell",
+    "safe"
+  ],
+  "content": "Safety rules we know, role-playing what to do and making our safety plan.",
+  "teachingActivities": "Use this consolidation week to bring safety learning together through calm practice: recall rules with a game, act out short scenes with puppets and props and make a class safety plan with pictures; keep tone positive and avoid frightening content; praise children who ask for help; invite any child who wants to tell an adult something to do so privately and follow safeguarding procedure for anything worrying.",
+  "learnerActivities": "Remember safety rules, act out what to do and make a class safety plan.",
+  "resources": [
+    "Safety rule cards",
+    "A puppet",
+    "Role-play props",
+    "A big chart",
+    "Crayons",
+    "A safe hand poster"
+  ],
+  "assessment": "Observe whether each child recalls safety rules, acts out what to do and adds to the safety plan.",
+  "expectedOutcomes": [
+    "Acts out what to do in an unsafe situation.",
+    "Contributes to the class safety plan."
+  ],
+  "crossCurricular": [
+    "Literacy: rule sentences",
+    "Numeracy: sorting",
+    "Science: hazards"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T2-W05-D01",
+      "title": "Safety rules game",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Safety rules we know",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will recall safety rules for home, school, the road, water and their bodies."
+      ],
+      "successCriteria": [
+        "Recalls safety rules",
+        "Matches a rule to a place"
+      ],
+      "previousKnowledge": "Children have learnt about safety at home, on the road, near water and about their bodies.",
+      "vocabulary": [
+        "safety",
+        "plan",
+        "rule",
+        "help",
+        "tell",
+        "safe"
+      ],
+      "resources": [
+        "Safety rule cards",
+        "A puppet",
+        "Place cards: home, school, road, water"
+      ],
+      "starter": "Say \"The puppet wants to learn all our safety rules. Let us play a matching game.\"",
+      "teacherActivities": [
+        "Show the place cards and ask which safety rules belong to each.",
+        "Play a matching game with rule cards and place cards.",
+        "Ask why each rule keeps us safe.",
+        "Say the rules together in a chant."
+      ],
+      "learnerActivities": [
+        "Children say a rule for each place.",
+        "Children match rules to places.",
+        "Children say why the rule matters.",
+        "Children say the rules together."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the place cards and ask which safety rules belong to each. Children: Children say a rule for each place.",
+        "Step 2. Teacher: Play a matching game with rule cards and place cards. Children: Children match rules to places.",
+        "Step 3. Teacher: Ask why each rule keeps us safe. Children: Children say why the rule matters.",
+        "Step 4. Teacher: Say the rules together in a chant. Children: Children say the rules together."
+      ],
+      "practical": {
+        "title": "Rules game",
+        "steps": [
+          "Look at the card.",
+          "Match it to a place.",
+          "Say why it matters."
+        ],
+        "safety": "Use cards only and keep the game calm. Never use frightening pictures."
+      },
+      "differentiation": {
+        "support": "Match one card with a helper.",
+        "extension": "Ask the child to make a new rule card."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a rule for the road.",
+            "expected": "Stop, look and listen."
+          },
+          {
+            "question": "Name a rule for home.",
+            "expected": "Ask a grown-up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Recalls safety rules",
+        "Matches rules to places"
+      ],
+      "conclusion": "Wave goodbye safely.",
+      "homeConnection": "Teach a safety rule to your family.",
+      "teacherReflection": [
+        "Which children could show \"recall safety rules for home, school, the road, water and their bodies\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "RULES"
+        ],
+        "pictures": [
+          "Safety rule cards"
+        ]
+      },
+      "activities": [
+        "Rules game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W05-D02",
+      "title": "What would you do",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Role-playing what to do",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will act out what to do in safe and unsafe situations."
+      ],
+      "successCriteria": [
+        "Acts out a safe choice",
+        "Says who to tell"
+      ],
+      "previousKnowledge": "Children have learnt about safety at home, on the road, near water and about their bodies.",
+      "vocabulary": [
+        "safety",
+        "plan",
+        "rule",
+        "help",
+        "tell",
+        "safe"
+      ],
+      "resources": [
+        "Situation cards",
+        "Role-play props",
+        "A puppet"
+      ],
+      "starter": "Say \"I will read a situation. Show me what you would do to stay safe.\"",
+      "teacherActivities": [
+        "Read a situation card such as being lost in a market.",
+        "Let pairs act out the safe choice.",
+        "Ask who they would tell and what they would say.",
+        "Share one lesson each."
+      ],
+      "learnerActivities": [
+        "Children say what to do.",
+        "Pairs act out the safe choice.",
+        "Children say who and what.",
+        "Child shares a lesson learnt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read a situation card such as being lost in a market. Children: Children say what to do.",
+        "Step 2. Teacher: Let pairs act out the safe choice. Children: Pairs act out the safe choice.",
+        "Step 3. Teacher: Ask who they would tell and what they would say. Children: Children say who and what.",
+        "Step 4. Teacher: Share one lesson each. Children: Child shares a lesson learnt."
+      ],
+      "practical": {
+        "title": "Safe acting",
+        "steps": [
+          "Listen to the situation.",
+          "Act the safe choice.",
+          "Say who to tell."
+        ],
+        "safety": "Use gentle made-up situations and calm acting. Stop if any child is upset and offer a quiet space."
+      },
+      "differentiation": {
+        "support": "Act with a helper.",
+        "extension": "Ask the child to lead a role play."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you do if lost?",
+            "expected": "Stay and tell a trusted adult."
+          },
+          {
+            "question": "Who do you tell?",
+            "expected": "A teacher or parent."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Acts out safe choices",
+        "Knows who to tell"
+      ],
+      "conclusion": "Say goodbye safely.",
+      "homeConnection": "Practise a safe choice at home.",
+      "teacherReflection": [
+        "Which children could show \"act out what to do in safe and unsafe situations\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WHAT TO DO"
+        ],
+        "pictures": [
+          "Children acting"
+        ]
+      },
+      "activities": [
+        "Safe acting"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W05-D03",
+      "title": "Our safety plan",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our safety plan",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will make a class safety plan with pictures."
+      ],
+      "successCriteria": [
+        "Adds to the safety plan",
+        "Explains a safety picture"
+      ],
+      "previousKnowledge": "Children have learnt about safety at home, on the road, near water and about their bodies.",
+      "vocabulary": [
+        "safety",
+        "plan",
+        "rule",
+        "help",
+        "tell",
+        "safe"
+      ],
+      "resources": [
+        "A big chart",
+        "Crayons",
+        "Safety rule cards"
+      ],
+      "starter": "Say \"Let us make a class safety plan that shows how we keep each other safe.\"",
+      "teacherActivities": [
+        "Show the chart and say it has sections for home, school, road and body.",
+        "Let groups draw a rule for one section.",
+        "Place the drawings on the chart and read it.",
+        "Say we will follow the plan every day."
+      ],
+      "learnerActivities": [
+        "Children name the sections.",
+        "Groups draw a rule.",
+        "Children place and read the plan.",
+        "Children say we will follow the plan."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the chart and say it has sections for home, school, road and body. Children: Children name the sections.",
+        "Step 2. Teacher: Let groups draw a rule for one section. Children: Groups draw a rule.",
+        "Step 3. Teacher: Place the drawings on the chart and read it. Children: Children place and read the plan.",
+        "Step 4. Teacher: Say we will follow the plan every day. Children: Children say we will follow the plan."
+      ],
+      "practical": {
+        "title": "Safety plan",
+        "steps": [
+          "Choose a section.",
+          "Draw a rule.",
+          "Place it on the chart."
+        ],
+        "safety": "Use crayons only and wash hands afterwards. Keep drawings positive."
+      },
+      "differentiation": {
+        "support": "Draw one rule with a helper.",
+        "extension": "Ask the child to explain a rule."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is in our plan?",
+            "expected": "Rules for being safe."
+          },
+          {
+            "question": "Why have a plan?",
+            "expected": "To stay safe."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a safety plan",
+        "Explains a rule"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Make a family safety plan.",
+      "teacherReflection": [
+        "Which children could show \"make a class safety plan with pictures\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SAFETY PLAN"
+        ],
+        "pictures": [
+          "A safety chart"
+        ]
+      },
+      "activities": [
+        "Safety plan"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W05-D04",
+      "title": "Safety heroes",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Role-playing what to do",
+      "dayType": "apply",
+      "objectives": [
+        "Children will become safety heroes who teach others a rule."
+      ],
+      "successCriteria": [
+        "Teaches a safety rule",
+        "Listens to others"
+      ],
+      "previousKnowledge": "Children have learnt about safety at home, on the road, near water and about their bodies.",
+      "vocabulary": [
+        "safety",
+        "plan",
+        "rule",
+        "help",
+        "tell",
+        "safe"
+      ],
+      "resources": [
+        "Hero badges",
+        "Rule cards",
+        "A puppet"
+      ],
+      "starter": "Say \"Safety heroes teach others how to be safe. Choose a rule and teach a friend.\"",
+      "teacherActivities": [
+        "Give each child a rule card and a hero badge.",
+        "Let each child teach their friend the rule.",
+        "Ask the listener to say the rule back.",
+        "Share heroes' messages with the class."
+      ],
+      "learnerActivities": [
+        "Children choose a rule.",
+        "Child teaches a friend a rule.",
+        "Listener repeats the rule.",
+        "Children share messages."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give each child a rule card and a hero badge. Children: Children choose a rule.",
+        "Step 2. Teacher: Let each child teach their friend the rule. Children: Child teaches a friend a rule.",
+        "Step 3. Teacher: Ask the listener to say the rule back. Children: Listener repeats the rule.",
+        "Step 4. Teacher: Share heroes' messages with the class. Children: Children share messages."
+      ],
+      "practical": {
+        "title": "Safety heroes",
+        "steps": [
+          "Choose a rule.",
+          "Teach a friend.",
+          "Say it back."
+        ],
+        "safety": "Badges are made of card and large. Keep teaching gentle and positive."
+      },
+      "differentiation": {
+        "support": "Teach a rule with a helper.",
+        "extension": "Ask the child to teach two rules."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What rule did you teach?",
+            "expected": "Their chosen rule."
+          },
+          {
+            "question": "Why is it important?",
+            "expected": "It keeps us safe."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Teaches safety",
+        "Listens to others"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Teach a safety rule to someone at home.",
+      "teacherReflection": [
+        "Which children could show \"become safety heroes who teach others a rule\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HEROES"
+        ],
+        "pictures": [
+          "A safety hero badge"
+        ]
+      },
+      "activities": [
+        "Safety heroes"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W05-D05",
+      "title": "Week 5 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Our safety plan",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they remember safety rules and know what to do."
+      ],
+      "successCriteria": [
+        "Recalls rules",
+        "Acts out a safe choice"
+      ],
+      "previousKnowledge": "Children have learnt about safety at home, on the road, near water and about their bodies.",
+      "vocabulary": [
+        "safety",
+        "plan",
+        "rule",
+        "help",
+        "tell",
+        "safe"
+      ],
+      "resources": [
+        "Rule cards",
+        "Situation cards",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we practised safety. Show me what you would do.\"",
+      "teacherActivities": [
+        "Ask the child to say two safety rules.",
+        "Give a situation card and ask what to do.",
+        "Ask who to tell.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child says two rules.",
+        "Child says the safe choice.",
+        "Child names a trusted adult.",
+        "Child adds to the plan."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say two safety rules. Children: Child says two rules.",
+        "Step 2. Teacher: Give a situation card and ask what to do. Children: Child says the safe choice.",
+        "Step 3. Teacher: Ask who to tell. Children: Child names a trusted adult.",
+        "Step 4. Teacher: Note what you see. Children: Child adds to the plan."
+      ],
+      "practical": {
+        "title": "Safety check",
+        "steps": [
+          "Say two rules.",
+          "Say what to do.",
+          "Name a trusted adult."
+        ],
+        "safety": "Keep the tone gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Say one rule with a helper.",
+        "extension": "Ask the child to teach a friend the safety plan."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: recalls safety rules; acts out a safe choice; names a trusted adult; adds to the class safety plan.",
+        "questions": [
+          {
+            "question": "Name a safety rule.",
+            "expected": "Stop, look and listen."
+          },
+          {
+            "question": "Who do you tell if worried?",
+            "expected": "A trusted adult."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows safety rules",
+        "Knows what to do"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about our safety plan.",
+      "teacherReflection": [
+        "Which children could show \"show they remember safety rules and know what to do\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Safe children"
+        ]
+      },
+      "activities": [
+        "Safety check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

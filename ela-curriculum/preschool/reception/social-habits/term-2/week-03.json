@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-SOC-T2-W03",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 2,
+  "week": 3,
+  "title": "Road and water safety",
+  "topic": "Safety",
+  "subtopics": [
+    "Crossing the road safely",
+    "Staying away from water and danger",
+    "Travelling safely"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say how to cross the road with an adult and stay away from open water.",
+    "Children will say how to travel safely in a car or bus."
+  ],
+  "vocabulary": [
+    "road",
+    "cross",
+    "hold hands",
+    "water",
+    "seatbelt",
+    "careful"
+  ],
+  "content": "Crossing the road safely, staying away from water and other dangers and travelling safely.",
+  "teachingActivities": "Use a taped road with a crossing on the floor, toy vehicles and signs; teach stop, look, listen and hold an adult's hand and to cross only with an adult; teach that children never go near rivers, ponds, wells, drains or the sea without an adult and never swim alone; teach seatbelts and keeping seated in vehicles and not playing near roads; keep scenes calm and positive and never show frightening pictures; remind parents to supervise at all times.",
+  "learnerActivities": "Say how to cross the road with an adult, stay away from open water and travel safely.",
+  "resources": [
+    "A taped floor road and crossing",
+    "Toy cars",
+    "Road sign cards",
+    "A seat belt picture",
+    "Water safety cards",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child says stop, look and listen, holds hands to cross with an adult and says to stay away from open water.",
+  "expectedOutcomes": [
+    "Says how to cross the road with an adult.",
+    "Says to stay away from open water."
+  ],
+  "crossCurricular": [
+    "Literacy: sign words",
+    "Numeracy: counting cars",
+    "Science: forces and moving vehicles"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T2-W03-D01",
+      "title": "Crossing the road",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Safety",
+      "subtopic": "Crossing the road safely",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will practise stop, look and listen with a grown-up on a pretend road."
+      ],
+      "successCriteria": [
+        "Says stop, look and listen",
+        "Holds an adult's hand to cross"
+      ],
+      "previousKnowledge": "Children know safety rules at home and school.",
+      "vocabulary": [
+        "road",
+        "cross",
+        "hold hands",
+        "water",
+        "seatbelt",
+        "careful"
+      ],
+      "resources": [
+        "A taped road and crossing",
+        "Toy cars",
+        "Sign cards",
+        "A puppet"
+      ],
+      "starter": "Say \"The road is for cars. We cross only with a grown-up. What do we do before we cross?\"",
+      "teacherActivities": [
+        "Show the pretend road and teach stop, look and listen.",
+        "Model holding a hand and crossing at the crossing.",
+        "Let pairs practise crossing with an adult in turn.",
+        "Say why we never cross alone."
+      ],
+      "learnerActivities": [
+        "Children say stop, look and listen.",
+        "Children watch and copy.",
+        "Pairs practise crossing with an adult.",
+        "Children say we never cross alone."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the pretend road and teach stop, look and listen. Children: Children say stop, look and listen.",
+        "Step 2. Teacher: Model holding a hand and crossing at the crossing. Children: Children watch and copy.",
+        "Step 3. Teacher: Let pairs practise crossing with an adult in turn. Children: Pairs practise crossing with an adult.",
+        "Step 4. Teacher: Say why we never cross alone. Children: Children say we never cross alone."
+      ],
+      "practical": {
+        "title": "Safe road",
+        "steps": [
+          "Stop at the kerb.",
+          "Look and listen.",
+          "Hold hands and cross."
+        ],
+        "safety": "Use a taped road on the floor and no real traffic. An adult stays with every pair and toy cars are kept away from feet."
+      },
+      "differentiation": {
+        "support": "Cross with a helper.",
+        "extension": "Ask the child to teach a younger child."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say at the road?",
+            "expected": "Stop, look and listen."
+          },
+          {
+            "question": "Who do we cross with?",
+            "expected": "A grown-up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows how to cross safely",
+        "Holds an adult's hand"
+      ],
+      "conclusion": "Hold hands and say goodbye.",
+      "homeConnection": "Practise stop, look and listen with an adult near a road.",
+      "teacherReflection": [
+        "Which children could show \"practise stop, look and listen with a grown-up on a pretend road\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STOP LOOK LISTEN"
+        ],
+        "pictures": [
+          "A crossing"
+        ]
+      },
+      "activities": [
+        "Safe road"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W03-D02",
+      "title": "Water and other dangers",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Safety",
+      "subtopic": "Staying away from water and danger",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say to stay away from open water, drains and other dangers without an adult."
+      ],
+      "successCriteria": [
+        "Names a water danger",
+        "Says to stay with an adult"
+      ],
+      "previousKnowledge": "Children know safety rules at home and school.",
+      "vocabulary": [
+        "road",
+        "cross",
+        "hold hands",
+        "water",
+        "seatbelt",
+        "careful"
+      ],
+      "resources": [
+        "Picture cards of a river, a well, a drain, a pond",
+        "A puppet",
+        "A caution sign"
+      ],
+      "starter": "Say \"Water is useful but it can be dangerous. Where should we never go alone?\"",
+      "teacherActivities": [
+        "Show pictures of rivers, wells and drains and say they are dangerous alone.",
+        "Ask what to do if a ball rolls near water.",
+        "Make a caution sign.",
+        "Say that grown-ups keep us safe near water."
+      ],
+      "learnerActivities": [
+        "Children say never go alone.",
+        "Children say tell a grown-up.",
+        "Children make a caution sign.",
+        "Children say grown-ups keep us safe."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of rivers, wells and drains and say they are dangerous alone. Children: Children say never go alone.",
+        "Step 2. Teacher: Ask what to do if a ball rolls near water. Children: Children say tell a grown-up.",
+        "Step 3. Teacher: Make a caution sign. Children: Children make a caution sign.",
+        "Step 4. Teacher: Say that grown-ups keep us safe near water. Children: Children say grown-ups keep us safe."
+      ],
+      "practical": {
+        "title": "Water safety",
+        "steps": [
+          "Look at the picture.",
+          "Say stay away.",
+          "Tell a grown-up."
+        ],
+        "safety": "Use calm pictures only and no water play today. Do not show frightening images and remind parents to supervise."
+      },
+      "differentiation": {
+        "support": "Say stay away with a helper.",
+        "extension": "Ask the child to explain why water can be dangerous."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where must we never go alone?",
+            "expected": "Near rivers or wells."
+          },
+          {
+            "question": "What do we do if a ball goes near water?",
+            "expected": "Tell a grown-up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows to stay away from water",
+        "Tells an adult"
+      ],
+      "conclusion": "Wave goodbye safely.",
+      "homeConnection": "Tell your family the water safety rule.",
+      "teacherReflection": [
+        "Which children could show \"say to stay away from open water, drains and other dangers without an adult\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WATER SAFETY"
+        ],
+        "pictures": [
+          "A caution sign"
+        ]
+      },
+      "activities": [
+        "Water safety"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W03-D03",
+      "title": "Travelling safely",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Safety",
+      "subtopic": "Travelling safely",
+      "dayType": "practise",
+      "objectives": [
+        "Children will say how to behave safely in a car or bus."
+      ],
+      "successCriteria": [
+        "Says to wear a seatbelt",
+        "Says to stay seated"
+      ],
+      "previousKnowledge": "Children know safety rules at home and school.",
+      "vocabulary": [
+        "road",
+        "cross",
+        "hold hands",
+        "water",
+        "seatbelt",
+        "careful"
+      ],
+      "resources": [
+        "A row of chairs as a bus",
+        "A seatbelt picture",
+        "A puppet driver"
+      ],
+      "starter": "Say \"We are on a pretend bus. What do we do to stay safe on a journey?\"",
+      "teacherActivities": [
+        "Show the bus and teach: sit down, belt on, hands inside.",
+        "Act out a journey with the puppet driver.",
+        "Talk about getting in and out on the pavement side.",
+        "Ask what to do if we feel unwell."
+      ],
+      "learnerActivities": [
+        "Children say the bus rules.",
+        "Children act a bus ride.",
+        "Children say get out on the safe side.",
+        "Children say tell the grown-up."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the bus and teach: sit down, belt on, hands inside. Children: Children say the bus rules.",
+        "Step 2. Teacher: Act out a journey with the puppet driver. Children: Children act a bus ride.",
+        "Step 3. Teacher: Talk about getting in and out on the pavement side. Children: Children say get out on the safe side.",
+        "Step 4. Teacher: Ask what to do if we feel unwell. Children: Children say tell the grown-up."
+      ],
+      "practical": {
+        "title": "Safe journey",
+        "steps": [
+          "Sit down on the seat.",
+          "Fasten the belt.",
+          "Keep hands inside."
+        ],
+        "safety": "Use chairs in a clear row and no real vehicles. An adult stays with the group."
+      },
+      "differentiation": {
+        "support": "Sit and belt with a helper.",
+        "extension": "Ask the child to be the bus driver."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we wear in a car?",
+            "expected": "A seat belt."
+          },
+          {
+            "question": "Where do we keep our hands?",
+            "expected": "Inside the vehicle."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Travels safely",
+        "Knows vehicle rules"
+      ],
+      "conclusion": "Wave goodbye from the bus.",
+      "homeConnection": "Wear a seatbelt on your next journey.",
+      "teacherReflection": [
+        "Which children could show \"say how to behave safely in a car or bus\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SEATBELT"
+        ],
+        "pictures": [
+          "A child in a seatbelt"
+        ]
+      },
+      "activities": [
+        "Safe journey"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W03-D04",
+      "title": "Safety on the way",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Safety",
+      "subtopic": "Crossing the road safely",
+      "dayType": "apply",
+      "objectives": [
+        "Children will plan a safe journey from home to school."
+      ],
+      "successCriteria": [
+        "Plans a safe journey",
+        "Names safe actions"
+      ],
+      "previousKnowledge": "Children know safety rules at home and school.",
+      "vocabulary": [
+        "road",
+        "cross",
+        "hold hands",
+        "water",
+        "seatbelt",
+        "careful"
+      ],
+      "resources": [
+        "A floor map of roads, a crossing and school",
+        "Toy figures",
+        "Cards of safe actions"
+      ],
+      "starter": "Say \"Let us plan a safe journey from home to school. What do we need to do?\"",
+      "teacherActivities": [
+        "Show the map and ask what safe actions we take on the way.",
+        "Move toy figures along the route.",
+        "Add the safe actions at each place.",
+        "Share the plan."
+      ],
+      "learnerActivities": [
+        "Children say safe actions.",
+        "Children move a toy along the road.",
+        "Children place action cards at places.",
+        "Child explains the plan."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the map and ask what safe actions we take on the way. Children: Children say safe actions.",
+        "Step 2. Teacher: Move toy figures along the route. Children: Children move a toy along the road.",
+        "Step 3. Teacher: Add the safe actions at each place. Children: Children place action cards at places.",
+        "Step 4. Teacher: Share the plan. Children: Child explains the plan."
+      ],
+      "practical": {
+        "title": "Journey plan",
+        "steps": [
+          "Look at the map.",
+          "Place safe actions.",
+          "Tell the plan."
+        ],
+        "safety": "Use only toy cars and figures. Keep the floor clear and talk calmly about danger."
+      },
+      "differentiation": {
+        "support": "Place one card with a helper.",
+        "extension": "Ask the child to plan a journey to a market."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we do at the crossing?",
+            "expected": "Stop, look and listen."
+          },
+          {
+            "question": "Who comes with us?",
+            "expected": "A grown-up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plans a safe journey",
+        "Explains safe actions"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Plan a safe journey with your family.",
+      "teacherReflection": [
+        "Which children could show \"plan a safe journey from home to school\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "JOURNEY"
+        ],
+        "pictures": [
+          "A journey map"
+        ]
+      },
+      "activities": [
+        "Journey plan"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T2-W03-D05",
+      "title": "Week 3 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 2,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Safety",
+      "subtopic": "Travelling safely",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they know road, water and travel safety."
+      ],
+      "successCriteria": [
+        "Says stop, look and listen",
+        "Names a travel rule"
+      ],
+      "previousKnowledge": "Children know safety rules at home and school.",
+      "vocabulary": [
+        "road",
+        "cross",
+        "hold hands",
+        "water",
+        "seatbelt",
+        "careful"
+      ],
+      "resources": [
+        "Road mat",
+        "Cards",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt road and water safety. Show me what you know.\"",
+      "teacherActivities": [
+        "Ask the child to show crossing with an adult.",
+        "Ask what to do near water.",
+        "Ask a rule for a car or bus.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child shows crossing safely.",
+        "Child says stay away.",
+        "Child names a travel rule.",
+        "Child says who to cross with."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to show crossing with an adult. Children: Child shows crossing safely.",
+        "Step 2. Teacher: Ask what to do near water. Children: Child says stay away.",
+        "Step 3. Teacher: Ask a rule for a car or bus. Children: Child names a travel rule.",
+        "Step 4. Teacher: Note what you see. Children: Child says who to cross with."
+      ],
+      "practical": {
+        "title": "Road check",
+        "steps": [
+          "Show crossing.",
+          "Say the water rule.",
+          "Say a travel rule."
+        ],
+        "safety": "Keep play calm and use a taped road only."
+      },
+      "differentiation": {
+        "support": "Cross with a helper.",
+        "extension": "Ask the child to teach a friend road safety."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says stop, look and listen; crosses with an adult; says to stay away from open water; names a travel rule.",
+        "questions": [
+          {
+            "question": "What do we do at the road?",
+            "expected": "Stop, look and listen."
+          },
+          {
+            "question": "What do we do near water?",
+            "expected": "Stay with a grown-up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows road safety",
+        "Knows water safety"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about road safety.",
+      "teacherReflection": [
+        "Which children could show \"show they know road, water and travel safety\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Road safety"
+        ]
+      },
+      "activities": [
+        "Road check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
