@@ -1,0 +1,604 @@
+{
+  "id": "ELA-PS-REC-SCI-T3-W01",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 3,
+  "week": 1,
+  "title": "Pushes, pulls and magnets",
+  "topic": "Forces",
+  "subtopics": [
+    "Push and pull in play",
+    "Speeding up and slowing down",
+    "Magnets"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say whether an action is a push or a pull.",
+    "Children will explore how forces change movement and test what a magnet picks up."
+  ],
+  "vocabulary": [
+    "push",
+    "pull",
+    "force",
+    "fast",
+    "slow",
+    "magnet"
+  ],
+  "content": "Pushes and pulls, speeding up and slowing down and what magnets do.",
+  "teachingActivities": "Teach that a force is a push or a pull and that forces can start, stop, speed up, slow down or change the shape of things; use toys, balls and wheeled trolleys on a clear floor; introduce magnets only as large, flat or bar magnets that are kept away from phones, bank cards and any child who may swallow small items; the teacher handles all magnets; ask children to predict which things a magnet picks up and test them.",
+  "learnerActivities": "Say that a push or a pull moves things, notice speeding up and slowing down and sort magnetic and non-magnetic things.",
+  "resources": [
+    "Toy cars and trolleys",
+    "Balls",
+    "A clear floor space",
+    "Large bar magnets",
+    "A tray of objects: paper clips, coins, keys, wooden blocks, foil",
+    "A prediction chart"
+  ],
+  "assessment": "Observe whether each child says push or pull for an action, notices speeding up and slowing down and sorts items by whether a magnet picks them up.",
+  "expectedOutcomes": [
+    "Names pushes and pulls.",
+    "Tests what a magnet attracts."
+  ],
+  "crossCurricular": [
+    "Literacy: action words",
+    "Numeracy: sorting and counting",
+    "Social Habits: safe play with space"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T3-W01-D01",
+      "title": "Push and pull",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Push and pull in play",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that a push moves things away and a pull moves things closer."
+      ],
+      "successCriteria": [
+        "Says push or pull for an action",
+        "Moves an object with a push and a pull"
+      ],
+      "previousKnowledge": "Children have learnt about living things in Term 2 and can predict, test and record.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "force",
+        "fast",
+        "slow",
+        "magnet"
+      ],
+      "resources": [
+        "Toy cars",
+        "A ball",
+        "A rope toy",
+        "Picture cards of pushing and pulling"
+      ],
+      "starter": "Say \"Let us push the door of an imaginary house and pull it back. What are we doing with our hands?\"",
+      "teacherActivities": [
+        "Show pushing a toy car away from you and pulling it back.",
+        "Let children push a ball gently and pull a rope toy.",
+        "Show picture cards and ask if each action is a push or pull.",
+        "Say forces are pushes and pulls that make things move."
+      ],
+      "learnerActivities": [
+        "Children say push or pull for each one.",
+        "Children try pushing and pulling safely.",
+        "Children sort the cards into push and pull.",
+        "Children say pushes and pulls together."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pushing a toy car away from you and pulling it back. Children: Children say push or pull for each one.",
+        "Step 2. Teacher: Let children push a ball gently and pull a rope toy. Children: Children try pushing and pulling safely.",
+        "Step 3. Teacher: Show picture cards and ask if each action is a push or pull. Children: Children sort the cards into push and pull.",
+        "Step 4. Teacher: Say forces are pushes and pulls that make things move. Children: Children say pushes and pulls together."
+      ],
+      "practical": {
+        "title": "Push or pull",
+        "steps": [
+          "Push the toy car.",
+          "Pull the rope toy.",
+          "Say push or pull."
+        ],
+        "safety": "Keep a clear floor space and push gently so nothing hits anyone. Wipe toys and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Push a toy car with a helper.",
+        "extension": "Ask the child to think of a push and a pull at home."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is a push?",
+            "expected": "Moving something away."
+          },
+          {
+            "question": "What is a pull?",
+            "expected": "Moving something closer."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says push or pull",
+        "Moves things safely"
+      ],
+      "conclusion": "Wave goodbye with a push.",
+      "homeConnection": "Find three pushes and three pulls at home.",
+      "teacherReflection": [
+        "Which children could show \"say that a push moves things away and a pull moves things closer\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PUSH",
+          "PULL"
+        ],
+        "pictures": [
+          "A child pushing a car"
+        ]
+      },
+      "activities": [
+        "Push or pull"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W01-D02",
+      "title": "Faster and slower",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Speeding up and slowing down",
+      "dayType": "explore",
+      "objectives": [
+        "Children will see that a bigger push makes things go faster and that friction slows things."
+      ],
+      "successCriteria": [
+        "Says faster or slower",
+        "Links push size to speed"
+      ],
+      "previousKnowledge": "Children have learnt about living things in Term 2 and can predict, test and record.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "force",
+        "fast",
+        "slow",
+        "magnet"
+      ],
+      "resources": [
+        "A toy car",
+        "A flat floor",
+        "A rug",
+        "A ramp made from a tray",
+        "Strips of paper to mark distance"
+      ],
+      "starter": "Say \"I will give the car a small push and then a big push. What do you think will happen?\"",
+      "teacherActivities": [
+        "Give the car a gentle push and mark where it stops.",
+        "Give it a bigger push and mark the stop.",
+        "Push the car onto a rug and talk about how it slows.",
+        "Say bigger pushes make things go faster and rough floors slow them."
+      ],
+      "learnerActivities": [
+        "Children say how far the car went.",
+        "Children say it went further.",
+        "Children say the rug slows the car.",
+        "Children say faster and slower."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Give the car a gentle push and mark where it stops. Children: Children say how far the car went.",
+        "Step 2. Teacher: Give it a bigger push and mark the stop. Children: Children say it went further.",
+        "Step 3. Teacher: Push the car onto a rug and talk about how it slows. Children: Children say the rug slows the car.",
+        "Step 4. Teacher: Say bigger pushes make things go faster and rough floors slow them. Children: Children say faster and slower."
+      ],
+      "practical": {
+        "title": "Push test",
+        "steps": [
+          "Give a small push.",
+          "Give a big push.",
+          "Mark where it stops."
+        ],
+        "safety": "Keep the floor clear and children stay to the side while the teacher or a partner pushes. No one stands where the car is rolling."
+      },
+      "differentiation": {
+        "support": "Say faster or slower with a helper.",
+        "extension": "Ask the child to explain why a car stops on the rug."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a bigger push do?",
+            "expected": "It makes things go faster."
+          },
+          {
+            "question": "What slows a car down?",
+            "expected": "A rough floor or rug."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says faster and slower",
+        "Links push to speed"
+      ],
+      "conclusion": "Wave goodbye slowly then quickly.",
+      "homeConnection": "Roll a ball on different floors at home.",
+      "teacherReflection": [
+        "Which children could show \"see that a bigger push makes things go faster and that friction slows things\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FAST",
+          "SLOW"
+        ],
+        "pictures": [
+          "A car rolling on two floors"
+        ]
+      },
+      "activities": [
+        "Push test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W01-D03",
+      "title": "Magnets",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Magnets",
+      "dayType": "practise",
+      "objectives": [
+        "Children will test objects with a magnet and sort them into magnetic and not magnetic."
+      ],
+      "successCriteria": [
+        "Predicts and tests with a magnet",
+        "Sorts into two groups"
+      ],
+      "previousKnowledge": "Children have learnt about living things in Term 2 and can predict, test and record.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "force",
+        "fast",
+        "slow",
+        "magnet"
+      ],
+      "resources": [
+        "A large bar magnet held by the teacher",
+        "A tray with paper clips, a key, a coin-sized counter, wooden block and foil",
+        "Two hoops",
+        "A prediction chart"
+      ],
+      "starter": "Say \"This is a magnet. It pulls some things. Which things on the tray do you think it will pull?\"",
+      "teacherActivities": [
+        "Show the magnet and say only the teacher or a helper holds it.",
+        "Ask children to predict which objects the magnet will pick up.",
+        "Test each object with the magnet and say what happens.",
+        "Sort objects into magnetic and not magnetic hoops."
+      ],
+      "learnerActivities": [
+        "Children listen and say the rule.",
+        "Children predict with a tick.",
+        "Children watch and say what happens.",
+        "Children sort objects into two hoops."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the magnet and say only the teacher or a helper holds it. Children: Children listen and say the rule.",
+        "Step 2. Teacher: Ask children to predict which objects the magnet will pick up. Children: Children predict with a tick.",
+        "Step 3. Teacher: Test each object with the magnet and say what happens. Children: Children watch and say what happens.",
+        "Step 4. Teacher: Sort objects into magnetic and not magnetic hoops. Children: Children sort objects into two hoops."
+      ],
+      "practical": {
+        "title": "Magnet test",
+        "steps": [
+          "Predict an object.",
+          "Try the magnet.",
+          "Sort it into a hoop."
+        ],
+        "safety": "The teacher keeps magnets away from phones, cards and computers. Use only big items that cannot be swallowed and count the magnets at the end."
+      },
+      "differentiation": {
+        "support": "Test one object with a helper.",
+        "extension": "Ask the child to find a magnetic item in the room."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a magnet pick up?",
+            "expected": "Some metal things like a paper clip."
+          },
+          {
+            "question": "Does a wooden block stick?",
+            "expected": "No it does not."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tests with a magnet",
+        "Sorts into two groups"
+      ],
+      "conclusion": "Count the magnets back and say goodbye.",
+      "homeConnection": "Find something at home that a fridge magnet sticks to.",
+      "teacherReflection": [
+        "Which children could show \"test objects with a magnet and sort them into magnetic and not magnetic\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MAGNET"
+        ],
+        "pictures": [
+          "A magnet picking up clips"
+        ]
+      },
+      "activities": [
+        "Magnet test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W01-D04",
+      "title": "Forces in play",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Push and pull in play",
+      "dayType": "apply",
+      "objectives": [
+        "Children will use pushes, pulls and magnets to solve a moving challenge."
+      ],
+      "successCriteria": [
+        "Chooses push or pull",
+        "Explains how it moved"
+      ],
+      "previousKnowledge": "Children have learnt about living things in Term 2 and can predict, test and record.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "force",
+        "fast",
+        "slow",
+        "magnet"
+      ],
+      "resources": [
+        "Toy cars",
+        "Rope toys",
+        "Magnetic fishing game",
+        "Challenge cards: move the car to the line"
+      ],
+      "starter": "Say \"Today you have challenges. Can you move the car to the line? Use a push, a pull or a magnet.\"",
+      "teacherActivities": [
+        "Show the challenge cards and say what we must do.",
+        "Let pairs try each challenge with a push, pull or magnet.",
+        "Ask pairs how they moved the object.",
+        "Share the best ideas with the class."
+      ],
+      "learnerActivities": [
+        "Children say what to do.",
+        "Pairs choose a force and try.",
+        "Pairs say push, pull or magnet.",
+        "Pairs share their ideas."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the challenge cards and say what we must do. Children: Children say what to do.",
+        "Step 2. Teacher: Let pairs try each challenge with a push, pull or magnet. Children: Pairs choose a force and try.",
+        "Step 3. Teacher: Ask pairs how they moved the object. Children: Pairs say push, pull or magnet.",
+        "Step 4. Teacher: Share the best ideas with the class. Children: Pairs share their ideas."
+      ],
+      "practical": {
+        "title": "Move it",
+        "steps": [
+          "Choose a force.",
+          "Try the challenge.",
+          "Say how it moved."
+        ],
+        "safety": "Keep a clear floor and magnets with the teacher. Use big pieces only and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Try one challenge with a helper.",
+        "extension": "Ask the child to make up a new challenge."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How did you move it?",
+            "expected": "A push or a pull."
+          },
+          {
+            "question": "What did the magnet do?",
+            "expected": "It pulled the metal object."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses forces",
+        "Explains how it moved"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Tell someone at home how you moved a toy.",
+      "teacherReflection": [
+        "Which children could show \"use pushes, pulls and magnets to solve a moving challenge\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "FORCES"
+        ],
+        "pictures": [
+          "Children with toy cars"
+        ]
+      },
+      "activities": [
+        "Move it"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W01-D05",
+      "title": "Week 1 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Speeding up and slowing down",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show that they know pushes, pulls, speed and magnets."
+      ],
+      "successCriteria": [
+        "Says push or pull",
+        "Sorts magnetic items"
+      ],
+      "previousKnowledge": "Children have learnt about living things in Term 2 and can predict, test and record.",
+      "vocabulary": [
+        "push",
+        "pull",
+        "force",
+        "fast",
+        "slow",
+        "magnet"
+      ],
+      "resources": [
+        "Toy car",
+        "Magnet and tray",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about forces. Show me a push, a pull and how to test a magnet.\"",
+      "teacherActivities": [
+        "Ask the child to show a push and a pull.",
+        "Ask what makes a car go faster.",
+        "Ask the child to test one object with a magnet.",
+        "Record answers."
+      ],
+      "learnerActivities": [
+        "Child shows both.",
+        "Child says a bigger push.",
+        "Child tests and says what happens.",
+        "Child tells what they found."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to show a push and a pull. Children: Child shows both.",
+        "Step 2. Teacher: Ask what makes a car go faster. Children: Child says a bigger push.",
+        "Step 3. Teacher: Ask the child to test one object with a magnet. Children: Child tests and says what happens.",
+        "Step 4. Teacher: Record answers. Children: Child tells what they found."
+      ],
+      "practical": {
+        "title": "Force check",
+        "steps": [
+          "Show a push.",
+          "Show a pull.",
+          "Test with a magnet."
+        ],
+        "safety": "The teacher handles magnets and counts them at the end."
+      },
+      "differentiation": {
+        "support": "Show a push with a helper.",
+        "extension": "Ask the child to teach a friend about magnets."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says push or pull; links push size to speed; predicts and tests with a magnet; sorts into two groups.",
+        "questions": [
+          {
+            "question": "Name a force.",
+            "expected": "A push or a pull."
+          },
+          {
+            "question": "Name something magnetic.",
+            "expected": "A paper clip."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows pushes and pulls",
+        "Knows magnets"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about pushes, pulls and magnets.",
+      "teacherReflection": [
+        "Which children could show \"show that they know pushes, pulls, speed and magnets\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Forces and magnets"
+        ]
+      },
+      "activities": [
+        "Force check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

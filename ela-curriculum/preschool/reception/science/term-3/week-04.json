@@ -1,0 +1,606 @@
+{
+  "id": "ELA-PS-REC-SCI-T3-W04",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 3,
+  "week": 4,
+  "title": "Sound",
+  "topic": "Sound",
+  "subtopics": [
+    "Making sounds",
+    "Loud and quiet, high and low",
+    "Sound travels"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will make sounds in different ways and feel vibrations.",
+    "Children will describe sounds as loud or quiet and high or low and say that sound travels."
+  ],
+  "vocabulary": [
+    "sound",
+    "loud",
+    "quiet",
+    "high",
+    "low",
+    "vibrate"
+  ],
+  "content": "Making sounds, loud and quiet, high and low sounds and how sound travels.",
+  "teachingActivities": "Teach that sounds are made when things vibrate and that we hear with our ears; use drums, rice shakers, rulers, rubber bands on boxes and voices, all at a gentle level; no loud sounds near ears; show that a drum skin trembles when it makes sound using a few grains of rice on top; teach loud and quiet, high and low, and that sound travels through air and gets quieter with distance; remind children that very loud sound can hurt ears.",
+  "learnerActivities": "Make sounds, change loud and quiet and high and low and say that sound travels to our ears.",
+  "resources": [
+    "A drum",
+    "Rice or lentils",
+    "Rubber bands and a box",
+    "Rulers",
+    "Bottles with different water levels",
+    "Shakers",
+    "A cardboard tube"
+  ],
+  "assessment": "Observe whether each child makes a sound in two ways, says loud or quiet and high or low and explains that sound travels.",
+  "expectedOutcomes": [
+    "Makes and describes sounds.",
+    "Says that sounds are made by vibrations."
+  ],
+  "crossCurricular": [
+    "Literacy: sound words",
+    "Numeracy: patterns of beats",
+    "Social Habits: listening and being quiet"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T3-W04-D01",
+      "title": "Making sounds",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Sound",
+      "subtopic": "Making sounds",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will make sounds by hitting, plucking, shaking and blowing and feel a vibration."
+      ],
+      "successCriteria": [
+        "Makes a sound in two ways",
+        "Feels a vibration"
+      ],
+      "previousKnowledge": "Children know light and shadows and have explored forces and movement.",
+      "vocabulary": [
+        "sound",
+        "loud",
+        "quiet",
+        "high",
+        "low",
+        "vibrate"
+      ],
+      "resources": [
+        "A drum",
+        "Rice grains",
+        "A box with a rubber band",
+        "A shaker"
+      ],
+      "starter": "Say \"Put your hand on your throat and hum. What do you feel? That shaking is called a vibration.\"",
+      "teacherActivities": [
+        "Ask children to hum with a hand on the throat.",
+        "Put rice grains on the drum and tap it softly.",
+        "Pluck a rubber band on a box and watch it shake.",
+        "Say sounds are made when things shake."
+      ],
+      "learnerActivities": [
+        "Children hum and feel the shaking.",
+        "Children watch the rice jump.",
+        "Children watch the band shake.",
+        "Children say sounds come from shaking."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask children to hum with a hand on the throat. Children: Children hum and feel the shaking.",
+        "Step 2. Teacher: Put rice grains on the drum and tap it softly. Children: Children watch the rice jump.",
+        "Step 3. Teacher: Pluck a rubber band on a box and watch it shake. Children: Children watch the band shake.",
+        "Step 4. Teacher: Say sounds are made when things shake. Children: Children say sounds come from shaking."
+      ],
+      "practical": {
+        "title": "Sound makers",
+        "steps": [
+          "Tap the drum gently.",
+          "Pluck the rubber band.",
+          "Feel the shaking."
+        ],
+        "safety": "Keep all sounds gentle and never near ears. The teacher holds the rubber band box and children keep rice off the floor."
+      },
+      "differentiation": {
+        "support": "Tap the drum with a helper.",
+        "extension": "Ask the child to find another way to make a sound."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What makes a sound?",
+            "expected": "Something that shakes."
+          },
+          {
+            "question": "What do we hear with?",
+            "expected": "Our ears."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes sounds",
+        "Says sounds come from shaking"
+      ],
+      "conclusion": "Hum goodbye softly.",
+      "homeConnection": "Make three sounds at home in different ways.",
+      "teacherReflection": [
+        "Which children could show \"make sounds by hitting, plucking, shaking and blowing and feel a vibration\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SOUND",
+          "SHAKE"
+        ],
+        "pictures": [
+          "A drum with rice"
+        ]
+      },
+      "activities": [
+        "Sound makers"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W04-D02",
+      "title": "Loud, quiet, high and low",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Sound",
+      "subtopic": "Loud and quiet, high and low",
+      "dayType": "explore",
+      "objectives": [
+        "Children will change a sound to be loud or quiet and high or low."
+      ],
+      "successCriteria": [
+        "Makes a sound loud and quiet",
+        "Makes a high and a low sound"
+      ],
+      "previousKnowledge": "Children know light and shadows and have explored forces and movement.",
+      "vocabulary": [
+        "sound",
+        "loud",
+        "quiet",
+        "high",
+        "low",
+        "vibrate"
+      ],
+      "resources": [
+        "A drum",
+        "A ruler on the table edge",
+        "Bottles with different water levels and a spoon",
+        "A shaker"
+      ],
+      "starter": "Say \"Listen to me tap the drum. Now listen again. What is different?\"",
+      "teacherActivities": [
+        "Tap the drum softly and then a little harder.",
+        "Make a long and a short ruler twang.",
+        "Tap bottles with different amounts of water.",
+        "Make a sound pattern with loud and quiet."
+      ],
+      "learnerActivities": [
+        "Children say quiet and loud.",
+        "Children say high and low.",
+        "Children say which is high and low.",
+        "Children copy a pattern."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Tap the drum softly and then a little harder. Children: Children say quiet and loud.",
+        "Step 2. Teacher: Make a long and a short ruler twang. Children: Children say high and low.",
+        "Step 3. Teacher: Tap bottles with different amounts of water. Children: Children say which is high and low.",
+        "Step 4. Teacher: Make a sound pattern with loud and quiet. Children: Children copy a pattern."
+      ],
+      "practical": {
+        "title": "Change the sound",
+        "steps": [
+          "Tap softly then harder.",
+          "Twang the ruler.",
+          "Say high or low."
+        ],
+        "safety": "Keep all sounds at a gentle level and never loud near ears. Wipe up water spills and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Tap softly with a helper.",
+        "extension": "Ask the child to put three bottles in order from low to high."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we make a loud sound?",
+            "expected": "Hit harder."
+          },
+          {
+            "question": "Name a high sound.",
+            "expected": "A whistle or a bird."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Changes sounds",
+        "Says loud, quiet, high or low"
+      ],
+      "conclusion": "Whisper goodbye.",
+      "homeConnection": "Make a high and a low sound at home with cups.",
+      "teacherReflection": [
+        "Which children could show \"change a sound to be loud or quiet and high or low\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LOUD",
+          "QUIET",
+          "HIGH",
+          "LOW"
+        ],
+        "pictures": [
+          "Bottles with water"
+        ]
+      },
+      "activities": [
+        "Change the sound"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W04-D03",
+      "title": "Sound travels",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Sound",
+      "subtopic": "Sound travels",
+      "dayType": "practise",
+      "objectives": [
+        "Children will find that sound travels and gets quieter further away."
+      ],
+      "successCriteria": [
+        "Says sound travels to our ears",
+        "Says it is quieter far away"
+      ],
+      "previousKnowledge": "Children know light and shadows and have explored forces and movement.",
+      "vocabulary": [
+        "sound",
+        "loud",
+        "quiet",
+        "high",
+        "low",
+        "vibrate"
+      ],
+      "resources": [
+        "A bell",
+        "A cardboard tube",
+        "A long hall space",
+        "A tape line"
+      ],
+      "starter": "Say \"I will ring the bell far away and then close. When is it louder? Listen carefully.\"",
+      "teacherActivities": [
+        "Ring the bell at three distances and ask which is loudest.",
+        "Explain that sound travels through the air to our ears.",
+        "Listen through a cardboard tube and compare.",
+        "Play a game of listening from different places."
+      ],
+      "learnerActivities": [
+        "Children say it is loudest when close.",
+        "Children say sound travels.",
+        "Children listen with a tube.",
+        "Children say where the sound came from."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ring the bell at three distances and ask which is loudest. Children: Children say it is loudest when close.",
+        "Step 2. Teacher: Explain that sound travels through the air to our ears. Children: Children say sound travels.",
+        "Step 3. Teacher: Listen through a cardboard tube and compare. Children: Children listen with a tube.",
+        "Step 4. Teacher: Play a game of listening from different places. Children: Children say where the sound came from."
+      ],
+      "practical": {
+        "title": "Listening game",
+        "steps": [
+          "Stand still and listen.",
+          "Say when it is loudest.",
+          "Say how sound reaches us."
+        ],
+        "safety": "Keep the bell soft and never ring it near ears. Children stay in a line and the hall floor is kept clear."
+      },
+      "differentiation": {
+        "support": "Listen to the bell with a helper.",
+        "extension": "Ask the child to find the quietest place in the room."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where is the sound loudest?",
+            "expected": "Close to the sound."
+          },
+          {
+            "question": "How does sound get to our ears?",
+            "expected": "It travels through the air."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says sound travels",
+        "Compares loud and quiet"
+      ],
+      "conclusion": "Say goodbye in a whisper.",
+      "homeConnection": "Listen for sounds far and near at home.",
+      "teacherReflection": [
+        "Which children could show \"find that sound travels and gets quieter further away\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TRAVEL"
+        ],
+        "pictures": [
+          "A bell and a tube"
+        ]
+      },
+      "activities": [
+        "Listening game"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W04-D04",
+      "title": "Sound band",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Sound",
+      "subtopic": "Making sounds",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make musical instruments and use loud, quiet, high and low sounds in a band."
+      ],
+      "successCriteria": [
+        "Makes an instrument",
+        "Plays loud, quiet, high and low"
+      ],
+      "previousKnowledge": "Children know light and shadows and have explored forces and movement.",
+      "vocabulary": [
+        "sound",
+        "loud",
+        "quiet",
+        "high",
+        "low",
+        "vibrate"
+      ],
+      "resources": [
+        "Boxes and rubber bands",
+        "Bottle shakers with rice",
+        "Drums",
+        "Cards for loud and quiet"
+      ],
+      "starter": "Say \"We are going to make a sound band. We need instruments and a plan for loud and quiet.\"",
+      "teacherActivities": [
+        "Show the materials and help children make a shaker or drum.",
+        "Show the loud and quiet cards for the band to follow.",
+        "Play the band together.",
+        "Talk about what sounds we liked and why."
+      ],
+      "learnerActivities": [
+        "Children make an instrument.",
+        "Children follow the cards.",
+        "Children play together.",
+        "Children say what they liked."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the materials and help children make a shaker or drum. Children: Children make an instrument.",
+        "Step 2. Teacher: Show the loud and quiet cards for the band to follow. Children: Children follow the cards.",
+        "Step 3. Teacher: Play the band together. Children: Children play together.",
+        "Step 4. Teacher: Talk about what sounds we liked and why. Children: Children say what they liked."
+      ],
+      "practical": {
+        "title": "Sound band",
+        "steps": [
+          "Make an instrument.",
+          "Play with the band.",
+          "Follow loud and quiet."
+        ],
+        "safety": "Keep the sound gentle and never loud near ears. The teacher seals bottle lids and checks rice cannot spill."
+      },
+      "differentiation": {
+        "support": "Play an instrument with a helper.",
+        "extension": "Ask the child to lead the band."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What instrument did you make?",
+            "expected": "A shaker or a drum."
+          },
+          {
+            "question": "How do we play quietly?",
+            "expected": "Tap gently."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes instruments",
+        "Plays with control"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Make music at home with safe things.",
+      "teacherReflection": [
+        "Which children could show \"make musical instruments and use loud, quiet, high and low sounds in a band\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BAND"
+        ],
+        "pictures": [
+          "Children in a sound band"
+        ]
+      },
+      "activities": [
+        "Sound band"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W04-D05",
+      "title": "Week 4 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Sound",
+      "subtopic": "Sound travels",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they understand how sounds are made and changed."
+      ],
+      "successCriteria": [
+        "Makes sounds in two ways",
+        "Says loud, quiet, high or low"
+      ],
+      "previousKnowledge": "Children know light and shadows and have explored forces and movement.",
+      "vocabulary": [
+        "sound",
+        "loud",
+        "quiet",
+        "high",
+        "low",
+        "vibrate"
+      ],
+      "resources": [
+        "A drum",
+        "Bottles",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we became sound scientists. Show me what you can do with sound.\"",
+      "teacherActivities": [
+        "Ask the child to make a sound in two ways.",
+        "Ask the child to make a loud and a quiet sound.",
+        "Ask how sound gets to our ears.",
+        "Record answers."
+      ],
+      "learnerActivities": [
+        "Child makes a sound in two ways.",
+        "Child makes both sounds.",
+        "Child says it travels through the air.",
+        "Child says one thing they learnt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to make a sound in two ways. Children: Child makes a sound in two ways.",
+        "Step 2. Teacher: Ask the child to make a loud and a quiet sound. Children: Child makes both sounds.",
+        "Step 3. Teacher: Ask how sound gets to our ears. Children: Child says it travels through the air.",
+        "Step 4. Teacher: Record answers. Children: Child says one thing they learnt."
+      ],
+      "practical": {
+        "title": "Sound check",
+        "steps": [
+          "Make a sound.",
+          "Change it.",
+          "Say how it travels."
+        ],
+        "safety": "Keep all sounds gentle."
+      },
+      "differentiation": {
+        "support": "Make a sound with a helper.",
+        "extension": "Ask the child to teach a friend about sounds."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: makes a sound in two ways; changes loud and quiet and high and low; says sound travels; says loud sound can hurt ears.",
+        "questions": [
+          {
+            "question": "What makes a sound?",
+            "expected": "Shaking."
+          },
+          {
+            "question": "Is a whisper loud?",
+            "expected": "No it is quiet."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows how sounds are made",
+        "Changes sounds"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about sound.",
+      "teacherReflection": [
+        "Which children could show \"show they understand how sounds are made and changed\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Children with instruments"
+        ]
+      },
+      "activities": [
+        "Sound check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

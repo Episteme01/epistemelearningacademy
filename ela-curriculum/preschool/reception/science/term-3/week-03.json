@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-REC-SCI-T3-W03",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 3,
+  "week": 3,
+  "title": "Light and shadows",
+  "topic": "Light",
+  "subtopics": [
+    "Sources of light",
+    "Making shadows",
+    "Shadows change in a day"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name sources of light and say that we need light to see.",
+    "Children will make shadows and notice how they change."
+  ],
+  "vocabulary": [
+    "light",
+    "dark",
+    "shadow",
+    "torch",
+    "Sun",
+    "block"
+  ],
+  "content": "Sources of light, making shadows and how shadows change in a day.",
+  "teachingActivities": "Teach that we see because light enters our eyes and that light comes from sources such as the Sun, a torch, a candle flame and a lamp; never look at the Sun and never shine any torch into eyes; only the teacher uses a battery torch; never use matches, candles or mains lamps with children; make shadows with a torch or in sunlight on the playground, with children facing away from the Sun; show that opaque things make shadows and that shadows get longer or shorter and move across the day.",
+  "learnerActivities": "Name light sources, make shadows and say that shadows change during the day.",
+  "resources": [
+    "A battery torch for the teacher",
+    "Opaque, transparent and translucent items",
+    "A white wall or sheet",
+    "Chalk for the playground",
+    "Puppets on sticks",
+    "Picture cards of light sources"
+  ],
+  "assessment": "Observe whether each child names a light source, makes a shadow and says that a shadow changes in size during the day.",
+  "expectedOutcomes": [
+    "Names sources of light.",
+    "Makes and describes shadows."
+  ],
+  "crossCurricular": [
+    "Literacy: describing words",
+    "Numeracy: measuring shadows",
+    "Social Habits: safe use of sunlight"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T3-W03-D01",
+      "title": "Where light comes from",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 3,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Light",
+      "subtopic": "Sources of light",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name sources of light and say that we need light to see."
+      ],
+      "successCriteria": [
+        "Names two sources of light",
+        "Says the Sun is a source of light"
+      ],
+      "previousKnowledge": "Children know forces, ramps and wheels and can test fairly.",
+      "vocabulary": [
+        "light",
+        "dark",
+        "shadow",
+        "torch",
+        "Sun",
+        "block"
+      ],
+      "resources": [
+        "A battery torch used by the teacher",
+        "Picture cards of the Sun, a torch, a lamp and a mirror",
+        "A dark box"
+      ],
+      "starter": "Say \"Turn off the light and cover the window. Can we see well? Now I will switch on a torch.\"",
+      "teacherActivities": [
+        "Dim the room and ask what happens to what we can see.",
+        "Switch on the torch and shine it on an object.",
+        "Show picture cards and sort which make their own light.",
+        "Remind children never to look at the Sun or a torch beam."
+      ],
+      "learnerActivities": [
+        "Children say it is hard to see.",
+        "Children say they can now see the object.",
+        "Children sort light sources and not sources.",
+        "Children say the safety rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Dim the room and ask what happens to what we can see. Children: Children say it is hard to see.",
+        "Step 2. Teacher: Switch on the torch and shine it on an object. Children: Children say they can now see the object.",
+        "Step 3. Teacher: Show picture cards and sort which make their own light. Children: Children sort light sources and not sources.",
+        "Step 4. Teacher: Remind children never to look at the Sun or a torch beam. Children: Children say the safety rule."
+      ],
+      "practical": {
+        "title": "Light sources",
+        "steps": [
+          "Look at the card.",
+          "Say if it makes light.",
+          "Sort it into a group."
+        ],
+        "safety": "Only the teacher holds the torch and never shines it into faces. Never look at the Sun, even with a magnifier."
+      },
+      "differentiation": {
+        "support": "Point to the torch light with a helper.",
+        "extension": "Ask the child to find three sources of light at home."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a light source.",
+            "expected": "The Sun or a torch."
+          },
+          {
+            "question": "Do we need light to see?",
+            "expected": "Yes we do."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names light sources",
+        "Says we need light to see"
+      ],
+      "conclusion": "Wave goodbye with sunshine arms.",
+      "homeConnection": "Find light sources in your home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"name sources of light and say that we need light to see\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "LIGHT",
+          "SUN"
+        ],
+        "pictures": [
+          "The Sun and a torch"
+        ]
+      },
+      "activities": [
+        "Light sources"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W03-D02",
+      "title": "Making shadows",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 3,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Light",
+      "subtopic": "Making shadows",
+      "dayType": "explore",
+      "objectives": [
+        "Children will make a shadow and say what is needed to make one."
+      ],
+      "successCriteria": [
+        "Makes a shadow",
+        "Says light and an object make a shadow"
+      ],
+      "previousKnowledge": "Children know forces, ramps and wheels and can test fairly.",
+      "vocabulary": [
+        "light",
+        "dark",
+        "shadow",
+        "torch",
+        "Sun",
+        "block"
+      ],
+      "resources": [
+        "A teacher torch",
+        "A white wall or sheet",
+        "Puppets on sticks",
+        "Opaque, see-through and thin items"
+      ],
+      "starter": "Say \"Watch the wall. I will hold up a puppet in the torch light. What can you see?\"",
+      "teacherActivities": [
+        "Hold a puppet in the beam and show the shadow on the wall.",
+        "Ask what is needed to make a shadow.",
+        "Test thick, thin and clear things and see which make shadows.",
+        "Let children make shadows with their hands in turn."
+      ],
+      "learnerActivities": [
+        "Children say they can see a shadow.",
+        "Children say light and an object.",
+        "Children say which make a shadow.",
+        "Children make a shadow with their hands."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Hold a puppet in the beam and show the shadow on the wall. Children: Children say they can see a shadow.",
+        "Step 2. Teacher: Ask what is needed to make a shadow. Children: Children say light and an object.",
+        "Step 3. Teacher: Test thick, thin and clear things and see which make shadows. Children: Children say which make a shadow.",
+        "Step 4. Teacher: Let children make shadows with their hands in turn. Children: Children make a shadow with their hands."
+      ],
+      "practical": {
+        "title": "Shadow play",
+        "steps": [
+          "Hold up the puppet.",
+          "Look at the wall.",
+          "Say what makes a shadow."
+        ],
+        "safety": "The teacher holds the torch and does not point it at eyes. Children stay seated in rows and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Make a hand shadow with a helper.",
+        "extension": "Ask the child to make a shadow bigger and smaller."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What makes a shadow?",
+            "expected": "Light and an object."
+          },
+          {
+            "question": "Does clear plastic make a strong shadow?",
+            "expected": "No it does not."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes shadows",
+        "Explains what makes a shadow"
+      ],
+      "conclusion": "Wave a shadow goodbye.",
+      "homeConnection": "Make a shadow at home with a torch and a toy.",
+      "teacherReflection": [
+        "Which children could show \"make a shadow and say what is needed to make one\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHADOW"
+        ],
+        "pictures": [
+          "A puppet shadow"
+        ]
+      },
+      "activities": [
+        "Shadow play"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W03-D03",
+      "title": "Shadows change",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 3,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Light",
+      "subtopic": "Shadows change in a day",
+      "dayType": "practise",
+      "objectives": [
+        "Children will notice that shadows change in length and place during the day."
+      ],
+      "successCriteria": [
+        "Marks a shadow with chalk",
+        "Says it changes"
+      ],
+      "previousKnowledge": "Children know forces, ramps and wheels and can test fairly.",
+      "vocabulary": [
+        "light",
+        "dark",
+        "shadow",
+        "torch",
+        "Sun",
+        "block"
+      ],
+      "resources": [
+        "Chalk",
+        "A tall stick placed in a base by the teacher",
+        "A sunny playground",
+        "A chart"
+      ],
+      "starter": "Say \"In the morning your shadow is long. What will it be like at midday? Let us find out. Remember we do not look at the Sun.\"",
+      "teacherActivities": [
+        "Mark the shadow of a stick or child in the morning with chalk.",
+        "Return later and mark the new shadow.",
+        "Compare the marks and talk about length and place.",
+        "Say that the Sun moves across the sky so shadows change."
+      ],
+      "learnerActivities": [
+        "Children help to mark the shadow.",
+        "Children see the new shadow.",
+        "Children say the shadow moved and changed.",
+        "Children say the Sun moves and so do shadows."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Mark the shadow of a stick or child in the morning with chalk. Children: Children help to mark the shadow.",
+        "Step 2. Teacher: Return later and mark the new shadow. Children: Children see the new shadow.",
+        "Step 3. Teacher: Compare the marks and talk about length and place. Children: Children say the shadow moved and changed.",
+        "Step 4. Teacher: Say that the Sun moves across the sky so shadows change. Children: Children say the Sun moves and so do shadows."
+      ],
+      "practical": {
+        "title": "Shadow marks",
+        "steps": [
+          "Stand with your back to the Sun.",
+          "Mark the shadow.",
+          "Compare it later."
+        ],
+        "safety": "Children never look at the Sun, stand with their back to it and wear hats on bright days. Drink water and stay in the shade between checks."
+      },
+      "differentiation": {
+        "support": "Mark a shadow with a helper.",
+        "extension": "Ask the child to predict where the shadow will be next."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "When is a shadow longest?",
+            "expected": "In the morning and evening."
+          },
+          {
+            "question": "Why does the shadow move?",
+            "expected": "The Sun moves."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Notices shadow changes",
+        "Marks shadows"
+      ],
+      "conclusion": "Go into the shade and say goodbye.",
+      "homeConnection": "Look at your shadow at different times of day.",
+      "teacherReflection": [
+        "Which children could show \"notice that shadows change in length and place during the day\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SHADOWS MOVE"
+        ],
+        "pictures": [
+          "Chalk shadow marks"
+        ]
+      },
+      "activities": [
+        "Shadow marks"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W03-D04",
+      "title": "Shadow puppet show",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 3,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Light",
+      "subtopic": "Making shadows",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a shadow puppet and use it in a short show."
+      ],
+      "successCriteria": [
+        "Makes a shadow puppet",
+        "Uses a torch beam to make a show"
+      ],
+      "previousKnowledge": "Children know forces, ramps and wheels and can test fairly.",
+      "vocabulary": [
+        "light",
+        "dark",
+        "shadow",
+        "torch",
+        "Sun",
+        "block"
+      ],
+      "resources": [
+        "Card and sticks",
+        "Crayons",
+        "A sheet and teacher torch",
+        "Chairs for the audience"
+      ],
+      "starter": "Say \"Today we make a shadow puppet show. A puppet needs to block the light to make a shadow.\"",
+      "teacherActivities": [
+        "Show how to cut and use a dark card puppet.",
+        "Help children draw and make a puppet shape.",
+        "Perform short shows behind the sheet with the teacher torch.",
+        "Ask the audience what they noticed about the shadows."
+      ],
+      "learnerActivities": [
+        "Children watch and plan a puppet.",
+        "Children make a puppet.",
+        "Children act their puppet.",
+        "Children say what they noticed."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to cut and use a dark card puppet. Children: Children watch and plan a puppet.",
+        "Step 2. Teacher: Help children draw and make a puppet shape. Children: Children make a puppet.",
+        "Step 3. Teacher: Perform short shows behind the sheet with the teacher torch. Children: Children act their puppet.",
+        "Step 4. Teacher: Ask the audience what they noticed about the shadows. Children: Children say what they noticed."
+      ],
+      "practical": {
+        "title": "Puppet show",
+        "steps": [
+          "Make a puppet.",
+          "Hold it in the light.",
+          "Tell the audience what you made."
+        ],
+        "safety": "The teacher cuts the card and holds the torch. No torch beam is shone at faces and the sheet is kept away from the torch."
+      },
+      "differentiation": {
+        "support": "Make a simple puppet with a helper.",
+        "extension": "Ask the child to make shadows of different sizes."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why does the puppet make a shadow?",
+            "expected": "It blocks the light."
+          },
+          {
+            "question": "What did the audience see?",
+            "expected": "A shadow on the sheet."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes shadow puppets",
+        "Explains how shadows form"
+      ],
+      "conclusion": "Wave goodbye with a bow.",
+      "homeConnection": "Make a shadow story at home with a lamp and an adult.",
+      "teacherReflection": [
+        "Which children could show \"make a shadow puppet and use it in a short show\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "PUPPETS"
+        ],
+        "pictures": [
+          "A shadow show"
+        ]
+      },
+      "activities": [
+        "Puppet show"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W03-D05",
+      "title": "Week 3 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 3,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Light",
+      "subtopic": "Shadows change in a day",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they know about light sources and shadows."
+      ],
+      "successCriteria": [
+        "Names a light source",
+        "Says shadows change"
+      ],
+      "previousKnowledge": "Children know forces, ramps and wheels and can test fairly.",
+      "vocabulary": [
+        "light",
+        "dark",
+        "shadow",
+        "torch",
+        "Sun",
+        "block"
+      ],
+      "resources": [
+        "Picture cards",
+        "A torch used by the teacher",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about light and shadows. Show me what you know.\"",
+      "teacherActivities": [
+        "Ask the child to name two light sources.",
+        "Ask what is needed to make a shadow.",
+        "Ask what happens to a shadow in a day.",
+        "Record answers."
+      ],
+      "learnerActivities": [
+        "Child names two sources.",
+        "Child says light and an object.",
+        "Child says it changes length and place.",
+        "Child says the safety rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to name two light sources. Children: Child names two sources.",
+        "Step 2. Teacher: Ask what is needed to make a shadow. Children: Child says light and an object.",
+        "Step 3. Teacher: Ask what happens to a shadow in a day. Children: Child says it changes length and place.",
+        "Step 4. Teacher: Record answers. Children: Child says the safety rule."
+      ],
+      "practical": {
+        "title": "Light check",
+        "steps": [
+          "Name a light source.",
+          "Make a shadow.",
+          "Say a safety rule."
+        ],
+        "safety": "The teacher holds the torch and no one looks at the Sun."
+      },
+      "differentiation": {
+        "support": "Make a shadow with a helper.",
+        "extension": "Ask the child to teach a friend about shadows."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names light sources; makes a shadow; says a shadow changes through the day; says the safety rule about the Sun.",
+        "questions": [
+          {
+            "question": "Name a source of light.",
+            "expected": "The Sun."
+          },
+          {
+            "question": "Why can we not look at the Sun?",
+            "expected": "It hurts our eyes."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows light sources",
+        "Knows shadows change"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about light and shadows.",
+      "teacherReflection": [
+        "Which children could show \"show they know about light sources and shadows\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Light and shadow"
+        ]
+      },
+      "activities": [
+        "Light check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

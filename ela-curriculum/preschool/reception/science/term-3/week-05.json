@@ -1,0 +1,601 @@
+{
+  "id": "ELA-PS-REC-SCI-T3-W05",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 3,
+  "week": 5,
+  "title": "Fair test challenge",
+  "topic": "Consolidation",
+  "subtopics": [
+    "Choosing a question",
+    "Doing a fair test",
+    "Telling what we found"
+  ],
+  "weekType": "consolidation",
+  "objectives": [
+    "Children will choose a question to test and plan how to make it fair.",
+    "Children will do the test and tell what they found."
+  ],
+  "vocabulary": [
+    "question",
+    "fair",
+    "test",
+    "result",
+    "predict",
+    "compare"
+  ],
+  "content": "Choosing a question, doing a fair test and telling what we found.",
+  "teachingActivities": "Use this consolidation week for a full investigation from question to report; offer a choice of safe questions such as which ramp makes the car go furthest, which material is best for a boat or which surface slows a car; remind children of the fair test frame of change one thing and keep the rest the same; let groups choose roles for asking, measuring and recording; stress that any result is a good result when the test was fair.",
+  "learnerActivities": "Choose a question, do a fair test and share what we found.",
+  "resources": [
+    "Toy cars and ramps",
+    "Foil and paper boats and a basin of water",
+    "Strips for measuring",
+    "Cubes",
+    "Record sheets",
+    "A fair test frame",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child chooses a question, keeps the test fair and reports what they found with a drawing and sentence.",
+  "expectedOutcomes": [
+    "Chooses a question and plans a fair test.",
+    "Records and explains results."
+  ],
+  "crossCurricular": [
+    "Literacy: question and report sentences",
+    "Numeracy: measuring and comparing",
+    "Social Habits: working as a team"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T3-W05-D01",
+      "title": "Choose our question",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 5,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Choosing a question",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will choose a question they can test with things in the classroom."
+      ],
+      "successCriteria": [
+        "Chooses a testable question",
+        "Says what to change"
+      ],
+      "previousKnowledge": "Children have learnt about forces, light and sound and can plan and carry out fair tests.",
+      "vocabulary": [
+        "question",
+        "fair",
+        "test",
+        "result",
+        "predict",
+        "compare"
+      ],
+      "resources": [
+        "Question cards",
+        "Toy cars and ramps",
+        "A basin and boats",
+        "A fair test frame"
+      ],
+      "starter": "Say \"Scientists start with a question. Here are some questions we can test. Which would you like to find out?\"",
+      "teacherActivities": [
+        "Show the question cards and read each one.",
+        "Ask groups to choose a question they can test safely.",
+        "Ask what the group will change and what will stay the same.",
+        "Write the question on the group card."
+      ],
+      "learnerActivities": [
+        "Children listen and say what each asks.",
+        "Groups choose a question.",
+        "Groups say what to change and keep.",
+        "Groups copy or say their question."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the question cards and read each one. Children: Children listen and say what each asks.",
+        "Step 2. Teacher: Ask groups to choose a question they can test safely. Children: Groups choose a question.",
+        "Step 3. Teacher: Ask what the group will change and what will stay the same. Children: Groups say what to change and keep.",
+        "Step 4. Teacher: Write the question on the group card. Children: Groups copy or say their question."
+      ],
+      "practical": {
+        "title": "Our question",
+        "steps": [
+          "Look at the questions.",
+          "Choose one.",
+          "Say what to change."
+        ],
+        "safety": "All questions must be safe and use water only with an adult at the basin and a mopped floor. Keep ramps low and steady."
+      },
+      "differentiation": {
+        "support": "Choose a question with a helper.",
+        "extension": "Ask the child to make up a new question."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is your question?",
+            "expected": "Their group question."
+          },
+          {
+            "question": "What will you change?",
+            "expected": "One thing only."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Chooses a question",
+        "Plans a fair test"
+      ],
+      "conclusion": "Say we are ready and goodbye.",
+      "homeConnection": "Think of a question about something at home.",
+      "teacherReflection": [
+        "Which children could show \"choose a question they can test with things in the classroom\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "QUESTION"
+        ],
+        "pictures": [
+          "A question card"
+        ]
+      },
+      "activities": [
+        "Our question"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W05-D02",
+      "title": "Doing our test",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 5,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Doing a fair test",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will carry out their fair test and record the results."
+      ],
+      "successCriteria": [
+        "Keeps the test fair",
+        "Records results"
+      ],
+      "previousKnowledge": "Children have learnt about forces, light and sound and can plan and carry out fair tests.",
+      "vocabulary": [
+        "question",
+        "fair",
+        "test",
+        "result",
+        "predict",
+        "compare"
+      ],
+      "resources": [
+        "Ramps, cars and strips",
+        "Basin and boats",
+        "Counters",
+        "Record sheets"
+      ],
+      "starter": "Say \"Now we carry out our test. Remember to change only one thing and keep everything else the same.\"",
+      "teacherActivities": [
+        "Ask groups to set up the test and check it is fair.",
+        "Let groups do the test and measure what happens.",
+        "Ask groups to record results by drawing, counting or tallying.",
+        "Repeat the test once to check."
+      ],
+      "learnerActivities": [
+        "Groups check the test is fair.",
+        "Groups do the test and measure.",
+        "Groups record the results.",
+        "Groups repeat the test."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask groups to set up the test and check it is fair. Children: Groups check the test is fair.",
+        "Step 2. Teacher: Let groups do the test and measure what happens. Children: Groups do the test and measure.",
+        "Step 3. Teacher: Ask groups to record results by drawing, counting or tallying. Children: Groups record the results.",
+        "Step 4. Teacher: Repeat the test once to check. Children: Groups repeat the test."
+      ],
+      "practical": {
+        "title": "Fair test",
+        "steps": [
+          "Set up the test.",
+          "Do the test fairly.",
+          "Record what happens."
+        ],
+        "safety": "An adult is at the water basin and spills are mopped. Ramps stay low and floors clear and children wash hands after."
+      },
+      "differentiation": {
+        "support": "Do one part of the test with a helper.",
+        "extension": "Ask the child to find the part of the test that could be unfair."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you keep the same?",
+            "expected": "The ramp or the car."
+          },
+          {
+            "question": "What did you record?",
+            "expected": "The result of the test."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Keeps a test fair",
+        "Records results"
+      ],
+      "conclusion": "Tidy up and say goodbye.",
+      "homeConnection": "Do a test at home with a toy.",
+      "teacherReflection": [
+        "Which children could show \"carry out their fair test and record the results\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TEST"
+        ],
+        "pictures": [
+          "Children testing"
+        ]
+      },
+      "activities": [
+        "Fair test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W05-D03",
+      "title": "What we found",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 5,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Telling what we found",
+      "dayType": "consolidate",
+      "objectives": [
+        "Children will share their findings using a drawing and a sentence."
+      ],
+      "successCriteria": [
+        "Shares a finding",
+        "Uses a result to answer a question"
+      ],
+      "previousKnowledge": "Children have learnt about forces, light and sound and can plan and carry out fair tests.",
+      "vocabulary": [
+        "question",
+        "fair",
+        "test",
+        "result",
+        "predict",
+        "compare"
+      ],
+      "resources": [
+        "Record sheets",
+        "Crayons",
+        "Large paper"
+      ],
+      "starter": "Say \"Scientists share their results. What did you find out and what did you learn?\"",
+      "teacherActivities": [
+        "Ask each group to look at their record and answer their question.",
+        "Help children make a poster with a drawing and a sentence.",
+        "Let groups present to the class.",
+        "Ask the class what they learnt from each group."
+      ],
+      "learnerActivities": [
+        "Groups answer their question.",
+        "Children draw their result.",
+        "Groups present to the class.",
+        "Children say what they learnt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask each group to look at their record and answer their question. Children: Groups answer their question.",
+        "Step 2. Teacher: Help children make a poster with a drawing and a sentence. Children: Children draw their result.",
+        "Step 3. Teacher: Let groups present to the class. Children: Groups present to the class.",
+        "Step 4. Teacher: Ask the class what they learnt from each group. Children: Children say what they learnt."
+      ],
+      "practical": {
+        "title": "Share findings",
+        "steps": [
+          "Look at the record.",
+          "Draw the result.",
+          "Say what you found."
+        ],
+        "safety": "Use crayons only and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Say what we found with a helper.",
+        "extension": "Ask the child to answer a question from the class."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you find out?",
+            "expected": "The answer to the question."
+          },
+          {
+            "question": "Was the test fair?",
+            "expected": "Yes because we changed one thing."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shares findings",
+        "Answers questions"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family what we found.",
+      "teacherReflection": [
+        "Which children could show \"share their findings using a drawing and a sentence\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WE FOUND"
+        ],
+        "pictures": [
+          "A science poster"
+        ]
+      },
+      "activities": [
+        "Share findings"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W05-D04",
+      "title": "A new challenge",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 5,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Choosing a question",
+      "dayType": "apply",
+      "objectives": [
+        "Children will plan a different test on their own and say how to make it fair."
+      ],
+      "successCriteria": [
+        "Plans a different test",
+        "Explains how it is fair"
+      ],
+      "previousKnowledge": "Children have learnt about forces, light and sound and can plan and carry out fair tests.",
+      "vocabulary": [
+        "question",
+        "fair",
+        "test",
+        "result",
+        "predict",
+        "compare"
+      ],
+      "resources": [
+        "Ramps and cars",
+        "Basin and boats",
+        "Magnets and a tray",
+        "Plan sheets"
+      ],
+      "starter": "Say \"Now you can be the scientist who plans. What new question will you test and how will you make it fair?\"",
+      "teacherActivities": [
+        "Show the plan sheet and say the questions to answer.",
+        "Let groups plan a new test and say what they change.",
+        "Ask groups to try a part of the test.",
+        "Ask groups to share their plan."
+      ],
+      "learnerActivities": [
+        "Children listen and say the sheet parts.",
+        "Groups plan a test.",
+        "Groups try part of the test.",
+        "Groups share their plan."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the plan sheet and say the questions to answer. Children: Children listen and say the sheet parts.",
+        "Step 2. Teacher: Let groups plan a new test and say what they change. Children: Groups plan a test.",
+        "Step 3. Teacher: Ask groups to try a part of the test. Children: Groups try part of the test.",
+        "Step 4. Teacher: Ask groups to share their plan. Children: Groups share their plan."
+      ],
+      "practical": {
+        "title": "Plan a test",
+        "steps": [
+          "Choose a question.",
+          "Say what to change.",
+          "Say what stays the same."
+        ],
+        "safety": "Water only with an adult at the basin. Magnets are used by the teacher only. Floors stay clear."
+      },
+      "differentiation": {
+        "support": "Plan with a helper using cards.",
+        "extension": "Ask the child to write the plan."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What will you change?",
+            "expected": "One thing."
+          },
+          {
+            "question": "What will stay the same?",
+            "expected": "The rest."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Plans a test",
+        "Explains fairness"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Plan a test at home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"plan a different test on their own and say how to make it fair\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MY PLAN"
+        ],
+        "pictures": [
+          "A plan sheet"
+        ]
+      },
+      "activities": [
+        "Plan a test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W05-D05",
+      "title": "Week 5 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 5,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Consolidation",
+      "subtopic": "Telling what we found",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they can plan, do and report a fair test."
+      ],
+      "successCriteria": [
+        "Plans a fair test",
+        "Reports a finding"
+      ],
+      "previousKnowledge": "Children have learnt about forces, light and sound and can plan and carry out fair tests.",
+      "vocabulary": [
+        "question",
+        "fair",
+        "test",
+        "result",
+        "predict",
+        "compare"
+      ],
+      "resources": [
+        "Plan sheet",
+        "Equipment",
+        "A checklist"
+      ],
+      "starter": "Say \"This week you did a full investigation. Show me what you can do as a scientist.\"",
+      "teacherActivities": [
+        "Ask the child to say a question.",
+        "Ask what they would change and keep the same.",
+        "Ask the child to share a result.",
+        "Record answers."
+      ],
+      "learnerActivities": [
+        "Child says a question.",
+        "Child says what to change and keep.",
+        "Child shares a result.",
+        "Child says if the test was fair."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say a question. Children: Child says a question.",
+        "Step 2. Teacher: Ask what they would change and keep the same. Children: Child says what to change and keep.",
+        "Step 3. Teacher: Ask the child to share a result. Children: Child shares a result.",
+        "Step 4. Teacher: Record answers. Children: Child says if the test was fair."
+      ],
+      "practical": {
+        "title": "Investigation check",
+        "steps": [
+          "Say your question.",
+          "Say how to make it fair.",
+          "Share what you found."
+        ],
+        "safety": "Use low ramps and clear floors. An adult is at any water."
+      },
+      "differentiation": {
+        "support": "Say a question with a helper.",
+        "extension": "Ask the child to teach a friend a fair test."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: chooses a question; keeps the test fair; measures or records; reports what they found.",
+        "questions": [
+          {
+            "question": "What makes a test fair?",
+            "expected": "Changing one thing."
+          },
+          {
+            "question": "What did you find?",
+            "expected": "The answer to the question."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Does a fair test",
+        "Reports findings"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about our investigation.",
+      "teacherReflection": [
+        "Which children could show \"show they can plan, do and report a fair test\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A scientist reporting"
+        ]
+      },
+      "activities": [
+        "Investigation check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

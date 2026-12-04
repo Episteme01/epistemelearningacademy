@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-REC-SCI-T3-W07",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 3,
+  "week": 7,
+  "title": "The Sun, Moon and day and night",
+  "topic": "Earth and sky",
+  "subtopics": [
+    "The Sun and daytime",
+    "The Moon and night",
+    "Day and night"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say that the Sun gives us light and warmth and that we never look at it directly.",
+    "Children will talk about the Moon and the order of day and night."
+  ],
+  "vocabulary": [
+    "Sun",
+    "Moon",
+    "day",
+    "night",
+    "star",
+    "sky"
+  ],
+  "content": "The Sun and daytime, the Moon and night and day and night.",
+  "teachingActivities": "Teach that the Sun is a star that gives us light and warmth and that we must never look at it directly; use pictures, a lamp or torch held by the teacher and a globe or ball to show day and night; the Moon is seen at night and sometimes in the day and changes shape; avoid scary language about the dark and keep night time positive; use real observations such as shadows, sunrise and sunset times and what we do in the day and night.",
+  "learnerActivities": "Say that the Sun gives light and warmth, the Moon shines at night and day and night happen as the Earth spins.",
+  "resources": [
+    "A globe or ball",
+    "A torch held by the teacher",
+    "Moon pictures",
+    "Day and night picture cards",
+    "Yellow and dark blue paper",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child says the Sun gives light and warmth, names the Moon and explains that day and night change.",
+  "expectedOutcomes": [
+    "Describes day and night.",
+    "States that we never look at the Sun."
+  ],
+  "crossCurricular": [
+    "Literacy: day and night words",
+    "Numeracy: sequencing the day",
+    "Social Habits: bedtime routines"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T3-W07-D01",
+      "title": "The Sun",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 7,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Earth and sky",
+      "subtopic": "The Sun and daytime",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that the Sun gives us light and warmth and that we must never look at it."
+      ],
+      "successCriteria": [
+        "Says the Sun gives light and warmth",
+        "Says never look at the Sun"
+      ],
+      "previousKnowledge": "Children know about light and shadows and have noticed the Sun in the sky.",
+      "vocabulary": [
+        "Sun",
+        "Moon",
+        "day",
+        "night",
+        "star",
+        "sky"
+      ],
+      "resources": [
+        "A picture of the Sun",
+        "A sun hat",
+        "A torch for the teacher",
+        "Yellow paper"
+      ],
+      "starter": "Say \"What do you feel when you stand in the Sun? The Sun gives light and warmth. But we must never look straight at it.\"",
+      "teacherActivities": [
+        "Show a picture of the Sun and ask what it does for us.",
+        "Talk about daytime and what we do when the Sun is up.",
+        "Say the safety rules: never look at the Sun, wear a hat and drink water.",
+        "Make a Sun picture with rays."
+      ],
+      "learnerActivities": [
+        "Children say it gives light and warmth.",
+        "Children say what we do in the day.",
+        "Children say the rules.",
+        "Children make a Sun picture."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture of the Sun and ask what it does for us. Children: Children say it gives light and warmth.",
+        "Step 2. Teacher: Talk about daytime and what we do when the Sun is up. Children: Children say what we do in the day.",
+        "Step 3. Teacher: Say the safety rules: never look at the Sun, wear a hat and drink water. Children: Children say the rules.",
+        "Step 4. Teacher: Make a Sun picture with rays. Children: Children make a Sun picture."
+      ],
+      "practical": {
+        "title": "Sun safety",
+        "steps": [
+          "Look at the picture.",
+          "Say what the Sun gives.",
+          "Say the safety rules."
+        ],
+        "safety": "Never look at the Sun, even with a magnifier or sunglasses. Wear hats and drink water outdoors and use crayons only for the picture."
+      },
+      "differentiation": {
+        "support": "Make a Sun picture with a helper.",
+        "extension": "Ask the child to say why the Sun matters to plants."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does the Sun give us?",
+            "expected": "Light and warmth."
+          },
+          {
+            "question": "What must we never do?",
+            "expected": "Look at the Sun."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says what the Sun gives",
+        "Says the safety rule"
+      ],
+      "conclusion": "Wave goodbye with sunshine arms.",
+      "homeConnection": "Tell someone at home how the Sun helps us.",
+      "teacherReflection": [
+        "Which children could show \"say that the Sun gives us light and warmth and that we must never look at it\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SUN"
+        ],
+        "pictures": [
+          "The Sun in the sky"
+        ]
+      },
+      "activities": [
+        "Sun safety"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W07-D02",
+      "title": "The Moon and night",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 7,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Earth and sky",
+      "subtopic": "The Moon and night",
+      "dayType": "explore",
+      "objectives": [
+        "Children will say that the Moon and stars can be seen at night and that the Moon changes shape."
+      ],
+      "successCriteria": [
+        "Names the Moon",
+        "Describes the Moon in the night sky"
+      ],
+      "previousKnowledge": "Children know about light and shadows and have noticed the Sun in the sky.",
+      "vocabulary": [
+        "Sun",
+        "Moon",
+        "day",
+        "night",
+        "star",
+        "sky"
+      ],
+      "resources": [
+        "Moon phase pictures",
+        "A picture of a night sky",
+        "Dark paper",
+        "White crayons"
+      ],
+      "starter": "Say \"At night the sky is dark. What can we see in the sky at night?\"",
+      "teacherActivities": [
+        "Show a night sky picture and ask what we see.",
+        "Show Moon pictures and talk about the shapes.",
+        "Explain that the Moon shines because it reflects light from the Sun.",
+        "Make a night picture on dark paper with white crayon."
+      ],
+      "learnerActivities": [
+        "Children say the Moon and stars.",
+        "Children say the shapes they see.",
+        "Children say the Moon is lit by the Sun.",
+        "Children draw a night sky."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a night sky picture and ask what we see. Children: Children say the Moon and stars.",
+        "Step 2. Teacher: Show Moon pictures and talk about the shapes. Children: Children say the shapes they see.",
+        "Step 3. Teacher: Explain that the Moon shines because it reflects light from the Sun. Children: Children say the Moon is lit by the Sun.",
+        "Step 4. Teacher: Make a night picture on dark paper with white crayon. Children: Children draw a night sky."
+      ],
+      "practical": {
+        "title": "Night sky",
+        "steps": [
+          "Look at the picture.",
+          "Name what you see.",
+          "Draw the night sky."
+        ],
+        "safety": "Use crayons and paper only. Remind children that the night is safe when a grown-up is near and never go outside alone."
+      },
+      "differentiation": {
+        "support": "Draw the Moon with a helper.",
+        "extension": "Ask the child to put Moon shapes in order."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we see at night?",
+            "expected": "The Moon and stars."
+          },
+          {
+            "question": "Does the Moon change shape?",
+            "expected": "Yes it does."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names the Moon",
+        "Describes the night sky"
+      ],
+      "conclusion": "Say good night to the Moon.",
+      "homeConnection": "Look at the Moon with an adult at home and tell us what shape it was.",
+      "teacherReflection": [
+        "Which children could show \"say that the Moon and stars can be seen at night and that the Moon changes shape\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MOON",
+          "NIGHT"
+        ],
+        "pictures": [
+          "The Moon and stars"
+        ]
+      },
+      "activities": [
+        "Night sky"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W07-D03",
+      "title": "Day and night",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 7,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Earth and sky",
+      "subtopic": "Day and night",
+      "dayType": "practise",
+      "objectives": [
+        "Children will explain that day and night happen as the Earth turns."
+      ],
+      "successCriteria": [
+        "Says why we have day and night",
+        "Sorts day and night activities"
+      ],
+      "previousKnowledge": "Children know about light and shadows and have noticed the Sun in the sky.",
+      "vocabulary": [
+        "Sun",
+        "Moon",
+        "day",
+        "night",
+        "star",
+        "sky"
+      ],
+      "resources": [
+        "A globe or ball",
+        "A torch held by the teacher",
+        "Picture cards of day and night activities",
+        "Two hoops"
+      ],
+      "starter": "Say \"I will shine the torch on the ball. One side is lit. That is like daytime. What about the other side?\"",
+      "teacherActivities": [
+        "Shine the torch on one side of the globe and ask which side is day.",
+        "Turn the globe slowly and show the day moving.",
+        "Say the Earth turns once each day.",
+        "Sort picture cards of day and night activities."
+      ],
+      "learnerActivities": [
+        "Children point to the lit side.",
+        "Children watch the day and night move.",
+        "Children say the Earth turns.",
+        "Children sort day and night cards."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Shine the torch on one side of the globe and ask which side is day. Children: Children point to the lit side.",
+        "Step 2. Teacher: Turn the globe slowly and show the day moving. Children: Children watch the day and night move.",
+        "Step 3. Teacher: Say the Earth turns once each day. Children: Children say the Earth turns.",
+        "Step 4. Teacher: Sort picture cards of day and night activities. Children: Children sort day and night cards."
+      ],
+      "practical": {
+        "title": "Day and night",
+        "steps": [
+          "Watch the globe turn.",
+          "Say day or night.",
+          "Sort the cards."
+        ],
+        "safety": "The teacher holds the torch and does not shine it at faces. Never look at the Sun."
+      },
+      "differentiation": {
+        "support": "Say day or night for one picture with a helper.",
+        "extension": "Ask the child to explain the globe to a friend."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Why do we have day and night?",
+            "expected": "The Earth turns."
+          },
+          {
+            "question": "What do we do at night?",
+            "expected": "Sleep."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Explains day and night",
+        "Sorts activities"
+      ],
+      "conclusion": "Say good night and goodbye.",
+      "homeConnection": "Tell someone at home why we have night.",
+      "teacherReflection": [
+        "Which children could show \"explain that day and night happen as the Earth turns\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "DAY",
+          "NIGHT"
+        ],
+        "pictures": [
+          "A globe and a torch"
+        ]
+      },
+      "activities": [
+        "Day and night"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W07-D04",
+      "title": "My day and night",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 7,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Earth and sky",
+      "subtopic": "Day and night",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a chart of what they do during the day and the night."
+      ],
+      "successCriteria": [
+        "Orders events of a day",
+        "Makes a day and night chart"
+      ],
+      "previousKnowledge": "Children know about light and shadows and have noticed the Sun in the sky.",
+      "vocabulary": [
+        "Sun",
+        "Moon",
+        "day",
+        "night",
+        "star",
+        "sky"
+      ],
+      "resources": [
+        "Paper split in two",
+        "Yellow and dark blue crayons",
+        "Picture cards of daily events"
+      ],
+      "starter": "Say \"Let us make a chart of our day and our night. What do you do when the Sun is up and when it is dark?\"",
+      "teacherActivities": [
+        "Show the chart layout with day and night sides.",
+        "Give picture cards of events and ask children to place them.",
+        "Ask each child to draw one thing they do at each time.",
+        "Share charts with a partner."
+      ],
+      "learnerActivities": [
+        "Children say what goes on each side.",
+        "Children place event cards on the chart.",
+        "Children draw day and night events.",
+        "Pairs share their charts."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the chart layout with day and night sides. Children: Children say what goes on each side.",
+        "Step 2. Teacher: Give picture cards of events and ask children to place them. Children: Children place event cards on the chart.",
+        "Step 3. Teacher: Ask each child to draw one thing they do at each time. Children: Children draw day and night events.",
+        "Step 4. Teacher: Share charts with a partner. Children: Pairs share their charts."
+      ],
+      "practical": {
+        "title": "Day and night chart",
+        "steps": [
+          "Draw the day side.",
+          "Draw the night side.",
+          "Share your chart."
+        ],
+        "safety": "Use crayons only and wash hands after. Stay calm and positive about night time."
+      },
+      "differentiation": {
+        "support": "Draw one thing for the day with a helper.",
+        "extension": "Ask the child to order the events of a day."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you do in the day?",
+            "expected": "Play and learn."
+          },
+          {
+            "question": "What do you do at night?",
+            "expected": "Eat and sleep."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Orders a day",
+        "Makes a chart"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Share your chart with your family.",
+      "teacherReflection": [
+        "Which children could show \"make a chart of what they do during the day and the night\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MY DAY"
+        ],
+        "pictures": [
+          "A day and night chart"
+        ]
+      },
+      "activities": [
+        "Day and night chart"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W07-D05",
+      "title": "Week 7 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 7,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Earth and sky",
+      "subtopic": "The Sun and daytime",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they understand the Sun, Moon and day and night."
+      ],
+      "successCriteria": [
+        "Says what the Sun gives",
+        "Explains day and night"
+      ],
+      "previousKnowledge": "Children know about light and shadows and have noticed the Sun in the sky.",
+      "vocabulary": [
+        "Sun",
+        "Moon",
+        "day",
+        "night",
+        "star",
+        "sky"
+      ],
+      "resources": [
+        "Pictures of the Sun and Moon",
+        "A globe and torch",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about the Sun, the Moon and day and night. Show me what you know.\"",
+      "teacherActivities": [
+        "Ask the child what the Sun gives us.",
+        "Ask the child to name what we see at night.",
+        "Ask why we have day and night.",
+        "Record answers."
+      ],
+      "learnerActivities": [
+        "Child says light and warmth.",
+        "Child says the Moon and stars.",
+        "Child says the Earth turns.",
+        "Child says the Sun safety rule."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child what the Sun gives us. Children: Child says light and warmth.",
+        "Step 2. Teacher: Ask the child to name what we see at night. Children: Child says the Moon and stars.",
+        "Step 3. Teacher: Ask why we have day and night. Children: Child says the Earth turns.",
+        "Step 4. Teacher: Record answers. Children: Child says the Sun safety rule."
+      ],
+      "practical": {
+        "title": "Sky check",
+        "steps": [
+          "Say what the Sun gives.",
+          "Say what we see at night.",
+          "Say the safety rule."
+        ],
+        "safety": "Use pictures only and the teacher holds the torch. Never look at the Sun."
+      },
+      "differentiation": {
+        "support": "Say one thing about the Sun with a helper.",
+        "extension": "Ask the child to teach a friend about the Moon."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says what the Sun gives; names the Moon; explains day and night; says the safety rule about the Sun.",
+        "questions": [
+          {
+            "question": "What shines at night?",
+            "expected": "The Moon."
+          },
+          {
+            "question": "What must we never look at?",
+            "expected": "The Sun."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows Sun and Moon",
+        "Explains day and night"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about the Sun and Moon.",
+      "teacherReflection": [
+        "Which children could show \"show they understand the Sun, Moon and day and night\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "The Sun and Moon"
+        ]
+      },
+      "activities": [
+        "Sky check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

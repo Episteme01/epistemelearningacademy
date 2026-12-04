@@ -1,0 +1,598 @@
+{
+  "id": "ELA-PS-REC-SCI-T3-W06",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 3,
+  "week": 6,
+  "title": "Electricity safety",
+  "topic": "Electricity",
+  "subtopics": [
+    "What electricity does",
+    "Electricity safety rules",
+    "Battery torches"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will name things that use electricity and say that mains electricity can be dangerous.",
+    "Children will learn the safety rules and see how a battery torch works with an adult."
+  ],
+  "vocabulary": [
+    "electricity",
+    "battery",
+    "torch",
+    "switch",
+    "danger",
+    "safe"
+  ],
+  "content": "What electricity does, the rules that keep us safe from electricity and using a battery torch with an adult.",
+  "teachingActivities": "This week is mainly about safety: never touch sockets, plugs, wires or electrical appliances and never use anything connected to the mains; use only picture cards and a teacher-held battery torch to show what electricity can do; teach the rules in simple words and repeat them often; explain that electricity can hurt but is safe when used by adults with care; avoid frightening stories and ask children to tell an adult if they see a loose wire or a damaged plug; no child experiments with batteries and wires.",
+  "learnerActivities": "Name things that use electricity, say the electricity safety rules and use a battery torch safely with an adult.",
+  "resources": [
+    "Picture cards of electrical items",
+    "A battery torch held by the teacher",
+    "A safety rules poster",
+    "Role-play phones and a plug (not connected)",
+    "Crayons",
+    "A puppet"
+  ],
+  "assessment": "Observe whether each child names things that use electricity, says at least two safety rules and says who handles electricity safely.",
+  "expectedOutcomes": [
+    "Names things that use electricity.",
+    "States electricity safety rules."
+  ],
+  "crossCurricular": [
+    "Literacy: rule words",
+    "Numeracy: sorting",
+    "Social Habits: safety and telling an adult"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T3-W06-D01",
+      "title": "What electricity does",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 6,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Electricity",
+      "subtopic": "What electricity does",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will name things that use electricity and say what it helps us do."
+      ],
+      "successCriteria": [
+        "Names two things that use electricity",
+        "Says what electricity does"
+      ],
+      "previousKnowledge": "Children have learnt about forces, light and sound and know that light comes from sources.",
+      "vocabulary": [
+        "electricity",
+        "battery",
+        "torch",
+        "switch",
+        "danger",
+        "safe"
+      ],
+      "resources": [
+        "Picture cards of a fan, a lamp, a radio, a phone and a book",
+        "Two hoops",
+        "A puppet"
+      ],
+      "starter": "Say \"Many things in our homes use electricity. Look at these pictures. Which ones need electricity to work?\"",
+      "teacherActivities": [
+        "Show each picture and ask if it needs electricity.",
+        "Sort the pictures into electricity and not electricity hoops.",
+        "Talk about what electricity helps us do, such as give light and heat.",
+        "Say we must be careful with electricity and that only adults use it."
+      ],
+      "learnerActivities": [
+        "Children say yes or no for each picture.",
+        "Children sort the pictures.",
+        "Children say what electricity does.",
+        "Children say adults use electricity."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show each picture and ask if it needs electricity. Children: Children say yes or no for each picture.",
+        "Step 2. Teacher: Sort the pictures into electricity and not electricity hoops. Children: Children sort the pictures.",
+        "Step 3. Teacher: Talk about what electricity helps us do, such as give light and heat. Children: Children say what electricity does.",
+        "Step 4. Teacher: Say we must be careful with electricity and that only adults use it. Children: Children say adults use electricity."
+      ],
+      "practical": {
+        "title": "Electricity sort",
+        "steps": [
+          "Look at the picture.",
+          "Say if it needs electricity.",
+          "Sort it into a hoop."
+        ],
+        "safety": "Use picture cards only. Never touch plugs, sockets or wires and tell an adult if you see one that is damaged."
+      },
+      "differentiation": {
+        "support": "Sort two pictures with a helper.",
+        "extension": "Ask the child to name three things at home that use electricity."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name something that uses electricity.",
+            "expected": "A fan or a lamp."
+          },
+          {
+            "question": "What does electricity help us do?",
+            "expected": "Make light and heat."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Names electrical things",
+        "Says what electricity does"
+      ],
+      "conclusion": "Wave goodbye with a smile.",
+      "homeConnection": "Name three electrical things at home with an adult.",
+      "teacherReflection": [
+        "Which children could show \"name things that use electricity and say what it helps us do\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ELECTRICITY"
+        ],
+        "pictures": [
+          "A lamp and a fan"
+        ]
+      },
+      "activities": [
+        "Electricity sort"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W06-D02",
+      "title": "Electricity safety",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 6,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Electricity",
+      "subtopic": "Electricity safety rules",
+      "dayType": "explore",
+      "objectives": [
+        "Children will learn and say simple rules to stay safe around electricity."
+      ],
+      "successCriteria": [
+        "Says two safety rules",
+        "Says who to tell"
+      ],
+      "previousKnowledge": "Children have learnt about forces, light and sound and know that light comes from sources.",
+      "vocabulary": [
+        "electricity",
+        "battery",
+        "torch",
+        "switch",
+        "danger",
+        "safe"
+      ],
+      "resources": [
+        "Safety picture cards: sockets, wet hands, wires, kite near cables",
+        "A rules poster",
+        "A role-play plug that is not connected"
+      ],
+      "starter": "Say \"Electricity is very useful but it can hurt us. We need safety rules. Let us look at these pictures.\"",
+      "teacherActivities": [
+        "Show a picture of a hand near a socket and ask what is wrong.",
+        "Show each safety picture and say the rule in simple words.",
+        "Practise telling an adult about a loose wire using the puppet.",
+        "Make a class safety chart."
+      ],
+      "learnerActivities": [
+        "Children say we must not touch it.",
+        "Children repeat each rule.",
+        "Child tells the puppet.",
+        "Children add a rule to the chart."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a picture of a hand near a socket and ask what is wrong. Children: Children say we must not touch it.",
+        "Step 2. Teacher: Show each safety picture and say the rule in simple words. Children: Children repeat each rule.",
+        "Step 3. Teacher: Practise telling an adult about a loose wire using the puppet. Children: Child tells the puppet.",
+        "Step 4. Teacher: Make a class safety chart. Children: Children add a rule to the chart."
+      ],
+      "practical": {
+        "title": "Safety rules",
+        "steps": [
+          "Look at the picture.",
+          "Say the rule.",
+          "Tell the adult."
+        ],
+        "safety": "Use a plug that is not connected to anything and keep it with the teacher. Never touch real sockets, plugs or wires."
+      },
+      "differentiation": {
+        "support": "Say one rule with a helper.",
+        "extension": "Ask the child to make a poster of a safety rule."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a safety rule.",
+            "expected": "Do not touch sockets."
+          },
+          {
+            "question": "Who do you tell about a loose wire?",
+            "expected": "A grown-up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows safety rules",
+        "Knows to tell an adult"
+      ],
+      "conclusion": "Say we are safe and goodbye.",
+      "homeConnection": "Teach your family one safety rule.",
+      "teacherReflection": [
+        "Which children could show \"learn and say simple rules to stay safe around electricity\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STAY SAFE"
+        ],
+        "pictures": [
+          "A safety poster"
+        ]
+      },
+      "activities": [
+        "Safety rules"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W06-D03",
+      "title": "A battery torch",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 6,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Electricity",
+      "subtopic": "Battery torches",
+      "dayType": "practise",
+      "objectives": [
+        "Children will see how an adult uses a battery torch to give light and say how to use it safely."
+      ],
+      "successCriteria": [
+        "Says a torch gives light",
+        "Says an adult uses it"
+      ],
+      "previousKnowledge": "Children have learnt about forces, light and sound and know that light comes from sources.",
+      "vocabulary": [
+        "electricity",
+        "battery",
+        "torch",
+        "switch",
+        "danger",
+        "safe"
+      ],
+      "resources": [
+        "A battery torch held by the teacher",
+        "A dark box or dim corner",
+        "Picture cards of safe and unsafe use"
+      ],
+      "starter": "Say \"A torch has a battery inside. The battery gives the torch power. Only a grown-up opens it. Let me show you.\"",
+      "teacherActivities": [
+        "Show the torch and point to the switch and the glass.",
+        "Switch on in a dim corner and show what we can see.",
+        "Show picture cards of safe and unsafe torch use.",
+        "Say never shine a torch in eyes and never open the battery."
+      ],
+      "learnerActivities": [
+        "Children point to the parts.",
+        "Children say what the torch lights up.",
+        "Children say which is safe.",
+        "Children say the two rules."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the torch and point to the switch and the glass. Children: Children point to the parts.",
+        "Step 2. Teacher: Switch on in a dim corner and show what we can see. Children: Children say what the torch lights up.",
+        "Step 3. Teacher: Show picture cards of safe and unsafe torch use. Children: Children say which is safe.",
+        "Step 4. Teacher: Say never shine a torch in eyes and never open the battery. Children: Children say the two rules."
+      ],
+      "practical": {
+        "title": "Safe torch",
+        "steps": [
+          "Look at the torch.",
+          "See the light.",
+          "Say the safety rules."
+        ],
+        "safety": "The teacher holds the torch and it is never shone into eyes. Children never open the battery cover and batteries are never put near mouths."
+      },
+      "differentiation": {
+        "support": "Point to the switch with a helper.",
+        "extension": "Ask the child to explain what a battery does."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a torch give?",
+            "expected": "Light."
+          },
+          {
+            "question": "Who opens the battery?",
+            "expected": "A grown-up only."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows a torch gives light",
+        "Knows battery safety"
+      ],
+      "conclusion": "Wave goodbye with a torch wave.",
+      "homeConnection": "Ask an adult to show you a torch at home and tell us what you saw.",
+      "teacherReflection": [
+        "Which children could show \"see how an adult uses a battery torch to give light and say how to use it safely\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "TORCH"
+        ],
+        "pictures": [
+          "A torch with light"
+        ]
+      },
+      "activities": [
+        "Safe torch"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W06-D04",
+      "title": "Safety show",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 6,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Electricity",
+      "subtopic": "Electricity safety rules",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a poster or short play to teach others electricity safety."
+      ],
+      "successCriteria": [
+        "Makes a safety message",
+        "Explains a rule to others"
+      ],
+      "previousKnowledge": "Children have learnt about forces, light and sound and know that light comes from sources.",
+      "vocabulary": [
+        "electricity",
+        "battery",
+        "torch",
+        "switch",
+        "danger",
+        "safe"
+      ],
+      "resources": [
+        "Paper",
+        "Crayons",
+        "A safety rules poster",
+        "Role-play props that are not electrical"
+      ],
+      "starter": "Say \"You are the safety teachers. Make a poster or play to show others how to stay safe with electricity.\"",
+      "teacherActivities": [
+        "Remind children of the rules using the poster.",
+        "Let groups choose to make a poster or act a short play.",
+        "Let groups show their work to the class.",
+        "Ask the class what they learnt."
+      ],
+      "learnerActivities": [
+        "Children say the rules.",
+        "Groups make a poster or play.",
+        "Groups show their work.",
+        "Children say a rule they learnt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Remind children of the rules using the poster. Children: Children say the rules.",
+        "Step 2. Teacher: Let groups choose to make a poster or act a short play. Children: Groups make a poster or play.",
+        "Step 3. Teacher: Let groups show their work to the class. Children: Groups show their work.",
+        "Step 4. Teacher: Ask the class what they learnt. Children: Children say a rule they learnt."
+      ],
+      "practical": {
+        "title": "Safety message",
+        "steps": [
+          "Choose a rule.",
+          "Make a poster or play.",
+          "Show it to the class."
+        ],
+        "safety": "Use paper props and no real plugs or wires. Wash hands after crayons."
+      },
+      "differentiation": {
+        "support": "Draw a poster with a helper.",
+        "extension": "Ask the child to make up a safety rhyme."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What rule did your group show?",
+            "expected": "A safety rule."
+          },
+          {
+            "question": "Why is it important?",
+            "expected": "It keeps us safe."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Makes a safety message",
+        "Explains a rule"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Show your safety poster at home.",
+      "teacherReflection": [
+        "Which children could show \"make a poster or short play to teach others electricity safety\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SAFETY SHOW"
+        ],
+        "pictures": [
+          "A safety poster"
+        ]
+      },
+      "activities": [
+        "Safety message"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W06-D05",
+      "title": "Week 6 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 6,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Electricity",
+      "subtopic": "Battery torches",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they know about electricity and safety."
+      ],
+      "successCriteria": [
+        "Names electrical things",
+        "Says two safety rules"
+      ],
+      "previousKnowledge": "Children have learnt about forces, light and sound and know that light comes from sources.",
+      "vocabulary": [
+        "electricity",
+        "battery",
+        "torch",
+        "switch",
+        "danger",
+        "safe"
+      ],
+      "resources": [
+        "Picture cards",
+        "A torch held by the teacher",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about electricity and how to stay safe. Show me what you know.\"",
+      "teacherActivities": [
+        "Ask the child to name things that use electricity.",
+        "Ask the child to say two safety rules.",
+        "Ask who opens batteries and uses electricity.",
+        "Record answers."
+      ],
+      "learnerActivities": [
+        "Child names two things.",
+        "Child says two rules.",
+        "Child says an adult.",
+        "Child says what to do if they see a loose wire."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to name things that use electricity. Children: Child names two things.",
+        "Step 2. Teacher: Ask the child to say two safety rules. Children: Child says two rules.",
+        "Step 3. Teacher: Ask who opens batteries and uses electricity. Children: Child says an adult.",
+        "Step 4. Teacher: Record answers. Children: Child says what to do if they see a loose wire."
+      ],
+      "practical": {
+        "title": "Safety check",
+        "steps": [
+          "Name electrical things.",
+          "Say safety rules.",
+          "Say who to tell."
+        ],
+        "safety": "Use picture cards only and keep the torch with the teacher."
+      },
+      "differentiation": {
+        "support": "Say one rule with a helper.",
+        "extension": "Ask the child to teach a friend the rules."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names electrical things; says safety rules; says who handles electricity; says to tell an adult.",
+        "questions": [
+          {
+            "question": "Name a safety rule.",
+            "expected": "Never touch a socket."
+          },
+          {
+            "question": "What do you do about a loose wire?",
+            "expected": "Tell a grown-up."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows electricity safety",
+        "Knows who to tell"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family the safety rules.",
+      "teacherReflection": [
+        "Which children could show \"show they know about electricity and safety\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Safety rules"
+        ]
+      },
+      "activities": [
+        "Safety check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

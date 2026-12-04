@@ -1,0 +1,605 @@
+{
+  "id": "ELA-PS-REC-SCI-T3-W02",
+  "class": "Reception",
+  "subject": "Science",
+  "term": 3,
+  "week": 2,
+  "title": "Ramps and wheels",
+  "topic": "Forces",
+  "subtopics": [
+    "Ramps and rolling",
+    "Wheels and axles",
+    "Moving things"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will test how steep a ramp changes how far a car rolls.",
+    "Children will explore wheels and say how they help things to move."
+  ],
+  "vocabulary": [
+    "ramp",
+    "roll",
+    "wheel",
+    "axle",
+    "steep",
+    "far"
+  ],
+  "content": "Ramps and rolling, wheels and axles and how things move.",
+  "teachingActivities": "Use safe, low ramps made from boards, trays or cardboard and keep the ramp low and steady; make a clear rolling lane with children standing to the side; show that round things roll and flat things slide; explain wheels and axles simply with toy cars, trolleys and cylinders; compare how different surfaces and slopes change how far things go and keep all tests fair.",
+  "learnerActivities": "Say that round things roll, wheels help things move and a steeper ramp makes things go faster.",
+  "resources": [
+    "Boards or trays for ramps",
+    "Toy cars",
+    "Balls, blocks and cylinders",
+    "Straws and card wheels",
+    "Strips of paper for measuring",
+    "A prediction chart"
+  ],
+  "assessment": "Observe whether each child sorts things that roll or slide, says what a wheel does and tests a ramp fairly.",
+  "expectedOutcomes": [
+    "Tests a ramp and says what happens.",
+    "Explains how wheels help."
+  ],
+  "crossCurricular": [
+    "Literacy: comparing words",
+    "Numeracy: measuring distance with strips",
+    "Social Habits: taking turns"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SCI-T3-W02-D01",
+      "title": "Roll or slide",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Ramps and rolling",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will find which things roll and which slide down a ramp."
+      ],
+      "successCriteria": [
+        "Predicts roll or slide",
+        "Sorts items after testing"
+      ],
+      "previousKnowledge": "Children know that pushes and pulls make things move and speed changes.",
+      "vocabulary": [
+        "ramp",
+        "roll",
+        "wheel",
+        "axle",
+        "steep",
+        "far"
+      ],
+      "resources": [
+        "A low ramp",
+        "A ball, a block, a cylinder, a toy car and a flat book",
+        "A prediction chart",
+        "Hoops"
+      ],
+      "starter": "Say \"Here is a ramp. I think the ball will roll. What do you think the block will do?\"",
+      "teacherActivities": [
+        "Show the ramp and objects and ask children to predict roll or slide.",
+        "Let the object go at the top and watch what happens.",
+        "Test all the objects one at a time and record.",
+        "Say that round things roll and flat things slide."
+      ],
+      "learnerActivities": [
+        "Children predict roll or slide.",
+        "Children watch and say roll or slide.",
+        "Children record with ticks.",
+        "Children say round things roll."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the ramp and objects and ask children to predict roll or slide. Children: Children predict roll or slide.",
+        "Step 2. Teacher: Let the object go at the top and watch what happens. Children: Children watch and say roll or slide.",
+        "Step 3. Teacher: Test all the objects one at a time and record. Children: Children record with ticks.",
+        "Step 4. Teacher: Say that round things roll and flat things slide. Children: Children say round things roll."
+      ],
+      "practical": {
+        "title": "Ramp test",
+        "steps": [
+          "Predict roll or slide.",
+          "Release at the top.",
+          "Say what happened."
+        ],
+        "safety": "Keep the ramp low and steady and children stand to the side of the lane. Clear trip hazards from the floor."
+      },
+      "differentiation": {
+        "support": "Release one object with a helper.",
+        "extension": "Ask the child to find another object that rolls."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What rolls?",
+            "expected": "Round things such as balls."
+          },
+          {
+            "question": "What slides?",
+            "expected": "Flat things such as blocks."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Predicts and tests",
+        "Sorts rolling and sliding"
+      ],
+      "conclusion": "Wave goodbye like a rolling ball.",
+      "homeConnection": "Roll and slide objects at home on a safe slope.",
+      "teacherReflection": [
+        "Which children could show \"find which things roll and which slide down a ramp\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ROLL",
+          "SLIDE"
+        ],
+        "pictures": [
+          "A ball on a ramp"
+        ]
+      },
+      "activities": [
+        "Ramp test"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W02-D02",
+      "title": "Wheels help",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Wheels and axles",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find that wheels on axles help things move easily."
+      ],
+      "successCriteria": [
+        "Says what a wheel does",
+        "Compares wheeled and non-wheeled items"
+      ],
+      "previousKnowledge": "Children know that pushes and pulls make things move and speed changes.",
+      "vocabulary": [
+        "ramp",
+        "roll",
+        "wheel",
+        "axle",
+        "steep",
+        "far"
+      ],
+      "resources": [
+        "A toy car with wheels",
+        "A box without wheels",
+        "Straws, card circles and skewers held by the teacher",
+        "A ramp"
+      ],
+      "starter": "Say \"Which is easier to push, the box or the car? Why do you think the car moves more easily?\"",
+      "teacherActivities": [
+        "Push the box and the car across the floor and compare.",
+        "Show the wheels and axle on a car.",
+        "Help children make a simple wheel and axle with card and straws.",
+        "Test the new roller on the floor."
+      ],
+      "learnerActivities": [
+        "Children say the car is easier to push.",
+        "Children point to the wheels.",
+        "Children make a wheel and axle.",
+        "Children push and watch it roll."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Push the box and the car across the floor and compare. Children: Children say the car is easier to push.",
+        "Step 2. Teacher: Show the wheels and axle on a car. Children: Children point to the wheels.",
+        "Step 3. Teacher: Help children make a simple wheel and axle with card and straws. Children: Children make a wheel and axle.",
+        "Step 4. Teacher: Test the new roller on the floor. Children: Children push and watch it roll."
+      ],
+      "practical": {
+        "title": "Wheels and axles",
+        "steps": [
+          "Push the box.",
+          "Push the car.",
+          "Say which is easier."
+        ],
+        "safety": "The teacher alone handles skewers and sharp tools. Use blunt straws and keep floors clear."
+      },
+      "differentiation": {
+        "support": "Push the car and say wheel with a helper.",
+        "extension": "Ask the child to explain why wheels help."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does a wheel do?",
+            "expected": "It helps things roll."
+          },
+          {
+            "question": "Name a thing with wheels.",
+            "expected": "A car or a bicycle."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Says what a wheel does",
+        "Compares items"
+      ],
+      "conclusion": "Wave goodbye like a wheel.",
+      "homeConnection": "Find three things with wheels at home.",
+      "teacherReflection": [
+        "Which children could show \"find that wheels on axles help things move easily\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WHEEL",
+          "AXLE"
+        ],
+        "pictures": [
+          "A car with wheels"
+        ]
+      },
+      "activities": [
+        "Wheels and axles"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W02-D03",
+      "title": "Steep or gentle",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Ramps and rolling",
+      "dayType": "practise",
+      "objectives": [
+        "Children will compare how far a car rolls from a steep and a gentle ramp."
+      ],
+      "successCriteria": [
+        "Compares two ramps",
+        "Measures the distance"
+      ],
+      "previousKnowledge": "Children know that pushes and pulls make things move and speed changes.",
+      "vocabulary": [
+        "ramp",
+        "roll",
+        "wheel",
+        "axle",
+        "steep",
+        "far"
+      ],
+      "resources": [
+        "Two ramps",
+        "A toy car",
+        "Paper strips",
+        "A chart"
+      ],
+      "starter": "Say \"Will the car go further from a steep ramp or a gentle ramp? Make a prediction first.\"",
+      "teacherActivities": [
+        "Set up a steep ramp and a gentle ramp.",
+        "Roll the car from the same place on each ramp.",
+        "Measure the distances with paper strips.",
+        "Say what we found."
+      ],
+      "learnerActivities": [
+        "Children say which is steeper.",
+        "Children watch where the car stops.",
+        "Children measure with strips.",
+        "Children say the steep ramp made the car go further."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set up a steep ramp and a gentle ramp. Children: Children say which is steeper.",
+        "Step 2. Teacher: Roll the car from the same place on each ramp. Children: Children watch where the car stops.",
+        "Step 3. Teacher: Measure the distances with paper strips. Children: Children measure with strips.",
+        "Step 4. Teacher: Say what we found. Children: Children say the steep ramp made the car go further."
+      ],
+      "practical": {
+        "title": "Ramp compare",
+        "steps": [
+          "Release the car.",
+          "Mark where it stops.",
+          "Measure with a strip."
+        ],
+        "safety": "Keep ramps low and stable and children stand to the side of the lane. Keep floors clear."
+      },
+      "differentiation": {
+        "support": "Roll the car with a helper.",
+        "extension": "Ask the child to say what they kept the same."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which ramp made the car go further?",
+            "expected": "The steep ramp."
+          },
+          {
+            "question": "What did we keep the same?",
+            "expected": "The car and the start."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Compares ramps",
+        "Measures distance"
+      ],
+      "conclusion": "Tidy the ramps and say goodbye.",
+      "homeConnection": "Roll a toy down two slopes at home.",
+      "teacherReflection": [
+        "Which children could show \"compare how far a car rolls from a steep and a gentle ramp\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STEEP",
+          "GENTLE"
+        ],
+        "pictures": [
+          "Two ramps"
+        ]
+      },
+      "activities": [
+        "Ramp compare"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W02-D04",
+      "title": "Make a moving toy",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Moving things",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a moving toy using wheels and test how it moves."
+      ],
+      "successCriteria": [
+        "Builds a moving toy",
+        "Tests how it moves"
+      ],
+      "previousKnowledge": "Children know that pushes and pulls make things move and speed changes.",
+      "vocabulary": [
+        "ramp",
+        "roll",
+        "wheel",
+        "axle",
+        "steep",
+        "far"
+      ],
+      "resources": [
+        "Boxes",
+        "Card wheels",
+        "Straws",
+        "Tape used by the teacher",
+        "A ramp"
+      ],
+      "starter": "Say \"Today you will build a toy that moves. Plan it first: what do you need for it to roll?\"",
+      "teacherActivities": [
+        "Show the parts and ask what the toy needs to move.",
+        "Help children build with boxes, straws and card wheels.",
+        "Test each toy on the floor and ramp.",
+        "Ask how we could improve it."
+      ],
+      "learnerActivities": [
+        "Children say wheels and a body.",
+        "Children build their toy.",
+        "Children test their toy.",
+        "Children suggest a change."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the parts and ask what the toy needs to move. Children: Children say wheels and a body.",
+        "Step 2. Teacher: Help children build with boxes, straws and card wheels. Children: Children build their toy.",
+        "Step 3. Teacher: Test each toy on the floor and ramp. Children: Children test their toy.",
+        "Step 4. Teacher: Ask how we could improve it. Children: Children suggest a change."
+      ],
+      "practical": {
+        "title": "Moving toy",
+        "steps": [
+          "Build the toy.",
+          "Add the wheels.",
+          "Test it on the ramp."
+        ],
+        "safety": "The teacher alone uses tape cutters and tools and no skewers go home. Keep the lane clear and wash hands afterwards."
+      },
+      "differentiation": {
+        "support": "Add wheels with a helper.",
+        "extension": "Ask the child to make a toy that goes further."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does your toy need to move?",
+            "expected": "Wheels."
+          },
+          {
+            "question": "How can we improve it?",
+            "expected": "Change the wheels or ramp."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Builds a moving toy",
+        "Tests and improves"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Make a toy with wheels at home from safe things.",
+      "teacherReflection": [
+        "Which children could show \"make a moving toy using wheels and test how it moves\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "MY TOY"
+        ],
+        "pictures": [
+          "A box car"
+        ]
+      },
+      "activities": [
+        "Moving toy"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SCI-T3-W02-D05",
+      "title": "Week 2 review",
+      "class": "Reception",
+      "subject": "Science",
+      "term": 3,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Forces",
+      "subtopic": "Moving things",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they know about rolling, wheels and ramps."
+      ],
+      "successCriteria": [
+        "Says what rolls",
+        "Tests a ramp"
+      ],
+      "previousKnowledge": "Children know that pushes and pulls make things move and speed changes.",
+      "vocabulary": [
+        "ramp",
+        "roll",
+        "wheel",
+        "axle",
+        "steep",
+        "far"
+      ],
+      "resources": [
+        "Ramp and objects",
+        "Toy car",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt about ramps and wheels. Show me what you know.\"",
+      "teacherActivities": [
+        "Ask the child to say which objects roll.",
+        "Ask what a wheel does.",
+        "Ask the child to test a car on a ramp.",
+        "Record answers."
+      ],
+      "learnerActivities": [
+        "Child says round things roll.",
+        "Child says it helps things move.",
+        "Child tests the car.",
+        "Child says what they found."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say which objects roll. Children: Child says round things roll.",
+        "Step 2. Teacher: Ask what a wheel does. Children: Child says it helps things move.",
+        "Step 3. Teacher: Ask the child to test a car on a ramp. Children: Child tests the car.",
+        "Step 4. Teacher: Record answers. Children: Child says what they found."
+      ],
+      "practical": {
+        "title": "Ramp check",
+        "steps": [
+          "Choose an object.",
+          "Test it on the ramp.",
+          "Say what happens."
+        ],
+        "safety": "Keep ramps low and floors clear."
+      },
+      "differentiation": {
+        "support": "Test one object with a helper.",
+        "extension": "Ask the child to explain steep and gentle ramps."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says what rolls and slides; says what wheels do; compares ramps; builds and tests a moving toy.",
+        "questions": [
+          {
+            "question": "What rolls?",
+            "expected": "Round things."
+          },
+          {
+            "question": "What does a steeper ramp do?",
+            "expected": "Makes the car go faster."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows what rolls",
+        "Tests a ramp"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about ramps and wheels.",
+      "teacherReflection": [
+        "Which children could show \"show they know about rolling, wheels and ramps\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A ramp"
+        ]
+      },
+      "activities": [
+        "Ramp check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
