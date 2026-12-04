@@ -16,3 +16,9 @@ No composite indexes are required by the queries as written; if the console repo
 **Timetable (Phase 2):** `timetableSeries`, `sessions` (one per occurrence; no meeting URL), `sessionLinks/{sessionId}` (secret, window-gated), `sessionAccess` (append-only link views/clicks).
 
 **Spotlight / Curriculum / Lessons / Learning (Phases 8–11):** `socialPosts`; `curricula`, `curriculumTopics`, `schemeOfWork`; `lessonPlans`, `lessonGuides/{lessonId}` (teacher-only); `lessonActivity/{uid}_{lessonId}` (learner's real video/viewing progress, copies `parentUids` from the enrolment); `learningFeedback` (teacher → parent messages, `parentUids` must equal the student's current list); also `islamicContent`, `studentCredits`. The existing `resources` collection is the presentation library (PDF / PowerPoint / Google Slides link). No new composite indexes: every query uses one equality / array-contains filter, or `published`+`classId` / `published`+`visibleTo`, served by automatic indexes.
+
+## Daily Library (see PHASE_DAILY_LIBRARY.md)
+- `lessonUnlocks/{uid_lessonId}`: `uid, courseId, lessonId, seq, unlockedAt (server), parentUids`. Learner create only, rules-validated; staff delete.
+- `lessonBodies/{lessonId}`: `courseId, lessonId, seq, html`. Learner-safe; readable once unlocked.
+- `libraryGuides/{lessonId}`: teacher guide. Staff only.
+- Extra fields: `courses.drip`, `lessons.seq/prevLessonId`, `courseEnrollments.startDay/schoolDaysOnly/lastDoneDay/lastSeq`.
