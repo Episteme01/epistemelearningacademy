@@ -1,0 +1,596 @@
+{
+  "id": "ELA-PS-REC-SOC-T3-W04",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 3,
+  "week": 4,
+  "title": "Including everyone",
+  "topic": "Inclusion",
+  "subtopics": [
+    "Friends who are different",
+    "Disability and difference",
+    "Standing up for others"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will welcome friends who are different from them and understand that everyone can join in.",
+    "Children will stand up kindly for someone who is being left out or unkindly treated."
+  ],
+  "vocabulary": [
+    "include",
+    "different",
+    "same",
+    "fair",
+    "bully",
+    "stand up"
+  ],
+  "content": "Friends who are different, disability and difference and standing up for others.",
+  "teachingActivities": "Teach that everyone belongs and that differences in looks, language, ability, family and belief make our class interesting; use positive and accurate words and stories about children with different abilities, such as a child who uses a wheelchair or glasses or who speaks another language, without singling out any real child in the class; teach that unkind words and leaving out are not okay and that we tell a teacher; model that standing up for others is brave and kind and safe when we tell an adult; never label any child a bully and teach children what to do rather than who to blame.",
+  "learnerActivities": "Welcome friends who are different, understand that everyone can join in and stand up kindly for others.",
+  "resources": [
+    "Picture cards of children with different abilities and backgrounds",
+    "A story about inclusion",
+    "A puppet",
+    "Games adapted for all",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child welcomes someone different, includes everyone in a game and tells a teacher about unkind behaviour.",
+  "expectedOutcomes": [
+    "Welcomes someone who is different.",
+    "Tells a teacher about unkind behaviour."
+  ],
+  "crossCurricular": [
+    "Literacy: respectful words",
+    "Numeracy: sorting by features",
+    "Science: our different bodies"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T3-W04-D01",
+      "title": "Friends who are different",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 4,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Inclusion",
+      "subtopic": "Friends who are different",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that friends can be different and we welcome everyone."
+      ],
+      "successCriteria": [
+        "Welcomes a friend who is different",
+        "Says everyone belongs"
+      ],
+      "previousKnowledge": "Children can work in a team and calm big feelings.",
+      "vocabulary": [
+        "include",
+        "different",
+        "same",
+        "fair",
+        "bully",
+        "stand up"
+      ],
+      "resources": [
+        "Picture cards of different children",
+        "A story about inclusion",
+        "A puppet"
+      ],
+      "starter": "Say \"Our puppet Tobi has a new friend who speaks a different language. How can we welcome the new friend?\"",
+      "teacherActivities": [
+        "Tell the story of the new friend and how the class welcomed them.",
+        "Show picture cards and talk about how friends can be different and alike.",
+        "Ask how we can include a friend who is different.",
+        "Say that everyone belongs in our class."
+      ],
+      "learnerActivities": [
+        "Children say how they welcomed the friend.",
+        "Children name a difference and a likeness.",
+        "Children suggest ways to include.",
+        "Children say everyone belongs."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Tell the story of the new friend and how the class welcomed them. Children: Children say how they welcomed the friend.",
+        "Step 2. Teacher: Show picture cards and talk about how friends can be different and alike. Children: Children name a difference and a likeness.",
+        "Step 3. Teacher: Ask how we can include a friend who is different. Children: Children suggest ways to include.",
+        "Step 4. Teacher: Say that everyone belongs in our class. Children: Children say everyone belongs."
+      ],
+      "practical": {
+        "title": "Welcome friends",
+        "steps": [
+          "Listen to the story.",
+          "Say how to welcome.",
+          "Say everyone belongs."
+        ],
+        "safety": "Use positive and accurate pictures and never point to a real child. Let any child pass."
+      },
+      "differentiation": {
+        "support": "Say hello to a friend with a helper.",
+        "extension": "Ask the child to teach a greeting in their home language."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How do we welcome a new friend?",
+            "expected": "Say hello and invite them."
+          },
+          {
+            "question": "Who belongs in our class?",
+            "expected": "Everyone."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Welcomes others",
+        "Knows everyone belongs"
+      ],
+      "conclusion": "Say goodbye to every friend.",
+      "homeConnection": "Say hello to someone new this week.",
+      "teacherReflection": [
+        "Which children could show \"say that friends can be different and we welcome everyone\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WELCOME",
+          "EVERYONE"
+        ],
+        "pictures": [
+          "Different friends together"
+        ]
+      },
+      "activities": [
+        "Welcome friends"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W04-D02",
+      "title": "Everyone can join in",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 4,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Inclusion",
+      "subtopic": "Disability and difference",
+      "dayType": "explore",
+      "objectives": [
+        "Children will find that games can be changed so everyone can join in."
+      ],
+      "successCriteria": [
+        "Finds a way to include everyone",
+        "Says what helps"
+      ],
+      "previousKnowledge": "Children can work in a team and calm big feelings.",
+      "vocabulary": [
+        "include",
+        "different",
+        "same",
+        "fair",
+        "bully",
+        "stand up"
+      ],
+      "resources": [
+        "A ball game",
+        "Cards of different abilities",
+        "A puppet"
+      ],
+      "starter": "Say \"Some children use a wheelchair or glasses or cannot hear well. How can we change a game so everyone can play?\"",
+      "teacherActivities": [
+        "Show pictures of children using aids and talk about what helps them.",
+        "Play a ball game and change one rule so everyone can take part.",
+        "Try the changed game.",
+        "Say that when we adapt, everyone can play."
+      ],
+      "learnerActivities": [
+        "Children say what helps.",
+        "Children suggest changing a rule.",
+        "Children play the changed game.",
+        "Children say everyone can play."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures of children using aids and talk about what helps them. Children: Children say what helps.",
+        "Step 2. Teacher: Play a ball game and change one rule so everyone can take part. Children: Children suggest changing a rule.",
+        "Step 3. Teacher: Try the changed game. Children: Children play the changed game.",
+        "Step 4. Teacher: Say that when we adapt, everyone can play. Children: Children say everyone can play."
+      ],
+      "practical": {
+        "title": "Everyone plays",
+        "steps": [
+          "Look at the pictures.",
+          "Change a rule.",
+          "Play together."
+        ],
+        "safety": "Use accurate respectful language and avoid pretending to have a disability. Keep the game soft and clear."
+      },
+      "differentiation": {
+        "support": "Choose a way to include with a helper.",
+        "extension": "Ask the child to invent another way."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "How can we include everyone?",
+            "expected": "Change the rules."
+          },
+          {
+            "question": "What helps children who cannot see well?",
+            "expected": "Glasses or a guide."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Includes everyone",
+        "Adapts games"
+      ],
+      "conclusion": "Say a kind goodbye.",
+      "homeConnection": "Find a way to include everyone in a family game.",
+      "teacherReflection": [
+        "Which children could show \"find that games can be changed so everyone can join in\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "EVERYONE PLAYS"
+        ],
+        "pictures": [
+          "Children playing together"
+        ]
+      },
+      "activities": [
+        "Everyone plays"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W04-D03",
+      "title": "Standing up kindly",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 4,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Inclusion",
+      "subtopic": "Standing up for others",
+      "dayType": "practise",
+      "objectives": [
+        "Children will practise what to do if someone is left out or treated unkindly."
+      ],
+      "successCriteria": [
+        "Says stop in a calm way",
+        "Tells a teacher"
+      ],
+      "previousKnowledge": "Children can work in a team and calm big feelings.",
+      "vocabulary": [
+        "include",
+        "different",
+        "same",
+        "fair",
+        "bully",
+        "stand up"
+      ],
+      "resources": [
+        "A puppet",
+        "Phrase cards: stop it, come and play, I will tell a teacher",
+        "Scene cards"
+      ],
+      "starter": "Say \"The puppet is being left out. What can we say and do to stand up kindly?\"",
+      "teacherActivities": [
+        "Show a scene card of someone left out and ask what is not okay.",
+        "Teach what to say: that is not kind, come and play.",
+        "Say that if it continues we tell a teacher.",
+        "Practise with the puppet."
+      ],
+      "learnerActivities": [
+        "Children say it is not okay.",
+        "Children say the phrases.",
+        "Children say we tell a teacher.",
+        "Child practises with the puppet."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show a scene card of someone left out and ask what is not okay. Children: Children say it is not okay.",
+        "Step 2. Teacher: Teach what to say: that is not kind, come and play. Children: Children say the phrases.",
+        "Step 3. Teacher: Say that if it continues we tell a teacher. Children: Children say we tell a teacher.",
+        "Step 4. Teacher: Practise with the puppet. Children: Child practises with the puppet."
+      ],
+      "practical": {
+        "title": "Stand up kindly",
+        "steps": [
+          "Listen to the scene.",
+          "Say it is not kind.",
+          "Tell a teacher."
+        ],
+        "safety": "Use puppets and made-up scenes and never use real children as the unkind character. Teach that telling a teacher is always safe and right."
+      },
+      "differentiation": {
+        "support": "Say come and play with a helper.",
+        "extension": "Ask the child to show how to include someone."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What can we say if someone is left out?",
+            "expected": "Come and play."
+          },
+          {
+            "question": "Who do we tell if unkindness continues?",
+            "expected": "A teacher."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Stands up kindly",
+        "Tells a teacher"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Tell an adult about someone being kind.",
+      "teacherReflection": [
+        "Which children could show \"practise what to do if someone is left out or treated unkindly\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STAND UP"
+        ],
+        "pictures": [
+          "A child standing up"
+        ]
+      },
+      "activities": [
+        "Stand up kindly"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W04-D04",
+      "title": "A class for everyone",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 4,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Inclusion",
+      "subtopic": "Friends who are different",
+      "dayType": "apply",
+      "objectives": [
+        "Children will make a class poster to show that everyone belongs."
+      ],
+      "successCriteria": [
+        "Makes a belonging poster",
+        "Says a welcoming promise"
+      ],
+      "previousKnowledge": "Children can work in a team and calm big feelings.",
+      "vocabulary": [
+        "include",
+        "different",
+        "same",
+        "fair",
+        "bully",
+        "stand up"
+      ],
+      "resources": [
+        "A large paper with handprints",
+        "Paint or crayons",
+        "Name cards"
+      ],
+      "starter": "Say \"Our class has many different friends. Let us make a poster to show everyone belongs.\"",
+      "teacherActivities": [
+        "Show the big paper and say we will add a handprint or drawing from everyone.",
+        "Help each child to add a handprint or a drawing.",
+        "Write a welcoming promise on the poster.",
+        "Display the poster and read it together."
+      ],
+      "learnerActivities": [
+        "Children say everyone adds a part.",
+        "Children add their part.",
+        "Children say a promise.",
+        "Children read the poster."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the big paper and say we will add a handprint or drawing from everyone. Children: Children say everyone adds a part.",
+        "Step 2. Teacher: Help each child to add a handprint or a drawing. Children: Children add their part.",
+        "Step 3. Teacher: Write a welcoming promise on the poster. Children: Children say a promise.",
+        "Step 4. Teacher: Display the poster and read it together. Children: Children read the poster."
+      ],
+      "practical": {
+        "title": "Belonging poster",
+        "steps": [
+          "Add your part.",
+          "Say the promise.",
+          "Look at the poster."
+        ],
+        "safety": "Use washable non-toxic paint and wash hands afterwards. Wipe up spills and cover the floor."
+      },
+      "differentiation": {
+        "support": "Add a handprint with a helper.",
+        "extension": "Ask the child to write their name."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does our poster say?",
+            "expected": "Everyone belongs."
+          },
+          {
+            "question": "What did you add?",
+            "expected": "A handprint or drawing."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows everyone belongs",
+        "Makes a welcoming promise"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Make a welcome poster at home.",
+      "teacherReflection": [
+        "Which children could show \"make a class poster to show that everyone belongs\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BELONG"
+        ],
+        "pictures": [
+          "A handprint poster"
+        ]
+      },
+      "activities": [
+        "Belonging poster"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W04-D05",
+      "title": "Week 4 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 4,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Inclusion",
+      "subtopic": "Standing up for others",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they welcome, include and stand up kindly for others."
+      ],
+      "successCriteria": [
+        "Welcomes others",
+        "Tells a teacher about unkindness"
+      ],
+      "previousKnowledge": "Children can work in a team and calm big feelings.",
+      "vocabulary": [
+        "include",
+        "different",
+        "same",
+        "fair",
+        "bully",
+        "stand up"
+      ],
+      "resources": [
+        "Scene cards",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt that everyone belongs. Show me how you include and stand up for others.\"",
+      "teacherActivities": [
+        "Ask the child how to welcome someone new.",
+        "Ask how to include a friend in a game.",
+        "Ask what to do if someone is left out.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child says how to welcome.",
+        "Child says how to include.",
+        "Child says come and play or tell a teacher.",
+        "Child says why everyone belongs."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child how to welcome someone new. Children: Child says how to welcome.",
+        "Step 2. Teacher: Ask how to include a friend in a game. Children: Child says how to include.",
+        "Step 3. Teacher: Ask what to do if someone is left out. Children: Child says come and play or tell a teacher.",
+        "Step 4. Teacher: Note what you see. Children: Child says why everyone belongs."
+      ],
+      "practical": {
+        "title": "Inclusion check",
+        "steps": [
+          "Say how to welcome.",
+          "Say how to include.",
+          "Say what to do."
+        ],
+        "safety": "Keep it gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Say a welcome with a helper.",
+        "extension": "Ask the child to teach a friend to include."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: welcomes someone different; includes everyone in play; says stop or come and play; tells a teacher about unkind behaviour.",
+        "questions": [
+          {
+            "question": "How do we include everyone?",
+            "expected": "Invite them to play."
+          },
+          {
+            "question": "Who do we tell?",
+            "expected": "A teacher."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Includes everyone",
+        "Stands up kindly"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family that everyone belongs.",
+      "teacherReflection": [
+        "Which children could show \"show they welcome, include and stand up kindly for others\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "Including everyone"
+        ]
+      },
+      "activities": [
+        "Inclusion check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

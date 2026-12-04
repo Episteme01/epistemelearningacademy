@@ -1,0 +1,602 @@
+{
+  "id": "ELA-PS-REC-SOC-T3-W10",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 3,
+  "week": 10,
+  "title": "Our celebration",
+  "topic": "Revision and assessment",
+  "subtopics": [
+    "Revising a year of good habits",
+    "Revising safety and citizenship",
+    "Celebration and end-of-year record"
+  ],
+  "weekType": "revision-assessment",
+  "objectives": [
+    "Children will show what they know about the good habits they learnt this year.",
+    "Children will celebrate the end of Reception."
+  ],
+  "vocabulary": [
+    "habits",
+    "safety",
+    "citizen",
+    "friend",
+    "celebrate",
+    "proud"
+  ],
+  "content": "Revising a year of good habits, revising safety and citizenship and celebrating the end of Reception.",
+  "teachingActivities": "Keep this week warm, relaxed and joyful with games and stations instead of tests; let children show what they know in their own way; complete the end-of-year record without comparing children and share it positively with parents; make the celebration inclusive, with parents invited if the school wishes and with every child receiving a certificate; check allergies and permission for any food and keep every station supervised; end with the school's own way of saying goodbye and thank you.",
+  "learnerActivities": "Remember and show the good habits we learnt this year and celebrate the end of Reception.",
+  "resources": [
+    "Habit cards",
+    "Safety and citizen cards",
+    "A puppet",
+    "Certificates",
+    "Crayons",
+    "Record sheets",
+    "Photographs or drawings from the year"
+  ],
+  "assessment": "Observe how each child shows the habits of the year at stations and record Emerging, Developing, Secure or Exceeding.",
+  "expectedOutcomes": [
+    "Shows good habits from the year.",
+    "Takes part in the celebration."
+  ],
+  "crossCurricular": [
+    "Literacy: telling what we learnt",
+    "Numeracy: counting at stations",
+    "Science: growing and changing"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T3-W10-D01",
+      "title": "A year of good habits",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 10,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising a year of good habits",
+      "dayType": "revision",
+      "objectives": [
+        "Children will remember the good habits they learnt in Reception."
+      ],
+      "successCriteria": [
+        "Names good habits",
+        "Says why they matter"
+      ],
+      "previousKnowledge": "Children have learnt a year of good habits, safety, friendship, citizenship and values in Reception.",
+      "vocabulary": [
+        "habits",
+        "safety",
+        "citizen",
+        "friend",
+        "celebrate",
+        "proud"
+      ],
+      "resources": [
+        "Habit cards",
+        "Pictures and drawings from the year",
+        "A puppet"
+      ],
+      "starter": "Say \"Let us look back at this year. The puppet wants to know what good habits we learnt.\"",
+      "teacherActivities": [
+        "Show pictures from the year and ask what habit each shows.",
+        "Sort habit cards: feelings, kindness, honesty, respect, safety.",
+        "Ask which habit they are proud of.",
+        "Let children teach the puppet one habit."
+      ],
+      "learnerActivities": [
+        "Children name the habit in each picture.",
+        "Children sort habit cards.",
+        "Child names a habit they are proud of.",
+        "Child teaches the puppet one habit."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show pictures from the year and ask what habit each shows. Children: Children name the habit in each picture.",
+        "Step 2. Teacher: Sort habit cards: feelings, kindness, honesty, respect, safety. Children: Children sort habit cards.",
+        "Step 3. Teacher: Ask which habit they are proud of. Children: Child names a habit they are proud of.",
+        "Step 4. Teacher: Let children teach the puppet one habit. Children: Child teaches the puppet one habit."
+      ],
+      "practical": {
+        "title": "Remember the year",
+        "steps": [
+          "Look at the picture.",
+          "Name the habit.",
+          "Teach the puppet."
+        ],
+        "safety": "Use cards and puppets only and let any child pass. Never ask for personal stories."
+      },
+      "differentiation": {
+        "support": "Name a habit with a helper.",
+        "extension": "Ask the child to say why a habit matters."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a habit we learnt.",
+            "expected": "Kindness or honesty."
+          },
+          {
+            "question": "Why does it matter?",
+            "expected": "It helps us live well."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Remembers good habits",
+        "Explains why they matter"
+      ],
+      "conclusion": "Wave goodbye to the puppet.",
+      "homeConnection": "Tell your family a habit you are proud of.",
+      "teacherReflection": [
+        "Which children could show \"remember the good habits they learnt in Reception\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HABITS"
+        ],
+        "pictures": [
+          "Habit cards"
+        ]
+      },
+      "activities": [
+        "Remember the year"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W10-D02",
+      "title": "Safety and citizenship review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 10,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising safety and citizenship",
+      "dayType": "revision",
+      "objectives": [
+        "Children will remember safety rules, the flag and good citizen actions."
+      ],
+      "successCriteria": [
+        "Names a safety rule",
+        "Names a citizen action"
+      ],
+      "previousKnowledge": "Children have learnt a year of good habits, safety, friendship, citizenship and values in Reception.",
+      "vocabulary": [
+        "habits",
+        "safety",
+        "citizen",
+        "friend",
+        "celebrate",
+        "proud"
+      ],
+      "resources": [
+        "Safety cards",
+        "A flag picture",
+        "A puppet"
+      ],
+      "starter": "Say \"Let us remember how to stay safe and how to be a good citizen of Nigeria.\"",
+      "teacherActivities": [
+        "Show safety cards and ask for the rule.",
+        "Show the flag and ask for the colours and meaning.",
+        "Ask how a good citizen helps.",
+        "Ask children to teach a friend one thing."
+      ],
+      "learnerActivities": [
+        "Children say safety rules.",
+        "Children say green and white.",
+        "Children name an action.",
+        "Child teaches a friend one thing."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show safety cards and ask for the rule. Children: Children say safety rules.",
+        "Step 2. Teacher: Show the flag and ask for the colours and meaning. Children: Children say green and white.",
+        "Step 3. Teacher: Ask how a good citizen helps. Children: Children name an action.",
+        "Step 4. Teacher: Ask children to teach a friend one thing. Children: Child teaches a friend one thing."
+      ],
+      "practical": {
+        "title": "Remember safety",
+        "steps": [
+          "Say a safety rule.",
+          "Say the flag colours.",
+          "Say a citizen action."
+        ],
+        "safety": "Use cards only and keep body safety talk brief and gentle. Let any child pass."
+      },
+      "differentiation": {
+        "support": "Say a rule with a helper.",
+        "extension": "Ask the child to make a new safety card."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a safety rule.",
+            "expected": "Stop, look and listen."
+          },
+          {
+            "question": "Name the flag colours.",
+            "expected": "Green and white."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Remembers safety and citizenship",
+        "Teaches a friend"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Teach someone a safety rule.",
+      "teacherReflection": [
+        "Which children could show \"remember safety rules, the flag and good citizen actions\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "SAFETY",
+          "CITIZEN"
+        ],
+        "pictures": [
+          "Safety and citizen cards"
+        ]
+      },
+      "activities": [
+        "Remember safety"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W10-D03",
+      "title": "Year of habits stations",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 10,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Revising a year of good habits",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show habits from the year at stations."
+      ],
+      "successCriteria": [
+        "Visits all stations",
+        "Shows habits at each"
+      ],
+      "previousKnowledge": "Children have learnt a year of good habits, safety, friendship, citizenship and values in Reception.",
+      "vocabulary": [
+        "habits",
+        "safety",
+        "citizen",
+        "friend",
+        "celebrate",
+        "proud"
+      ],
+      "resources": [
+        "Five station cards",
+        "Feelings cards",
+        "Safety cards",
+        "A friendship game",
+        "A thank you station"
+      ],
+      "starter": "Say \"Today there are five stations. Show me the habits you learnt this year at each one.\"",
+      "teacherActivities": [
+        "Explain the five stations: feelings, friendship, safety, honesty and thank you.",
+        "Send groups to each station with an adult.",
+        "Observe and prompt at each station.",
+        "Gather and talk about favourite stations."
+      ],
+      "learnerActivities": [
+        "Children name the stations.",
+        "Groups visit each station.",
+        "Children show habits.",
+        "Children say what they liked."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Explain the five stations: feelings, friendship, safety, honesty and thank you. Children: Children name the stations.",
+        "Step 2. Teacher: Send groups to each station with an adult. Children: Groups visit each station.",
+        "Step 3. Teacher: Observe and prompt at each station. Children: Children show habits.",
+        "Step 4. Teacher: Gather and talk about favourite stations. Children: Children say what they liked."
+      ],
+      "practical": {
+        "title": "Year stations",
+        "steps": [
+          "Visit each station.",
+          "Do the challenge.",
+          "Tell what you know."
+        ],
+        "safety": "An adult is at every station. Keep body safety talk gentle and never force a child to share personal information."
+      },
+      "differentiation": {
+        "support": "Visit a station with a helper.",
+        "extension": "Ask the child to lead a station."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names and manages feelings; is kind and honest; shows respect; plays fairly; knows safety rules; is a good citizen.",
+        "questions": [
+          {
+            "question": "Which station did you like?",
+            "expected": "Any station."
+          },
+          {
+            "question": "What habit did you show?",
+            "expected": "Kindness or honesty."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows habits at stations",
+        "Works with others"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Tell your family your favourite station.",
+      "teacherReflection": [
+        "Which children could show \"show habits from the year at stations\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "STATIONS"
+        ],
+        "pictures": [
+          "Children at stations"
+        ]
+      },
+      "activities": [
+        "Year stations"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W10-D04",
+      "title": "Our Reception celebration",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 10,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Celebration and end-of-year record",
+      "dayType": "apply",
+      "objectives": [
+        "Children will celebrate the end of Reception by sharing what they learnt and thanking others."
+      ],
+      "successCriteria": [
+        "Shares learning",
+        "Thanks others"
+      ],
+      "previousKnowledge": "Children have learnt a year of good habits, safety, friendship, citizenship and values in Reception.",
+      "vocabulary": [
+        "habits",
+        "safety",
+        "citizen",
+        "friend",
+        "celebrate",
+        "proud"
+      ],
+      "resources": [
+        "Certificates",
+        "Children's work from the year",
+        "A display table",
+        "Songs"
+      ],
+      "starter": "Say \"We are ready to celebrate a whole year of learning and good habits. Let us thank everyone who helped us.\"",
+      "teacherActivities": [
+        "Set out work and photos from the year.",
+        "Let children share a favourite memory or piece of work.",
+        "Sing a song of thanks and friendship.",
+        "Give each child a certificate and say what they did well."
+      ],
+      "learnerActivities": [
+        "Children help to set out the display.",
+        "Child shares a favourite memory.",
+        "Children sing together.",
+        "Child receives a certificate."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Set out work and photos from the year. Children: Children help to set out the display.",
+        "Step 2. Teacher: Let children share a favourite memory or piece of work. Children: Child shares a favourite memory.",
+        "Step 3. Teacher: Sing a song of thanks and friendship. Children: Children sing together.",
+        "Step 4. Teacher: Give each child a certificate and say what they did well. Children: Child receives a certificate."
+      ],
+      "practical": {
+        "title": "Celebrate Reception",
+        "steps": [
+          "Choose a memory.",
+          "Share it with a friend.",
+          "Say thank you."
+        ],
+        "safety": "Keep walkways clear and check allergies and permissions before any food. Every child gets a certificate and no one is ranked."
+      },
+      "differentiation": {
+        "support": "Share one memory with a helper.",
+        "extension": "Ask the child to thank a teacher or helper."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do you remember?",
+            "expected": "A friend or a game."
+          },
+          {
+            "question": "Who did you thank?",
+            "expected": "A teacher or friend."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shares learning",
+        "Thanks others"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Show your family your certificate and memories.",
+      "teacherReflection": [
+        "Which children could show \"celebrate the end of Reception by sharing what they learnt and thanking others\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "WELL DONE"
+        ],
+        "pictures": [
+          "A celebration"
+        ]
+      },
+      "activities": [
+        "Celebrate Reception"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W10-D05",
+      "title": "End-of-year record",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 10,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Revision and assessment",
+      "subtopic": "Celebration and end-of-year record",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will choose freely and show their favourite good habit of the year."
+      ],
+      "successCriteria": [
+        "Chooses freely",
+        "Shows a good habit"
+      ],
+      "previousKnowledge": "Children have learnt a year of good habits, safety, friendship, citizenship and values in Reception.",
+      "vocabulary": [
+        "habits",
+        "safety",
+        "citizen",
+        "friend",
+        "celebrate",
+        "proud"
+      ],
+      "resources": [
+        "A free play area with puppets, a home corner and games",
+        "A checklist",
+        "Record sheets"
+      ],
+      "starter": "Let children choose freely from the play area and watch what they choose and how they treat others.",
+      "teacherActivities": [
+        "Open the play area and let children choose.",
+        "Observe quietly for kindness, fairness, honesty and care.",
+        "Ask each child to tell one good habit they like.",
+        "Record the end-of-year achievement."
+      ],
+      "learnerActivities": [
+        "Children choose an activity.",
+        "Children play with others.",
+        "Child tells a habit they like.",
+        "Child tells the teacher something they enjoyed."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Open the play area and let children choose. Children: Children choose an activity.",
+        "Step 2. Teacher: Observe quietly for kindness, fairness, honesty and care. Children: Children play with others.",
+        "Step 3. Teacher: Ask each child to tell one good habit they like. Children: Child tells a habit they like.",
+        "Step 4. Teacher: Record the end-of-year achievement. Children: Child tells the teacher something they enjoyed."
+      ],
+      "practical": {
+        "title": "Choose and show",
+        "steps": [
+          "Choose an activity.",
+          "Play kindly.",
+          "Tell us about it."
+        ],
+        "safety": "Keep the play area tidy and safe. Observe without interrupting and never label a child. Share the record with parents positively."
+      },
+      "differentiation": {
+        "support": "Choose one thing and talk with a helper.",
+        "extension": "Ask the child to help another child."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: manages feelings; is kind and honest; shows respect; plays fairly; solves problems; knows safety rules; is a good citizen; is ready for Year 1.",
+        "questions": [
+          {
+            "question": "What did you choose?",
+            "expected": "An activity they chose."
+          },
+          {
+            "question": "What good habit did you show?",
+            "expected": "Kindness or sharing."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Shows habits of the year",
+        "Explains in their own words"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Tell your family one thing you learnt this year.",
+      "teacherReflection": [
+        "Which children could show \"choose freely and show their favourite good habit of the year\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "YEAR DONE"
+        ],
+        "pictures": [
+          "Children playing"
+        ]
+      },
+      "activities": [
+        "Choose and show"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

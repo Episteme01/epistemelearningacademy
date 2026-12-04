@@ -1,0 +1,596 @@
+{
+  "id": "ELA-PS-REC-SOC-T3-W01",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 3,
+  "week": 1,
+  "title": "Courage and trying again",
+  "topic": "Courage",
+  "subtopics": [
+    "Being brave",
+    "Trying again after a mistake",
+    "Celebrating effort"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will say what being brave means and try something new.",
+    "Children will try again after a mistake and celebrate effort."
+  ],
+  "vocabulary": [
+    "brave",
+    "try",
+    "again",
+    "mistake",
+    "effort",
+    "proud"
+  ],
+  "content": "Being brave, trying again after a mistake and celebrating effort.",
+  "teachingActivities": "Teach that bravery is trying something even when we feel nervous, not having no fear; praise effort and trying again more than getting things right; use the phrase \"not yet\" for things that are hard; use stories and small physical challenges that are safe and optional; never push a child to do something that frightens them and offer a smaller step; link courage to asking for help and to telling the truth.",
+  "learnerActivities": "Say what being brave means, try something new and try again after a mistake.",
+  "resources": [
+    "A story about a brave child",
+    "A balance beam made of tape on the floor",
+    "Building blocks",
+    "A puppet",
+    "Star stickers",
+    "Crayons"
+  ],
+  "assessment": "Observe whether each child tries something new, tries again after a mistake and says well done to a friend's effort.",
+  "expectedOutcomes": [
+    "Tries something new.",
+    "Tries again after a mistake."
+  ],
+  "crossCurricular": [
+    "Literacy: story and feelings words",
+    "Numeracy: counting attempts",
+    "Science: trying again in tests"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T3-W01-D01",
+      "title": "What is brave",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 1,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Courage",
+      "subtopic": "Being brave",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will say that being brave is trying even when we feel nervous."
+      ],
+      "successCriteria": [
+        "Says what brave means",
+        "Tries something new"
+      ],
+      "previousKnowledge": "Children have learnt healthy and safe habits, family, community and caring for our things in Term 2.",
+      "vocabulary": [
+        "brave",
+        "try",
+        "again",
+        "mistake",
+        "effort",
+        "proud"
+      ],
+      "resources": [
+        "A story book about bravery",
+        "A puppet",
+        "A taped line to walk along"
+      ],
+      "starter": "Say \"Tobi is nervous about the first day at the big school. Is Tobi brave? What do you think being brave means?\"",
+      "teacherActivities": [
+        "Tell the story of a child who tries something new while feeling nervous.",
+        "Explain that brave people can feel scared and still try.",
+        "Invite children to try walking along a taped line in their own way.",
+        "Ask how it felt to try."
+      ],
+      "learnerActivities": [
+        "Children say what the child did.",
+        "Children say brave people try.",
+        "Children try the taped line.",
+        "Children say how it felt."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Tell the story of a child who tries something new while feeling nervous. Children: Children say what the child did.",
+        "Step 2. Teacher: Explain that brave people can feel scared and still try. Children: Children say brave people try.",
+        "Step 3. Teacher: Invite children to try walking along a taped line in their own way. Children: Children try the taped line.",
+        "Step 4. Teacher: Ask how it felt to try. Children: Children say how it felt."
+      ],
+      "practical": {
+        "title": "Be brave",
+        "steps": [
+          "Listen to the story.",
+          "Try the taped line.",
+          "Say how it felt."
+        ],
+        "safety": "Keep the challenge safe and optional and never push a child. Offer a smaller step to any child who feels unsure."
+      },
+      "differentiation": {
+        "support": "Walk the line with a helper.",
+        "extension": "Ask the child to name a time they were brave."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What does brave mean?",
+            "expected": "Trying even if we feel scared."
+          },
+          {
+            "question": "Can brave people feel nervous?",
+            "expected": "Yes they can."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Knows what brave means",
+        "Tries something new"
+      ],
+      "conclusion": "Wave goodbye bravely.",
+      "homeConnection": "Tell someone at home about a time you were brave.",
+      "teacherReflection": [
+        "Which children could show \"say that being brave is trying even when we feel nervous\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "BRAVE"
+        ],
+        "pictures": [
+          "A child walking a line"
+        ]
+      },
+      "activities": [
+        "Be brave"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W01-D02",
+      "title": "Try again",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 1,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Courage",
+      "subtopic": "Trying again after a mistake",
+      "dayType": "explore",
+      "objectives": [
+        "Children will try again after a mistake and say not yet when something is hard."
+      ],
+      "successCriteria": [
+        "Tries again after a mistake",
+        "Says not yet"
+      ],
+      "previousKnowledge": "Children have learnt healthy and safe habits, family, community and caring for our things in Term 2.",
+      "vocabulary": [
+        "brave",
+        "try",
+        "again",
+        "mistake",
+        "effort",
+        "proud"
+      ],
+      "resources": [
+        "Building blocks",
+        "A puppet",
+        "A tower picture"
+      ],
+      "starter": "Say \"Oh no, my tower fell down. I can say I cannot do it, or I can say not yet and try again. Which is better?\"",
+      "teacherActivities": [
+        "Build a tower and let it fall and show trying again.",
+        "Teach the words not yet and I will try again.",
+        "Let pairs build a tower, let it fall once and try again.",
+        "Ask how many tries it took."
+      ],
+      "learnerActivities": [
+        "Children say try again.",
+        "Children say not yet.",
+        "Pairs build and try again.",
+        "Children count their tries."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Build a tower and let it fall and show trying again. Children: Children say try again.",
+        "Step 2. Teacher: Teach the words not yet and I will try again. Children: Children say not yet.",
+        "Step 3. Teacher: Let pairs build a tower, let it fall once and try again. Children: Pairs build and try again.",
+        "Step 4. Teacher: Ask how many tries it took. Children: Children count their tries."
+      ],
+      "practical": {
+        "title": "Try again",
+        "steps": [
+          "Build a tower.",
+          "Try again if it falls.",
+          "Count your tries."
+        ],
+        "safety": "Use soft blocks and keep the area clear. Stop if a child becomes very upset and use calm breathing."
+      },
+      "differentiation": {
+        "support": "Build a small tower with a helper.",
+        "extension": "Ask the child to help a friend try again."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What do we say when it is hard?",
+            "expected": "Not yet."
+          },
+          {
+            "question": "What do we do after a mistake?",
+            "expected": "Try again."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tries again after mistakes",
+        "Says not yet"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Try again at something hard at home.",
+      "teacherReflection": [
+        "Which children could show \"try again after a mistake and say not yet when something is hard\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "NOT YET"
+        ],
+        "pictures": [
+          "Children building a tower"
+        ]
+      },
+      "activities": [
+        "Try again"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W01-D03",
+      "title": "Celebrating effort",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 1,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Courage",
+      "subtopic": "Celebrating effort",
+      "dayType": "practise",
+      "objectives": [
+        "Children will celebrate effort in themselves and friends."
+      ],
+      "successCriteria": [
+        "Says well done to effort",
+        "Names own effort"
+      ],
+      "previousKnowledge": "Children have learnt healthy and safe habits, family, community and caring for our things in Term 2.",
+      "vocabulary": [
+        "brave",
+        "try",
+        "again",
+        "mistake",
+        "effort",
+        "proud"
+      ],
+      "resources": [
+        "Star stickers or paper stars",
+        "A puppet",
+        "A chart"
+      ],
+      "starter": "Say \"We can celebrate when someone tries hard, even if it is not perfect. Let us look for effort today.\"",
+      "teacherActivities": [
+        "Show how to say well done for trying and name what the friend did.",
+        "Ask each child to tell something they tried hard at this week.",
+        "Give a paper star for each effort named.",
+        "Talk about how it feels to be celebrated."
+      ],
+      "learnerActivities": [
+        "Children say well done for trying.",
+        "Child tells something they tried hard at.",
+        "Children place a star on the chart.",
+        "Children say how it feels."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show how to say well done for trying and name what the friend did. Children: Children say well done for trying.",
+        "Step 2. Teacher: Ask each child to tell something they tried hard at this week. Children: Child tells something they tried hard at.",
+        "Step 3. Teacher: Give a paper star for each effort named. Children: Children place a star on the chart.",
+        "Step 4. Teacher: Talk about how it feels to be celebrated. Children: Children say how it feels."
+      ],
+      "practical": {
+        "title": "Effort stars",
+        "steps": [
+          "Think of your effort.",
+          "Tell a friend.",
+          "Give a star."
+        ],
+        "safety": "Use paper stars and no prizes. Make sure every child gets a star and no one is ranked."
+      },
+      "differentiation": {
+        "support": "Say one effort with a helper.",
+        "extension": "Ask the child to give three stars to friends."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What is effort?",
+            "expected": "Trying hard."
+          },
+          {
+            "question": "What do we say to a friend?",
+            "expected": "Well done for trying."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Celebrates effort",
+        "Encourages friends"
+      ],
+      "conclusion": "Give a clap and goodbye.",
+      "homeConnection": "Celebrate someone's effort at home.",
+      "teacherReflection": [
+        "Which children could show \"celebrate effort in themselves and friends\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "EFFORT"
+        ],
+        "pictures": [
+          "Children with paper stars"
+        ]
+      },
+      "activities": [
+        "Effort stars"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W01-D04",
+      "title": "Brave challenge",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 1,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Courage",
+      "subtopic": "Being brave",
+      "dayType": "apply",
+      "objectives": [
+        "Children will choose a small challenge, try it and celebrate trying."
+      ],
+      "successCriteria": [
+        "Chooses a challenge",
+        "Tries and celebrates"
+      ],
+      "previousKnowledge": "Children have learnt healthy and safe habits, family, community and caring for our things in Term 2.",
+      "vocabulary": [
+        "brave",
+        "try",
+        "again",
+        "mistake",
+        "effort",
+        "proud"
+      ],
+      "resources": [
+        "A set of challenge stations: balance, building, singing, puzzle",
+        "A puppet",
+        "Star stickers"
+      ],
+      "starter": "Say \"Today there are four challenges. Choose a challenge that is a little bit hard for you and try it.\"",
+      "teacherActivities": [
+        "Show the four challenge stations and say they are all optional.",
+        "Let children choose a station and try with an adult nearby.",
+        "Cheer for effort and tries.",
+        "Gather and share what we tried."
+      ],
+      "learnerActivities": [
+        "Children name the stations.",
+        "Children try a challenge.",
+        "Children cheer friends.",
+        "Child tells what they tried."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the four challenge stations and say they are all optional. Children: Children name the stations.",
+        "Step 2. Teacher: Let children choose a station and try with an adult nearby. Children: Children try a challenge.",
+        "Step 3. Teacher: Cheer for effort and tries. Children: Children cheer friends.",
+        "Step 4. Teacher: Gather and share what we tried. Children: Child tells what they tried."
+      ],
+      "practical": {
+        "title": "Brave challenge",
+        "steps": [
+          "Choose a challenge.",
+          "Try it carefully.",
+          "Say what you tried."
+        ],
+        "safety": "All stations are safe and low and each has an adult. Never push a child and offer a smaller step."
+      },
+      "differentiation": {
+        "support": "Try a challenge with a helper.",
+        "extension": "Ask the child to try a second challenge."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What did you try?",
+            "expected": "A challenge."
+          },
+          {
+            "question": "How did it feel?",
+            "expected": "A bit scary but good."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Tries a challenge",
+        "Celebrates trying"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Try something new at home.",
+      "teacherReflection": [
+        "Which children could show \"choose a small challenge, try it and celebrate trying\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CHALLENGE"
+        ],
+        "pictures": [
+          "Children trying a challenge"
+        ]
+      },
+      "activities": [
+        "Brave challenge"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W01-D05",
+      "title": "Week 1 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 1,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Courage",
+      "subtopic": "Trying again after a mistake",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they try, try again and celebrate effort."
+      ],
+      "successCriteria": [
+        "Tries something new",
+        "Tries again after a mistake"
+      ],
+      "previousKnowledge": "Children have learnt healthy and safe habits, family, community and caring for our things in Term 2.",
+      "vocabulary": [
+        "brave",
+        "try",
+        "again",
+        "mistake",
+        "effort",
+        "proud"
+      ],
+      "resources": [
+        "Challenge cards",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt to be brave and try again. Show me what you can do.\"",
+      "teacherActivities": [
+        "Ask the child to try a new small challenge.",
+        "Ask what they do after a mistake.",
+        "Ask how to cheer a friend.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child tries a challenge.",
+        "Child says try again.",
+        "Child says well done.",
+        "Child says what brave means."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to try a new small challenge. Children: Child tries a challenge.",
+        "Step 2. Teacher: Ask what they do after a mistake. Children: Child says try again.",
+        "Step 3. Teacher: Ask how to cheer a friend. Children: Child says well done.",
+        "Step 4. Teacher: Note what you see. Children: Child says what brave means."
+      ],
+      "practical": {
+        "title": "Brave check",
+        "steps": [
+          "Try something new.",
+          "Say not yet.",
+          "Cheer a friend."
+        ],
+        "safety": "Keep it gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Try a challenge with a helper.",
+        "extension": "Ask the child to teach a friend to try again."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: says what brave means; tries something new; tries again after a mistake; celebrates a friend's effort.",
+        "questions": [
+          {
+            "question": "What do we say when it is hard?",
+            "expected": "Not yet."
+          },
+          {
+            "question": "What is brave?",
+            "expected": "Trying when we feel scared."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Is brave and persistent",
+        "Celebrates effort"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about trying again.",
+      "teacherReflection": [
+        "Which children could show \"show they try, try again and celebrate effort\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A brave child"
+        ]
+      },
+      "activities": [
+        "Brave check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}

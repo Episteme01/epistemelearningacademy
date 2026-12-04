@@ -1,0 +1,599 @@
+{
+  "id": "ELA-PS-REC-SOC-T3-W02",
+  "class": "Reception",
+  "subject": "Social Habits",
+  "term": 3,
+  "week": 2,
+  "title": "Calming big feelings",
+  "topic": "Feelings",
+  "subtopics": [
+    "Anger and worry",
+    "Calm-down tools",
+    "Asking for help"
+  ],
+  "weekType": "new-learning",
+  "objectives": [
+    "Children will notice anger and worry in the body and use calm-down tools.",
+    "Children will ask for help when a feeling is too big."
+  ],
+  "vocabulary": [
+    "angry",
+    "worried",
+    "calm",
+    "breathe",
+    "help",
+    "feelings"
+  ],
+  "content": "Feeling anger and worry in the body, using calm-down tools and asking for help.",
+  "teachingActivities": "Teach that anger and worry are normal and that our bodies give signals such as a fast heart, tight tummy or hot face; practise calm-down tools such as slow breathing, counting, squeezing a cushion, drawing, a quiet corner and asking for help; model using the tools yourself; never punish a child for big feelings and use a calm corner as a safe place; watch for a child whose big feelings seem very frequent or extreme and talk privately with the school lead and parents.",
+  "learnerActivities": "Notice anger and worry in the body, use calm-down tools and ask for help.",
+  "resources": [
+    "A feelings chart",
+    "A calm corner with cushions",
+    "A breathing bubble or pinwheel",
+    "Cushions",
+    "A puppet",
+    "Paper and crayons",
+    "Calm-down cards"
+  ],
+  "assessment": "Observe whether each child names an angry or worried feeling, uses a calm-down tool and asks for help when upset.",
+  "expectedOutcomes": [
+    "Uses a calm-down tool.",
+    "Asks for help when upset."
+  ],
+  "crossCurricular": [
+    "Literacy: feelings words",
+    "Numeracy: counting breaths",
+    "Science: our body and heartbeat"
+  ],
+  "references": [
+    "SRC-ELA-DESIGN",
+    "SRC-EYFS-2026",
+    "SRC-NERDC-ECC05"
+  ],
+  "version": "1.0.0",
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "ELA-PS-REC-SOC-T3-W02-D01",
+      "title": "Anger and worry in my body",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 2,
+      "day": 1,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Anger and worry",
+      "dayType": "introduce",
+      "objectives": [
+        "Children will notice what anger and worry feel like in the body."
+      ],
+      "successCriteria": [
+        "Names an angry or worried feeling",
+        "Says how it feels in the body"
+      ],
+      "previousKnowledge": "Children know about feelings and how to be brave and try again.",
+      "vocabulary": [
+        "angry",
+        "worried",
+        "calm",
+        "breathe",
+        "help",
+        "feelings"
+      ],
+      "resources": [
+        "A body outline picture",
+        "A feelings chart",
+        "A puppet"
+      ],
+      "starter": "Say \"When Tobi is angry, his face gets hot and his hands go tight. What happens to you when you are angry or worried?\"",
+      "teacherActivities": [
+        "Show the body outline and ask where we feel anger and worry.",
+        "Act out hot face and fast heart for anger and tummy for worry.",
+        "Say that these signals tell us we need to calm down.",
+        "Say all feelings are okay and we can learn to manage them."
+      ],
+      "learnerActivities": [
+        "Children point to where they feel it.",
+        "Children act out signals.",
+        "Children say we need to calm down.",
+        "Children say all feelings are okay."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the body outline and ask where we feel anger and worry. Children: Children point to where they feel it.",
+        "Step 2. Teacher: Act out hot face and fast heart for anger and tummy for worry. Children: Children act out signals.",
+        "Step 3. Teacher: Say that these signals tell us we need to calm down. Children: Children say we need to calm down.",
+        "Step 4. Teacher: Say all feelings are okay and we can learn to manage them. Children: Children say all feelings are okay."
+      ],
+      "practical": {
+        "title": "Body signals",
+        "steps": [
+          "Look at the body picture.",
+          "Show a signal.",
+          "Say the feeling."
+        ],
+        "safety": "Keep this gentle and use acting only. Never press a child to share a painful event and offer a calm corner."
+      },
+      "differentiation": {
+        "support": "Point to a body signal with a helper.",
+        "extension": "Ask the child to describe a worried feeling."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Where do we feel anger?",
+            "expected": "In our face or hands."
+          },
+          {
+            "question": "Is anger a bad feeling?",
+            "expected": "No it is okay."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Notices body signals",
+        "Names feelings"
+      ],
+      "conclusion": "Take a breath and say goodbye.",
+      "homeConnection": "Notice a body signal today and tell someone.",
+      "teacherReflection": [
+        "Which children could show \"notice what anger and worry feel like in the body\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "ANGER",
+          "WORRY"
+        ],
+        "pictures": [
+          "A body outline"
+        ]
+      },
+      "activities": [
+        "Body signals"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W02-D02",
+      "title": "Calm-down tools",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 2,
+      "day": 2,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Calm-down tools",
+      "dayType": "explore",
+      "objectives": [
+        "Children will learn and try calm-down tools."
+      ],
+      "successCriteria": [
+        "Uses slow breathing",
+        "Names a calm-down tool"
+      ],
+      "previousKnowledge": "Children know about feelings and how to be brave and try again.",
+      "vocabulary": [
+        "angry",
+        "worried",
+        "calm",
+        "breathe",
+        "help",
+        "feelings"
+      ],
+      "resources": [
+        "Pinwheel or bubbles",
+        "Cushions",
+        "Calm-down cards",
+        "A calm corner"
+      ],
+      "starter": "Say \"I have some calm-down tools. Let us try them. First, smell the flower and blow out the candle.\"",
+      "teacherActivities": [
+        "Teach slow breathing: smell a flower and blow a pinwheel.",
+        "Show other tools: counting to five, squeezing a cushion, drawing.",
+        "Ask which tool helps them best.",
+        "Make a class calm-down chart."
+      ],
+      "learnerActivities": [
+        "Children breathe slowly.",
+        "Children try each tool.",
+        "Children say which tool helps.",
+        "Children add a tool to the chart."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Teach slow breathing: smell a flower and blow a pinwheel. Children: Children breathe slowly.",
+        "Step 2. Teacher: Show other tools: counting to five, squeezing a cushion, drawing. Children: Children try each tool.",
+        "Step 3. Teacher: Ask which tool helps them best. Children: Children say which tool helps.",
+        "Step 4. Teacher: Make a class calm-down chart. Children: Children add a tool to the chart."
+      ],
+      "practical": {
+        "title": "Calm tools",
+        "steps": [
+          "Smell the flower.",
+          "Blow the pinwheel.",
+          "Count to five."
+        ],
+        "safety": "Use clean pinwheels and keep it quiet. Let any child choose a tool and never force a tool. Keep cushions soft and clean."
+      },
+      "differentiation": {
+        "support": "Breathe slowly with a helper.",
+        "extension": "Ask the child to teach a friend a tool."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Name a calm-down tool.",
+            "expected": "Slow breathing."
+          },
+          {
+            "question": "How many breaths do we take?",
+            "expected": "A few slow ones."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses calm-down tools",
+        "Names tools"
+      ],
+      "conclusion": "Say a calm goodbye.",
+      "homeConnection": "Use a calm-down tool at home when upset.",
+      "teacherReflection": [
+        "Which children could show \"learn and try calm-down tools\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CALM DOWN"
+        ],
+        "pictures": [
+          "A child breathing slowly"
+        ]
+      },
+      "activities": [
+        "Calm tools"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W02-D03",
+      "title": "Asking for help",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 2,
+      "day": 3,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Asking for help",
+      "dayType": "practise",
+      "objectives": [
+        "Children will practise asking for help when a feeling is too big."
+      ],
+      "successCriteria": [
+        "Asks for help",
+        "Names who to ask"
+      ],
+      "previousKnowledge": "Children know about feelings and how to be brave and try again.",
+      "vocabulary": [
+        "angry",
+        "worried",
+        "calm",
+        "breathe",
+        "help",
+        "feelings"
+      ],
+      "resources": [
+        "A puppet",
+        "Phrase cards: I feel angry, I need help",
+        "A safe hand poster"
+      ],
+      "starter": "Say \"When a feeling is too big, we ask for help. Who can you ask and what can you say?\"",
+      "teacherActivities": [
+        "Show the safe hand poster and remind children of helpers.",
+        "Teach phrases: I feel angry and I need help.",
+        "Let children practise with the puppet.",
+        "Say that asking for help is brave."
+      ],
+      "learnerActivities": [
+        "Children name a helper.",
+        "Children say the phrases.",
+        "Child asks the puppet for help.",
+        "Children say asking is brave."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Show the safe hand poster and remind children of helpers. Children: Children name a helper.",
+        "Step 2. Teacher: Teach phrases: I feel angry and I need help. Children: Children say the phrases.",
+        "Step 3. Teacher: Let children practise with the puppet. Children: Child asks the puppet for help.",
+        "Step 4. Teacher: Say that asking for help is brave. Children: Children say asking is brave."
+      ],
+      "practical": {
+        "title": "Ask for help",
+        "steps": [
+          "Say I need help.",
+          "Choose a helper.",
+          "Use a calm tool."
+        ],
+        "safety": "Use puppets only and never role-play real upsets with children. Offer help calmly and without blame."
+      },
+      "differentiation": {
+        "support": "Say I need help with a helper.",
+        "extension": "Ask the child to ask for help in a real situation."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "What can you say?",
+            "expected": "I need help."
+          },
+          {
+            "question": "Who can help?",
+            "expected": "A teacher or parent."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Asks for help",
+        "Knows who to ask"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Ask for help at home when you need it.",
+      "teacherReflection": [
+        "Which children could show \"practise asking for help when a feeling is too big\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "HELP"
+        ],
+        "pictures": [
+          "A child asking for help"
+        ]
+      },
+      "activities": [
+        "Ask for help"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W02-D04",
+      "title": "Calm corner scenes",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 2,
+      "day": 4,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Calm-down tools",
+      "dayType": "apply",
+      "objectives": [
+        "Children will act out using calm-down tools in short scenes."
+      ],
+      "successCriteria": [
+        "Chooses a calm-down tool",
+        "Acts out calming down"
+      ],
+      "previousKnowledge": "Children know about feelings and how to be brave and try again.",
+      "vocabulary": [
+        "angry",
+        "worried",
+        "calm",
+        "breathe",
+        "help",
+        "feelings"
+      ],
+      "resources": [
+        "Scene cards: lost a game, toy taken, loud noise",
+        "Calm-down tools",
+        "A puppet"
+      ],
+      "starter": "Say \"I will read a scene and you choose a calm-down tool to use.\"",
+      "teacherActivities": [
+        "Read a scene card and ask what the child feels.",
+        "Ask which calm-down tool they would use.",
+        "Let pairs act out the scene and the tool.",
+        "Talk about how the child feels after calming."
+      ],
+      "learnerActivities": [
+        "Children say the feeling.",
+        "Children choose a tool.",
+        "Pairs act out the scene.",
+        "Children say the child feels calmer."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Read a scene card and ask what the child feels. Children: Children say the feeling.",
+        "Step 2. Teacher: Ask which calm-down tool they would use. Children: Children choose a tool.",
+        "Step 3. Teacher: Let pairs act out the scene and the tool. Children: Pairs act out the scene.",
+        "Step 4. Teacher: Talk about how the child feels after calming. Children: Children say the child feels calmer."
+      ],
+      "practical": {
+        "title": "Calm scenes",
+        "steps": [
+          "Listen to the scene.",
+          "Choose a tool.",
+          "Act it out calmly."
+        ],
+        "safety": "Use made-up scenes and a clear space. Stop if a child is upset and use the calm corner."
+      },
+      "differentiation": {
+        "support": "Choose a tool with a helper.",
+        "extension": "Ask the child to invent a new scene."
+      },
+      "assessment": {
+        "method": "Observe each child during the practical activity and note Emerging, Developing, Secure or Exceeding on the class record. Ask the questions below one to one or in a small group.",
+        "questions": [
+          {
+            "question": "Which tool did you choose?",
+            "expected": "Breathing or counting."
+          },
+          {
+            "question": "How does the child feel after?",
+            "expected": "Calmer."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Uses calm-down tools",
+        "Chooses a tool"
+      ],
+      "conclusion": "Say well done and goodbye.",
+      "homeConnection": "Show your family a calm-down tool.",
+      "teacherReflection": [
+        "Which children could show \"act out using calm-down tools in short scenes\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "CALM SCENES"
+        ],
+        "pictures": [
+          "Children acting calm scenes"
+        ]
+      },
+      "activities": [
+        "Calm scenes"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    },
+    {
+      "id": "ELA-PS-REC-SOC-T3-W02-D05",
+      "title": "Week 2 review",
+      "class": "Reception",
+      "subject": "Social Habits",
+      "term": 3,
+      "week": 2,
+      "day": 5,
+      "durationMin": 25,
+      "topic": "Feelings",
+      "subtopic": "Asking for help",
+      "dayType": "review-assess",
+      "objectives": [
+        "Children will show they use calm-down tools and ask for help."
+      ],
+      "successCriteria": [
+        "Names anger or worry",
+        "Uses a calm-down tool"
+      ],
+      "previousKnowledge": "Children know about feelings and how to be brave and try again.",
+      "vocabulary": [
+        "angry",
+        "worried",
+        "calm",
+        "breathe",
+        "help",
+        "feelings"
+      ],
+      "resources": [
+        "Calm-down cards",
+        "A checklist"
+      ],
+      "starter": "Say \"This week we learnt to calm big feelings. Show me what you can do.\"",
+      "teacherActivities": [
+        "Ask the child to say where they feel anger or worry.",
+        "Ask the child to show a calm-down tool.",
+        "Ask who they can ask for help.",
+        "Note what you see."
+      ],
+      "learnerActivities": [
+        "Child says where they feel it.",
+        "Child shows a tool.",
+        "Child names a helper.",
+        "Child says what to say to a helper."
+      ],
+      "presentation": [
+        "Step 1. Teacher: Ask the child to say where they feel anger or worry. Children: Child says where they feel it.",
+        "Step 2. Teacher: Ask the child to show a calm-down tool. Children: Child shows a tool.",
+        "Step 3. Teacher: Ask who they can ask for help. Children: Child names a helper.",
+        "Step 4. Teacher: Note what you see. Children: Child says what to say to a helper."
+      ],
+      "practical": {
+        "title": "Calm check",
+        "steps": [
+          "Show a body signal.",
+          "Use a tool.",
+          "Ask for help."
+        ],
+        "safety": "Keep it gentle and let any child pass."
+      },
+      "differentiation": {
+        "support": "Show one tool with a helper.",
+        "extension": "Ask the child to teach a friend to breathe slowly."
+      },
+      "assessment": {
+        "method": "Observe and record Emerging, Developing, Secure or Exceeding for: names anger and worry; uses a calm-down tool; asks for help; says what the body signals are.",
+        "questions": [
+          {
+            "question": "Name a calm-down tool.",
+            "expected": "Breathing or counting."
+          },
+          {
+            "question": "Who can help?",
+            "expected": "A teacher or parent."
+          }
+        ]
+      },
+      "expectedOutcomes": [
+        "Calms big feelings",
+        "Asks for help"
+      ],
+      "conclusion": "Say well done and wave goodbye.",
+      "homeConnection": "Tell your family about calm-down tools.",
+      "teacherReflection": [
+        "Which children could show \"show they use calm-down tools and ask for help\" without help, and who needs another turn tomorrow?",
+        "What did the children say or do that I did not expect, and how will I use it in the next lesson?",
+        "Which resource or instruction worked best, and what would I change before I teach this again?"
+      ],
+      "learnerFacing": {
+        "boardContent": [
+          "Well done"
+        ],
+        "pictures": [
+          "A calm child"
+        ]
+      },
+      "activities": [
+        "Calm check"
+      ],
+      "references": [
+        "SRC-ELA-DESIGN",
+        "SRC-EYFS-2026",
+        "SRC-NERDC-ECC05"
+      ],
+      "version": "1.0.0",
+      "status": "draft"
+    }
+  ]
+}
